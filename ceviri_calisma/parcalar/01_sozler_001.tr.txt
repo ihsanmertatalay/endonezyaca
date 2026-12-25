@@ -1,0 +1,106 @@
+# PARÇA 01_sozler_001 — kitap: sozler
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@0
+SÖZLER
+@@1
+Müellifi
+@@2
+Bedîüzzaman Said Nursî
+@@3
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@4
+Ey kardeş! Benden birkaç nasihat istedin. Sen bir asker olduğun için askerlik temsilâtıyla, sekiz hikâyecikler ile birkaç hakikatı nefsimle beraber dinle. Çünki ben nefsimi herkesten ziyade nasihata muhtaç görüyorum. Vaktiyle sekiz âyetten istifade ettiğim sekiz sözü biraz uzunca nefsime demiştim. Şimdi kısaca ve avam lisanıyla nefsime diyeceğim. Kim isterse beraber dinlesin.
+@@5
+Birinci Söz
+@@6
+"Bismillah" her hayrın başıdır. Biz dahi başta ona başlarız. Bil ey nefsim, şu mübarek kelime İslâm nişanı olduğu gibi, bütün mevcudatın lisan-ı haliyle vird-i zebanıdır. "Bismillah" ne büyük tükenmez bir kuvvet, ne çok bitmez bir bereket olduğunu anlamak istersen, şu temsilî hikâyeciğe bak dinle. Şöyle ki:
+@@7
+Bedevi Arab çöllerinde seyahat eden adama gerektir ki, bir kabîle reisinin ismini alsın ve himayesine girsin. Tâ şakilerin şerrinden kurtulup hacatını tedarik edebilsin. Yoksa tek başıyla hadsiz düşman ve ihtiyacatına karşı perişan olacaktır. İşte böyle bir seyahat için iki adam, sahraya çıkıp gidiyorlar. Onlardan birisi mütevazi ⟦c1⟧idi. Diğeri mağrur... Mütevazii, bir reisin ismini ⟦c2⟧aldı. Mağrur, almadı... Alanı, her yerde selâmetle gezdi. Bir katı-üt tarîke rast gelse, der: "Ben, filan reisin ismiyle gezerim." Şaki defolur, ilişemez. Bir çadıra girse, o nam ile hürmet görür. Öteki mağrur, bütün seyahatinde öyle belalar çeker ki, tarif edilmez. Daima titrer, daima dilencilik ederdi. Hem zelil, hem rezil oldu.
+@@8
+İşte ey mağrur nefsim! Sen o seyyahsın. Şu dünya ise, bir çöldür. Aczin ve fakrın hadsizdir. Düşmanın, hacatın nihayetsizdir. Madem öyledir; şu sahranın Mâlik-i Ebedî'si ve Hâkim-i Ezelî'sinin ismini al. Tâ, bütün kâinatın dilenciliğinden ve her hâdisatın karşısında titremeden kurtulasın.
+@@9
+Evet, bu kelime öyle mübarek bir definedir ki: Senin nihayetsiz aczin ve fakrın, seni nihayetsiz kudrete, rahmete ⟦c1⟧rabtedip Kadîr-i Rahîm'in dergâhında aczi, fakrı en makbul bir şefaatçı yapar. Evet, bu kelime ile hareket eden, o adama benzer ki: Askere kaydolur. Devlet namına hareket eder. Hiçbir kimseden pervası kalmaz. Kanun namına, devlet namına der, her işi yapar, her şeye karşı dayanır.
+@@10
+Başta demiştik: Bütün mevcudat, lisan-ı hal ile Bismillah der. Öyle mi?
+@@11
+Evet, nasılki görsen: Bir tek adam geldi. Bütün şehir ahalisini cebren bir yere sevketti ve ⟦c1⟧cebren işlerde çalıştırdı. Yakînen bilirsin; o adam kendi namıyla, kendi kuvvetiyle hareket etmiyor. Belki o bir askerdir. Devlet namına hareket eder. Bir padişah kuvvetine istinad eder. Öyle de her şey, Cenab-ı Hakk'ın namına hareket eder ki; zerrecikler gibi tohumlar, çekirdekler başlarında koca ağaçları taşıyor, dağ gibi yükleri kaldırıyorlar. Demek herbir ağaç, "Bismillah" der. Hazine-i Rahmet meyvelerinden ellerini dolduruyor, bizlere tablacılık ediyor. Her bir bostan, "Bismillah" der. Matbaha-i Kudret'ten bir kazan olur ki; çeşit çeşit pekçok muhtelif leziz taamlar, içinde beraber pişiriliyor. Herbir inek, deve, koyun, keçi gibi mübarek hayvanlar "Bismillah" der. Rahmet feyzinden bir süt çeşmesi olur. Bizlere, Rezzak namına en latif, en nazif, âb-ı hayat gibi bir gıdayı takdim ediyorlar. Herbir nebat ve ağaç ve otların ipek gibi yumuşak kök ve damarları, "Bismillah" der.
+@@12
+Sert olan taş ve toprağı deler geçer. Allah namına, Rahman namına der, her şey ona müsahhar olur. ⟦c1⟧Evet havada dalların intişarı ve meyve vermesi gibi, o sert taş ve topraktaki köklerin kemal-i sühuletle intişar etmesi ve yer altında yemiş vermesi; hem şiddet-i hararete karşı aylarca nazik, yeşil yaprakların yaş kalması; tabiiyunun ağzına ⟦c2⟧şiddetle tokat ⟦c3⟧vuruyor. Kör olası gözüne parmağını sokuyor ve diyor ki: En güvendiğin salabet ve hararet dahi, emir tahtında hareket ediyorlar ki; o ipek gibi yumuşak damarlar, birer asâ-yı Musa (A.S.) gibi
+⟦A1: فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ [Meali: "(Bir zaman da Mûsâ, kavmi için su arayıp Allaha yalvarmıştı.) ‘Vur asânı taşa buyurduk." Bakara Sûresi, 2:60.]⟧
+emrine imtisal ederek taşları şakk eder. Ve o sigara kâğıdı gibi ince nazenin yapraklar, birer a'zâ-yı İbrahim (A.S.) gibi ateş saçan hararete karşı
+⟦A2: يَا نَارُ كُون۪ى بَرْدًا وَ سَلَامًا [Meali: "Ey ateş, serin ve selâmetli ol." Enbiyâ Sûresi, 21:69.]⟧
+âyetini okuyorlar.
+@@13
+Madem her şey manen "Bismillah" der. Allah namına Allah'ın nimetlerini getirip bizlere veriyorlar. Biz dahi "Bismillah" demeliyiz. Allah namına vermeliyiz. Allah namına almalıyız. Öyle ise, Allah namına vermeyen gafil insanlardan almamalıyız...
+@@14
+Sual: ⟦c1⟧Tablacı hükmünde olan insanlara bir fiat veriyoruz. Acaba asıl mal sahibi olan Allah, ne fiat istiyor?
+@@15
+Elcevab: ⟦c1⟧Evet o Mün'im-i Hakikî, bizden o kıymetdar nimetlere, mallara bedel istediği fiat ⟦c2⟧ise; üç şeydir. Biri: Zikir. Biri: Şükür. Biri: Fikir'dir. Başta "Bismillah" zikirdir. Âhirde "Elhamdülillah" şükürdür. Ortada, bu kıymetdar hârika-i san'at olan nimetler Ehad-i Samed'in mu'cize-i kudreti ve hediye-i rahmeti olduğunu düşünmek ve derketmek fikirdir. Bir padişahın kıymetdar bir hediyesini sana getiren bir miskin adamın ayağını öpüp, hediye sahibini tanımamak ne derece belâhet ise, öyle de; zahirî mün'imleri medih ve muhabbet edip, Mün'im-i Hakikî'yi unutmak; ondan bin derece daha belâhettir.
+@@16
+Ey nefis! böyle ebleh olmamak istersen; Allah namına ver, Allah namına al, Allah namına başla, Allah namına işle. Vesselâm.
+@@17
+Ondördüncü Lem'anın İkinci Makamı
+@@18
+(Makam münasebetiyle buraya alınmıştır)
+@@19
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+in binler esrarından altı sırrına dairdir.
+@@20
+İHTAR:
+@@21
+Besmelenin rahmet noktasında parlak bir nuru, sönük aklıma uzaktan göründü. Onu, kendi nefsim için nota suretinde kaydetmek istedim. Ve yirmi-otuz kadar sırlar ile, o nurun etrafında bir daire çevirmek ile avlamak ve zabtetmek arzu ettim. Fakat maatteessüf şimdilik o arzuma tam muvaffak olamadım. Yirmi-otuzdan, beş-altıya indi.
+@@22
+"Ey insan!" dediğim vakit nefsimi murad ediyorum. Bu ders kendi nefsime has iken, ruhan benimle münasebettar ve nefsi nefsimden daha hüşyar zâtlara belki medar-ı istifade olur niyetiyle, Ondördüncü Lem'anın İkinci Makamı olarak müdakkik kardeşlerimin tasviblerine havale ediyorum. Bu ders akıldan ziyade kalbe bakar, delilden ziyade zevke nâzırdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@23
+Şu makamda birkaç sır zikredilecektir.
+@@24
+BİRİNCİ SIR:
+@@25
+"Bismillahirrahmanirrahîm"in bir cilvesini şöyle gördüm ki: Kâinat sîmasında, arz sîmasında ve insan sîmasında birbiri içinde birbirinin nümunesini gösteren üç sikke-i rububiyet var.
+@@26
+Biri: ⟦c1⟧Kâinatın heyet-i mecmuasındaki teavün, tesanüd, teanuk, tecavübden tezahür eden sikke-i kübra-i uluhiyettir ki, "Bismillah" ona bakıyor.
+@@27
+İkincisi: ⟦c1⟧Küre-i arz sîmasında nebatat ve hayvanatın tedbir ve terbiye ve idaresindeki teşabüh, tenasüb, intizam, insicam, lütuf ve merhametten tezahür eden Sikke-i Kübra-i Rahmaniyettir ki, "Bismillahirrahman" ona bakıyor.
+@@28
+Sonra insanın mahiyet-i câmiasının sîmasındaki letaif-i re'fet ve dekaik-ı şefkat ve şuaat-ı merhamet-i İlahiyeden tezahür eden sikke-i ulya-i rahîmiyettir ki, "Bismillahirrahmanirrahîm"deki "Er-Rahîm" ⟦c1⟧ona bakıyor.
+@@29
+Demek "Bismillahirrahmanirrahîm" sahife-i âlemde bir satır-ı nuranî teşkil eden üç sikke-i ehadiyetin kudsî ünvanıdır. Ve kuvvetli bir haytıdır ve parlak bir hattıdır. Yani "Bismillahirrahmanirrahîm" yukarıdan nüzul ile semere-i kâinat ve âlemin nüsha-i musaggarası olan insana ucu dayanıyor. Ferşi arşa bağlar. İnsanî arşa çıkmağa bir yol olur.
+@@30
+İKİNCİ SIR:
+@@31
+Kur'an-ı Mu'ciz-ül Beyan, hadsiz kesret-i mahlukatta tezahür eden vâhidiyet içinde ukûlü boğmamak için, daima o vâhidiyet içinde ehadiyet cilvesini gösteriyor. Yani, meselâ: Nasılki Güneş, ziyasıyla hadsiz eşyayı ihata ediyor. Mecmu-i ziyasındaki Güneşin zâtını mülahaza etmek için gayet geniş bir tasavvur ve ihatalı bir nazar lâzım olduğundan; Güneşin zâtını unutturmamak için, herbir parlak şeyde Güneşin zâtını aksi vasıtasıyla gösteriyor ve her parlak şey, kendi kabiliyetince Güneşin cilve-i zâtîsiyle beraber ziyası, harareti gibi hâssalarını gösteriyor ve her parlak şey Güneşi bütün sıfâtıyla kabiliyetine göre gösterdiği gibi; Güneşin ziya ve hararet ve ziyadaki elvan-ı seb'a gibi keyfiyatlarının her birisi dahi, ⟦c1⟧umum mukabilindeki şeyleri ihata ediyor. Öyle de:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@32
+-temsilde hata olmasın- ehadiyet ve samediyet-i İlahiye, herbir şeyde, hususan zîhayatta, hususan insanın mahiyet âyinesinde bütün esmasıyla bir cilvesi olduğu gibi; vahdet ve vâhidiyet cihetiyle dahi, mevcudat ile alâkadar herbir ismi bütün mevcudatı ihata ediyor. İşte vâhidiyet içinde ukûlü boğmamak ve kalbler Zât-ı Akdes'i unutmamak için, daima vâhidiyetteki Sikke-i Ehadiyeti nazara veriyor ki, o sikkenin üç mühim ukdesini irae eden "Bismillahirrahmanirrahîm"dir.
+@@33
+ÜÇÜNCÜ SIR:
+@@34
+Şu hadsiz kâinatı şenlendiren, bilmüşahede rahmettir. Ve bu karanlıklı mevcudatı ışıklandıran, bilbedahe yine rahmettir. Ve bu hadsiz ihtiyacat içinde yuvarlanan mahlukatı terbiye eden, bilbedahe yine rahmettir. Ve bir ağacın bütün heyetiyle meyvesine müteveccih olduğu gibi, bütün kâinatı insana müteveccih eden ve her tarafta ona baktıran ve muavenetine koşturan, bilbedahe rahmettir. Ve bu hadsiz fezayı ve boş ve hâlî âlemi dolduran, nurlandıran ⟦c1⟧ve şenlendiren, bilmüşahede rahmettir. Ve bu fâni insanı ebede namzed eden ve ezelî ve ebedî bir zâta muhatab ve dost yapan, bilbedahe rahmettir.
+@@35
+Ey insan, madem rahmet böyle kuvvetli ve cazibedar ve sevimli ve mededkâr bir hakikat-ı mahbubedir. "Bismillahirrahmanirrahîm" de, o hakikata yapış ve vahşet-i mutlakadan ve hadsiz ihtiyacatın elemlerinden kurtul ve o Sultan-ı Ezel ve Ebed'in tahtına yanaş ve o rahmetin şefkatıyla ve şefaatıyla ve şuaatıyla o Sultan'a muhatab ve halil ve dost ol!
+@@36
+Evet kâinatın enva'ını hikmet dairesinde insanın etrafında toplayıp bütün hacatına kemal-i intizam ve inayet ile koşturmak, bilbedahe iki haletten birisidir: Ya kâinatın herbir nev'i kendi kendine insanı tanıyor, ona itaat ediyor, muavenetine koşuyor. -Bu ise yüz derece akıldan uzak olduğu gibi, çok muhalâtı intac ediyor. İnsan gibi bir âciz-i mutlakta, en kuvvetli bir Sultan-ı Mutlak'ın kudreti bulunmak lâzım geliyor.- Veyahut bu kâinatın perdesi arkasında bir Kadîr-i Mutlak'ın ilmi ile bu muavenet oluyor. Demek kâinatın enva'ı, insanı tanıyor değil; belki insanı bilen ve tanıyan, merhamet ⟦c1⟧eden bir zâtın tanımasının ve bilmesinin delilleridir.
+@@37
+Ey insan! Aklını başına al. Hiç mümkün müdür ki: Bütün enva'-ı mahlukatı sana müteveccihen muavenet ellerini uzattıran ve senin hacetlerine "Lebbeyk!" dedirten Zât-ı Zülcelal seni bilmesin, tanımasın, görmesin? Madem seni biliyor, rahmetiyle bildiğini bildiriyor. Sen de onu bil, hürmetle bildiğini bildir ve kat'iyyen anla ki: Senin gibi zaîf-i mutlak, âciz-i mutlak, fakir-i mutlak, fâni, küçük bir mahluka koca kâinatı müsahhar etmek ve onun imdadına göndermek; elbette hikmet ve inayet ve ilim ve kudreti tazammun eden hakikat-ı rahmettir. Elbette böyle bir rahmet, senden küllî ve hâlis bir şükür ve ciddî ve safî bir hürmet ister. İşte o hâlis şükrün ve o safî hürmetin tercümanı ve ünvanı olan "Bismillahirrahmanirrahîm"i de. O rahmetin vusulüne vesile ve o ⟦c1⟧Rahman'ın dergâhında şefaatçı yap.
+@@38
+Evet, rahmetin vücudu ve tahakkuku, Güneş kadar zahirdir. Çünki nasıl merkezî bir nakış, her taraftan gelen atkı ve iplerin intizamından ve vaziyetlerinden hasıl oluyor. Öyle de: Bu kâinatın daire-i kübrasında binbir ⟦c1⟧İsm-i İlahî'nin cilvesinden uzanan nuranî atkılar, kâinat sîmasında öyle bir sikke-i Rahmet içinde bir hâtem-i rahîmiyeti ve bir nakş-ı şefkati dokuyor ve öyle bir hâtem-i inayeti nescediyor ki, Güneşten daha parlak kendini akıllara gösteriyor.
+@@39
+Evet Şems ve Kamer'i, anasır ve maadini, nebatat ve hayvanatı; bir nakş-ı a'zamın atkı ipleri gibi o binbir isimlerin şualarıyla tanzim eden ve hayata hâdim eden ve nebatî ve hayvanî olan umum vâlidelerin gayet şirin ve fedakârane şefkatleriyle şefkatini gösteren ve zevilhayatı hayat-ı insaniyeye müsahhar eden ve ondan rububiyet-i İlahiyenin gayet güzel ve şirin bir nakş-ı a'zamını ve insanın ehemmiyetini gösteren ve en parlak rahmetini izhar eden o Rahman-ı Zülcemal, elbette kendi istiğna-i mutlakına karşı, rahmetini ihtiyac-ı mutlak içindeki zîhayata ve insana makbul bir şefaatçi yapmış.
+@@40
+Ey insan, eğer insan isen "Bismillahirrahmanirrahîm" de. O şefaatçiyi bul!
+@@41
+Evet zeminde dörtyüzbin muhtelif ayrı ayrı nebatatın ve hayvanatın taifelerini, hiçbirini unutmayarak, şaşırmayarak, vakti vaktine kemal-i intizam ile hikmet ve inayet ile terbiye ve idare eden ve küre-i arzın sîmasında ⟦c1⟧hâtem-i ehadiyeti vaz'eden; bilbedahe belki bilmüşahede rahmettir ve o rahmetin vücudu, bu küre-i arzın sîmasındaki mevcudatın vücudları kadar kat'î olduğu gibi, o mevcudat adedince tahakkukunun delilleri var. Evet zeminin yüzünde öyle bir hâtem-i rahmet ve sikke-i ehadiyet bulunduğu gibi, insanın mahiyet-i maneviyesinin sîmasında dahi öyle bir sikke-i rahmet vardır ki, küre-i arz sîmasındaki sikke-i merhamet ve kâinat sîmasındaki sikke-i uzma-yı rahmetten daha aşağı değil. Âdeta binbir ismin cilvesinin bir nokta-i mihrakıyesi hükmünde bir câmiiyeti var.
+@@42
+Ey insan, hiç mümkün müdür ki: Sana bu sîmayı veren, o sîmada böyle bir sikke-i rahmeti ve bir hâtem-i ehadiyeti vaz'eden zât, seni başı boş bıraksın; sana ehemmiyet vermesin; senin harekâtına dikkat etmesin; sana müteveccih olan bütün kâinatı abes yapsın; hilkat şeceresini ⟦c1⟧meyvesi çürük, bozuk ehemmiyetsiz bir ağaç yapsın! Hem hiçbir cihetle şübhe kabul etmeyen ve hiçbir vechile noksaniyeti olmayan, Güneş gibi zahir olan rahmetini ve ziya gibi görünen hikmetini inkâr ettirsin. Hâşâ..
+@@43
+Ey insan! Bil ki: O rahmetin arşına yetişmek için bir mi'rac var. O mi'rac "Bismillahirrahmanirrahîm"dir. Ve bu mi'rac ne kadar ehemmiyetli olduğunu anlamak istersen, Kur'an-ı Mu'ciz-ül Beyan'ın yüzondört surelerinin başlarına ve hem bütün mübarek kitabların ibtidalarına ve umum mübarek işlerin mebde'lerine bak. Ve Besmele'nin azamet-i kadrine en kat'î bir hüccet şudur ki: İmam-ı Şafiî (R.A.) gibi çok büyük müçtehidler demişler: "Besmele tek bir âyet olduğu halde, Kur'anda yüzondört defa nâzil olmuştur."
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· DÖRDÜNCÜ SIR:
+· Hadsiz kesret içinde vâhidiyet tecellisi, hitab-ı / ⟦A1: اِيَّاكَ نَعْبُدُ [Meali: "(Ey Rabbimiz) ancak Sana kulluk ederiz." Fâtiha Sûresi, 1:5.]⟧ / demekle herkese kâfi gelmiyor. Fikir dağılıyor. Mecmuundaki v … de / ⟦A3: اِيَّاكَ نَعْبُدُ وَ اِيَّاكَ نَسْتَع۪ينُ [Meali: "Ancak sana kulluk eder, ancak Senden yardım isteriz." Fâtiha Sûresi, 1:5.]⟧ / deyip doğrudan doğruya Zât-ı Akdes'e ⟦c2⟧hitab ederek müteveccih olsun.
+· İşte Kur'an-ı Hakîm, bu sırr-ı azîmi ifade içindir ki, kâinatın daire-i a'zamından meselâ semavat ve arzın hilkatinden bahsettiği vakit, birden en küçük bir daireden ve en dakik bir cüz'îden bahseder; tâ ki, za … emavat ve arzdan bahsi içinde hilkat-i insandan ve insanın sesinden ve sîmasındaki dekaik-ı nimet ve hikmetten bahis açar; tâ ki, fikir dağılmasın, kalb boğulmasın, ruh mabudunu doğrudan doğruya bulsun. Meselâ:

@@ -1,0 +1,136 @@
+# PARÇA 00_meal_016 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] بُعِثَ مُحَمَّدٌ بِالْكِتَابِ يَدْعُو بِمَكَّةَ فَلَا يُجَابُ
+@@M783
+"Ey Zeyâb, ey Zeyâb! Acaibin en acibine kulak ver: Muhammed kitapla gönderildi; Mekke ahalisini çağırıyor, ama onu dinlemiyorlar." Halebî, es-Sîretül-Halebiye, 1:335-337; Süyûtî, el-Hasâisül-Kübrâ, 1:358; Nebhânî, Hüccetüllah alel-Âlemîn, 181.
+# [Arapça] جَاءَ الْحَقُّ فَسَطَعَ وَ دُمِّرَ بَاطِلٌ فَانْقَمَعَ
+@@M784
+"Hak geldi, nur saçtı. Bâtıl ise, mahvoldu, kökü kazındı." Ali el-Kari, Şerhuş-Şifâ, 1:748; Süyûtî, el-Hasâisül-Kübrâ, 1:252.
+# [Arapça] هٰذَا النَّبِىُّ الْمُرْسَلُ جَٓاءَ بِالْحَقِّ الْمُنْزَلِ
+@@M785
+"Şu gönderilen Peygamber, indirilmiş hak bir kitap getirdi." Beyhakî, Delâilün-Nübüvve: 2:255; Halebî, es-Sîretül-Halebiye, 1:325; İbni Kesîr, el-Bidâye ven-Nihâye, 2:337; el-Heysemî, Mecmeuz-Zevâid, 8:242; Ali el-Kari, Şerhuş-Şifâ, 1:747; Süyûtî, el-Hasâisül-Kübrâ, 1:252-271.
+# [Arapça] يَا اٰلَ الذَّب۪يحِ اَمْرٌ نَج۪يحٌ رَجُلٌ فَص۪يحٌ يَقُولُ لَٓا اِلٰهَ اِلَّا اللّٰهُ
+@@M786
+"Ey kurban kesenler! Mühim bir iş var, bir adam fasih bir lisanla ‘Lâ ilâhe illâllah diyor." Buharî, Menâkıbül-Ensâr: 35; es-Sââtî, el-Fethür-Rabbânî, 20:2030.
+# [Arapça] مُحَمَّدٌ مُصْلِحٌ اَم۪ينٌ
+@@M787
+Muhammed, ıslah edici ve emîndir.
+# [Arapça] اِقْتَرَبَتِ السَّاعَةُ وَ انْشَقَّ الْقَمَرُ
+@@M788
+"Kıyamet yaklaştı, ay yarıldı." Kamer Sûresi, 54:1.
+# [Arapça] وَثَامِنُهُمْ كَلْبُهُمْ
+@@M789
+… (Ashab-ı Kehfin) sekizincileri köpekleridir… Kehf Sûresi, 18:22.
+# [Arapça] قِطْم۪يرٍ
+@@M790
+Ashab-ı Kehfin köpeklerinin adı. Fâtır Sûresi, 35:13.
+# [Arapça] مُحْضَرُونَ
+@@M791
+Hazır bulundurulanlar. Yâsin Sûresi, 36:32, 53, 75.
+# [Arapça] الم ٭ ذٰلِكَ الْكِتَابُ لَا رَيْبَ فِيه۪
+@@M792
+"Elif lâm mim. Şu yüce kitap ki, onda asla şüphe yoktur." Bakara Sûresi, 2:1-2
+# [Arapça] فَاعْلَمْ اَنَّهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ
+@@M793
+"Bil ki Allahtan başka ilâh yoktur." Muhammed Sûresi, 47:19.
+# [Arapça] اَللّٰهُمَّ اجْعَلِ الْقُرْاٰنَ لَنَا فِى الدُّنْيَا قَر۪ينًا وَ فِى الْقَبْرِ مُونِسًا وَ فِى الْقِيَامَةِ شَف۪يعًا وَ عَلَى الصِّرَاطِ نُورًا وَ مِنَ النَّارِ سِتْرًا وَ حِجَابًا وَ فِى الْجَنَّةِ رَف۪يقًا وَ اِلَى الْخَيْرَاتِ كُلِّهَا دَل۪يلاً وَ اِمَامًا ٭ اَللّٰهُمَّ نَوِّرْ قُلُوبَنَا وَ قُبُورَنَا بِنُورِ اْلا۪يمَانِ وَ الْقُرْاٰنِ وَ نَوِّرْ بُرْهَانَ الْقُرْاٰنِ بِحَقِّ وَ بِحُرْمَةِ مَنْ اُنْزِلَ عَلَيْهِ الْقُرْاٰنُ عَلَيْهِ وَ عَلٰٓى اٰلِهِ الصَّلَاةُ وَ السَّلَامُ مِنَ الرَّحْمٰنِ الْحَنَّانِ اٰم۪ينَ
+@@M794
+Allahım! Kurânı bize dünyada bir dost, kabirde ünsiyetli bir yoldaş, kıyamette bir şefaatçi, sırat üzerinde bir nur, Cehennem ateşine karşı bir siper ve örtü, Cennette bir refik, bütün hayırlara bir delil ve imam kıl. Allahım! Kalblerimizi ve kabirlerimizi iman ve Kurân nuruyla nurlandır. Üzerine Kurân indirilen zâtın Rahmân-ı Hannânın salât ve selâmı onun ve âlinin üzerine olsun hakkı ve hürmeti için, bize Kurânın burhanlarını aydınlat. Âmin.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلَيْهِ وَ عَلٰٓى اٰلِهِ عَدَدَ حَسَنَاتِ اُمَّتِهِ
+@@M795
+Allahım! Ona ve âline, ümmetinin hasenâtı adedince salât ve selâm et.
+# [Arapça] وَ الشَّمْسُ تَجْر۪ى
+@@M796
+"Güneş de akıp gider." Yâsin Sûresi, 36:38.
+# [Arapça] وَ انْشَقَّ الْقَمَرُ ٭ وَمَا رَمَيْتَ اِذْ رَمَيْتَ وَلٰكِنَّ اللّٰهَ رَمٰى
+@@M797
+"Ay yarıldı." Kamer Sûresi, 54:1. "Attığın zaman da sen atmadın, ancak Allah attı." Enfâl Sûresi, 8:17.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ فَخْرُ الْعَالَمِ وَ شَرَفُ نَوْعِ بَن۪ى اٰدَمَ بِعَظَمَةِ سَلْطَنَةِ قُرْاٰنِهِ وَ حِشْمَةِ وُسْعَةِ د۪ينِهِ وَ كَثْرَةِ كَمَالَاتِهِ وَ عُلْوِيَّةِ اَخْلَاقِهِ حَتّٰى بِتَصْد۪يقِ اَعْدَائِهِ وَ كَذَا شَهِدَ وَ بَرْهَنَ بِقُوَّةِ مِأٰتِ الْمُعْجِزَاتِ الظَّاهِرَاتِ الْبَاهِرَاتِ الْمُصَدِّقَةِ الْمُصَدَّقَةِ وَ بِقُوَّةِ اٰلَافِ حَقَائِقِ د۪ينِهِ السَّاطِعَةِ الْقَاطِعَةِ بِاِجْمَاعِ اٰلِهِ ذَوِى الْاَنْوَارِ وَ بِاِتِّفَاقِ اَصْحَابِهِ ذَوِى الْاَبْصَارِ وَ بِتَوَافُقِ مُحَقِّق۪ى اُمَّتِهِ ذَوِى الْبَرَاهِينِ وَ الْبَصَائِرِ النَّوَّارَةِ
+@@M798
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ve Vâhid-i Ehad ki, Kurânının azamet-i saltanatı ve dininin haşmet-i vüsati ve kemâlâtının kesreti ve hattâ düşmanlarının tasdikiyle dahi ahlâkının ulviyetiyle, fahr-i âlem ve şeref-i nev-i benî Âdem olan zât (a.s.m.), Onun vahdet içindeki vücub-u vücuduna delâlet eder. Kezâ, o zât (a.s.m.), zâhir ve bâhir ve musaddık ve musaddak yüzlerce mucizâtının kuvvetiyle ve dininin sâti ve kàti binlerce hakaik-i diniyesinin kuvvetiyle ve Ehl-i Beytinin icmâıyla ve basar sahibi Ashabının ittifakıyla ve ümmetinden burhan ve nuranî basiret sahibi muhakkiklerin tevafukuyla, Onun vahdet içindeki vücub-u vücuduna şehadet ve onu ispat eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَ اِلَيْهِ الْمَص۪يرُ
+@@M799
+"Allahtan başka ibadete lâyık hiçbir ilâh yoktur. O birdir ve hiçbir şeriki yoktur. Mülk umumen Onundur; hamd bütünüyle Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölüm ârız olmayan Hayy-ı Ezelîdir. Bütün hayır Onun elindedir. Onun kudreti herşeye yeter. Herkesin ve herşeyin dönüşü de Onadır." Buharî, Ezân 155, Teheccüd 21, Umre 12, Cihad 133, Bedül-Halk 11, Mağâzî 29, Daavât 18, 52, Rikâk 11, Itisâm 3; Müslim, Zikir 28, 30, 74, 75, 76, Vitir 24, Cihad 158, Edeb 101; Tirmizî, Mevâkıt 108, Hac 104, Daavât 35, 36; Nesâî, Sehiv 83-86, Menâsik 163, 170, Îmân 12; İbni Mâce, Ticârât 40, Menâsik 84, Edeb 58, Dua 10, 14, 16; Ebû Dâvud, Menâsik 56; Dârîmî, Salât 88, 90, Menâsik 34, İstizân 53, 57; Muvatta, Hac 127, 243, Kurân 20, 22.
+# [Arapça] وَحْدَهُ
+@@M800
+"Allah birdir." Buharî, Ezân: 155; Teheccüd: 21; Müslim, Zikir: 28, 30, 74, 75, 76; Tirmizî, Mevâkıt: 108; Hac: 104; Nesâî, Sehiv: 83-86; İbni Mâce, Dua: 10, 14, 16; Ebû Dâvud, Menâsik: 56.
+# [Arapça] لَهُ الْمُلْكُ
+@@M801
+"Mülk umumen Onundur."
+# [Arapça] وَ لَهُ الْحَمْدُ
+@@M802
+"Hamd ve senâ, medih ve minnet Ona mahsustur."
+# [Arapça] يُحْي۪ى
+@@M803
+"Hayatı veren ve hayatı rızık ile devam ettiren Odur."
+# [Arapça] وَ يُم۪يتُ
+@@M804
+"Ölümü veren de Odur."
+# [Arapça] وَ هُوَ حَىٌّ لَا يَمُوتُ
+@@M805
+"O, kendisine asla ölüm ârız olmayan Hayy-ı Ezelîdir."
+# [Arapça] بِيَدِهِ الْخَيْرُ
+@@M806
+"Bütün hayır Onun elindedir."
+# [Arapça] وَ اِلَيْهِ الْمَص۪يرُ
+@@M807
+"Herkesin dönüşü sadece Onun huzurunadır." Mâide Sûresi, 5:18.
+# [Arapça] هُوَ الْوَاحِدُ ٭ نِعْمَتُهُ ف۪ى هٰذَا تُعْلِنُ هُوَ الْاَحَدُ ٭ سِكَّتُهُ ف۪ى ذَاكَ فِى الْكُلِّ وَالْاَجْزَٓاءِ ٭ خَاتَمُهُ فِى هٰذَا فِى الْجِسْمِ وَ الْاَعْضَٓاءِ
+@@M808
+Mülk umumen Ona aittir. Zira şu büyük âlem, tıpkı bu küçük âlem gibidir; her ikisi de Onun kudretinin masnuu ve kaderinin mektubudur. Şu büyük âlemi ibdâ ederek onu bir mescid haline getirmiş, bu küçük âlemi icad ederek onu da bir sâcid kılmıştır. Şunu bir mülk şeklinde inşa etmiş, bunu da bir memlük olarak icad etmiştir. Şundaki sanatı bir kitap olarak tezahür etmiş, bundaki sıbğası ise hitap çiçekleri suretinde açmıştır. Şunda kudretiyle haşmetini gösterir; bunda ise rahmetiyle nimetlerini tanzim eder. Şundaki haşmeti Onun vâhidiyetine şehadet eder; bundaki nimetleri ise Onun ehadiyetini ilân eder. Şu büyük âlemin küll ve eczalarında Onun sikkesi okunduğu gibi, bu küçük âlemin cisim ve âzâlarında da Onun hâtemi vardır.
+# [Arapça] لَهُ الْحَمْدُ مِنْ كُلِّ اَحَدٍ مِنَ الْاَزَلِ اِلَى الْاَبَدِ
+@@M809
+Her kimden gelirse gelsin ve kime giderse gitsin, ezelden ebede bütün hamdler Ona mahsustur.
+# [Arapça] هُوَ الَّذ۪ى يُحْي۪ى
+@@M810
+Hayatı veren ancak Odur.
+# [Arapça] اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ الْحَىُّ الْقَيُّومُ لَا تَاْخُذُهُ سِنَةٌ وَ لَانَوْمٌ
+@@M811
+"Allah Teâlâ ki, Ondan başka ibadete lâyık hiçbir ilâh yoktur. O Hayy ve Kayyûmdur. Onu ne uyuklama ve ne de uyku tutmaz, gafletin hiçbir çeşidi hiçbir zaman Ona ârız olamaz." Bakara Sûresi, 2:255.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ وَ بَارِكْ عَلَيْهِ وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ بِعَدَدِ اَنْفَاسِ اَهْلِ الْجَنَّةِ فِى الْجَنَّةِ وَ احْشُرْنَا وَ نَاشِرَهُ وَ رُفَقَائَهُ و َصَاحِبَهُ سَع۪يدًا وَ وَالِد۪ينَا وَ اِخْوَانَنَا وَ اَخَوَاتِنَا تَحْتَ لِوَٓائِه۪ وَارْزُقْنَا شَفَاعَتَهُ وَ اَدْخِلْنَا الْجَنَّةَ مَعَ اٰلِه۪ وَ اَصْحَابِه۪ بِرَحْمَتِكَ يَٓا اَرْحَمَ الرَّاحِم۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M812
+Allahım! Ona, âline ve ashabına, Cennetteki ehl-i Cennetin nefesleri sayısınca salât ve selâm et ve bereket ihsan et. Bizi, bu kitabın naşirini, arkadaşlarını, sahibi olan Said’i, anne ve babalarımızı, er¬kek ve kız kardeşlerimizi, onun sancağı altında saidler olarak haşret; bizi onun şefaatiyle rızık¬landır; bizi, onun âl ve ashabıyla beraber, rahmetinle Cennete koy, ey Erhamürrâhimîn. Âmin, âmin.
+# [Arapça] رَبَّنَا لَا تُؤَاخِذْنَا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا ٭ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ اِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً اِنَّكَ اَنْتَ الْوَهَّابُ
+@@M813
+“Ey Rabbimiz, unutur veya hataya düşer de bir kusur işlersek bizi onunla hesaba çekme.” Bakara Sûresi, 2:286.“Ey Rabbimiz! Bizi doğru yola eriştirdikten sonra kalblerimizi sapıklığa meylettirme. Yüce katından bize bir rahmet bağışla. Muhakkak ki veren Sensin, dua edip istediklerimizi bize bağışlayan Senisin.” Âl-i İmrân Sûresi, 3:8.
+# [Arapça] رَبِّ اشْرَحْ ل۪ى صَدْر۪ى ٭ وَيَسِّرْ ل۪ى اَمْر۪ى ٭ وَاحْلُلْ عُقْدَةً مِنْ لِسَان۪ى ٭ يَفْقَهُوا قَوْل۪ى ٭ رَبَّنَا تَقَبَّلْ مِنَّا اِنَّكَ اَنْتَ السَّم۪يعُ الْعَل۪يمُ ٭ وَ تُبْ عَلَيْنَا اِنَّكَ اَنْتَ التَّوَّابُ الرَّح۪يمُ
+@@M814
+“Ey Rabbim, gönlüme genişlik ver. İşimi kolaylaştır. Dilimdeki tutukluğu çöz—tâ ki sözümü iyice anlasınlar.” Tâhâ Sûresi, 20:25-28.“Dualarımızı kabul et, ey Rabbimiz. Herşeyi hakkıyla işiten de, herşeyi hakkıyla bilen de ancak Sensin.” Bakara Sûresi, 2:127.“Tevbemizi kabul et. Muhakkak ki tevbeleri çok kabul eden ve rahmeti herşeyi kuşatan ancak Sen¬sin.” Bakara Sûresi, 2:128.
+# [Arapça] اَلَا بِذِكْرِ اللّٰهِ تَطْمَئِنُّ الْقُلُوبُ ٭ ضَرَبَ اللّٰهُ مَثَلاً رَجُلاً ف۪يهِ شُرَكَٓاءُ مُتَشَاكِسُونَ
+@@M815
+"Haberiniz olsun ki, kalbler ancak Allahın zikriyle huzura kavuşur." Rad Sûresi, 13:28. "Birçok geçimsiz kimsenin ortaklığı altındaki bir köleyi, Allah misal olarak verdi." Zümer Sûresi, 39:2
+# [Arapça] ضَرَبَ اللّٰهُ مَثَلاً رَجُلاً ف۪يهِ شُرَكَٓاءُ مُتَشَاكِسُونَ وَرَجُلاً سَلَمًا لِرَجُلٍ هَلْ يَسْتَوِيَانِ مَثَلاً اَلْحَمْدُ لِلّٰهِ بَلْ اَكْثَرُهُمْ لَا يَعْلَمُونَ
+@@M816
+"Birçok geçimsiz kimsenin ortaklığı altındaki bir köle ile, tek bir efendiye bağlı olan bir köleyi Allah misal olarak verdi. Bu ikisinin durumu bir olur mu? Hamd Allaha mahsustur; lâkin onların çoğu bunu bilmez." Zümer Sûresi, 39:29.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ بِعَدَدِ ذَرَّاتِ الْكَائِنَاتِ وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ اَجْمَع۪ينَ اٰم۪ينَ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M817
+Allahım! Efendimiz Muhammed’e ve bütün âl ve ashabına, kâinatın zerrâtı adedince salât ve se¬lâm et. Âlemlerin Rabbi olan Allah’a hamd olsun.
+# [Arapça] اَللّٰهُمَّ بِحَقِّ سِرِّ اَحَدِيَّتِكَ اِجْعَلْ نَاشِرَ هٰذَا الْكِتَابِ نَاشِرًا لِاَسْرَارِ التَّوْح۪يدِ وَ قَلْبَهُ مَظْهَرًا لِاَنْوَارِ اْلا۪يمَانِ وَ لِسَانَهُ نَاطِقًا بِحَقَائِقِ الْقُرْاٰنِ اٰم۪ينَ ٭ اٰم۪ينَ ٭ اٰم۪ينَ
+@@M818
+Ey Ehad ve Vâhid ve Samed olan, Ey Ondan başka hiçbir ilâh bulunmayan, Ey bir olan ve hiçbir şeriki bulunmayan, Ey bütün mülk Onun olan ve bütün hamd ona mahsus olan, Ey hayatı veren ve ölümü veren, Ey bütün hayır elinde bulunan, Ey herşeye hakkıyla kàdir olan, Ey bütün mahlûkatın dönüşü Ona olan Allahım! Bu kelimelerin hakkı için, bu risalenin naşirini, arkadaşlarını ve sahibi Said’i kâmil muvahhidlerden ve muhakkik sıddıklardan ve müttakî mü’minlerden eyle. Âmin. Al¬lahım! Ehadiyetinin sırrı hürmetine, bu kitabın naşirini tevhidin esrarına bir naşir, kalbini imanın en¬vârına mazhar eyle ve lisanını Kur’ân’ın hakaikiyle intak et. Âmin, âmin, âmin.
+# [Arapça] اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَٓا اَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَٓا اُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلاً كَر۪يمًا ٭ وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَان۪ى صَغ۪يرًا ٭ رَبُّكُمْ اَعْلَمُ بِمَا ف۪ى نُفُوسِكُمْ اِنْ تَكُونُوا صَالِح۪ينَ فَاِنَّهُ كَانَ لِْ۫لَاوَّاب۪ينَ غَفُورًا
+@@M819
+"Onlardan biri veya her ikisi senin yanında ihtiyarlık çağına erişecek olursa, onlara sakın ‘Öf bile deme, onları azarlama; onlara güzel söz söyle. Onlara merhamet ve tevazu kanadını ger ve de ki: ‘Ey Rabbim, nasıl onlar beni küçükken besleyip büyüttülerse, Sen de onlara öylece merhamet buyur. Sizin içinizde olanı Rabbiniz hakkıyla bilir. Eğer siz salih kimseler olursanız, muhakkak ki O, kendisine yönelenler için çok bağışlayıcıdır." İsrâ Sûresi, 17:23-25.
+# [Arapça] اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَت۪ينُ ٭ وَكَاَيِّنْ مِنْ دَٓابَّةٍ لَا تَحْمِلُ رِزْقَهَا اَللّٰهُ يَرْزُقُهَا وَاِيَّاكُمْ
+@@M820
+"Şüphesiz ki rızık veren, mutlak kudret ve kuvvet sahibi olan ancak Allahtır." Zâriyat Sûresi, 51:58. "Yeryüzünde yürüyen ve kendi rızkını yüklenemeyen nice canlının ve sizin rızkınızı Allah verir." Ankebut Sûresi, 29:60.
+# [Arapça] لَوْلَا الشُّيُوخُ الرُّكَّعُ لَصُبَّ عَلَيْكُمُ الْبَلَٓاءُ صَبًّا
+@@M821
+el-Aclûnî, Keşfül-Hafâ, 2:163; Süyûtî, Kenzül-Ummâl, 9:167; İmam-ı Gazâlî, İhyâu Ulûmid-Dîn, s. 341; Mecmeuz-Zevaid, 10:227; Beyhakî, es-Sünenül-Kübrâ, 3:345.
+# [Arapça] اَلْجَزَٓاءُ مِنْ جِنْسِ الْعَمَلِ
+@@M822
+"Her amel kendi cinsinden birşeyle karşılık görür." Aclûnî, Keşful-Hafâ, 1:332; Aliyyul-Kâri, el-Esrârul-Merfûa, 103.
+# [Arapça] خَسِرَ الدُّنْيَا وَ اْلاٰخِرَةَ
+@@M823
+"Dünyayı da, âhireti de kaybetti." Hac Sûresi, 22:11.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى مَنْ قَالَ اَلْجَنَّةُ تَحْتَ اَقْدَامِ اْلاُمَّهَاتِ وَ عَلٰى اٰلِهِ وَصَحْبِهِ اَجْمَع۪ينَ
+@@M824
+Allahım! “Cennet annelerin ayakları altındadır” buyuran zâta ve bütün âl ve ashabına salât ve se¬lâm et. [Tırnak içindeki metnin kaynağı: Süyûtî, el-Câmiu’s-Sağîr, 3642; el-Aclûnî, Keşfü’l-Hafâ, 1:335; el-Elbânî, Sahîhu’l-Câmii’s-Sağîr ve Ziyâdetuhu, 1259, 1260]
+# [Arapça] اِنَّمَا الْمُؤْمِنُونَ اِخْوَةٌ فَاَصْلِحُوا بَيْنَ اَخَوَيْكُمْ ٭ اِدْفَعْ بِالَّت۪ى هِىَ اَحْسَنُ فَاِذَا الَّذ۪ى بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَاَنَّهُ وَلِىٌّ حَم۪يمٌ ٭ وَالْكَاظِم۪ينَ الْغَيْظَ وَالْعَاف۪ينَ عَنِ النَّاسِ وَاللّٰهُ يُحِبُّ الْمُحْسِن۪ينَ
+@@M825
+"Müminler ancak kardeştirler; siz de kardeşlerinizin arasını düzeltin." Hucurat Sûresi, 49:10. "Kötülüğe iyiliğin en güzeliyle karşılık ver. Bir de bakarsın, aranızda düşmanlık bulunan kimse candan bir dost oluvermiştir." Fussılet Sûresi, 41:34. "Öfkelerini yutanlar ve insanların kusurlarını affedenlere gelince, Allah iyilik yapanları ve iyi kullukta bulunanları sever." Âl-i İmrân Sûresi, 3:134.
+# [Arapça] وَلَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى
+@@M826
+Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.
+# [Arapça] اِنَّ اْلاِنْسَانَ لَظَلُومٌ
+@@M827
+"İnsan şüphesiz ki çok zâlimdir." İbrahim Sûresi, 14:34.

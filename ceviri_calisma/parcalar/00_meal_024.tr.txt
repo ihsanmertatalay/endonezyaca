@@ -1,0 +1,112 @@
+# PARÇA 00_meal_024 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَللّٰهُ اَكْبَرُ ٭ اَللّٰهُ اَكْبَرُ ٭ اَللّٰهُ اَكْبَرُ ٭ اَللّٰهُ اَكْبَرُ
+@@M1183
+"Allah en büyüktür. Allah en büyüktür. Allah en büyüktür. Allah en büyüktür."
+# [Arapça] اَلْعَظَمَةُ اِزَار۪ى وَ الْكِبْرِيَٓاءُ رِدَائ۪ى
+@@M1184
+"Azamet gömleğim, Kibriyâ ise kaftanımdır." Müslim, Birr: 136; Ebû Dâvud, Libâs: 25; İbn-i Mâce, Zühd: 16; Müsned: 2:248, 376, 414, 427, 442, 4:416; İbn-i Hibban, Sahih, 1:272, 7:473; Alâuddin el-Hindî, Kenzül-Ummâl: 3:534.
+# [Arapça] يَا مَنْ لَا مُلْكَ اِلَّا مُلْكَهُ ٭ يَا مَنْ لَا يُحْصِى الْعِبَادُ ثَنَٓائَهُ ٭ يَا مَنْ لَا تَصِفُ الْخَلَٓائِقُ جَلَالَهُ ٭ يَا مَنْ لَا تَنَالُ الْاَوْهَامُ كُنْهَهُ ٭ يَا مَنْ لَا يُدْرِكُ الْاَبْصَارُ كَمَالَهُ ٭ يَا مَنْ لَا يَبْلُغُ الْاَفْهَامُ صِفَاتَهُ ٭ يَا مَنْ لَا يَنَالُ الْاَفْكَارُ كِبْرِيَٓائَهُ ٭ يَا مَنْ لَا يُحْسِنُ اْلاِنْسَانُ نُعُوتَهُ ٭ يَا مَنْ لَا يَرُدُّ الْعِبَادُ قَضَٓائَهُ ٭ يَا مَنْ ظَهَرَ ف۪ى كُلِّ شَىْءٍ اٰيَاتُهُ ٭ سُبْحَانَكَ يَا لَٓا اِلٰهَ اِلَّا اَنْتَ الْاَمَانُ الْاَمَانُ نَجِّنَا مِنَ النَّارِ
+@@M1185
+Ey mülkünden başka memleket bulunmayan Zât, Ey kullarının senâlarıyla Onu övmekte âciz kaldıkları Zât, Ey mahlûkatı Onun yüceliğini vasfedemeyen Zât, Ey künhüne vehimler bile yetişemeyen Zât, (yalnız bu cümle Cevşenin 54. ukdesinde yer almaktadır.) Ey kemâli gözle idrak edilemeyen Zât, Ey sıfât-ı kudsiyesine fehimler ulaşamayan Zât, Ey kibriyâsına fikirler erişemeyen Zât, Ey evsâf-ı cemâliyesini insanların güzel gösteremediği Zât. Ey hüküm ve kazâsı kullar tarafından geri çevrilemeyen Zât, Ey herbir şeyde âyetleri zâhir olan Zât, Sen aczden ve şerikten münezzeh ve mukaddessin. Senden başka ilâh yok ki bize imdad etsin. El-aman, el-aman! Bizi azap ateşinden ve Cehennemden kurtar.
+# [Arapça] تُسَبِّحُ لَهُ السَّمٰوَاتُ السَّبْعُ وَالْاَرْضُ وَمَنْ ف۪يهِنَّ وَ اِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ وَلٰكِنْ لَا تَفْقَهُونَ تَسْب۪يحَهُمْ اِنَّهُ كَانَ حَل۪يمًا غَفُورًا
+@@M1186
+"Rahman ve Rahîm olan Allahın adıyla." "Yedi gökle yer ve onların içindekileri Onu tesbih eder. Hiçbir şey yoktur ki Onu övüp Onu tesbih etmesin; Şüphesiz ki O Halîmdir, cezâ vermekte acele etmez; Gafûrdur, günahları çokça bağışlar." İsrâ Sûresi, 17:44.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ السَّمٰوَاتُ بِجَم۪يعِ مَا ف۪يهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ التَّدْب۪يرِ وَ التَّدْو۪يرِ وَ التَّنْظ۪يمِ وَ التَّنْظ۪يفِ وَ التَّوْظ۪يفِ الْوَاسِعَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M1187
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ki, vüsat ve mükemmeliyeti bilmüşahede görünen teshir ve tedbir ve tedvir (döndürme) ve tanzim ve tanzif ve tavzif hakikatlerinin azamet-i ihatasının şehadetiyle, semâvât bütün içindekilerle beraber Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] وَتَصْر۪يفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَٓاءِ وَالْاَرْضِ
+@@M1188
+"... Ve rüzgârları sevk etmesinde ve gökle yer arasında Allahın emrine boyun eğmiş bulutlarda..." Bakara Sûresi, 2:164.
+# [Arapça] وَهُوَ الَّذ۪ى يُنَزِّلُ الْغَيْثَ مِنْ بَعْدِ مَا قَنَطُوا وَيَنْشُرُ رَحْمَتَهُ
+@@M1189
+"İnsanlar ümitsizliğe düştüklerinde yağmuru indiren ve rahmetini her tarafa yayan da Odur. O, kullarını gözetip koruyan ve her türlü övgüye lâyık olandır." Şûrâ Sûresi, 42:28.
+# [Arapça] وَيُسَبِّحُ الرَّعْدُ بِحَمْدِه۪
+@@M1190
+"Gök gürültüsü Onu hamd ederek, tesbih eder.” Ra’d Sûresi, 13:13.
+# [Arapça] يَكَادُ سَنَا بَرْقِه۪ يَذْهَبُ بِالْاَبْصَارِ
+@@M1191
+"Şimşeğin parıltısı ise neredeyse gözleri alıverir.” Nur Sûresi, 24:43.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ الْجَوُّ بِجَم۪يعِ مَا ف۪يهِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ التَّصْر۪يفِ وَ التَّنْز۪يلِ وَ التَّدْب۪يرِ الْوَاسِعَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M1192
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ki, vüsat ve mükemmeliyeti bilmüşahede görünen teshir ve tasrif ve tenzil ve tedbir hakikatlerinin azamet-i ihatasının şehadetiyle, cevv-i semâ bütün içindekilerle beraber Onun vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ الْاَرْضُ بِجَم۪يعِ مَا ف۪يهَا وَ مَا عَلَيْهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ التَّدْب۪يرِ وَ التَّرْبِيَةِ وَ الْفَتَّاحِيَّةِ وَ تَوْز۪يعِ الْبُذُورِ وَ الْمُحَافَظَةِ وَ اْلاِدَارَةِ وَ اْلاِعَاشَةِ لِجَم۪يعِ ذَوِى الْحَيَاةِ وَ الرَّحْمَانِيَّةِ وَ الرَّح۪يمِيَّةِ الْعَامَّةِ الشَّامِلَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M1193
+Allah’tan başka ilâh yoktur. O Vâcibü’l-Vücud ki, vüs’at ve mükemmeliyeti bilmüşahede görünen teshir ve tasrif ve tenzil ve tedbir hakikatlerinin azamet-i ihatasının şehadetiyle, cevv-i semâ bütün içindekilerle beraber Onun vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ الْاَنْهَارِ بِجَم۪يعِ مَا ف۪يهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ الْمُحَافَظَةِ وَ اْلاِدِّخَارِ وَ اْلاِدَارَةِ الْوَاسِعَةِ الْمُنْتَظَمَةِ بِالْمُشَاهَدَةِ
+@@M1194
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ki, genişlik ve intizamı gözle görünen teshir ve muhafaza ve iddihar ve idare hakikatlerindeki ihatanın büyüklüğünün şehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] وَ الْجِبَالَ اَوْتَادًا ٭ وَاَلْقَيْنَا ف۪يهَا رَوَاسِىَ ٭ وَالْجِبَالَ اَرْسٰيهَا
+@@M1195
+"Dağları direk (yapmadık mı?)" Nebe Sûresi, 78:7. "Yeryüzünde sâbit dağlar diktik." Hicr Sûresi, 15:19. "Dağları sapa sağlam dikti." Nâziât Sûresi, 79:32.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِه۪ ف۪ى وَحْدَتِه۪ اِجْمَاعُ جَم۪يعِ اَنْوَاعِ الْاَشْجَارِ وَ النَّبَاتَاتِ الْمُسَبِّحَاتِ النَّاطِقَاتِ بِكَلِمَاتِ اَوْرَاقِهَا الْمَوْزُونَاتِ الْفَص۪يحَاتِ وَ اَزْهَارِهَا الْمُزَيَّنَاتِ الْجَز۪يلَاتِ وَ اَثْمَارِهَا الْمُنْتَظَمَاتِ الْبَل۪يغَاتِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ اْلاِنْعَامِ وَ اْلاِكْرَامِ وَ اْلاِحْسَانِ بِقَصْدٍ وَ رَحْمَةٍ وَ حَق۪يقَةِ التَّمْي۪يزِ وَ التَّزْي۪ينِ وَ التَّصْو۪يرِ بِاِرَادَةٍ وَ حِكْمَةٍ مَعَ قَطْعِيَّةِ دَلَالَةِ حَق۪يقَةِ فَتْحِ جَم۪يعِ صُوَرِهَا الْمَوْزُونَاتِ الْمُزَيَّنَاتِ الْمُتَبَايِنَةِ الْمُتَنَوِّعَةِ الْغَيْرِ الْمَحْدُودَةِ مِنْ نُوَاتَاتٍ وَ حَبَّاتٍ مُتَمَاثِلَةٍ مُتَشَابِهَةٍ مَحْصُورَةٍ مَعْدُودَةٍ
+@@M1196
+Allah’tan başka ilâh yoktur. O Vâcibü’l-Vücud ki, umumiyet ve şümul ve mükemmeliyeti bilmüşahede görünen, bütün zevilhayatın iaşesi için tohumların teshir ve tedbir ve terbiye ve feth ve tevzi ve muhafaza ve idaresi ve Rahmâniyet ve Rahîmiyet hakikatlerinin azamet-i ihatasının şehadetiyle, arz bütün içindekiler ve üzerindekilerle Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِتِّفَاقُ جَم۪يعِ اَنْوَاعِ الْحَيَوَانَاتِ وَ الطُّيُورِ الْحَامِدَاتِ الشَّاهِدَاتِ بِكَلِمَاتِ حَوَاسِّهَا وَ قُوَاهَا وَ حِسِّيَّاتِهَا وَ لَطَٓائِفِهَا الْمَوْزُونَاتِ الْمُنْتَظَمَاتِ الْفَص۪يحَاتِ وَ بِكَلِمَاتِ جِهَازَاتِهَا وَ جَوَارِحِهَا وَ اَعْضَائِهَا وَاٰلَاتِهَا الْمُكَمَّلَةِ الْبَل۪يغَاتِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ اْلا۪يجَادِ وَ الصُّنْعِ وَ اْلاِبْدَاعِ بِاْلاِرَادَةِ وَ حَق۪يقَةِ التَّمْي۪يزِ وَ التَّزْي۪ينِ بِالْقَصْدِ وَ حَق۪يقَةِ التَّقْد۪يرِ وَ التَّصْو۪يرِ بِالْحِكْمَةِ مَعَ قَطْعِيَّةِ دَلَالَةِ حَق۪يقَةِ فَتْحِ جَم۪يعِ صُوَرِهَا الْمُنْتَظَمَةِ الْمُتَخَالِفَةِ الْمُتَنَوِّعَةِ الْغَيْرِ الْمَحْصُورَةِ مِنْ بَيْضَاتٍ وَ قَطَرَاتٍ مُتَمَاثِلَةٍ مُتَشَابِهَةٍ مَحْصُورَةٍ مَحْدُودَةٍ
+@@M1197
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ki, mevzun ve muntazam ve fasih hasselerinin ve kuvvelerinin ve hissiyat ve lâtifelerinin kelimeleriyle ve mükemmel ve beliğ cihazat ve cevarih ve âlât ve âzâlarının kelimeleriyle hamd ve şehadet eden bütün hayvanat ve tuyur nevilerinin ittifakı, birbirinin misli ve benzeri, mahsur ve mahdut sayıda yumurta ve katrelerden muntazam, muhtelif, mütenevvi ve gayr-ı mahsur suretlerinin fethi hakikatinin katî delâletiyle beraber, iradeli icad ve sun ve ibdâ hakikatinin ve kasdî temyiz ve tezyin hakikatinin ve hikmetli takdir ve tasvir hakikatinin azamet-i ihatasının şehadetiyle, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِجْمَاعُ جَم۪يعِ الْاَنْبِيَٓاءِ بِقُوَّةِ مُعْجِزَاتِهِمُ الْبَاهِرَةِ الْمُصَدِّقَةِ الْمُصَدَّقَةِ
+@@M1198
+Allahtan başka ilâh yoktur. O Allah ki, bütün enbiyanın, tasdik edici ve tasdike mazhar mucizât-ı bâhirelerinin kuvvetiyle ittifakları, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِتِّفَاقُ جَم۪يعِ الْاَصْفِيَٓاءِ بِقُوَّةِ بَرَاه۪ينِهِمُ الظَّاهِرَةِ الْمُحَقَّقَةِ الْمُتَّفِقَةِ
+@@M1199
+Allahtan başka ilâh yoktur. O Allah ki, bütün asfiyanın, muhakkak ve müttefik ve parlak burhanlarının kuvvetiyle ittifakları, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِتِّفَاقُ الْمَلٰئِكَةِ الْمُتَمَثِّل۪ينَ لِاَنْظَارِ النَّاسِ وَ الْمُتَكَلِّم۪ينَ مَعَ خَوَاصِّ الْبَشَرِ بِاِخْبَارَاتِهِمُ الْمُتَطَابِقَةِ الْمُتَوَافِقَةِ
+@@M1200
+Allah’tan başka ilâh yoktur. O Allah ki, insanların nazarına temessül eden ve beşerin havâs kıs¬mıyla konuşan melâikenin ittifakı, birbirine tetabuk ve tevafuk eden ihbaratıyla, Onun vahdet için¬deki vücub-u vücuduna delâlet eder.
+# [Arapça] اِجْمَاعُ الْعُقُولِ الْمُسْتَق۪يمَةِ الْمُنَوَّرَةِ بِاِعْتِقَادَاتِهَا الْمُتَوَافِقَةِ وَ بِقَنَاعَاتِهَا وَ يَق۪ينِيَّاتِهَا الْمُتَطَابِقَةِ مَعَ تَخَالُفِ اْلاِسْتِعْدَادَاتِ وَ الْمَذَاهِبِ وَ كَذَا دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِتِّفَاقُ الْقُلُوبِ السَّل۪يمَةِ النُّورَانِيَّةِ بِكَشْفِيَّاتِهَا الْمُتَطَابِقَةِ وَ بِمُشَاهَدَاتِهَا الْمُتَوَافِقَةِ مَعَ تَبَايُنِ الْمَسَالِكِ وَ الْمَشَارِبِ
+@@M1201
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ki, istidat ve mezheplerinin farklılığıyla beraber bütün münevver ve müstakim akıl sahiplerinin birbirine tetabuk eden kanaat ve yakînleri, Onun vahdet içindeki vücub-u vücuduna delâlet eder. Kezâ, birbirine mütebayin meslek ve meşreplerine rağmen bütün selim ve nuranî kalb sahiplerinin birbirine tetabuk eden keşifleri ve birbirine tevafuk eden müşahedeleri de, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] اَلتَّنَزُّلَاتُ اْلاِلٰهِيَّةُ اِلٰى عُقُولِ الْبَشَرِ
+@@M1202
+Cenâb-ı Hakkın, insanların anlayışlarına göre hitap etmesi.
+# [Arapça] لَوْ كَانَ الْبَحْرُ مِدَادًا لِكَلِمَاتِ رَبّ۪ى لَنَفِدَ الْبَحْرُ قَبْلَ اَنْ تَنْفَدَ كَلِمَاتُ رَبّ۪ى
+@@M1203
+"(De ki:) Rabbimin sözlerini yazmak için bütün denizler mürekkep olsa, Rabbimin sözleri tükenmeden o denizler tükenirdi." Kehf Sûresi, 18:109.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ اَلْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِجْمَاعُ جَم۪يعِ الْوَحْيَاتِ الْحَقَّةِ الْمُتَضَمِّنَةِ لِلتَّنَزُّلَاتِ اْلاِلٰهِيَّةِ وَ لِلْمُكَالَمَاتِ السُّبْحَانِيَّةِ وَ لِلتَّعَرُّفَاتِ الرَّبَّانِيَّةِ وَ لِلْمُقَابَلَاتِ الرَّحْمَانِيَّةِ عِنْدَ مُنَاجَاةِ عِبَادِهِ وَلِْْ۫لاِشْعَارَاتِ الصَّمَدَانِيَّةِ لِوُجُودِهِ
+@@M1204
+Allah’tan başka ilâh yoktur. O Vâcibü’l-Vücud ve Vâhid-i Ehad ki, tenezzülât-ı İlâhiyeyi ve mükâle¬mât-ı Sübhâniyeyi ve taarrüfât-ı Rabbâniyeyi ve kullarının münâcâtına mukabelât-ı Rahmâniyeyi ve mahlûkatına vücudunu ihsas eden iş’ârât-ı Samedâniyeyi mutazammın bütün hak vahiylerin ic¬mâı, Onun vahdet içindeki vücub-u vücuduna delâlet eder. Kezâ, teveddüd-ü İlâhiyeyi ve mahlûka¬tının duâlarına icâbât-ı Rahmâniyeyi ve kullarının istiğaselerine imdadat-ı Rabbâniyeyi ve masnua¬tına vücudunu bildiren ihsasat-ı Sübhâniyeyi mutazammın sadık ilhamların ittifakı, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لِمَخْلُوقَاتِهِ وَ كَذَا دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِتِّفَاقُ اْلاِلْهَامَاتِ الصَّادِقَةِ الْمُتَضَمِّنَةِ لِلتَّوَدُّدَاتِ اْلاِلٰهِيَّةِ وَ لِْ۫لاِجَابَاتِ الرَّحْمَانِيَّةِ لِدَعَوَاتِ مَخْلُوقَاتِهِ وَ لِْ۫لاِمْدَادَاتِ الرَّبَّانِيَّةِ ِلاِسْتِغَاثَاتِ عِبَادِهِ وَ لِْ۫لاِحْسَاسَاتِ السُّبْحَانِيَّةِ لِوُجُودِهِ لِمَصْنُوعَاتِهِ
+@@M1205
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ve Vâhid-i Ehad ki, tenezzülât-ı İlâhiyeyi ve mükâlemât-ı Sübhâniyeyi ve taarrüfât-ı Rabbâniyeyi ve kullarının münâcâtına mukabelât-ı Rahmâniyeyi ve mahlûkatına vücudunu ihsas eden işârât-ı Samedâniyeyi mutazammın bütün hak vahiylerin icmâı, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] وَاِذَا الصُّحُفُ نُشِرَتْ
+@@M1206
+"Amel defterleri açıldığında…" Tekvir Sûresi, 81:10.
+# [Arapça] وَ سَكَنَتِهِ وَ مُشْتَمِلَاتِهِ وَ وَارِدَاتِهِ وَ مَصَارِفِهِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ الْحُدُوثِ وَ التَّغَيُّرِ وَ اْلاِمْكَانِ بِاِجْمَاعِ جَم۪يعِ عُلَمَٓاءِ عِلْمِ الْكَلَامِ وَ بِشَهَادَةِ حَق۪يقَةِ تَبْد۪يلِ صُورَتِهِ وَ مُشْتَمِلَاتِهِ بِالْحِكْمَةِ وَ اْلاِنْتِظَامِ وَ تَجْد۪يدِ حُرُوفِهِ وَ كَلِمَاتِهِ بِالنِّظَامِ وَ الْم۪يزَانِ وَ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّعَاوُنِ وَ التَّجَاوُبِ وَ التَّسَانُدِ وَ التَّدَاخُلِ وَ الْمُوَازَنَةِ وَ الْمُحَافَظَةِ ف۪ى مَوْجُودَاتِهِ بِالْمُشَاهَدَةِ وَ الْعَيَانِ
+@@M1207
+Allahtan başka ilâh yoktur. Nazîri mümteni ve Ondan başka herşey mümkin ve Vâhid-i Ehad olan o Vâcibül-Vücud ki, mücessem bir kitab-ı kebîr, muazzam bir kurân-ı cismânî, munazzam ve müzeyyen bir kasr ve muntazam ve muhteşem bir memleket olan bu kâinat, sûrelerinin ve âyetlerinin ve kelimelerinin ve harflerinin ve bablarının ve fasıllarının ve sayfalarının ve satırlarının icmâıyla ve erkânının ve envâının ve eczasının ve cüziyatının ve
+# [Arapça] اِيَّاكَ
+@@M1208
+"(Yalnızca) Sana." Fatiha Sûresi, 1:4.
+# [Arapça] لَوْ كَانَ الْبَحْرُ مِدَادًا لِكَلِمَاتِ رَبّ۪ى
+@@M1209
+"Rabbimin sözlerini yazmak için bütün denizler mürekkep olsa, Rabbimin sözleri tükenmeden o denizler tükenirdi." Kehf Sûresi, 18:109.
+# [Arapça] شَهِدَ اللّٰهُ اَنَّهُ لَٓا اِلٰهَ اِلَّا هُوَ وَالْمَلٰئِكَةُ وَ اُولُوا الْعِلْمِ قَٓائِمًا بِالْقِسْطِ لَٓا اِلٰهَ اِلَّا هُوَ الْعَز۪يزُ الْحَك۪يمُ
+@@M1210
+"Allah, melekler ve adâlette sebat eden ilim adamları şâhitlik etmiştir ki, Ondan başka ilâh yoktur. (Evet) kudreti herşeye galip Azîz, her işi hikmetle yapan Hakîm olan Allahtan başka ilâh yoktur." Âl-i İmrân Sûresi, 3:18.
+# [Arapça] وَ لَهُ الصِّفَاتُ الْعُلْيَا وَ لَهُ الْمَثَلُ الْاَعْلٰى اَلَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اَلذَّاتُ الْوَاجِبُ الْوُجُودِ بِاِجْمَاعِ جَم۪يعِ صِفَاتِهِ الْقُدْسِيَّةِ الْمُح۪يطَةِ وَ جَم۪يعِ اَسْمَٓائِهِ الْحُسْنٰى اَلْمُتَجَلِّيَّةِ بِاِتِّفَاقِ جَم۪يعِ شُؤُنَاتِهِ وَ اَفْعَالِهِ الْمُتَصَرِّفَةِ بِشَهَادَةِ عَظَمَةِ حَق۪يقَةِ تَبَارُزِ اْلاُلُوهِيَّةِ ف۪ى تَظَاهُرِ الرُّبُوبِيَّةِ ف۪ى دَوَامِ الْفَعَّالِيَّةِ الْمُسْتَوْلِيَةِ بِفِعْلِ اْلا۪يجَادِ وَ الْخَلْقِ وَ الصُّنْعِ وَ اْلاِبْدَاعِ بِاِرَادَةٍ وَ قُدْرَةٍ وَ بِفِعْلِ التَّقْد۪يرِ وَ التَّصْو۪يرِ وَ التَّدْب۪يرِ وَ التَّدْو۪يرِ بِاِخْتِيَارٍ وَ حِكْمَةٍ وَ بِفِعْلِ التَّصْر۪يفِ وَ التَّنْظ۪يمِ وَ الْمُحَافَظَةِ وَ اْلاِدَارَةِ وَ اْلاِعَاشَةِ بِقَصْدٍ وَ رَحْمَةٍ وَ بِكَمَالِ اْلاِنْتِظَامِ وَ الْمُوَازَنَةِ وَ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ اَسْرَارِ – شَهِدَ اللّٰهُ اَنَّهُ لَٓا اِلٰهَ اِلَّا هُوَ وَ الْمَلٰئِكَةُ وَ اُولُوا الْعِلْمِ قَائِمًا بِالْقِسْطِ لَٓا اِلٰهَ اِلَّا هُوَ الْعَز۪يزُ الْحَك۪يمُ
+@@M1211
+Allahtan başka ilâh yoktur. O öyle bir Vâcibül-Vücud ve Vâhid-i Ehaddir ki, bütün güzel isimler, bütün yüce sıfatlar ve en yüce vasıflar Ona aittir. İrade ve kudretle icad ve halk ve sun ve ibdâ fiillerini, ihtiyar ve hikmetle takdir ve tasvir ve tedbir ve tedvir fiillerini, kasd ve rahmetle ve kemâl-i intizam ve muvazene ile tasrif ve tanzim ve muhafaza ve idare ve iaşe fiillerini tazammun eden faaliyet-i müstevliyenin devamı içinde görünen tezahür-ü rububiyet ve onun içinde görünen tebarüz-ü ulûhiyet hakikatinin azametinin şehadetiyle;
+# [Arapça] بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ
+@@M1212
+... hakikatinin azamet-i ihatasının şehadetiyle.
+# [Arapça] بِمُشَاهَدَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ
+@@M1213
+... hakikatinin azamet-i ihatasının müşahedesiyle.
+# [Arapça] وَ لِلّٰهِ جُنُودُ السَّمٰوَاتِ وَالْاَرْضِ
+@@M1214
+"Göklerin ve yerin orduları Allahındır." Fetih Sûresi, 48:7.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاحِدُ الْاَحَدُ الَّذ۪ى دَلَّ عَلٰى وَحْدَانِيَّتِهِ وَ وُجُوبِ وُجُودِهِ مُشَاهَدَةُ عَظَمَةِ حَق۪يقَةِ تَبَارُزِ اْلاُلُوهِيَّةِ الْمُطْلَقَةِ وَ كَذَا مُشَاهَدَةُ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ تَظَاهُرِ الرُّبُوبِيَّةِ الْمُطْلَقَةِ الْمُقْتَضِيَّةِ لِلْوَحْدَةِ وَ كَذَا مُشَاهَدَةُ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ الْكَمَالَاتِ النَّاشِيَةِ مِنَ الْوَحْدَةِ وَ كَذَا مُشَاهَدَةُ(/,ظَمَةِ اِحَاطَةِ حَق۪يقَةِ الْحَاكِمِيَّةِ الْمُطْلَقَةِ الْمَانِعَةِ وَ الْمُنَافِيَةِ للِشِّرْكَةِ
+@@M1215
+Allahtan başka ilâh yoktur. O Vâhid-i Ehad ki, tebarüz-ü ulûhiyet-i mutlaka hakikatinin azametinin müşahedesi, kezâ vahdeti iktiza eden tezahür-ü rububiyet-i mutlaka hakikatinin azamet-i ihatasının müşahedesi, kezâ vahdetten neşet eden kemâlât hakikatinin azamet-i ihatasının müşahedesi, kezâ şirke mâni olan ve şirki nefyeden hâkimiyet-i mutlaka hakikatinin azamet-i ihatasının müşahedesi, Onun vahdâniyetine ve vücub-u vücuduna delâlet eder
+# [Arapça] اِنَّ اللّٰهَ لَا يَغْفِرُ اَنْ يُشْرَكَ بِه۪ وَيَغْفِرُ مَا دُونَ ذٰلِكَ
+@@M1216
+"Muhakkak ki Allah, Kendisine ortak koşulmasını affetmez. Bundan başka günahları (dilediği kimse için) bağışlar." Nisâ Sûresi, 4:48.
+# [Arapça] وَ اَوْحٰى رَبُّكَ اِلَى النَّحْلِ اَنِ اتَّخِذ۪ى مِنَ الْجِبَالِ بُيُوتًا
+@@M1217
+"Rabbin balarısına ilhâm etti: ‘Dağlardan, kendine evler edin." Nahl Sûresi, 16:68.
+# [Arapça] وَمِنْ ثَمَرَاتِ النَّخ۪يلِ وَالْاَعْنَابِ تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا اِنَّ ف۪ى ذٰلِكَ لَاٰيَةً لِقَوْمٍ يَعْقِلُونَ
+@@M1218
+"Hurma ağaçlarının meyvelerinden ve üzümden de hem sarhoş edici bir içki, hem de güzel bir rızık edinirsiniz. Akıllarını kullanan bir topluluk için şüphesiz bunda bir delil vardır." Nahl Sûresi, 16:67.
+# [Arapça] نَعَمْ وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ
+@@M1219
+Evet, "Herbir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnül-Mutezın bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm,1:24.

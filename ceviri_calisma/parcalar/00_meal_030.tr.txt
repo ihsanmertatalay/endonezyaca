@@ -1,0 +1,586 @@
+# PARÇA 00_meal_030 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] فَاْتُوا بِسُورَةٍ مِنْ مِثْلِه۪... فَاِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا فَاتَّقُوا النَّارَ
+@@M1641
+"Haydi onun benzeri bir sûre getirin… Bunu yapamazsanız ki—elbette yapamayacaksınız—yakıtı insanlar ve taşlar olan, kâfirler için hazırlanmış Cehennem ateşinden sakınınız." Bakara Sûresi, 2:23-24.
+# [Arapça] فَاْتُوا بِسُورَةٍ مِنْ مِثْلِه۪
+@@M1642
+"Haydi onun benzeri bir sûre getirin." Bakara Sûresi, 2:23.
+# [Arapça] وَاِنْ كُنْتُمْ ف۪ى رَيْبٍ مِمَّا نَزَّلْنَا
+@@M1643
+"Eğer indirdiklerimizden herhangibir şüpheye düşüyorsanız.." Bakara Sûresi, 2:23.
+# [Arapça] كَلِّمِ النَّاسَ عَلٰى قَدَرِ عُقُولِهِمْ
+@@M1644
+İnsanlarla anlayış seviyelerine göre konuş.
+# [Arapça] لَا رَيْبَ ف۪يهِ هُدًى لِلْمُتَّق۪ينَ
+@@M1645
+"Onda asla şüphe yoktur. O, Allahın emir ve yasaklarına karşı gelmekten sakınanlar için bir yol göstericidir." Bakara Sûresi, 2:2.
+# [Arapça] وَاِنْ كُنْتُمْ ف۪ى رَيْبٍ
+@@M1646
+"Bir şüpheniz var ise." Bakara Sûresi, 2:23
+# [Arapça] تَشَبَّثُوا، وَجَبَ التَّشَبُّثُ، تَعَلَّمُوا، جَرِّبُوا
+@@M1647
+Teşebbüs ediniz. Teşebbüs şarttır. Öğreniniz ve tecrübe ediniz.
+# [Arapça] فَاِنْ لَمْ تَفْعَلُوا
+@@M1648
+"Bunu yapamazsanız ki..." Bakara Sûresi, 2:24.
+# [Arapça] وَلَنْ تَفْعَلُوا
+@@M1649
+"Allah seni insanlardan korur." Mâide Sûresi, 5:67.
+# [Arapça] فَاتَّقُوا
+@@M1650
+"Sakının." Bakara Sûresi, 2:24.
+# [Arapça] اِنْ لَمْ تَفْعَلُوا
+@@M1651
+"Bunu yapamazsanız..." Bakara Sûresi, 2:24.
+# [Arapça] الَّت۪ى وَقُودُهَا النَّاسُ وَالْحِجَارَةُ
+@@M1652
+"Yakıtı insanlar ve taşlar olan Cehennem ateşi." Bakara Sûresi, 2:24.
+# [Arapça] فَاتَّقُوا النَّارَ
+@@M1653
+"Cehennem ateşinden sakının." Bakara Sûresi, 2:24.
+# [Arapça] نار
+@@M1654
+Ateş.
+# [Arapça] اُعِدَّتْ
+@@M1655
+Hazırlandı.
+# [Arapça] اِنْ كُنْتُمْ ف۪ى رَيْبٍ
+@@M1656
+"Herhangi bir şüpheniz var ise." Bakara Sûresi, 2:23.
+# [Arapça] اِذَا
+@@M1657
+Zaman.
+# [Arapça] اِنِ ارْتَبْتُمْ
+@@M1658
+Şüpheye düştüyseniz.
+# [Arapça] رَيْبٍ
+@@M1659
+Şüphe.
+# [Arapça] ف۪ى شَيْءٍ
+@@M1660
+Bir şeyle ilgili.
+# [Arapça] وَاِنْ كُنْتُمْ ف۪ى رَيْبٍ ف۪ى شَيْءٍ مِمَّا نَزَّلْنَا
+@@M1661
+"Eğer indirdiklerimizden herhangibir şüphe duyuyorsanız.." Bakara Sûresi, 2:23.
+# [Arapça] نَزَّلْنَا
+@@M1662
+İndirdik.
+# [Arapça] اَنْزَلْنَا
+@@M1663
+Bir defada indirdik.
+# [Arapça] عَبْدِنَا
+@@M1664
+Kulumuza.
+# [Arapça] بِسُورَةٍ
+@@M1665
+Bir sûre ile.
+# [Arapça] مِثْلِ سُورَةٍ مِنْهُ
+@@M1666
+Ondan bir sûrenin benzerini.
+# [Arapça] بِسُورَةٍ مِنْ مِثْلِه۪
+@@M1667
+Onun benzerinden bir sûre ile.
+# [Arapça] شُهَدَٓاءَ
+@@M1668
+Şahitler (yardımcılar).
+# [Arapça] اِنْ كُنْتُمْ صَادِق۪ينَ
+@@M1669
+"Eğer iddianızda sadıksanız." Bakara Sûresi, 2:23.
+# [Arapça] تَفْعَلُوا
+@@M1670
+Yaparsınız.
+# [Arapça] تَجَنَّبُوا
+@@M1671
+Çekinin, kaçının.
+# [Arapça] نَارًا وَقُودُهَا النَّاسُ وَالْحِجَارَةُ
+@@M1672
+"Yakıtı insanlar ve taşlar olan ateş..." Tahrîm Sûresi, 66:6.
+# [Arapça] حِجَارَة
+@@M1673
+Taşlar.
+# [Arapça] لِلْكَافِر۪ينَ
+@@M1674
+Kâfirler için.
+# [Arapça] فَادْخُلُوهَا خَالِد۪ينَ
+@@M1675
+Zümer Sûresi, 39:73.
+# [Arapça] وَامْتَازُوا
+@@M1676
+"Bir kenara çekiliniz." Yâsin Sûresi, 36:59.
+# [Arapça] اُتُوا
+@@M1677
+Getirilir.
+# [Arapça] اَلَّذ۪ينَ اٰمَنُوا وَ عَمِلُوا
+@@M1678
+İman eden ve iyi işler işleyen müminler.
+# [Arapça] وَ عَمِلُوا
+@@M1679
+Amel edenler.
+# [Arapça] الصَّالِحَاتِ
+@@M1680
+Salih ameller.
+# [Arapça] يُق۪يمُونَ الصَّلٰوةَ وَ مِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ
+@@M1681
+"Namazı dos doğru kılarlar ve kendilerine rızık olarak verdiklerimizden Allah yolunda bağışta bulunurlar." Bakara Sûresi, 2:3.
+# [Arapça] لَهُمْ
+@@M1682
+Onlara.
+# [Arapça] تَحْت
+@@M1683
+Altında.
+# [Arapça] مِنْ تَحْتِهَا
+@@M1684
+Altlarından.
+# [Arapça] الْاَنْهَارُ
+@@M1685
+Nehirler.
+# [Arapça] رُزِقُوا
+@@M1686
+Rızıklandırıldılar..
+# [Arapça] مِنْهَا مِنْ ثَمَرَةٍ
+@@M1687
+Orada bulunan meyvelerden.
+# [Arapça] مِنْ ثَمَرَاتِهَا
+@@M1688
+Oradaki meyvelerden.
+# [Arapça] قَالُوا
+@@M1689
+Dediler ki.
+# [Arapça] هٰذَا الَّذ۪ى رُزِقْنَا مِنْ قَبْلُ
+@@M1690
+Bu, bundan önce (dünyada) bize verilenlerdendir.
+# [Arapça] مُتَشَابِهًا
+@@M1691
+Benzer.
+# [Arapça] حُورٌ ع۪ينٌ
+@@M1692
+Güzel gözlü (ceylan gözlü) kadınlar.
+# [Arapça] مُطَهَّرَةٌ
+@@M1693
+Tertemiz.
+# [Arapça] كَمَثَلِ الَّذِى اسْتَوْقَدَ نَارًا
+@@M1694
+"(Onların durumu), ateş yakan adamın meseli gibidir." Bakara Sûresi, 2:19.
+# [Arapça] اَوْ كَصَيِّبٍ مِنَ السَّمَٓاءِ
+@@M1695
+"Sağanak yağan yağmur gibi…" Bakara Sûresi, 2:19.
+# [Arapça] اَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّط۪يفُ الْخَب۪يرُ
+@@M1696
+Mülk Sûresi, 67:14.
+# [Arapça] بَعُوضَة
+@@M1697
+Sivrisinek.
+# [Arapça] وَ اَمَّا الَّذ۪ينَ كَفَرُوا
+@@M1698
+Kafirler ise.
+# [Arapça] مَاذَٓا اَرَادَ اللّٰهُ بِهٰذَا مَثَلاً
+@@M1699
+"Allah bu gibi hakîr misallerden neyi irade etmiştir?" Bakara Sûresi, 2:26.
+# [Arapça] يَعْلَمُونَ
+@@M1700
+Onlar bilirler.
+# [Arapça] لَا يَعْلَمُونَ
+@@M1701
+Bilmezler.
+# [Arapça] يُضِلُّ بِه۪ كَث۪يرًا وَ يَهْد۪ى بِه۪ كَث۪يرًا
+@@M1702
+"Allah, onunla çoklarını dalâlete atar ve çoklarını da hidayete götürür." Bakara Sûresi, 2:26.
+# [Arapça] مَاذَا
+@@M1703
+Ne?
+# [Arapça] وَمَا يُضِلُّ بِه۪ٓ اِلَّا الْفَاسِق۪ينَ
+@@M1704
+"Verdiği misallerle Allah, ancak fasıkları saptırır." Bakara Sûresi, 2:26.
+# [Arapça] يُضِلُّ بِه۪ كَث۪يرًا
+@@M1705
+Allah, onunla çoklarını dalâlete atar.
+# [Arapça] اَلَّذ۪ينَ يَنْقُضُونَ عَهْدَ اللّٰهِ مِنْ بَعْدِ م۪يثَاقِه۪ وَ يَقْطَعُونَ مَٓا اَمَرَ اللّٰهُ بِه۪ٓ اَنْ يُوصَلَ وَ يُفْسِدُونَ فِى الْاَرْضِ
+@@M1706
+"Fâsıklar öyle kimselerdir ki, Allaha itaatten çıkıp, mîsak-ı ezelîde yaptıkları ahidlerini bozarlar ve Allahın akrabalar ve müminler arasında emrettiği bağlantıyı keserler; yeryüzünde fesat ve bozgunculuk çıkarırlar." Bakara Sûresi, 2:27.
+# [Arapça] يَنْقُضُونَ عَهْدَ اللّٰهِ
+@@M1707
+Fâsıklar, Allaha verdikleri ahidlerini bozarlar.
+# [Arapça] وَ يَقْطَعُونَ مَٓا اَمَرَ اللّٰهُ بِه۪ٓ اَنْ يُوصَلَ
+@@M1708
+Allahın akrabalar veya müminler arasında emrettiği bağları koparırlar.
+# [Arapça] وَ يُفْسِدُونَ فِى الْاَرْضِ
+@@M1709
+Onlar yeryüzünde bozgunculuk çıkarırlar.
+# [Arapça] لَا يَتْرُكُ
+@@M1710
+Terk etmez.
+# [Arapça] يَسْتَحْي۪ى
+@@M1711
+Çekinmez.
+# [Arapça] مُشَاكَلَةً فِى الصُّحْبَةِ
+@@M1712
+Karşılıklı konuşmada muhatabın bildiği kelime ve mânâları kullanarak açıklama.
+# [Arapça] اَنْ يَضْرِبَ
+@@M1713
+Bir mesele hakkında örnek verme.
+# [Arapça] مِنَ الْمَثَلِ الْحَق۪يرِ
+@@M1714
+Değersiz ve sıradan bir örnekden.
+# [Arapça] ضَرْب
+@@M1715
+Vurmak, basmak, bir örnek vermek.
+# [Arapça] اِنَّ اللّٰهَ لَا يَسْتَحْي۪ى ضَرْبَ الْبَعُوضَةِ مَثَلاً
+@@M1716
+"Cenâb-ı Hak, kullarını irşad ve ikaz etmek üzere bir misal getirmede çekinmez." Bakara Sûresi, 2:26.
+# [Arapça] مَثَلاً
+@@M1717
+Örnek.
+# [Arapça] فَاَمَّا الَّذ۪ينَ اٰمَنُوا فَيَعْلَمُونَ اَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ وَ اَمَّا الَّذ۪ينَ كَفَرُوا فَيَقُولُونَ مَاذَٓا اَرَادَ اللّٰهُ بِهٰذَا مَثَلاً
+@@M1718
+"İmanı olanlar, onun, Rablerinden hak olduğunu bilirler. Amma kâfirler, ‘Allah bu gibi hakîr (küçük ve değersiz) misallerden neyi irade etmiştir? derler." Bakara Sûresi, 2:26.
+# [Arapça] فَيَعْلَمُونَ اَنَّهُ الْحَقُّ
+@@M1719
+"Onlar bunun hak olduğunu bilirler." Bakara Sûresi, 2:26.
+# [Arapça] اَلَّذ۪ينَ اٰمَنُوا
+@@M1720
+İman edenler.
+# [Arapça] اَنَّهُ الْبَلِيغُ
+@@M1721
+Şüphesiz ki o çok belagatlidir.
+# [Arapça] اَنَّهُ الْحَقُّ
+@@M1722
+Şüphesiz ki o haktır.
+# [Arapça] مِنْ رَبِّهِمْ
+@@M1723
+Rablerinden.
+# [Arapça] اَلَّذ۪ينَ كَفَرُوا
+@@M1724
+Küfredenler; Allahı inkar edenler.
+# [Arapça] اَلْكَافِرُونَ
+@@M1725
+Kâfirler; inkarcılar.
+# [Arapça] فَيَقُولُونَ
+@@M1726
+Derler ki.
+# [Arapça] يَهْد۪ى بِه۪
+@@M1727
+Onunla hidayete götürür.
+# [Arapça] يُضِلُّ
+@@M1728
+Saptırır.
+# [Arapça] يَهْد۪ى
+@@M1729
+Hidayete erdirir; imana ulaştırır.
+# [Arapça] مَاذَٓا اَرَادَ اللّٰهُ
+@@M1730
+Allah bununla ne irade etti.
+# [Arapça] كَث۪يرًا
+@@M1731
+Çokları.
+# [Arapça] الْخَاسِرُونَ
+@@M1732
+Hüsrana uğrayanlar.
+# [Arapça] كَيْفَ تَكْفُرُونَ بِاللّٰهِ وَكُنْتُمْ اَمْوَاتًا فَاَحْيَاكُمْ ثُمَّ يُم۪يتُكُمْ ثُمَّ يُحْي۪يكُمْ ثُمَّ اِلَيْهِ تُرْجَعُونَ
+@@M1733
+"Ki; sizin hayatınız yoktu, O size hayatı verdi. Sonra sizi öldürecektir, sonra yine hayat verecektir, sonra ona rücu edip döneceksiniz." Bakara Sûresi, 2:28.
+# [Arapça] كَيْفَ تَكْفُرُونَ
+@@M1734
+Nasıl inkar edersiniz.?
+# [Arapça] فَاَحْيَاكُم
+@@M1735
+O, sizi diriltti (dünyaya getirip hayat verdi).
+# [Arapça] ثُمَّ يُم۪يتُكُمْ
+@@M1736
+"Şunu bilin ki, sonra sizi (eceliniz gelince) O öldürecek." Bakara Sûresi, 2:28.
+# [Arapça] ثُمَّ يُحْي۪يكُمْ
+@@M1737
+"Sonra sizi tekrar (O) diriltecek." Bakara Sûresi, 2:28.
+# [Arapça] ثُمَّ اِلَيْهِ تُرْجَعُونَ
+@@M1738
+"Sonra tekrar ona döndürülürsünüz." Bakara Sûresi, 2:28.
+# [Arapça] تَكْفُرُونَ
+@@M1739
+İnkar ediyorsunuz.
+# [Arapça] لَا تُؤْمِنُونَ
+@@M1740
+İman etmiyorsunuz.
+# [Arapça] وَ تَعْلَمُونَ اِنْ كُنْتُمْ اَمْوَاتًا
+@@M1741
+Bu takdir-i kelâm, tahkikli Arapça nüshada şöyle ifâde edilmiştir: اَنَّكُمْ تَعْلَمُونَ اَنَّكُم كُنْتُمْ اَمْوَاتاً
+# [Arapça] اَمْوَاتًا
+@@M1742
+Ölüler.
+# [Arapça] لَمْ يَكُنْ شَيْئًا مَذْكُورًا
+@@M1743
+"Adı anılmaya değmez birşeydi." İnsan Sûresi, 76:1.
+# [Arapça] صِرْتُمْ اَحْيَٓاءً
+@@M1744
+Hayat sahibi oldunuz.
+# [Arapça] تَمُوتُونَ
+@@M1745
+Ölürsünüz.
+# [Arapça] ثُمَّ
+@@M1746
+Sonra.
+# [Arapça] تُرْجَعُونَ
+@@M1747
+Döndürülürsünüz.
+# [Arapça] وَ اِلَيْهِ تُرْجَعُونَ
+@@M1748
+"Hepiniz Ona döndürüleceksiniz." Bakara Sûresi, 2:245.
+# [Arapça] جَم۪يعًا
+@@M1749
+Tamamı, hepsi.
+# [Arapça] سَبْعَ
+@@M1750
+Yedi.
+# [Arapça] وَ تَزْعُمُ اَنَّكَ جِرْمٌ صَغ۪يرٌ ٭ وَ ف۪يكَ انْطَوَى الْعَالَمُ الْاَكْبَرُ
+@@M1751
+Sen kendinin küçük bir varlık olduğunu zannedersin. Halbuki senin içinde büyük âlem dürülmüştür.
+# [Arapça] وَ الْاَرْضَ بَعْدَ ذٰلِكَ دَحٰيهَا
+@@M1752
+"Sonra da yeri yayıp (düzenleyip) döşedi." Nâziât Sûresi, 79:30.
+# [Arapça] كَانَتَا رَتْقًا فَفَتَقْنَاهُمَا
+@@M1753
+"(Gök ile yer) bitişik iken, Biz onları birbirinden koparıp ayırdık." Enbiyâ Sûresi, 21:30.
+# [Arapça] اِسْتَوٰى
+@@M1754
+Belli bir nizam ve intizamla düzenledi.
+# [Arapça] اِعْلَمُٓوا وَ تَفَكَّرُوا
+@@M1755
+Bilin ve tefekkür edin.
+# [Arapça] ثُمَّ اِعْلَمُوا وَ تَفَكَّرُوا اَنَّهُ اسْتَوٰى
+@@M1756
+Sonra, bilin ve tefekkür edin ki, hiç şüphesiz O yönelmiştir (iradesini yöneltmiştir.)...
+# [Arapça] مَوْجٌ مَكْفُوفٌ
+@@M1757
+"Sema, dalgaları karar kılmış bir denizdir." Tirmizî, Tefsîru Sûre 57:1; Müsned, 2:370.
+# [Arapça] سَبْعَ سَمٰوَاتٍ
+@@M1758
+Yedi gök.
+# [Arapça] ثُمَّ اسْتَوٰٓى اِلَى السَّمَٓاءِ
+@@M1759
+Sonra gökyüzünü belli bir nizam ile düzenledi.
+# [Arapça] كُنْ
+@@M1760
+Ol.
+# [Arapça] فَيَكُونُ
+@@M1761
+Hemen oluverir.
+# [Arapça] وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ
+@@M1762
+"O her şeyi hakkıyla bilendir." Bakara Sûresi, 2:29.
+# [Arapça] مَا فِى الْاَرْضِ
+@@M1763
+Yeryüzünde bulunan her şey.
+# [Arapça] فِى الْاَرْضِ
+@@M1764
+Yeryüzünde.
+# [Arapça] ثُمَّ اسْتَوٰى
+@@M1765
+Sonra belli bir nizam ve intizamla düzenledi
+# [Arapça] اَرَادَ اَنْ يُسَوّ۪ى
+@@M1766
+Tesviyeyi (dengeli bir şekilde düzenlemeyi) irade etti.
+# [Arapça] فَسَوّٰيهُنَّ
+@@M1767
+Onları belli bir nizam ve intizamla düzenledi.
+# [Arapça] سَمٰوَاتٍ
+@@M1768
+Gökler
+# [Arapça] بِكُلِّ
+@@M1769
+Her şeye.
+# [Arapça] كُلِّ
+@@M1770
+Her, hep
+# [Arapça] مَا مِنْ عَامٍ اِلَّا وَقَدْ خُصَّ مِنهُ الْبَعْضُ
+@@M1771
+Her umumî kâidenin bir istisnâsı vardır.
+# [Arapça] شَيْءٍ
+@@M1772
+Şey.
+# [Arapça] عَل۪يمٌ
+@@M1773
+İlmi, ezelî ve ebedî olan ve herşeyi en iyi bilen Allah.
+# [Arapça] اِذْ خَلَقَ مَا خَلَقَ مُنْتَظَمًا وَ اِذْ قَالَ رَبُّكَ
+@@M1774
+Allah yarattığı her şeyi muntazam olarak yarattığı ve Rabbin onlara şöyle dediği zaman…
+# [Arapça] اِنّ۪ى جَاعِلٌ فِى الْاَرْضِ خَل۪يفَةً
+@@M1775
+"Ben yerde bir halifeyi yaratacağım." Bakara Sûresi, 2:30.
+# [Arapça] قَالُٓوا اَتَجْعَلُ ف۪يهَا مَنْ يُفْسِدُ ف۪يهَا وَ يَسْفِكُ الدِّمَٓاءَ
+@@M1776
+"Melekler ‘Yerde fesat yapacak, kan dökecek kimseleri mi yapacaksın? dediler." Bakara Sûresi, 2:30.
+# [Arapça] قَالَ اِنّ۪ٓى اَعْلَمُ مَالَا تَعْلَمُونَ
+@@M1777
+"Allah buyurdu ki: Şüphesiz ki ben sizin bilmediklerinizi bilirim." Bakara Sûresi, 2:30
+# [Arapça] اِذْ خَلَقَ مَا خَلَقَ مُنْتَظَمًا
+@@M1778
+Allah, yarattığı her şeyi çok muntazam olarak yarattığında.
+# [Arapça] لِلْمَلٰٓئِكَةِ
+@@M1779
+Meleklere.
+# [Arapça] اِنّ۪ى
+@@M1780
+Şüphesiz ki ben.
+# [Arapça] اَتَجْعَلُ
+@@M1781
+Yapacak mısın?
+# [Arapça] وَ اِذْ قُلْنَا
+@@M1782
+Şöyle dedik.
+# [Arapça] اِنَّٓا اَنْزَلْنَٓا اِلَيْكَ الْكِتَابَ بِالْحَقِّ لِتَحْكُمَ بَيْنَ النَّاسِ بِمَٓا اَرٰيكَ اللّٰهُ
+@@M1783
+"Muhakkak ki Biz, Allahın sana gösterdiği şekilde insanlar arasında hükmedesin diye Kurânı sana hak ile indirdik." Nisâ Sûresi, 4:105.
+# [Arapça] بِمَٓا اَرٰيكَ اللّٰهُ
+@@M1784
+"Allahın sana gösterdiği şeyler." Nisâ Sûresi, 4:105.
+# [Arapça] جَاعِلٌ
+@@M1785
+Kılan, bir işi yapan.
+# [Arapça] خَالِقٌ
+@@M1786
+Yaratıcı.
+# [Arapça] خَل۪يفَة
+@@M1787
+Halife.
+# [Arapça] قَالُٓوا اَتَجْعَلُ
+@@M1788
+Yapacak mısın? dediler.
+# [Arapça] اِذْ قَالَ
+@@M1789
+Şöyle dedi.
+# [Arapça] يُفْسِدُ
+@@M1790
+Bozgunculuk yapar.
+# [Arapça] يَسْفِكُونَ
+@@M1791
+Kan akıtırlar.
+# [Arapça] يَقْتُلُونَ
+@@M1792
+İnsan öldürürler.
+# [Arapça] الدِّمَٓاءَ
+@@M1793
+Kanlar.
+# [Arapça] وَ نَحْنُ نُسَبِّحُ بِحَمْدِكَ وَ نُقَدِّسُ لَكَ
+@@M1794
+"Bizler hamdinle beraber sana tesbih ve seni takdis etmekteyiz." Bakara Sûresi, 2:30.
+# [Arapça] وَ نَحْنُ نُسَبِّحُ
+@@M1795
+Biz tesbih ediyoruz.
+# [Arapça] نَحْنُ
+@@M1796
+Biz.
+# [Arapça] وَ نُقَدِّسُ لَكَ
+@@M1797
+Her türlü eksiklik ve çirkinlikten uzak tutarak takdis ediyoruz.
+# [Arapça] اِنّ۪ٓى اَعْلَمُ
+@@M1798
+Şüphesiz ki ben bilirim.
+# [Arapça] اَعْلَمُ
+@@M1799
+Ben bilirim.
+# [Arapça] اِنَّ اللّٰهَ عَل۪يمٌ حَك۪يمٌ
+@@M1800
+"Şüphesiz ki Allah her şeyi hakkıyla bilir ve her şeyi hikmetle yaratır." Tevbe Sûresi, 9:28
+# [Arapça] وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَٓا اِلَّا مَا عَلَّمْتَنَا اِنَّكَ اَنْتَ الْعَل۪يمُ الْحَك۪يم ٭ قَالَ يَٓا اٰدَمُ اَنْبِئْهُمْ بِاَسْمَٓائِهِمْ فَلَمَّٓا اَنْبَاَهُمْ بِاَسْمَٓائِهِمْ قَالَ اَلَمْ اَقُلْ لَكُمْ اِنّ۪ٓى اَعْلَمُ غَيْبَ السَّمٰوَاتِ وَالْاَرْضِ وَاَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ
+@@M1801
+Bakara Sûresi, 2:31-33.
+# [Arapça] غُدُوُّهَا شَهْرٌ وَ رَوَاحُهَا شَهْرٌ
+@@M1802
+"Süleymana da, sabah gidişi bir aylık, akşam gidişi de bir aylık mesafe olan rüzgârı verdik, ve onun için erimiş bakırı da kaynağından sel gibi akıttık." Sebe Sûresi, 34:12.
+# [Arapça] اَنِ اضْرِبْ بِعَصَاكَ الْحَجَرَ
+@@M1803
+"Mûsâya ‘Âsânı taşa vur dedik. Derhal (taştan) on iki pınar su aktı." Bakara Sûresi, 2:60.
+# [Arapça] لَوْلَٓا اَنْ رَاٰ بُرْهَانَ رَبِّه۪
+@@M1804
+"Eğer Rabbinin delilini görmeseydi." Yûsuf Sûresi, 12:24.
+# [Arapça] اِنّ۪ى لَاَجِدُ ر۪يحَ يُوسُفَ
+@@M1805
+Yûsuf Sûresi, 12:94.
+# [Arapça] اَنَا اٰت۪يكَ بِه۪ قَبْلَ اَنْ يَرْتَدَّ اِلَيْكَ طَرْفُكَ
+@@M1806
+"Sen daha gözünü açıp kapamadan ben onu sana getiririm." Neml Sûresi, 27:40.
+# [Arapça] اِنّ۪ٓى اَعْلَمُ مَا لَا تَعْلَمُونَ
+@@M1807
+"Şüphesiz ki ben sizin bilmediklerinizi bilirim." Bakara Sûresi, 2:29
+# [Arapça] ثُمَّ عَرَضَهُمْ عَلَى الْمَلٰٓئِكَةِ فَقَالَ اَنْبِئُون۪ى بِاَسْمَٓاءِ هٰٓؤُلَٓاءِ اِنْ كُنْتُمْ صَادِق۪ينَ
+@@M1808
+"Sonra Allah bütün varlıkları melâikeye göstererek dedi ki: ‘Eğer iddianızda sadık iseniz, bunların isimlerini bana söyleyiniz." Bakara Sûresi,
+# [Arapça] قَالَ يَٓا اٰدَمُ اَنْبِئْهُمْ بِاَسْمَٓائِهِمْ
+@@M1809
+"Cenab-ı Hak dedi ki: ‘Ya Âdem! Bunların isimlerini onlara söyle." Bakara Sûresi, 2:33.
+# [Arapça] قَالَ اَلَمْ اَقُلْ لَكُمْ اِنّ۪ٓى اَعْلَمُ غَيْبَ السَّمٰوَاتِ وَالْاَرْضِ وَاَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ
+@@M1810
+"Cenab-ı Hak dedi ki: ‘Size demedim mi semavat ve arzın gaybını bilirim ve sizin izhar ettiğinizi ve gizlediğinizi bilirim." Bakara Sûresi, 2:33.
+# [Arapça] عَلَّمَ
+@@M1811
+Öğretti.
+# [Arapça] الْاَسْمَٓاءَ
+@@M1812
+İsimler.
+# [Arapça] عَرَضَهُمْ
+@@M1813
+Onlara arzetti, sundu.
+# [Arapça] كُلَّهَا
+@@M1814
+Hepsini, tamamını.
+# [Arapça] عَرَضَ
+@@M1815
+Arzetti, sundu.
+# [Arapça] اِنَّ اللّٰهَ يَبْعَثُ لِهٰذِهِ اْلاُمَّةِ عَلٰى رَاْسِ كُلِّ مِاَةِ سَنَةٍ مَنْ يُجَدِّدُ لَهَا د۪ينَهَا
+@@M1816
+"Allah Teâla bu ümmet için her yüz senenin başında dinlerini tecdid eden bir müceddid gönderir." el-Hakim, el-Müstedrek, 4:522; el-Münâvî, Feyzül-Kadîr, 2:281, hadis no: 1845.
+# [Arapça] اَللّٰهُمَّ بِحَقِّ اِسمِكَ الْاَعْظَمِ وَ بِحُرْمَةِ رَسُولِكَ الْاَكْرَمِ يَسِّرْلَنَا خِدْمَةَ الْقُرْاٰنِ بِنَشْرِ رِسَالَةِ النُّورِ بِالدَّوَامِ بَيْنَ الْاَنَامِ ف۪ى عَالَمِ اْلاِسْلَامِ اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M1817
+Allahım, İsm-i Âzamının ve Resul-i Ekreminin hürmetine Nur risalelerinin İslâm âleminde, insanlar arasında devamlı olarak neşredilmesiyle Kurân hizmetinde bize kolaylık ihsan eyle. Âmin, âmin, âmin.
+# [Arapça] وَ اَنْ لَيْسَ لِْ۫لاِنْسَانِ اِلَّا مَا سَعٰى
+@@M1818
+"İnsan için ancak çalıştığının karşılığı vardır." Necm Sûresi, 53:39.
+# [Arapça] اِنَّ اْلاِنْسَانَ لَف۪ى خُسْرٍ
+@@M1819
+"Yemin olsun Asra. İnsan muhakkak hüsrandadır." Asr Sûresi, 103:2.
+# [Arapça] اِلَّا الَّذ۪ينَ اٰمَنُوا وَ عَمِلُوا الصَّالِحَاتِ
+@@M1820
+"Ancak îmân eden ve güzel işler yapanlar müstesnâ." Asr Sûresi, 103:3.
+# [Arapça] اِلَّا الَّذ۪ينَ اٰمَنُوا
+@@M1821
+"İman edenler müstesna." Asr Sûresi, 103:3.
+# [Arapça] لَا تَزَالُ طَائِفَةٌ مِنْ اُمَّت۪ى ظَاهِر۪ينَ عَلَى الْحَقِّ حَتّٰى يَاْتِىَ اللّٰهُ بِاَمْرِه۪
+@@M1822
+"Ümmetimden bir taife Allahın emri gelinceye kadar (yani kıyâmetin kopmasına kadar) hak üzerinde galip olacaktır." Bu hadis-i şerif, hadis kaynaklarında bu lafızlarla rivayet edildiği gibi, aynı mânâyı ifade eden farklı lâfızlarla da rivayet edilmiştir. Buhari, İtisam: 10; Müslim, İman: 247, İmâre: 170, 173, 174; Ebû Dâvud, Fiten: 1; Tirmizî, Fiten: 27, 51; İbni Mâce, Mukaddime: 1, Fiten: 9; Müsned, 5:34,269, 278, 279; el-Hâkim, el-Müstedrek, 4:449-450, 550.
+# [Arapça] اَلَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ
+@@M1823
+"İmân edip güzel işler yapanlar." Rad Sûresi, 13:29.
+# [Arapça] وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ
+@@M1824
+"Birbirlerine hakkı ve sabrı tavsiye edenler. Asr Sûresi, 103:3.
+# [Arapça] تَرْم۪يهِمْ بِحِجَارَةٍ
+@@M1825
+"Onlara taşlar attılar." Fil Sûresi, 105:4.
+# [Arapça] اَلَمْ يَجْعَلْ كَيْدَهُمْ ف۪ى تَضْل۪يلٍ
+@@M1826
+"Onların tuzaklarını boşa çıkarmadı mı?" Fil Sûresi, 105:2.
+# [Arapça] ف۪ى تَضْل۪يلٍ
+@@M1827
+"Dalâlet içinde." Fil Sûresi, 105:2.
+# [Arapça] اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحَابِ الْف۪يلِ
+@@M1828
+"Rabbinin fil sahiplerine ne yaptığını görmedin mi?" Fil Sûresi, 105:1.
+# [Arapça] اَفَمَنْ شَرَحَ اللّٰهُ صَدْرَهُ لِْ۫لاِسْلَامِ فَهُوَعَلٰى نُورٍ مِنْ رَبِّه۪
+@@M1829
+"Allah kimin kalbini İslâma açmışsa, o kimse Rabbinden bir nur üzere değil midir?" Zümer Sûresi, 39:22.
+# [Arapça] اَفَمَنْ شَرَحَ اللّٰهُ صَدْرَهُ لِْ۫لاِسْلَامِ فَهُوَ
+@@M1830
+"Allahın, kalbini İslâma açtığı kimse (Rabbinden bir nur üzere) değil midir?" Zümer Sûresi, 39:22.
+# [Arapça] فَهُوَعَلٰى نُورٍ مِنْ رَبِّه۪
+@@M1831
+"…O kimse Rabbinden bir nur üzeredir…" Zümer Sûresi, 39:22.
+# [Arapça] نُورٍ مِنْ رَبِّه۪
+@@M1832
+"…Rabbinden bir nur…" Zümer Sûresi, 39:22.
+# [Arapça] يَٓا اَيُّهَا الَّذ۪ينَ اٰمَنُوا
+@@M1833
+Ey îmân edenler.
+# [Arapça] ش
+@@M1834
+Diledi, istedi.
+# [Arapça] نُور
+@@M1835
+Bir nur.

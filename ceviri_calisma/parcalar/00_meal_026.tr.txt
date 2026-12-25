@@ -1,0 +1,172 @@
+# PARÇA 00_meal_026 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اِنَّ حِزْبَ اللّٰهِ هُمُ الْغَالِبُونَ
+@@M1284
+"Şüphesiz Allaha tâbi olan topluluk gerçek galiplerin tâ kendisidir." Mâide Sûresi, 5:56.
+# [Arapça] وَ كُلُّ النَّاسِ مَجْنُونٌ وَ لٰكِنْ عَلٰى قَدَرِ الْهَوٰى اِخْتَلَفَ الْجُنُونُ
+@@M1285
+Herkes delidir. Fakat boş şeylerle meşgul olma nisbetinde delilik derecesi farklılık arz eder.
+# [Arapça] حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ نِعْمَ الْمَوْلٰى وَ نِعْمَ النَّص۪يرُ ٭ اَلْحَمْدُ لِلّٰهِ رَبِّ اْلعَالَم۪ينَ
+@@M1286
+"Allah bize yeter; O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173. "O ne güzel dost ve O ne güzel yardımcıdır." Enfâl Sûresi, 8:40; Hac Sûresi, 22:78. "Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, âlemlerin Rabbi olan Allaha mahsustur." Fâtiha Sûresi, 1:2.
+# [Arapça] اَحَلَّ اللّٰهُ الْبَيْعَ وَحَرَّمَ الرِّبَوا
+@@M1287
+"Allah alışverişi helâl, fâizi ise haram kıldı." Bakara Sûresi, 2:275.
+# [Arapça] لَنْ تَزَالَ الْخِلَافَةُ فِى وِلْدِ عَمّ۪ى صِنْوِ اَبِى الْعَبَّاسِ حَتّٰى يُسَلِّمُهَٓا اِلَى الدَّجَّالِ
+@@M1288
+Alâuddîn el-Hindî, Kenzül-Ummâl: 14:271, hadîs no: 33436.
+# [Arapça] وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪
+@@M1289
+"Onun âilesine ve ashabına selâm olsun."
+# [Arapça] يَٓا اَيُّهَا الْمُزَّمِّلُ
+@@M1290
+"Ey elbisesine bürünen!" Müzzemmil Sûresi, 1.
+# [Arapça] اَلْعُلَمَٓاءُ وَرَثَةُ الْاَنْبِيَٓاءِ
+@@M1291
+"Âlimler peygamberlerin mirasçılarıdırlar." Buharî, İlim: 10; Ebû Dâvud, İlim: 1; İbn-i Mâce, Mukaddime: 17; Dârimî, Mukaddime: 32; Müsned, 5:196.
+# [Arapça] تَخَلَّقُوا بِاَخْلَاقِ رَسُولِ اللّٰهِ
+@@M1292
+"Resûlüllahın ahlâkıyla ahlâklanınız."
+# [Arapça] لَا مَهْد۪ى اِلَّا ع۪يسٰى
+@@M1293
+"İsadan (a.s.) başka mehdi yoktur." el-Berzenci, el-İşâa fi Eşrâtis-Sâa: s.112.
+# [Arapça] وَ عَلٰٓى اٰلِه۪
+@@M1294
+"Onun ehl-i beytine de salât ve selâm olsun."
+# [Arapça] اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً ثُمَّ تَكُونُ مُلْكًا عَضُوضًا وَفَسَادًا وَجَبَرُوتًا
+@@M1295
+"Benden sonra hilâfet otuz sene sürecek, ondan sonra da ısırıcı saltanat şeklini alacak; sonra ceberût ve fesâd-ı ümmet meydan alacak." Müsned, 5:220, 221, 4:273; Kadı Iyâz, eş-Şifâ, 1:340.
+# [Arapça] اِنَّا فَتَحْنَالَكَ فَتْحًا مُب۪ينًا ٭ وَ يَنْصُرَكَ اللّٰهُ نَصْرًا عَز۪يزًا
+@@M1296
+"Biz sana ap açık bir fetih yolu açtık. Ve Allah sana pek şerefli bir zaferle yardım etsin." Fetih Sûresi, 48:1, 3.
+# [Arapça] لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ ٭ حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ
+@@M1297
+Biz her türlü musîbet karşısında şöyle deriz: "Biz Allahın kullarıyız; sonunda yine Ona döneceğiz. (Bakara Sûresi, 2:156)". "Allah bize yeter; O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.
+# [Arapça] اِنَّ مَعَ الْعُسْرِ يُسْرًا
+@@M1298
+"Gerçekten zorlukla beraber bir kolaylık vardır." İnşirah Sûresi, 94:6.
+# [Arapça] اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَٓائِمًا سَلَّمَكُمُ اللّٰهُ فِى الدَّارَيْنِ
+@@M1299
+Allahın selâmı, rahmeti ve bereketi daima sonsuza kadar üzerinize olsun. Allah her iki dünyada da sizi selâmette bıraksın.
+# [Arapça] اَلَّذ۪ينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ اَحْسَنَهُ اُولٰٓئِكَ الَّذ۪ينَ هَدٰيهُمُ اللّٰهُ وَ اُولٰٓئِكَ هُمْ اُولُوا الْاَلْبَابِ
+@@M1300
+O kullarimi ki, onlar sözü dinlerler, sonra da en güzeline uyarlar. Iste onlar, Allah´in kendilerine hidayet verdigi kimselerdir. Iste temiz akillilar da onlardir.Zümer Sûresi, 39:18
+# [Arapça] نٓ وَالْقَلَمِ وَمَا يَسْطُرُونَ
+@@M1301
+"Nûn. Yemin olsun kaleme ve yazdıklarına." Kalem Sûresi, 68:1.
+# [Arapça] وَمَا يَعْلَمُ تَاْو۪يلَهُٓ اِلَّا اللّٰهُ وَ الرَّاسِخُونَ فِى الْعِلْمِ
+@@M1302
+"Halbuki o âyetlerin tefsirini Allahtan ve Allahın kendilerine ilimde derinlik ve istikamet ihsan ettiği kimselerden başkası bilemez." Âl-i İmrân Sûresi, 3:7.
+# [Arapça] اٰمَنَّا بِه۪ كُلٌّ مِنْ عِنْدِ رَبِّنَا
+@@M1303
+"Biz buna inandık. Muhkem âyetler de, müteşâbih âyetler de, hepsi Rabbimizin katından indirilmiştir." Âl-i İmrân Sûresi, 3:7.
+# [Arapça] َالْعِلْمُ عِنْدَ اللّٰهِ
+@@M1304
+"…Gerçek bilgi ancak Allah katındadır." Mülk Sûresi, 67:26.
+# [Arapça] مِنْ فِتْنَةِ الدَّجَّالِ وَ مِنْ فِتْنَةِ اٰخِرِ الزَّمَانِ
+@@M1305
+"Mesih Deccalın fitnesinden... Ahirzaman fitnesinden... (Sana sığınıyoruz Allahım)." Buhari, Daavât: 37, 39, 44, 45, 46, Ezan: 149, Cenâiz: 88, Fiten: 26; Müslim, Mesâcid: 127, 128, 130-134; Müsned, 6:139.
+# [Arapça] ف۪ى يَوْمٍ كَانَ مِقْدَارُهُٓ اَلْفَ سَنَةٍ
+@@M1306
+"Sizin gününüzle bin sene kadar uzun olan kıyâmet gününde…" Secde Sûresi, 32:5.
+# [Arapça] اِلَّا دَٓابَّةُ الْاَرْضِ تَاْكُلُ مِنْسَاَتَهُ
+@@M1307
+"Asâsını kemirmekte olan bir ağaç kurdu." Sebe Sûresi, 34:14.
+# [Arapça] مِنْ فِتْنَةِ الْمَس۪يحِ الدَّجَّالِ مِنْ فِتْنَةِ الْمَس۪يحِ الدَّجَّالِ
+@@M1308
+"Mesih Deccalın şerrinden ... Mesih Deccalın şerrinden." Buhârî, Ezan: 149; Cenâiz: 88; Tirmizî, Dua: 70, 76, 132; Müsned: 2:185, 186, 414, 416.
+# [Arapça] اِقْرَاْ بِاسْمِ رَبِّكَ
+@@M1309
+"Rabbinin ismiyle oku." Alâk Sûresi, 96:1.
+# [Arapça] وَاللّٰهُ اَعْلَمُ بِالصَّوَابِ ٭ لَا يَعْلَمُ الْغَيْبَ اِلَّا اللّٰهُ
+@@M1310
+Gaybı Allah’tan başka kimse bilmez. Doğrusunu Allah bilir.
+# [Arapça] قُلْ لَوْ كَانَ مَعَهُٓ اٰلِهَةٌ كَمَا يَقُولُونَ اِذًا لَابْتَغَوْا اِلٰى ذِى الْعَرْشِ سَب۪يلاً
+@@M1311
+"De ki: Eğer onların dedikleri gibi, Allah ile beraber başka ilâhlar da bulunsaydı, Arşın sahibi olan Allaha üstün gelmek için elbette bir yol ararlardı." İsrâ Sûresi, 17:42.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ ٭ الرَّحْمٰنِ الرَّح۪يمِ ٭ مَالِكِ يَوْمِ الدّ۪ينِ
+@@M1312
+"Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, Âlemlerin Rabbi olan Allaha mahsustur. O Rahmândır; rahmeti bütün varlıkları kuşatır ve bütün yaratıklarının her türlü rızkını merhametle yetiştirir. O hesap gününün sahibidir." Fâtiha Sûresi, 1:2-4.
+# [Arapça] مَالِكِ يَوْمِ الدّ۪ينِ
+@@M1313
+"O hesap gününün sahibidir." Fâtiha Sûresi, 1:4.
+# [Arapça] يَوْمِ الدّ۪ينِ
+@@M1314
+"O hesap günü…" Fâtiha Sûresi, 1:4.
+# [Arapça] َالْيَوْمَ نُنَجّ۪يكَ بِبَدَنِكَ
+@@M1315
+"Bugün gark olan cesedine necat vereceğim." Yûnus Sûresi, 10:92.
+# [Arapça] نَعْبُدُ نَسْتَع۪ينُ
+@@M1316
+"(Yalnız Sana) ibadet ederiz ve (yalnız Senden) yardım isteriz." Fâtiha Sûresi, 1:5.
+# [Arapça] اِهْدِنَا
+@@M1317
+"Bizi hidayete ulaştır." Fatiha Sûresi, 1:6.
+# [Arapça] اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَع۪ينُ اِهْدِنَا
+@@M1318
+“Ancak Sana kulluk eder, ancak Senden yardım isteriz.” Fâtiha Sûresi, 1:5.“Bizi (doğru yola) ilet.” Fâtiha Sûresi, 1:6.
+# [Arapça] عَلَيْهِمْ
+@@M1319
+Onların üzerine.
+# [Arapça] مِنَ النَّبِيّ۪ينَ وَالصِّدّ۪يق۪ينَ وَالشُّهَدَٓاءِ وَالصَّالِح۪ينَ
+@@M1320
+"Peygamberler, sıddıklar, şehidler ve sâlih kimseler..." Nisâ Sûresi, 4:69.
+# [Arapça] اَلَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ ٭ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّٓالّ۪ينَ
+@@M1321
+"Kendilerine nimet ve ihsanda bulunduğun peygamberlerinin ve onlara tâbi olan sâlih kullarının yoluna ilet—gazabına uğrayanların ve sapıtmış olanların yoluna değil." Fâtiha Sûresi, 1:7.
+# [Arapça] هُوَ الَّذ۪ٓى اَرْسَلَ رَسُولَهُ بِالْهُدٰى وَد۪ينِ الْحَقِّ لِيُظْهِرَهُ عَلَى الدّ۪ينِ كُلِّه۪ وَ كَفٰى بِاللّٰهِ شَه۪يدًا ٭ مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ اَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ ...الخ
+@@M1322
+“Bütün dinlere üstün kılmak üzere Resulünü hidâyet ve hak din ile gönderen Odur. Buna şâhit ola¬rak Allah yeter. Muhammed Allah’ın Resulüdür. Onunla beraber olanlar da kâfirlere karşı şiddetli, kendi aralarında ise pek merhametlidirler.” Fetih Sûresi, 48:28-29.
+# [Arapça] اُمِّيَّتِهِ بِاَكْمَلِ د۪ينٍ وَ اِسْلَامِيَّةٍ وَ شَر۪يعَةٍ وَ بِاَقْوٰى ا۪يمَانٍ وَ اِعْتِقَادٍ وَ عِبَادَةٍ وَ بِاَعْلٰى دَعْوَةٍ وَ مُنَاجَاةٍ وَ دَعَوَاتٍ وَ بِاَعَمِّ تَبْل۪يغٍ وَ اَتَمِّ مَتَانَةٍ خَارِقَاتٍ مُثْمِرَاتٍ لَا مِثْلَ لَهَا
+@@M1323
+Ümmîliğiyle beraber en ekmel bir din ve İslâmiyet ve şeriatla ve en kavî bir iman ve itikad ve ibadetle ve en yüksek bir dâvet ve münacat ve duâ ile ve en eamm bir tebliğ ve misli görülmemiş harika ve müsmir, en etemm bir metanetle defaten zuhurunun şehadetiyle, Muhammed Allahın resulüdür ve Sâdıkul-Vadil-Emîndir.
+# [Arapça] اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ
+@@M1324
+Ey Peygamber, Allahın selâmı, rahmeti ve bereketi üzerine olsun.
+# [Arapça] اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ
+@@M1325
+Ey Peygamber, Allahın selâmı üzerine olsun.
+# [Arapça] وَ بِشَهَادَةِ الْجَوْشَنِ بِقُدْسِيَّةِ اِشَارَاتِهِ وَ رَسَٓائِلِ النُّورِ بِقُوَّةِ دَلَٓائِلِهِ وَ الْمَاض۪ى بِتَوَاتُرِ اِرْهَاصَاتِهِ وَ اْلاِسْتِقْبَالِ بِتَصْد۪يقِ اٰلَافِ حَادِثَاتِهِ
+@@M1326
+İşaretlerinin kudsiyetiyle Cevşenin, delillerinin kuvvetiyle Risale-i Nurun, tevatür kuvvetindeki irhasatlarıyla mâzinin, binler hâdise ve mucizesini tasdikiyle istikbalin şehadetiyle.
+# [Arapça] وَ الْاَقْطَابِ بِتَطَابُقِهِمْ عَلٰى رِسَالَتِهِ بِالْكَشْفِ وَ الْمُشَاهَدَاتِ بِالْيَق۪ينِ
+@@M1327
+Kuvvetli yakînleriyle ve onu hakkalyakîn derecesinde tasdikleriyle Ehl-i Beytinin, kemâl-i imanları ve aynelyakîn derecesinde onu tasdikleriyle Ashabının, kuvvetli tahkikatları ve ilmelyakîn derecesinde onu tasdikleriyle asfiyanın, katî keşfiyat ve müşahedatlarıyla onun risaletinde ittifak eden aktâbın şehadetiyle…
+# [Arapça] وَ بِشَهَادَةِ الْاَزْمِنَةِ الْمَاضِيَّةِ بِتَوَاتُرِ بَشَارَاتِ الْكَوَاهِنِ وَ الْهَوَاتِفِ وَ الْعُرَفَٓاءِ فِى الْاَدْوَارِ السَّالِف۪ينَ وَ بِمُشَاهَدَةِ بَشَارَاتِ الرُّسُلِ وَ الْاَنْبِيَٓاءِ وَ بِشَهَادَتِهِمْ وَ بَشَارَتِهِمْ عَلَيْهِمُ السَّلَامُ بِرِسَالَةِ مُحَمَّدٍ عَلَيْهِ الصَّلَاةُ وَ السَّلَامُ فِى الْكُتُبِ الْمُقَدَّسَةِ
+@@M1328
+Geçmiş asırlardaki kâhinler ve hâtifler ve âriflerden tevatürle nakledilen müjdelerin, semâvî kitaplarda müşahede edilen sair nebî ve resullerin müjdelerinin, ve o peygamberlerin (aleyhimüsselâm), mukaddes kitaplarda Muhammed Aleyhissalâtü Vesselâma şehadet edip onun geleceğini tebşir etmelerinin şehadetiyle…
+# [Arapça] وَ كَمَالِهَا وَ تَحَقُّقِ حِكَمِ حَقَٓائِقِهَا عَلَى الرِّسَالَةِ اْلاِنْسَانِيَّةِ لَاسِيَّمَا عَلَى الرِّسَالَةِ الْمُحَمَّدِيَّةِ اِذْ هِىَ الْمُظْهِرَةُ وَ الْمَدَارُ الْاَتَمُّ لَهَا وَ لَوْلَاهَا لَصَارَتْ هٰذِهِ الْكَٓائِنَاتُ الْمُكَمَّلَةُ وَ الْكِتَابُ الْكَب۪يرُ ذُو الْمَعَانِى السَّرْمَدِيَّةِ هَبَٓاءً مَنْثُورًا مُتَطَايِرَةَ الْمَعَانِى مُتَسَاقِطَةَ الْكَمَالَاتِ وَ هُوَ مُحَالٌ مِنْ وُجُوهٍ وَ جِهَاتٍ
+@@M1329
+Kâinatın, gayeleri ve onda tezahür eden makàsıd-ı İlâhiye ile onun hakkaniyetine şehadetiyle. Çünkü kâinatın yaratılışındaki gayeler ve makàsıd-ı İlâhiye, kıymetini bulup vazifelerini yerine getirmesi, hüsün ve kemâlinin ortaya çıkması ve hakikatlerindeki hikmetlerin tahakkuk etmesi, insanlar içinde peygamberlerin gönderilmesine, bilhassa risalet-i Muhammediyeye mütevakkıftır.
+# [Arapça] وَ بِشَهَادَةِ صَاحِبِ الْكَٓائِنَاتِ وَ خَلَّا قِهَا وَ مُتَصَرِّفِهَا عَلَى الرِّسَالَةِ الْمُحَمَّدِيَّةِ بِاَفْعَالِ رَحْمَانِيَّتِهِ وَ بِاِجْرَٓااٰتِ رُبُوبِيَّتِهِ كَفِعْلِ الرَّحْمَانِيَّةِ بِاِنْزَالِ الْقُرْاٰنِ الْمُعْجِزِ الْبَيَانِ عَلَيْهِ وَ بِاِظْهَارِ اَنْوَاعِ الْمُعْجِزَاتِ عَلٰى يَدَيْهِ وَ بِتَوْفِيقِهِ وَ حِمَايَتِهِ فِى كُلِّ حَالَاتِهِ وَ بِاِدَامَةِ د۪ينِهِ بِكُلِّ حَقَٓائِقِهِ وَ بِاِعْلَٓاءِ مَقَامِ حُرْمَتِهِ وَ شَرَفِهِ وَ اِكْرَامِهِ عَلٰى جَم۪يعِ الْمَخْلُوقَاتِ بِالْمُشَاهَدَةِ وَ الْعَياَنِ وَ كَفِعْلِ رُبُوبِيَّتِهِ بِجَعْلِ رِسَالَتِهِ شَمْسًا مَعْنَوِيَّةً لِكَٓائِنَاتِهِ وَ بِجَعْلِ د۪ينِهِ فِهْرِسْتَةَ كَمَالَاتِ عِبَادِهِ وَ بِجَعْلِ حَق۪يقَتِهِ مِرْاٰةً جَامِعَةً لِتَجَلِّيَاتِ اُلُوهِيَّتِهِ وَ بِتَوْظ۪يفِهِ بِوَظَٓائِفَ ضَرُورِيَّةٍ لَازِمَةٍ لِوُجُودِ الْمَخْلُوقَاتِ فِى هٰذِهِ الْكَٓائِنَاتِ كَلُزُومِ الرَّحْمَةِ وَ الْحِكْمَةِ وَ الْعَدَالَةِ وَ كَضَرُورَةِ لُزُومِ الْغِذَٓاءِ وَ الْمَٓاءِ وَ الْهَوَٓاءِ وَ الضِّيَٓاءِ
+@@M1330
+Kâinat Sahibi ve Hâlıkı ve Mutasarrıfının, Rahmâniyet efâli ve rububiyet icraatıyla, risalet-i Muhammediyeye şehadeti. Meselâ Kurân-ı Mucizül-Beyanı ona indirmek ve onun elinde envâ-ı mucizatı izhar etmek ve her türlü halinde onu himaye ve muvaffak ederek onun dinini bütün hakikatleriyle beraber idame ettirmek ve onun makam-ı hürmet ve şerefini yüceltmek ve ona bilmüşahede bütün mahlûkatın üzerinde makam vermek gibi
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلَيْهِ وَ عَلٰٓى اٰلِهِ وَ صَحْبِهِ بِعَدَدِ حُرُوفِ الْقُرْاٰنِ الْمَقْرُوئَةِ وَ الْمَكْتُوبَةِ اٰم۪ينَ
+@@M1331
+Allahım, ona ve âl ve ashabına, okunan ve yazılan bütün Kur’ân harfleri adedince salât ve selâm et.
+# [Arapça] اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ
+@@M1332
+"Allah göklerin ve yerin nûrudur. Onun nûrunun misâli, bir lâmba yuvası gibidir ki, onda bir kandil vardır. Kandil de cam fânus içindedir. Cam fânus ise, inci gibi parlayan bir yıldıza benzer ki, mübârek bir ağacın (yakıtından) tutuşturulmuştur." Nur Sûresi, 24:35. اَوْ كَظُلُمَاتٍ فِى بَحْرٍ لُجِّىٍّ يَغْشَيهُ مَوْجٌ مِنْ فَوْقِهِ مَوْجٌ
+# [Arapça] اَوْ كَظُلُمَاتٍ ف۪ى بَحْرٍ لُجِّىٍّ يَغْشٰيهُ مَوْجٌ مِنْ فَوْقِه۪ مَوْجٌ
+@@M1333
+“Yahut onların amelleri, derin bir denizin karanlıklarına benzer ki, o denizi üst üste dalgalar kapla¬mıştır.” Nur Sûresi, 24:40.
+# [Arapça] اَوْ كَظُلُمَاتٍ ف۪ى بَحْرٍ لُجِّىٍّ
+@@M1334
+"Yahut onların amelleri, derin bir denizin karanlıklarına benzer." Nur Sûresi, 24:40.
+# [Arapça] هُوَ الَّذ۪ى جَعَلَ لَكُمُ الْاَرْضَ ذَلُولاً فَامْشُوا ف۪ى مَنَاكِبِهَا وَ كُلُوا مِنْ رِزْقِه۪
+@@M1335
+"Üzerinde gezin ve Allahın verdiği rızıktan yiyin diye, yeryüzünü sizin emrinize veren Odur." Mülk Sûresi, 67:15.
+# [Arapça] مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا ٭ وَكَاَيِّنْ مِنْ دَٓابَّةٍ لَا تَحْمِلُ رِزْقَهَا اَللّٰهُ يَرْزُقُهَا وَاِيَّاكُمْ ٭ وَلَقَدْ كَرَّمْنَا بَن۪ٓى اٰدَمَ ٭ اِنَّ الْاَبْرَارَ لَف۪ى نَع۪يمٍ
+@@M1336
+"Hiçbir canlı yoktur ki, Allah onu alnından tutup kudretine boyun eğdirmiş olmasın." Hûd Sûresi, 11:56. "Yeryüzünde yürüyen ve kendi rızkını yüklenemeyen nice canlının ve sizin rızkınızı Allah verir." Ankebut Sûresi, 29:60. "And olsun ki Biz Âdemoğullarına ikramda bulunduk." İsrâ Sûresi, 17:70. "İhlâs ile kulluk edenler, nimetlerle dolu Cennet içindedir." İnfitar Sûresi, 82:13.
+# [Arapça] وَلَقَدْ زَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَاب۪يحَ
+@@M1337
+"And olsunki dünya semâsını Biz kandillerle süsledik." Mülk Sûresi, 67:5.
+# [Arapça] اَفَلَمْ يَنْظُرُٓوا اِلَى السَّمَٓاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا وَزَيَّنَّاهَا
+@@M1338
+"Üstlerindeki göğe bakmazlar mı, onu nasıl bina edip süsledik." Kaf Sûresi, 50:6.
+# [Arapça] بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ وَ قُلِ الْحَمْدُ لِلّٰهِ الَّذ۪ى لَمْ يَتَّخِذْ وَلَدًا وَ لَمْ يَكُنْ لَهُ شَر۪يكٌ فِى الْمُلْكِ وَ لَمْ يَكُنْ لَهُ وَلِىٌّ مِنَ الذُّلِّ وَ كَبِّرْهُ تَكْب۪يرًا
+@@M1339
+"De ki: Hamd olsun o Allaha ki evlât edinmekten münezzehtir, mülkünde ortağı bulunmaz ve hiçbir şeyden de âciz değildir ki yardımcıya ihtiyacı olsun. Ve hürmet ve tâzim ile Onun yüceliğini an." İsrâ Sûresi, 17:111.
+# [Arapça] الْمُطْلَقَةِ دَٓالَّا تٌ عَلٰى اِحَاطَةِ عِلْمِ عَلَّا مِ الْغُيُوبِ بِكُلِّ شَيْءٍ ٭ اَلَا يَعْلَمُ مَنْ خَلَقَ وَ هُوَ اللَّط۪يفُ الْخَب۪يرُ ٭ فَنِسْبَةُ دَلَالَةِ حُسْنِ صَنْعَةِ اْلاِنْسَانِ عَلٰى شُعُورِ اْلاِنْسَانِ اِلٰى نِسْبَةِ دَلَالَةِ حُسْنِ خِلْقَةِ اْلاِنْسَانِ عَلٰى عِلْمِ خَالِقِ اْلاِنْسَانِ كَنِسْبَةِ لُمَيْعَةِ زُجَيْجَةِ الذُّبَيْبَةِ فِى اللَّيْلَةِ الدَّهْمَٓاءِ اِلٰى شَعْشَعَةِ الشَّمْسِ ف۪ى رَابِعَةِ النَّهَارِ
+@@M1340
+Allah, ilim ve kudretiyle herşeyden büyüktür. Zira O, zâtının lâzımı olan muhit ilmiyle herşeyi her şe’niyle bilir. Öyle bir ilmin herşeye taallûku lâzımdır ve hiçbir şeyin ondan gizlenmesi mümkün de¬ğildir. Çünkü huzur ve şuhud ve nuranî ihata vardır; vücut malumiyeti istilzam eder ve nur-u ilmin bütün âlem-i vücuda ihatası vardır. Evet, mevcudatta müşahede edilen mizanlı intizamlar ve ni¬zamlı ittizanlar, kasdî hikmet-i âmme ve mahsus inâyât-ı şâmile, muntazam kazâlar ve müsmir ka¬derler, muayyen eceller ve mukannen erzaklar, düsturlarının sağlamlığıyla kâinattaki fenleri netice veren itkanat ve herşeyi süslendiren ihtimamat ile suhulet-i mutlaka içindeki kemâl-i intizam ve in¬sicam ve ittisak ve ittikan ve ittizan ve imtiyaz-ı mutlaka, herşeyi bilen bir Allâmü’l-Guyûbun ihata-i ilmiyesine delâlet eder. “Yaratan bilmez olur mu? Onun ilmi herşeyin inceliklerine nüfuz eder ve O herşeyden hakkıyla haberdardır” (Mülk Sûresi, 67:14) İnsanın hüsn-ü san’atının onun şuuruna de¬lâletiyle, hilkat-i insanın ilm-i Hâlıka delâleti arasındaki nisbet, karanlık gecedeki yıldız böceğinin ışıkçığının, günün ortasında yeryüzünde parlayan güneşin şâşaasına nisbeti gibidir.

@@ -1,0 +1,151 @@
+# PARÇA 00_meal_014 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اِبْن۪ى حَسَنٌ هٰذَا سَيِّدٌ سَيُصْلِحُ اللّٰهُ بِهِ بَيْنَ فِئَتَيْنِ عَظ۪يمَتَيْنِ
+@@M675
+"Şu benim oğlum Hasan, seyyiddir. Allah onun vasıtasıyla Müslümanların iki büyük ordusunu barıştıracaktır." Buharî, Fiten: 20; Tirmizî, Menâkıb: 25; Nesâî, Cuma: 27; Müsned, 5:38, 44,49, 51.
+# [Arapça] سَتُقَاتِلُ النَّاكِث۪ينَ وَالْقَاسِط۪ينَ وَالْمَارِق۪ينَ
+@@M676
+"Sen, biatını bozan, hak ve adaletten sapan ve dinden çıkan kimselerle savaşacaksın." el-Hâkim, el-Müstedrek, 3:139, 140; el-Heysemî, Mecmeuz-Zevâid, 7:138; Beyhakî, Delâilün-Nübüvve: 6:414.
+# [Arapça] وَتَنْبَحُ عَلَيْهَا كِلَابُ الْحَوْئَبِ
+@@M677
+el-Askalânî, Fethül-Bârî, 13:45.
+# [Arapça] عَلَيْكُمْ بِس۪يرَةِ الَّذَيْنِ مِنْ بَعْد۪ى اَب۪ى بَكْرٍ وَ عُمَرَ
+@@M678
+"Benden sonra Ebû Bekir ve Ömerin yolu üzere gidin." Tirmizî, Menâkıb: 16, 37; İbni Mâce, Mukaddime: 11; Müsned, 5:382, 385, 399, 402.
+# [Arapça] زُوِيَتْ لِىَ الْاَرْضُ فَاُر۪يتُ مَشَارِقَهَا وَمَغَارِبَهَا وَسَيَبْلُغُ مُلْكُ اُمَّت۪ى مَا زُوِىَ ل۪ى مِنْهَا
+@@M679
+"Yeryüzü benim için büzülüp katlandı. Bana onun doğuları ve batıları gösterildi ve ümmetimin mülkü benim için katlanan yerlere kadar ulaşacaktır. (Yani şarktan garba kadar benim ümmetimin eline geçecektir. Hiçbir ümmet o kadar mülk zaptetmemiş)." Müslim, Fiten: 19, 20; Ebû Dâvud, Fiten: 1; Tirmizî, Fiten: 14; İbni Mâce, Fiten: 9; Müsned, 4:123, 278, 284.
+# [Arapça] هٰذَا مَصْرَعُ اَب۪ى جَهْلٍ، هٰذَا مَصْرَعُ عُتْبَةَ، هٰذَا مَصْرَعُ اُمَيَّةَ، هٰذَا مَصْرَعُ فُلَانٍ وَ فُلَانٍ
+@@M680
+Hadis-i bilmânâdır. Meâli: "Burası Ebû Cehilin katledileceği yer, burası Utbenin katledileceği yer, burası Ümeyyenin katledileceği yer ve burası da falan ve falanın katledileceği yerlerdir." Müslim, Cihad: 83, Cennet: 76; Ebû Dâvud, Cihad: 115; Nesâi, Cenâiz: 117; Müsned, 1:26, 3:219, 258.
+# [Arapça] اَخَذَ الرَّايَةَ زَيْدٌ فَاُص۪يبَ، ثُمَّ اَخَذَهَا اِبْنُ رَوَاحَةَ فَاُص۪يبَ، ثُمَّ اَخَذَهَا جَعْفَرُ فَاُص۪يبَ، ثُمَّ اَخَذَهَا سَيْفٌ مِنْ سُيُوفِ اللّٰهِ
+@@M681
+"Sancağı Zeyd aldı ve vuruldu. Sonra Câfer aldı, o da vuruldu. Sonra İbni Revâha aldı, o da vuruldu. Ve sonra onu, Allahın kılıçlarından bir kılıç eline aldı..." Buharî, Mağâzî: 44; el-Hâkim, el-Müstedrek, 3:298.
+# [Arapça] اِنَّ الْخِلَافَةَ بَعْد۪ى ثَلَاثُونَ سَنَةً ثُمَّ تَكُونُ مُلْكًا عَضُوضًا وَاِنَّ هٰذَا الْاَمْرَ بَدَاَ نُبُوَّةً وَرَحْمَةً ثُمَّ يَكُونُ رَحْمَةً وَخِلَافَةً ثُمَّ يَكُونُ مُلْكًا عَضُوضًا ثُمَّ يَكُونُ عُتُوًّا وَ جَبَرُوتًا
+@@M682
+"Hilâfet benden sonra otuz sene sürecek, ondan sonra da saltanat şeklini alacaktır." Müsned, 5:220, 221. "Bu iş nübüvvet ve rahmetle başladı, sonra rahmet ve hilâfet halini alacak, sonra ısırıcı saltanat şekline girecek, sonra da ceberût ve fesâd-ı ümmet azgınlık meydan alacak." Kadî Iyâz, eş-Şifâ, 1:340; Müsned, 4:273.
+# [Arapça] يُقْتَلُ عُثْمَانُ وَهُوَ يَقْرَاُ الْمُصْحَفَ وَاِنَّ اللّٰهَ عَسٰى اَنْ يُلْبِسَهُ قَم۪يصًا وَاِنَّهُمْ يُر۪يدُونَ خَلْعَهُ
+@@M683
+"Osman Mushaf okurken şehid edilecek." el-Hâkim, el-Müstedrek, 3:103. "Muhakkak ki Cenâb-ı Hak Osmana halife gömleğini giydirecektir; fakat onlar bu gömleği çıkartmak isteyecekler." bk. el-Hâkim, el-Müstedrek, 3:100.
+# [Arapça] وَيْلٌ لِلنَّاسِ مِنْكَ وَ وَيْلٌ لَكَ مِنَ النَّاسِ
+@@M684
+"Senin yüzünden insanların, insanlar yüzünden de senin vay haline!" el-Askalânî, el-Metâlibül-Âliye, 4:21; el-Heysemî, Mecmauz-Zevâid, 2708; el-Hâkim, el-Müstedrek, 3:554.
+# [Arapça] وَاِذَا مَلَكْتَ فَاَسْجِحْ
+@@M685
+"Başa geçtiğin zaman affedici ol ve âdil davran." el-Heysemî, Mecmeuz-Zevâid, 5:186; İbni Hacer, el-Metâlibül-Âliye (tahkik: Abdurrahman el-Azamî), no. 4085.
+# [Arapça] يَخْرُجُ وَلَدُ الْعَبَّاسِ بِالرَّايَاتِ السُّودِ وَ يَمْلِكُونَ اَضْعَافَ مَا مَلَكُوا
+@@M686
+"Abbasoğulları siyah bayraklarla çıkarlar ve ve öncekilerden çok uzun müddet saltanat sürerler." Kadı Iyâz, eş-Şifâ, 1:338; Müsned, 3:216-218; Beyhakî, Delâilin-Nübüvve: 6:517.
+# [Arapça] وَيْلٌ لِلْعَرَبِ مِن شَرٍّ قَدِ اقْتَرَبَ
+@@M687
+"Yaklaşmakta olan bir şerden vay Arapların haline!" Buharî, Fiten: 4, 28; Müslim, Fiten: 1; Ebû Dâvud, Fiten: 1; Tirmizî, Fiten: 23; İbni Mâce, Fiten: 9; Müsned, 2:390, 39; el-Hâkim, el-Müstedrek, 1:108, 4:439, 483.
+# [Arapça] لَعَلَّكَ تُخَلَّفُ حَتّٰى يَنْتَفِعَ بِكَ اَقْوَامٌ وَيَسْتَضِرَّ بِكَ اٰخَرُونَ
+@@M688
+Sen daha çok yaşayacaksın ve ordunun başına geçeceksin. Sonunda; tâ ki, bir kısım milletler senden fayda görecekler, bir kısmı da zarar görecekler..." Buharî, Cenâiz: 36, Menâkıbül-Ensâr: 49, Ferâiz: 6; el-Hafâci, Şerhuş-Şifâ, 3:209; Aliyyül-Karî, Şerhuş-Şifâ, 1:699; Ebû Nuaym, Hilyetül-Evliyâ, 1:94.
+# [Arapça] اُثْبُتْ فَاِنَّمَا عَلَيْكَ نَبِىٌّ وَ صِدّ۪يقٌ وَ شَه۪يدٌ
+@@M689
+"Sâkin ol! Zira senin üstünde bir peygamber, bir sıddık ve şehid vardır." Buharî, Fedailüs-Sahâbe:5,7; Ebû Dâvud, Sünnet, 8; Tirmizî, Menakıb: 17, 18; Müsned, 3:112, 5:331; el-Hâkim, el-Müstedrek, 3:450, 451 (verilen bu kaynaklarda "iki şehid" tabiri geçmektedir).
+# [Arapça] اَنْتِ اَوَّلُ اَهْلِ بَيْتِى لُحُوقًا ب۪ى
+@@M690
+Buharî, Menâkıb: 25, Müslim, Fedâilüs-Sahâbe: 101; İbni Mâce, Cenâiz: 64; Müsned, 6:240, 282, 283; Kadî İyâz, eş-Şifâ, 1:340.
+# [Arapça] سَتُخْرَجُ مِنْ هُنَا وَتَع۪يشُ وَحْدَكَ وَتَمُوتُ وَحْدَكَ
+@@M691
+"Buradan çıkarılacak, tek başına yaşayacak ve tek başına öleceksin." el-Hâkim, el-Müstedrek, 3:345; Kadı Iyâz, eş-Şifâ, 1:343; Aliyyül-Kari, Şerhuş-Şifâ, 1:700; el-Askalânî, el-Metâlibül-Âliye, 4:116, no. 4109; İbni Kesir, el-Bidâye ven-Nihâye, 5:8-9; el-Askalânî, el-İsabe: 4:64.
+# [Arapça] رَاَيْتُ اُمَّت۪ى يَغْزُونَ فِى الْبَحْرِ كَالْمُلُوكِ عَلَى الْاَسِرَّةِ
+@@M692
+"Rüyâmda ümmetimin gazilerini gördüm. Tahtlarına oturmuş padişahlar gibi denizde savaşarak yollarına devam ediyorlardı." Buharî, Tabîr: 12; Cihad: 3, 8, 63, 75; İstizân, 41; Müslim, İmâret: 160, 161; Ebû Dâvud, Cihad: 9; Tirmizî, Fedâilül-Cihad: 15; Nesâî, Cihad: 40; İbni Mâce, Cihad: 10; Dârîmî, Cihad: 28; Muvatta, Cihad: 39; Müsned, 3:240, 264 ...; el-Elbânî, Sahîhul-Câmiis-Sağîr, 6:24, no: 6620; el-Hâkim, el-Müstedrek, 4:556.
+# [Arapça] يَخْرُجُ مِنْ ثَق۪يفَ كَذَّابٌ وَ مُب۪يرٌ
+@@M693
+Müslim, Fedâilüs-Sahâbe: 229, Tirmizî, Fiten: 44, Menâkıb: 73; el-Hâkim, el-Müstedrek, 3:450, 4:254.
+# [Arapça] سَتُفْتَحُ الْقُسْطَنْط۪ينِيَّةُ فَنِعْمَ الْاَم۪يرُ اَم۪يرُهَا وَنِعْمَ الْجَيْشُ جَيْشُهَا
+@@M694
+"İstanbul fethedilecektir. Onu fethedecek olan kumandan ne güzel kumandan ve onun ordusu ne güzel ordudur." el-Hâkim, el-Müstedrek, 4:422; Buharî, Târihüs-Sağîr, no. 139; Müsned, 4:335; el-Heysemî, Mecmeuz-Zevâid, 6:218.
+# [Arapça] اِنَّ الدّ۪ينَ لَوْ كَانَ مَنُوطًا بِالثُّرَيَّا لَنَا لَهُ رِجَالٌ مِنْ اَبْنَٓاءِ فَارِسَ
+@@M695
+"Eğer din, Ülker Takımyıldızında bile olsaydı, Farstan bazı kimseler ona ulaşıp alabileceklerdi." Buharî, Tefsir: 62; Tirmizî, 47. sûrenin tefsiri: 3.
+# [Arapça] عَالِمُ قُرَيْشٍ يَمْلَءُ طِبَاقَ الْاَرْضِ عِلْمًا
+@@M696
+"Kureyşin âlimi yeryüzünün tabakalarını ilimle dolduracaktır." el-Aclûnî, Keşfül-Hafâ, 2:53, 54.
+# [Arapça] سَتَفْتَرِقُ اُمَّت۪ى ثَلَاثًا وَسَبْع۪ينَ فِرْقَةً اَلنَّاجِيَةُ وَاحِدَةٌ مِنْهَا. ق۪يلَ مَنْهُمْ؟ قَالَ مَا اَنَا عَلَيْهِ وَ اَصْحَاب۪ى
+@@M697
+"Ümmetim yetmiş üç fırkaya ayrılacaktır. İçlerinden birisi fırka-i nâciyedir. ‘Onlar kimdir? dediler. Buyurdu ki: Bana ve Ashabıma tâbi olanlardır." Ebû Dâvud, Sünnet: 1; İbni Mâce, Fiten: 17; Tirmizî, Îmân: 18; Müsned, 2:232, 3:120, 148; Ali el-Kari, Şerhuş-Şifâ, 1:679.
+# [Arapça] اَلْقَدَرِيَّةُ مَجُوسُ هٰذِهِ اْلاُمَّةِ
+@@M698
+"Kaderiye fırkası, bu ümmetin mecûsîleridir." 4:150; el-Hâkim, el-Müstedrek, 1:85; Ebû Dâvud, Sünnet: 5; Süyûti, el-Fethul-Kebîr, 3:23; Müsned, 2:86, 125, 5:406.
+# [Arapça] لَهُمْ نَبْزٌ يُقَالُ لَهُمُ الرَّافِضِيَّةُ
+@@M699
+“Onların bir lâkabı vardır ki, onlara Rafizî denir.” Müsned, 1:103.
+# [Arapça] اِذَا مَشَوُا الْمُطَيْطَٓاءَ وَخَدَمَتْهُمْ بَنَاتُ فَارِسَ وَالرُّومِ، رَدَّ اللّٰهُ بَاْسَهُمْ بَيْنَهُمْ وَ سَلَّطَ شِرَارَهُمْ عَلٰى خِيَارِهِمْ
+@@M700
+Tirmizî (tahkik: Ahmed Şâkir), no. 2262; el-Elbânî, Silsiletül-Ehâdîsis-Sahîha, 954; el-Heysemî, Mecmeuz-Zevâid, 10:232, 237.
+# [Arapça] وَتُفْتَحُ خَيْبَرُ عَلٰى يَدَىْ عَلِىٍّ
+@@M701
+Buharî, Cihad: 102,143, el-Mağâzî: 38; Müslim, Fedâilüs-Sahâbe: 34, 35; Müsned, 2:484, 5:333; Beyhakî, Delâilün-Nübüvve: 4:205.
+# [Arapça] لَا تَقُومُ السَّاعَةُ حَتّٰى تَقْتَتِلَ فِئَتَانِ دَعْوَاهُمَا وَاحِدَةٌ
+@@M702
+"Müslümanlardan aynı dâvâya sahip iki büyük topluluk birbiriyle savaşmadıkça kıyamet kopmaz." Müslim, Fiten: 4; İbni Hibban, Sahih, 8:259; Ali el-Karî, Şerhuş-Şifâ, 1:704; el-Elbânî, Sahihül-Câmî, 6:174, no. 7294.
+# [Arapça] اِنَّ عَمَّارًا تَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ
+@@M703
+Buharî, Salât, 63; Müslim, Fiten: 70, 72, 73; Tirmizî, Menâkıb: 34; Müsned, 2:161, 164, 206, 3:5, 22, 28, 91, 4:197, 199, 5:215, 306, 307, 6:289, 300, 311, 315; Kettânî, Nazmül-Mütenâsir, 126; İbni Hibban, Sahih, 8:260; el-Hâkim, el-Müstedrek, 2:155, 3:191, 397; Kadı Iyâz, eş-Şifâ, 1:339; es-Sââtî, el-Fethür-Rabbânî, 23:142.
+# [Arapça] اِنَّ الْفِتَنَ لَا تَظْهَرُ مَا دَامَ عُمَرُ حَيًّا
+@@M704
+Buharî, Mevâkît, 4; Menâkıb: 25, Fiten: 22; Müslim, Îmân: 231, Fiten: 27; İbni Mâce, Fiten: 9; Müsned, 5:401, 405.
+# [Arapça] وَعَسٰى اَنْ يَقُومَ مَقَامًا يَسُرُّكَ يَا عُمَرُ
+@@M705
+"Yâ Ömer! Gün gelir, bu adam seni sevindirecek bir duruma gelir." Ali el-Kari, Şerhuş-Şifâ, 1:704; el-Hafâcî, Şerhuş-Şifâ, 3:218; el-Askalânî, el-İsâbe, 2:93-94; el-Hâkim, el-Müstedrek, 4:282.
+# [Arapça] كَيْفَ بِكَ اِذَا اُلْبِسْتَ سُوَارَىْ كِسْرٰى
+@@M706
+Ali el-Kari, Şerhuş-Şifâ, 1:703, el-Askalânî, el-İsâbe, no. 3115.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ الَّذ۪ى سَلَبَهُمَا كِسْرٰى وَاَلْبَسَهُمَا سُرَاقَةَ
+@@M707
+"Bu iki bileziği Kisrâdan alıp Sürâkaya giydiren Allaha hamd olsun." Ali el-Kari, Şerhuş-Şifâ, 1:703, el-Askalânî, el-İsâbe, no. 3115; Kâd-ı Iyâz, eş-Şifâ, 1:344.
+# [Arapça] اِذَا ذَهَبَ كِسْرٰى فَلَا كِسْرٰى بَعْدَهُ
+@@M708
+Buharî, İmân: 31; Müslim, Fiten: 76; Tirmizî, Fiten: 41; Müsned, 2:233, 240, 5:92, 99; Kâd-ı Iyâz, eş-Şifâ, 1:337; el-Mubârekforî, Tuhfetül-Ahvezî, 6:462, 663.
+# [Arapça] يَاْكُلُهُ كَلْبُ اللّٰهِ
+@@M709
+"Allahın bir iti onu yiyecek." el-Hafâcî, Şerhuş-Şifâ, 3:139; Ali el-Kari, Şerhuş-Şifâ, 1:664.
+# [Arapça] ضِرْسُ اَحَدِكُمْ فِى النَّارِ اَعْظَمُ مِنْ اُحُدٍ
+@@M710
+"Birinizin dişi, Cehennemde Uhud Dağından daha büyük olacaktır." Kadı Iyâz, eş-Şifâ, 4:342, el-Hafâci, Şerhuş-Şifâ, 3:203; el-Heysemî, Mecmeuz-Zevâid, 8:289-290, 8:290; Tebrîzî, Mişkâtül-Mesâbîh, 3:103
+# [Arapça] اِنَّكَ تَجِدُهُ يَص۪يدُ الْبَقَرَ
+@@M711
+"Onu yabânî öküz avlarken bulacaksın." Kadı Iyâz, eş-Şifâ, 1:344; Hafâci, Şerhuş-Şifâ, 3:218; Ali el-Kari, Şerhuş-Şifâ, 1:704; İbnül-Kayyım, Zâdül-Meâd, 5:538-539; el-Hâkim, el-Müstedrek, 4:519; İbni Kesîr, el-Bidâye ven-Nihâye, 4:30.
+# [Arapça] يُوشِكُ اَنْ يَكْثُرَ ف۪يكُمُ الْعَجَمُ يَاْكُلُونَ فَيْئَكُمْ وَيَضْرِبُونَ رِقَابَكُمْ
+@@M712
+"İçinizde Arap olmayan milletlerin çoğalacağı günler yakındır. Onlar sizin gelirlerinizi ve herşeyinizi gözünüz önünde yiyecekler ve ensenize vuracaklar." Kadı Iyâz, eş-Şifâ, 1:341; Hafâci, Şerhuş-Şifâ, 3:194; Aliyyül-Kari, Şerhuş-Şifâ, 1:692; el-Heysemî, Mecmeuz-Zevâid, 7:310; el-Hâkim, el-Müstedrek, 4:519; Müsned, 2:288, 296, 304, 324, 377, 520, 4:66, 5:38.
+# [Arapça] هَلَاكُ اُمَّت۪ى عَلٰى يَدِ اُغَيْلِمَةٍ مِنْ قُرَيْشٍ
+@@M713
+"Ümmetimin helâki, Kureyşin birkaç küçük gencinin elleriyle olacak." Buharî, Menâkıb: 25; el-Hâkim, el-Müstedrek, 4:479, 527, 572; Müsned, 2:288, 296, 301, 304, 324, 377, 520, 536, 4:66, 5:38; İbni Hibban, Sahih, 8:215, 252.
+# [Arapça] اِنَّ قُرَيْشًا وَالْاَحْزَابَ لَا يَغْزُون۪ى اَبَدًا وَاَنَا اَغْزُوهُمْ
+@@M714
+Buharî, Meğâzî: 29; Müsned, 4:262, 6:394; İbni Hibban, Sahih, 6:272.
+# [Arapça] اِنَّ عَبْدًا خُيِّرَ فَاخْتَارَ مَا عِنْدَ اللّٰهِ
+@@M715
+"Allah bir kulunu serbest bıraktı. O da, Allah katındakini seçti." Buharî, Menâkıbul-Ensâr: 45; Salât: 80, Fedâilüs-Sahâbe: 3; Müslim, Fedâilüs-Sahâbe: 2; Tirmizî, Menâkıb: 15; Ebû Dâvud, Mukaddime: 14; Müsned, 3:18, 478, 4:211, 5:139; İbni Hibban, Sahih, 8:200, 9:58.
+# [Arapça] يَسْبِقُ عُضْوٌ مِنْهُ اِلَى الْجَنَّةِ
+@@M716
+"Onun bir uzvu kendisinden önce Cennete gider." Kadı Iyâz, eş-Şifâ, 1:343; Ali el-Kari, Şerhuş-Şifâ, 1:702; Hafâci, Şerhuş-Şifâ, 3:214; el-Heysemî, Mecmeuz-Zevâid, 9:398; Askâlânî, el-Metâlibül-Âliye, 4:91, no. 4047.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى
+@@M717
+Elhamdü lillah, bu Rabbimin bir ihsânıdır.
+# [Arapça] اُدْعُ ثَلَاث۪ينَ مِنْ اَشْرَافِ الْاَنْصَارِ
+@@M718
+"Ensardan otuz kişi çağır."
+# [Arapça] اُدْعُ سِتّ۪ينَ
+@@M719
+"Altmış kişi çağır."
+# [Arapça] اُدْعُ سَبْع۪ينَ
+@@M720
+"Yetmiş kişi çağır."
+# [Arapça] خُذْ مَا جِئْتَ بِهِ وَاقْبِضْ عَلَيْهِ وَلَا تَكُبَّهُ
+@@M721
+"Getirdiğin şeyi al götür. Onu tut muhafaza et ve boşaltma." Tirmizî, Menâkıb: 47, no. 3839; Beyhakî, Delâilün-Nübüvve: 6:110 (muhtelif tariklerle); Müsned, 2:352; Kadı Iyâz, eş-Şifâ, 1:295; es-Sââtî, el-Fethür-Rabbânî, 22:56; Tebrîzî, Mişkâtül-Mesâbîh, 3:191 no. 5933.
+# [Arapça] بَقِىَ اَنَا وَاَنْتَ فَاشْرَبْ
+@@M722
+"Geriye seninle ben kaldık, iç." Buharî, Rikâk: 17; Tirmizî, Sıfatül-Kıyâme: 36, no. 2477; Müsned, 2:515; Tirmizî (tahkik: Ahmed Şâkir), no. 2479; el-Hâkim, el-Müstedrek, 3:15; Kadı Iyâz, eş-Şifâ, 1:296.
+# [Arapça] جَزَاهُمُ اللّٰهُ خَيْرًا كَث۪يرًا
+@@M723
+Allah onları bol hayırla mükâfatlandırsın.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلَيْهِ وَ عَلٰى اٰلِهِ بِعَدَدِ قَطَرَاتِ الْمَٓاءِ
+@@M724
+Allahım, suyun damlaları adedince ona ve âline salât ve selâm eyle!

@@ -1,0 +1,175 @@
+# PARÇA 00_meal_043 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اٰنْ كَسْ كِه بَحْرِ ب۪ى نِهَايَتِ رَحْمَتْ يَافْتْ اَسْتْ تَكْيَه نَه كُنَدْ بَرْ ا۪ينْ جُزْءِ اِخْتِيَار۪ى كِه يَكْ قَطْرَه سَرَابَسْتْ
+@@M2598
+Herkim ki rahmetin nihayetsiz denizini bulsa, elbette bir katre serab hükmünde olan cüz'-i ihtiyarına itimad etmez.
+# [Arapça] اَيْوَاهْ ا۪ينْ زِنْدِگَان۪ى هَمْ چُو خَابَسْتْ
+@@M2599
+Eyvah! Şu güzeran-ı hayat bir uykudur, bir rü'ya gibi geçti.
+# [Arapça] و۪ينْ عُمْرِ ب۪ى بُنْيَادْ هَمْ چُو بَادَسْتْ
+@@M2600
+Şu temelsiz ömür dahi, bir rüzgâr gibi uçar gider.
+# [Arapça] اِنْسَانْ بَزَوَالْ دُنْيَا بَفَنَا اَسْتْ اٰمَالْ ب۪ى بَقَا اٰلَامْ بَبَقَا اَسْتْ
+@@M2601
+Kendine güvenen ve ebedî zanneden mağrur insan, zevale mahkûmdur. Hane-i insan olan dünya ise, zulümat-ı ademe sukut eder. Emeller bekasız, elemler ruhta bâki kalır.
+# [Arapça] بِيَا اَىْ نَفْسِ نَافَرْجَامْ وُجُودِ فَان۪ى خُودْرَا فَدَا كُنْ
+@@M2602
+Gel ey bedbaht nefsim! Fâni vücudunu feda et…
+# [Arapça] خَالِقِ خُودْرَا كِه ا۪ينْ هَسْت۪ى وَد۪يعَه هَسْتْ
+@@M2603
+…o vücudu sana veren Hâlıkın yolunda. Çünki şu vücud, sende vedia ve emanettir.
+# [Arapça] وَ مُلْكِ اُو وَ اُو دَادَه فَنَا كُنْ تَا بَقَا يَابَدْ
+@@M2604
+Hem onun mülküdür, hem o vermiştir. Öyle ise, fena et, feda et; tâ beka bulsun.
+# [Arapça] اَزْ اٰنْ سِرِّى كِه ، نَفْىِ نَفْىْ اِثْبَاتْ اَسْتْ
+@@M2605
+Çünki nefy-i nefy, isbattır. Yani: Yok, yok ise; o vardır. Yok, yok olsa; var olur.
+# [Arapça] خُدَاىِ پُرْكَرَمْ خُودْ مُلْكِ خُودْرَا م۪ى خَرَدْ اَزْ تُو
+@@M2606
+Hâlık-ı Kerim, kendi mülkünü senden satın alıyor.
+# [Arapça] بَهَاىِ ب۪ى گِرَانْ دَادَه بَرَاىِ تُو نِگَاهْ دَارَسْتْ
+@@M2607
+Cennet gibi büyük bir fiatı verir. Hem o mülkü senin için güzelce muhafaza ediyor.
+# [Arapça] فَلَمَّا اَفَلَ قَالَ لَٓا اُحِبُّ اْلاٰفِل۪ينَ
+@@M2608
+“[Yıldız] batıp gidince, [İbrahim] ‘Ben batıp gidenleri sevmem’ dedi.” En’âm Sûresi, 6:76.
+# [Arapça] لَقَدْ اَبْكَان۪ى نَعْىُ ﴿لَٓا اُحِبُّ اْلاٰفِل۪ينَ﴾ مِنْ خَل۪يلِ اللّٰهِ
+@@M2609
+İbrahim Aleyhisselâm'dan sudûr ile, kâinatın zeval ve ölümünü ilân eden "Lâ uhibbü'l-âfilîn" na'yi beni ağlattırdı.
+# [Arapça] فَصَبَّتْ عَيْنُ قَلْب۪ى قَطَرَاتٍ بَاكِيَاتٍ مِنْ شُئُونِ اللّٰهِ
+@@M2610
+Onun için kalb gözü ağladı ve ağlayıcı katreleri döktü.
+# [Arapça] لِتَفْس۪يرِ كَلَامٍ مِنْ حَك۪يمٍ اَىْ نَبِىٍّ ف۪ى كَلَامِ اللّٰهِ
+@@M2611
+İşte o damlalar ise, Nebiyy-i Peygamber olan bir Hakîm-i İlahî'nin Kelâmullah içinde bulunan bir kelâmının bir nevi tefsiridir.
+# [Arapça] نَم۪ى ز۪يبَاسْتْ اُفُولْدَه گُمْ شُدَنْ مَحْبُوبْ
+@@M2612
+Güzel değil batmakla gaib olan bir mahbub.
+# [Arapça] نَم۪ى اَرْزَدْ غُرُوبْدَه غَيْبْ شُدَنْ مَطْلُوبْ
+@@M2613
+Bir matlub ki, gurubda gaybubet etmeye mahkûmdur; kalbin alâkasına, fikrin merakına değmiyor.
+# [Arapça] نَم۪ى خَواهَمْ فَنَادَه مَحْوْ شُدَنْ مَقْصُودْ
+@@M2614
+Bir maksud ki, fenada mahvoluyor; o maksudu istemem.
+# [Arapça] نَم۪ى خَوانَمْ زَوَالْدَه دَفْنْ شُدَنْ مَعْبُودْ
+@@M2615
+Bir mabud ki, zevalde defnoluyor; onu çağırmam, ona iltica etmem.
+# [Arapça] عَقْلْ فَرْيَادْ م۪ى دَارَدْ نِدَٓاءِ ﴿لَٓا اُحِبُّ اْلاٰفِل۪ينَ﴾ م۪ى زَنَدْ رُوحَمْ
+@@M2616
+Zahire mübtela olan akıl, şu keşmekeş kâinatta perestiş ettiği şeylerin zevalini görmek ile me'yusane feryad eder ve bâki bir mahbubu arayan ruh dahi "Lâ uhibbü'l-âfilîn" feryadını ilân ediyor.
+# [Arapça] نَم۪ى خَواهَمْ نَم۪ى خَوانَمْ نَم۪ى تَابَمْ فِرَاق۪ى
+@@M2617
+İstemem, arzu etmem, tâkat getirmem müfarakati.
+# [Arapça] نَم۪ى اَرْزَدْ مَرَاقَه ا۪ينْ زَوَالْ دَرْ پَسْ تَلَاق۪ى
+@@M2618
+Der-akab zeval ile acılanan mülâkatlar, keder ve meraka değmez. İştiyaka hiç lâyık değildir.
+# [Arapça] اَزْ اٰنْ دَرْد۪ى گِر۪ينِ ﴿لَٓا اُحِبُّ اْلاٰفِل۪ينَ﴾ م۪ى زَنَدْ قَلْبَمْ
+@@M2619
+O zeval-âlûd mülâkatlar, o elemli mecazî muhabbetler derdinden ve belasındandır ki, kalbim İbrahimvari "Lâ uhibbü'l-âfilîn" ağlamasıyla ağlıyor ve bağırıyor.
+# [Arapça] دَرْ ا۪ينْ فَان۪ى بَقَا خَاز۪ى بَقَا خ۪يزَدْ فَنَادَنْ
+@@M2620
+Eğer şu fâni dünyada beka istiyorsan; beka, fenadan çıkıyor. Nefs-i emmare cihetiyle fena bul ki, bâki olasın.
+# [Arapça] فَنَا شُدْ هَمْ فَدَا كُنْ هَمْ عَدَمْ ب۪ينْ كِه اَزْ دُنْيَا بَقَايَه رَاهْ فَنَادَنْ
+@@M2621
+Dünyaperestlik esasatı olan ahlâk-ı seyyieden tecerrüd et. Fâni ol! Daire-i mülkünde ve malındaki eşyayı, Mahbub-u Hakikî yolunda feda et. Mevcudatın ademnüma akibetlerini gör. Çünki şu dünyadan bekaya giden yol, fenadan gidiyor.
+# [Arapça] فِكِرْ ف۪يزَارْ م۪ى دَارَدْ اَن۪ينِ ﴿لَٓا اُحِبُّ اْلاٰفِل۪ينَ﴾ م۪ى زَنَدْ وِجْدَانْ
+@@M2622
+Esbab içine dalan fikr-i insanî, şu zelzele-i zeval-i dünyadan hayrette kalıp, me'yusane fîzâr ediyor. Vücud-u hakikî isteyen vicdan, İbrahimvari "Lâ uhibbü'l-âfilîn" eniniyle mahbubat-ı mecaziyeden ve mevcudat-ı zâileden kat'-ı alâka edip, Mevcud-u Hakikî'ye ve Mahbub-u Sermedî'ye bağlanıyor.
+# [Arapça] بِدَانْ اَىْ نَفْسِ نَادَانَمْ كِه دَرْ هَرْ فَرْدْ اَزْ فَان۪ى دُو رَاهْ هَسْتْ
+@@M2623
+Ey nâdan nefsim! Bil ki: Çendan dünya ve mevcudat fânidir. Fakat her fâni şeyde, bâkiye îsal eden iki yol bulabilirsin.
+# [Arapça] بَا بَاق۪ى دُو سِرِّ جَانِ جَانَان۪ى
+@@M2624
+Can-ı canan olan Mahbub-u Lâyezal'in tecelli-i cemalinden iki lem'ayı, iki sırrı görebilirsin. An şart ki: Suret-i fâniyeden ve kendinden geçebilirsen.
+# [Arapça] كِه دَرْ نِعْمَتْهَا اِنْعَامْ هَسْتْ وَ پَسْ اٰثَارْهَا اَسْمَا بِگ۪يرْ مَغْز۪ى وَ م۪يزَنْ دَرْ فَنَا اٰنْ قِشْرِ ب۪ى مَعْنَا
+@@M2625
+Nimet içinde in'am görünür; Rahman'ın iltifatı hissedilir. Hem her eser-i Samedanî, bir mektub gibi, bir Sâni'-i Zülcelal'in esmasını bildirir. Madem şu masnuat-ı fâniyenin mağzını, içini bulabilirsin; onu elde et, manasız kabuğunu kışrını, acımadan fena seyline atabilirsin.
+# [Arapça] بَل۪ى اٰثَارْهَا گُويَنْدْ زِاَسْمَا لَفْظِ پُرْ مَعْنَا بِخَانْ مَعْنَا وَ م۪يزَنْ دَرْ هَوَا اٰنْ لَفْظِ ب۪ى سَوْدَا
+@@M2626
+Evet masnuatta hiçbir eser yok ki, çok manalı bir lafz-ı mücessem olmasın, Sâni'-i Zülcelal'in çok esmasını okutturmasın. Madem şu masnuat, elfazdır, kelimat-ı kudrettir; manalarını oku, kalbine koy. Manasız kalan elfazı, bilâperva zevalin havasına at.
+# [Arapça] عَقْلْ فَرْيَادْ م۪ى دَارَدْ غِيَاثِ ﴿لَٓا اُحِبُّ اْلاٰفِل۪ينَ﴾ م۪يزَنْ اَىْ نَفْسَمْ
+@@M2627
+Akl-ı dünyevî me'yusane feryad ediyor. Sen dahi bîçare nefsim, İbrahimvari "Lâ uhibbü'l-âfilîn" gıyasını çek, kurtul.
+# [Arapça] چِه خُوشْ گُويَدْ اُو شَيْدَا جَام۪ى عِشْقْ خُوىْ
+@@M2628
+Fıtratı aşkla yoğrulmuş gibi sermest-i câm-ı aşk olan Mevlâna Câmî, bak ne güzel söylemiş.
+# [Arapça] يَك۪ى خَواهْ يَك۪ى خَوانْ يَك۪ى جُوىْ يَك۪ى ب۪ينْ يَك۪ى دَانْ يَك۪ى گُوىْ
+@@M2629
+Yalnız biri iste, başkaları istenmeye değmiyor. Biri çağır, başkaları imdada gelmiyor. Biri taleb et, başkalar lâyık değiller. Biri gör, başkalar her vakit görünmüyorlar, zeval perdesinde saklanıyorlar. Biri bil, marifetine yardım etmeyen başka bilmekler faidesizdir. Biri söyle, ona aid olmayan sözler malayani sayılabilir.
+# [Arapça] نَعَمْ صَدَقْتَ اَىْ جَام۪ى ٭ هُوَ الْمَطْلُوبُ ٭ هُوَ الْمَحْبُوبُ ٭ هُوَ الْمَقْصُودُ ٭ هُوَ الْمَعْبُودُ
+@@M2630
+Evet Câmî pek doğru söyledin. Hakikî mahbub, hakikî matlub, hakikî maksud, hakikî mabud; yalnız odur.
+# [Arapça] كِه لَٓا اِلٰهَ اِلَّا هُوَ بَرَابَرْ م۪يزَنَدْ عَالَمْ
+@@M2631
+Çünki bu âlem bütün mevcudatıyla muhtelif dilleriyle, ayrı ayrı nağamatıyla zikr-i İlahînin halka-i kübrasında beraber "Lâ ilahe illa Hu" der, vahdaniyete şehadet eder.
+# [Arapça] لَقَدْ جَٓاءَكُمْ رَسُولٌ مِنْ اَنْفُسِكُمْ عَز۪يزٌ عَلَيْهِ مَا عَنِتُّمْ حَر۪يصٌ عَلَيْكُمْ بِالْمُؤْمِن۪ينَ رَؤُفٌ رَح۪يمٌ
+@@M2632
+"Size kendi içinizden öyle bir peygamber geldi ki, sizin sıkıntıya uğramanız ona pek ağır gelir. O size çok düşkün, mü'minlere çok şefkatli, çok merhametlidir." Tevbe Sûresi, 9:128
+# [Arapça] اَدَّبَن۪ى رَبّ۪ى فَاَحْسَنَ تَاْد۪يب۪ى
+@@M2633
+"Rabbim bana edebi, güzel bir surette ihsan etmiş, edeblendirmiş." (bk. el-Münâvî, Feyzü'l-Kadîr, 1:224; İbni Teymiye, Mecmûu Fetâvâ, 18:375; el-Aclûnî, Keşfü'l-Hafâ, 1:70.)
+# [Arapça] ب۪ى اَدَبْ مَحْرُومْ بَاشَدْ اَزْ لُطْفِ رَبْ
+@@M2634
+Edepsiz kişi Allah'ın lütfundan mahrum olur.
+# [Arapça] َاْلاِنْسَانُ عَب۪يدُ اْلاِحْسَانِ
+@@M2635
+"İnsan iyilik ve ihsanın kölesidir." Ebû Nuaym, Hilyetü'l-Evliyâ: 4:121; el-Beyhakî, Şuabü'l-îman: 1:381; Hatîb el-Bağdâdî, Târîhu Bağdâd 4:276, 7:346; el-Hakîm et-Tirmizî, Nevâdiru'l-Usûl 1:149.
+# [Arapça] اَلْعَارِفُ تَكْف۪يهِ اْلاِشَارَةُ
+@@M2636
+Arif olana bir işaret yeter.
+# [Arapça] اَللّٰهُمَّ صَلِّ عَلٰى جَامِعِ مَكَارِمِ الْاَخْلَاقِ وَ مَظْهَرِ سِرِّ ﴿وَ اِنَّكَ لَعَلٰى خُلُقٍ عَظ۪يمٍ﴾ اَلَّذ۪ى قَالَ : مَنْ تَمَسَّكَ بِسُنَّت۪ى عِنْدَ فَسَادِ اُمَّت۪ى فَلَهُ اَجْرُ مِاَةِ شَه۪يدٍ اَلْحَمْدُ لِلّٰهِ الَّذ۪ى هَدٰينَا لِهٰذَا وَ مَا كُنَّا لِنَهْتَدِىَ لَوْ لَٓا اَنْ هَدٰينَا اللّٰهُ لَقَدْ جَٓائَتْ رُسُلُ رَبِّنَا بِالْحَقِّ
+@@M2637
+Allahım! “Şüphesiz sen pek büyük bir ahlâk üzeresin” sırrına mazhar olarak en üstün meziyetleri kendisinde toplayan ve “Ümmetimin fesadı zamanında benim sünnetime yapışana yüz şehid ecri vardır” buyuran zâta salât et. "Hamd, bizi buna eriştiren Allah'a mahsustur. Eğer Allah'ın bizi eriştirmesi olmasaydı, biz hidayete ermiş olamazdık. Andolsun, Rabbimizin peygamberleri bize hakkı getirmişler." A’râf Sûresi, 7:43.
+# [Arapça] وَ مَا مَدَحْتُ مُحَمَّدًا بِمَقَالَت۪ى ٭ وَ لٰكِنْ مَدَحْتُ مَقَالَت۪ى بِمُحَمَّدٍ ﴿ع.ص.م﴾
+@@M2638
+“Ben sözlerimle Muhammed’i (a,s.m.) övmüş olmadım; aslında sözlerimi Muhammed Aleyhissalâtü Vesselâmla övmüş ve güzelleştirmiş oldum.” İmam Rabbânî, Mektubat, 1:58.
+# [Arapça] اِذَا الشَّمْسُ كُوِّرَتْ ٭ اِذَا السَّمَٓاءُ انْفَطَرَتْ ٭ اَلْقَارِعَةُ
+@@M2639
+"Güneş dürülüp toplandığında..." Tekvir Sûresi, 81:1 • "Gök yarıldığı zaman..." İnfitar Sûresi, 82:1 • "Çarpacak olan felâket..." Kâria Sûresi, 101:1.
+# [Arapça] لَيْسَ فِى اْلاِمْكَانِ اَبْدَعُ مِمَّا كَانَ
+@@M2640
+"İmkân dairesinde, şu varlık âleminden daha mükemmeli, daha üstünü yoktur." İmam-ı Gazâlî, İhyâu Ulûmi'd-Dîn 4:258; İbni Arabî, el-Fütûhâtü'l-Mekkiyye, 1:53, 4:154.
+# [Arapça] عَلٰى مَنْ اُنْزِلَ عَلَيْهِ الْفُرْقَانُ الْحَك۪يمُ مِنَ الرَّحْمٰنِ الرَّح۪يمِ مِنَ الْعَرْشِ الْعَظ۪يمِ سَيِّدِنَا مُحَمَّدٍ اَلْفُ اَلْفِ صَلَاةٍ وَ اَلْفُ اَلْفِ سَلَامٍ بِعَدَدِ حَسَنَاتِ اُمَّتِه۪ ٭ عَلٰى مَنْ بَشَّرَ بِرِسَالَتِهِ التَّوْرٰيةُ وَ اْلاِنْج۪يلُ وَ الزَّبُورُ ٭ وَ بَشَّرَ بِنُبُوَّتِهِ اْلاِرْهَاصَاتُ وَ هَوَاتِفُ الْجِنِّ وَ اَوْلِيَٓاءُ اْلاِنْسِ وَ كَوَاهِنُ الْبَشَرِ ٭ وَ انْشَقَّ بِاِشَارَتِهِ الْقَمَرُ ٭ سَيِّدِنَا مُحَمَّدٍ اَلْفُ اَلْفِ صَلَاةٍ وَ سَلَامٍ بِعَدَدِ اَنْفَاسِ اُمَّتِه۪ ٭ عَلٰى مَنْ جَٓائَتْ لِدَعْوَتِهِ الشَّجَرُ وَ نَزَلَ سُرْعَةً بِدُعَٓائِهِ الْمَطَرُ وَ اَظَلَّتْهُ الْغَمَامَةُ مِنَ الْحَرِّ وَ شَبَعَ مِنْ صَاعٍ مِنْ طَعَامِه۪ مِأَتٌ مِنَ الْبَشَرِ وَ نَبَعَ الْمَٓاءُ مِنْ بَيْنِ اَصَابِعِه۪ ثَلَاثَ مَرَّاتٍ كَالْكَوْثَرِ وَ اَنْطَقَ اللّٰهُ لَهُ الضَّبَّ وَ الظَّبْىَ وَ الْجِذْعَ وَ الذِّرَاعَ وَ الْجَمَلَ وَ الْجَبَلَ وَ الْحَجَرَ وَ الْمَدَرَ صَاحِبِ الْمِعْرَاجِ وَ مَازَاغَ الْبَصَرُ ٭ سَيِّدِنَا وَ شَف۪يعِنَا مُحَمَّدٍ اَلْفُ اَلْفِ صَلَاةٍ وَ سَلَامٍ بِعَدَدِ كُلِّ الْحُرُوفِ الْمُتَشَكِّلَةِ فِى الْكَلِمَاتِ الْمُتَمَثِّلَةِ بِاِذْنِ الرَّحْمٰنِ ف۪ى مَرَايَا تَمَوُّجَاتِ الْهَوَٓاءِ عِنْدَ قِرَٓائَةِ كُلِّ كَلِمَةٍ مِنَ الْقُرْاٰنِ مِنْ كُلِّ قَٓارِءٍ مِنْ اَوَّلِ النُّزُولِ اِلٰى اٰخِرِ الزَّمَانِ وَ اغْفِرْلَنَا وَ ارْحَمْنَا يَٓا اِلٰهَنَا بِكُلِّ صَلَاةٍ مِنْهَا اٰم۪ينَ
+@@M2641
+Rahmânü'r-Rahîmden, Arş-ı Âzamdan gelen Furkan-ı Hakîmin kendisine indiği Efendimiz Muhammed'e, ümmetinin sevapları sayısınca milyonlar salât ve milyonlar selâm olsun. Risaleti Tevrat, İncil ve Zebur'da müjdelenen; nübüvveti irhâsâtla, cinlerin hâtifleriyle, insanlık âleminin evliyalarıyla, beşerin kâhinleriyle müjdelenen; bir işaretiyle ay parçalanan Efendimiz Muhammed'e, ümmetinin nefesleri sayısınca milyonlar salât ve selâm olsun. Davetine ağaçların koşup geldiği, duâsıyla yağmurun hemen iniverdiği, sıcaktan korumak için bulutların ona gölge yaptığı, bir ölçek yemeğiyle yüzlerce insanın doyduğu, parmaklarının arasından üç defa kevser gibi suların çağladığı, onun hürmetine Allah'ın, kertenkeleyi, ceylânı, ağaç kütüğünü, zehirli keçinin kolunu, deveyi, dağı, taşı ve toprağı konuşturduğu, Miracın sahibi ve gözünün asla şaşmadığı o mu'cize-i kübrâda ruyetullaha mazhar olan Efendimiz ve Şefîimiz Muhammed'e, Kur'ân'ın ilk indiği andan zamanın sonuna kadar onu okuyan herbir okuyucunun okuduğu herbir kelimenin hava dalgalarının aynalarına Rahmân'ın izniyle yansıyan bütün kelimelerinin bütün harfleri adedince, milyonlar salât ve selâm olsun. Bütün bu salâvatlardan herbiri hürmetine bizi bağışla, ey İlâhımız, bize merhamet et. Âmin.
+# [Arapça] اَلشَّمْسُ تَجْر۪ى
+@@M2642
+"Güneş döner." Yâsin Sûresi, 36:38.
+# [Arapça] اَللّٰهُمَّ اجْعَلِ الْقُرْاٰنَ شِفَٓاءً لَنَا وَ لِكَاتِبِه۪ وَ اَمْثَالِه۪ مِنْ كُلِّ دَٓاءٍ وَ مُونِسًا لَنَا وَ لَهُمْ ف۪ى حَيَاتِنَا وَ بَعْدَ مَوْتِنَا وَ فِى الدُّنْيَا قَر۪ينًا وَ فِى الْقَبْرِ مُونِسًا وَ فِى الْقِيَامَةِ شَف۪يعًا وَ عَلَى الصِّرَاطِ نُورًا وَ مِنَ النَّارِ سِتْرًا وَ حِجَابًا وَ فِى الْجَنَّةِ رَف۪يقًا وَ اِلَى الْخَيْرَاتِ كُلِّهَا دَل۪يلاً وَ اِمَامًا بِفَضْلِكَ وَ جُودِكَ وَ كَرَمِكَ وَ رَحْمَتِكَ يَٓا اَكْرَمَ الْاَكْرَم۪ينَ وَ يَٓا اَرْحَمَ الرَّاحِم۪ينَ اٰم۪ينَ
+@@M2643
+Allah'ım! Kur'ân'ı bize, bu risalenin kâtibine ve onun emsali olan zatlara her türlü dert için şifa kıl. Bize ve onlara, hayatımızda ve ölümümüzden sonra Kur'ân ile ünsiyet ettir. Kur'ân'ı bu dünyada bir dost, kabirde bir mûnis, kıyamette bir şefaatçi, sırat üzerinde bir nur, ateşe karşı bir siper ve hicap, Cennette bir refik ve bütün hayırlar için bir yol gösterici ve imam kıl. Bütün bunları bize fazlınla, cûdunla, kereminle ve rahmetinle ihsan et, ey kerem sahiplerinin en kerîmi ve merhametlilerin en merhametlisi olan Rabbimiz. Âmin.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى مَنْ اُنْزِلَ عَلَيْهِ الْفُرْقَانُ الْحَك۪يمُ وَ عَلٰى اٰلِهِ وَ صَحْبِهِ اَجْمَع۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M2644
+Allahım! Furkan-ı Hakîmin kendisine indirildiği zâta ve bütün âl ve ashâbına salât ve selâm et. Âmin, âmin.
+# [Arapça] اَلْفَضْلُ مَا شَهِدَتْ بِهِ الْاَعْدَٓاءُ
+@@M2645
+Fazilet odur ki; düşmanlar dahi onu tasdik etsin.
+# [Arapça] فَاعْلَمْ اَنَّهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ
+@@M2646
+"Bil ki Allah'tan başka ilâh yoktur." Muhammed Sûresi, 47:19.
+# [Arapça] بِظَهْرِ الْغَيْبِ
+@@M2647
+Gıyaben ona dua etmek. (Müslim, Zikr: 86-88; Tirmizî, Birr, 50; Ebu Davud, Vitr, 29; İbni Mâce, Menâsik, 5.)
+# [Arapça] وَ قَالَ رَبُّكُمُ ادْعُون۪ٓى اَسْتَجِبْ لَكُمْ
+@@M2648
+"Rabbiniz buyurdu ki: Bana dua edin, size cevap vereyim." Mü'min Sûresi, 40:60.
+# [Arapça] اگر نه خواهى داد ، نه دادى خواه
+@@M2649
+Eğer vermek istemeseydi, istemek vermezdi. (bk. Ebû Nuaym, Hilyetü'l-Evliyâ, 3:263.)
+# [Arapça] اَللّٰهُمَّ عَلٰى سَيِّدِنَا مُحَمَّدٍ مِنَ الْاَزَلِ اِلَى الْاَبَدِ عَدَدَ مَا ف۪ى عِلْمِ اللّٰهِ وَ عَلٰى اٰلِهِ وَ صَحْبِهِ وَ سَلِّمْ سَلِّمْنَا وَ سَلِّمْ د۪ينَنَا اٰم۪ينَ. وَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M2650
+Allahım! Efendimiz Muhammed'e ezelden ebede kadar Allah'ın ilmindeki şeyler adedince salât et; âline ve ashabına da. Ve selâm et; bizi selâmete erdir, dinimizi de selâmette kıl. Âmin. Hamd, âlemlerin Rabbi olan Allah'a mahsustur.
+# [Arapça] اَلْفُ اَلْفِ صَلَاةٍ وَ اَلْفُ اَلْفِ سَلَامٍ عَلَيْكَ يَا رَسُولَ اللّٰهِ
+@@M2651
+Milyon kere salât ile milyon kere selâm Senin üzerine olsun ey Allah'ın Resûlü.
+# [Arapça] اِنَّ فِى خَلْقِ السَّمٰوَاتِ وَالْاَرْضِ وَاخْتِلَافِ الَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّت۪ى تَجْر۪ى فِى الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ وَمَٓا اَنْزَلَ اللّٰهُ مِنَ السَّمَٓاءِ مِنْ مَٓاءٍ فَاَحْيَا بِهِ الْاَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ ف۪يهَا مِنْ كُلِّ دَٓابَّةٍ وَتَصْر۪يفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَٓاءِ وَالْاَرْضِ لَاٰيَاتٍ لِقَوْمٍ يَعْقِلُونَ
+@@M2652
+"Göklerin ve yerin yaratılmasında, gecenin ve gündüzün değişmesinde, insanlara faydalı şeylerle denizde akıp giden gemilerde, Allah'ın gökten su indirip onunla yeryüzünü ölümünden sonra diriltmesinde, her türlü canlıyı yeryüzüne yaymasında, rüzgârları sevk etmesinde ve gökle yer arasında Allah'ın emrine boyun eğmiş bulutlarda, aklını kullanan bir topluluk için nice deliller vardır." Bakara Sûresi, 2:164.
+# [Arapça] هُوَ الْبَاق۪ى
+@@M2653
+Bâkî olan O'dur.
+# [Arapça] حَك۪يمُ الْقَضَايَا نَحْنُ ف۪ى قَبْضِ حُكْمِه۪ ٭ هُوَ الْحَكَمُ الْعَدْلُ لَهُ الْاَرْضُ وَ السَّمَٓاءُ
+@@M2654
+O, hükmünü hikmetle icrâ eden Hakîmdir; biz de Onun hükmünün elindeyiz. Hakem olan O, Adl olan O; arz ve semâ Onundur.
+# [Arapça] عَل۪يمُ الْخَفَايَا وَ الْغُيُوبِ ف۪ى مُلْكِه۪ ٭ هُوَ الْقَادِرُ الْقَيُّومُ لَهُ الْعَرْشُ وَ الثَّرَٓاءُ
+@@M2655
+Mülkünde gizli olanı, gaip olanı O hakkıyla bilir. Kàdir olan O, Kayyûm olan O; Arş da, yer de Onundur.

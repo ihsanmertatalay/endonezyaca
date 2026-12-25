@@ -1,0 +1,520 @@
+# PARÇA 01_sozler_102 — kitap: sozler
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+· Ey kari'! Peşinen bunu itiraf ederim ki: San'at-ı hat ve nazımda istidadımdan çok müştekiyim. Hattâ şimdi ismimi de düzgün yazamıyorum. Nazım, vezin ise; ömrümde bir fıkra yapamamıştım. Birdenbire zihnime, nazm … ülah püskülsüz olur, vezin de kafiyesiz olur, nazım ⟦c1⟧da kaidesiz olur. Zannımca lafz ve nazım, san'atça cazibedar olsa, nazarı kendiyle meşgul eder. Nazarı manadan çevirmemek için perişan olması daha iyidir.
+· Şu eserimde üstadım, Kur'andır. Kitabım, hayattır. Muhatabım, yine benim. Sen ise ey kari' müstemi'sin. Müstemi'in tenkide hakkı yoktur; beğendiğini alır, beğenmediğine ilişmez. Şu eserim, bu mübarek Ramazanın feyzi
+· {(*): Hattâ tarihi
+· ⟦A1: نَجْمُ اَدَبٍ وُلِدَ لِهِلَالَىْ رَمَضَانَ⟧ / çıkmış. Yani: "Ramazanın iki hilâlinden doğmuş bir edeb yıldızıdır." (Bin üçyüz otuzyedi eder.)} / olduğundan, ümid ederim ki inşâallah din kardeşimin kalbine tesir eder de lisanı bana bir dua-i mağfiret bahşeder veya bir Fatiha okur.
+# --- ÇEVRİLECEK BİRİMLER ---
+@@3341
+EDDÂÎ
+@@3342
+{(**): Bu kıt'a, onun imzasıdır.}
+@@3343
+Yıkılmış bir mezarım ki, yığılmıştır içinde
+@@3344
+Said'den yetmiş dokuz emvat
+@@3345
+{(***): Her senede iki defa cisim tazelendiği için iki Said ölmüş demektir. Hem bu sene Said yetmişdokuz senesindedir. Herbir senede bir Said ölmüş demektir ki, bu tarihe kadar Said yaşayacak.}
+bâ-âsam âlâma.
+@@3346
+Sekseninci olmuştur, mezara bir mezar taş.
+@@3347
+Beraber ağlıyor
+@@3348
+{(****): Yirmi sene sonraki bu şimdiki hali, hiss-i kabl-el vuku' ile hissetmiş.}
+hüsran-ı İslâm'a.
+@@3349
+Mezar taşımla pür-emvat enindar o mezarımla
+@@3350
+Revanım saha-i ukba-yı ferdâma.
+@@3351
+Yakînim var ki: İstikbal semavatı, zemin-i Asya
+@@3352
+Bâhem olur teslim, yed-i beyza-yı İslâm'a.
+@@3353
+Zira yemin-i yümn-i imandır
+@@3354
+Verir emni eman ile enama...
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@3355
+Tevhidin İki Bürhan-ı Muazzamı
+@@3356
+Şu kâinat tamamıyla bir bürhan-ı muazzamdır. Lisan-ı gayb, şehadetle müsebbihtir, muvahhiddir. Evet tevhid-i Rahman'la, büyük bir sesle zâkirdir ki:
+@@3357
+Lâ İlahe İlla Hu...
+@@3358
+Bütün zerrat hüceyratı, bütün erkân u a'zâsı birer lisan-ı zâkirdir; o büyük sesle beraber der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3359
+O dillerde tenevvü' var, o seslerde meratib var. Fakat bir noktada toplar, onun zikri, onun savtı ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3360
+Bu bir insan-ı ekberdir, büyük sesle eder zikri; bütün eczası, zerratı, küçücük sesleriyle, o bülend sesle beraber der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3361
+Şu âlem halka-i zikri içinde okuyor aşrı, şu Kur'an maşrık-ı nuru. Bütün zîruh eder fikri ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3362
+Bu Furkan-ı Celilüşşan, o tevhide nâtık bürhan, bütün âyât sadık lisan. Şuaat-bârika-i iman. Beraber der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3363
+Kulağı ger yapıştırsan, şu Furkan'ın sinesine, derinden tâ derine, sarihan işitirsin semavî bir sadâ der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3364
+O sestir gayeten ulvî, nihayet derece ciddî, hakikî pek samimî, hem nihayet munis ve mukni' ve bürhanla mücehhezdir. Mükerrer der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3365
+Şu bürhan-ı münevverde, cihat-ı sittesi şeffaf ki, üstünde münakkaştır müzehher sikke-i i'caz. İçinde parlayan nur-u hidayet der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3366
+Evet, altında nescolmuş mühefhef mantık ve bürhan, sağında aklı istintak; mürefref her taraf, ezhan "Sadakte" der ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3367
+Yemîn olan şimalinde, eder vicdanı istişhad. Emamında hüsn-ü hayırdır, hedefinde saadettir. Onun miftahıdır her dem ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3368
+Emam olan verasında ona mesned semavîdir ki, vahy-i mahz-ı Rabbanî. Bu şeş cihet ziyadardır; bürucunda tecellidar ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3369
+Evet vesvese-i sârık, bâvehm-i şübhe-i târık, ne haddi var ki o mârık, girebilsin bu bârık kasra. Hem şârık ki, sur sureler şâhik, her kelime bir melek-i nâtık ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Lâ İlahe İlla Hu...
+@@3370
+O Kur'an-ı Azîmüşşan nasıl bir bahr-i tevhiddir. Bir tek katre, misal için bir tek Sure-i İhlas.. fakat kısa bir tek remzi, nihayetsiz rumuzundan.
+@@3371
+Bütün enva'-ı şirki reddeder, hem de yedi enva'-ı tevhidi eder isbat; üçü menfî, üçü müsbet şu altı cümlede birden:
+@@3372
+Birinci cümle:
+@@3373
+⟦A1: قُلْ هُوَ [Meali: "De ki: O…" İhlâs Sûresi, 112:1.]⟧
+karinesiz işarettir. Demek ıtlakla tayindir. O ⟦c1⟧tayinde taayyün var. ⟦c2⟧Ey
+@@3374
+Lâ Hüve İlla Hu...
+@@3375
+Şu tevhid-i şuhuda bir işarettir. Hakikat-bîn nazar tevhide müstağrak olursa der ki:
+@@3376
+Lâ Meşhude İlla Hu
+@@3377
+İkinci cümle:
+@@3378
+⟦A1: اَللّٰهُ اَحَدٌ [Meali: "Allah birdir."]⟧
+dir ki, tevhid-i uluhiyete tasrihtir. Hakikat, hak lisanı der ki:
+@@3379
+Lâ Mabude İlla Hu...
+@@3380
+Üçüncü cümle:
+@@3381
+⟦A1: اَللّٰهُ الصَّمَدُ [Meali: "Allah Sameddir (Yani herşey Ona muhtaçtır, O ise hiçbirşeye muhtaç değildir.)"]⟧
+dir. İki cevher-i tevhide sadeftir. Birinci dürrü: Tevhid-i Rububiyet. Evet nizam-ı kevn lisanı der ki:
+@@3382
+Lâ Hâlıka İlla Hu...
+@@3383
+İkinci dürrü: Tevhid-i Kayyumiyet. Evet seraser kâinatta, vücud ve hem bekada, müessire ihtiyaç lisanı der ki:
+@@3384
+Lâ Kayyume İlla Hu...
+@@3385
+Dördüncü:
+@@3386
+⟦A1: لَمْ يَلِدْ [Meali: "O doğurmamıştır." İhlâs Sûresi, 112:3.]⟧
+dir. Bir tevhid-i celalî müstetirdir; enva'-ı şirki reddeder, küfrü keser bîiştibah.
+@@3387
+Yani tegayyür, ya tenasül, ya tecezzi eden elbet; ne Hâlık'tır, ne Kayyum'dur, ne İlah...
+@@3388
+Veled fikri, tevellüd küfrünü
+⟦A1: لَمْ [Meali: (Olumsuzluk edatı) "Değildir."]⟧
+reddeder, birden keser atar. Şu şirktendir ki, olmuştur beşer ekserîsi gümrah...
+@@3389
+Ki İsa (A.S.) ya Üzeyr'in, ya melaik, ya ukûlün tevellüd şirki meydan alıyor nev'-i beşerde gâh bâ-gâh...
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@3390
+Bir tevhid-i sermedî işareti şöyledir: Vâcib, kadîm, ezelî olmazsa, olmaz İlah...
+@@3391
+Yani: Ya müddeten hâdis ise, ya maddeden tevellüd, ya bir asıldan münfasıl olsa, elbette olmaz şu kâinata penah...
+@@3392
+Esbabperestî, nücumperestlik, sanemperestî, tabiatperestlik şirkin birer nev'idir; dalalette birer çâh...
+@@3393
+Altıncı:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@3394
+Bir tevhid-i câmi'dir. Ne zâtında naziri, ne ef'alinde şeriki, ne sıfâtında şebihi
+⟦A1: لَمْ [Meali: (Olumsuzluk edatı) "Değildir."]⟧
+lafzına nazargâh...
+@@3395
+Şu altı cümle manen birbirine netice, hem birbirinin bürhanı, müselseldir berahin, mürettebdir netaic şu surede karargâh...
+@@3396
+Demek şu Sure-i İhlas'ta, kendi mikdar-ı kametinde müselsel, hem müretteb otuz sure münderiç; bu bunlara sehergâh...
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@3397
+Sebeb sırf zahirîdir
+# benzer birim: 1508
+@@3398
+İzzet-i azamet ister ki; esbab-ı tabiî, perdedar-ı dest-i kudret ola aklın nazarında.
+# benzer birim: 1508
+@@3399
+Tevhid ve celal ister ki: Esbab-ı tabiî, dâmenkeş-i tesir-i hakikî ola
+@@3400
+{(*): Hakikî tesirden elini çeksin, icada karışmasın, demektir.}
+kudret eserinde.
+@@3401
+Vücud, âlem-i cismanîde münhasır değil
+@@3402
+Vücudun hasra gelmez muhtelif enva'ını, münhasır olmaz, sıkışmaz şu şehadet âleminde.
+@@3403
+Âlem-i cismanî bir tenteneli perde gibi, şu'le-feşan gaybî avalim üzerinde.
+@@3404
+Kalem-i kudrette ittihad, tevhidi ilân eder
+@@3405
+Eser-i itkan-ı san'at, fıtratın her köşesinde bilbedahe reddeder esbabının icadını.
+@@3406
+Nakş-ı kilkî ayn-ı kudret; hilkatin her noktasında bizzarure reddeder vesaitin vücudunu.
+@@3407
+Bir şey, her şeysiz olmaz
+@@3408
+Kâinatta serbeser sırr-ı tesanüd müstetir, hem münteşir. Hem cevanibde tecavüb, hem teavün gösterir
+@@3409
+Ki yalnız bir kudret-i âlem-şümuldür yaptırır, zerreyi her nisbetiyle halkedip yerleştirir.
+@@3410
+Kitab-ı âlemin her satırıyla her harfi hayy; ihtiyaç sevkediyor, tanıştırır.
+@@3411
+Her nereden gelirse gelsin nida-i hacete lebbeyk-zendir, sırr-ı tevhid namına etrafı görüştürür.
+@@3412
+Zîhayat her harfi, herbir cümleye müteveccih birer yüzü, hem de nâzır birer gözü baktırır.
+@@3413
+Güneşin hareketi cazibe içindir, cazibe istikrar-ı manzumesi içindir
+# (bağlam, çevrilmez — başka yerde çevrildi): Güneş bir meyvedardır, silkinir tâ düşmesin müncezib seyyar olan yemişleri.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ger sükûtuyla sükûnet eylese, cezbe kaçar, ağlar fezada muntazam meczubları.
+@@3416
+Küçük şeyler büyük şeylerle merbuttur
+@@3417
+Sivrisinek gözünü halkeyleyendir mutlaka, Güneşi hem kehkeşi halkeylemiş.
+@@3418
+Pirenin midesini tanzim edendir mutlaka, manzume-i şemsiyeyi nazmeylemiş.
+@@3419
+Gözde rü'yet, midede hem ihtiyacı dercedendir mutlaka, sema gözüne ziya sürmesi çekmiş, zemin yüzüne gıda sofrası sermiş.
+@@3420
+Kâinatın nazmında büyük bir i'caz var
+@@3421
+Kâinatın gör ki te'lifinde bir i'caz var. Ger bütün esbab-ı tabiiye bilfarz-ıl muhal
+@@3422
+Ola herbiri muktedir bir fâil-i muhtar. O i'caza karşı nihayet acz ile bil-imtisal
+@@3423
+Ederek secde ki
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@3424
+Kudrete nisbet her şey müsavidir
+⟦A1: مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ اِلَّا كَنَفْسٍ وَاحِدَةٍ [Meali: "Sizin yaratılmanız da, diriltilmeniz de, tek bir kişinin yaratılıp diriltilmesi gibidir." Lokman Sûresi, 31:28.]⟧
+@@3425
+Bir kudret-i zâtiyedir, hem ezelî; acz tahallül edemez.
+@@3426
+Onda meratib olmayıp, mevani' tedahül edemez. İsterse küll, isterse cüz' nisbet tefavüt eylemez.
+@@3427
+Çünki her şey bağlıdır her şey ile. Her şeyi yapamayan, bir şeyi de yapamaz.
+@@3428
+Kâinatı elinde tutamayan, zerreyi halkedemez
+@@3429
+Tesbih gibi nazmeyleyip kaldıracak; arzımızı, şümusu, nücumu, hasra gelmez
+@@3430
+Şu fezanın başına hem sinesine takacak öyle kuvvetli ele bir kimse mâlik olmasa
+@@3431
+Dünyada hiçbir şeyde dava-yı halk edip, iddia-yı icad edemez.
+@@3432
+İhya-yı nev', ihya-yı ferd gibidir
+@@3433
+Mevt-âlûd bir nevm ile kışta uyuşmuş bir sinek, nasıl onun ihyası kudrete ağır gelmez.
+@@3434
+Şu dünyanın mevti de, ihyası da öyledir. Bütün zîruh ihyası onda fazla nazlanmaz.
+@@3435
+Tabiat, bir san'at-ı İlahiyedir
+@@3436
+Değil tabi' tabiat, belki matba'. Değil nakkaş, o belki bir nakıştır. Değil fâil, o kabildir. Değil masdar, o mistardır.
+@@3437
+Değil nâzım, o nizamdır. Değil kudret, o kanundur. İradî bir şeriattır, değil hariç hakikatdar.
+@@3438
+Vicdan, cezbesi ile Allah'ı tanır
+@@3439
+Vicdanda mündemiçtir, bir incizab ve cezbe. Bir cazibin cezbiyle daim olur incizab.
+@@3440
+Cezbe düşer zîşuur, ger Zülcemal görünse. Etse tecelli daim pür-şaşaa bîhicab.
+@@3441
+Bir Vâcib-ül Vücud'a, Sahib-i Celal ve Cemal; şu fıtrat-ı zîşuur kat'î şehadetmeab.
+@@3442
+Bir şahidi o cezbe, hem diğeri incizab.
+@@3443
+Fıtratın şehadeti sadıkadır
+@@3444
+Fıtratta yalan yoktur; ne dediyse doğrudur. Çekirdeğin lisanı, ⟦c1⟧Meyl-i nümuv der: "Ben, sünbüllenip meyvedar..." Doğru çıkar beyanı.
+@@3445
+Yumurtanın içinde, derin derin söyler hayatın meyelanı
+@@3446
+Ki: "Ben piliç olurum, izn-i İlahî ola." Sadık olur lisanı.
+@@3447
+Bir avuç su, bir demir gülle içinde eğer niyet etse incimad. Bürudetin zamanı
+@@3448
+İçindeki inbisat meyli der: "Genişlen, bana lâzım fazla yer." Bir emr-i bîemanî...
+@@3449
+Metin demir çalışır, onu yalan çıkarmaz. Belki onda doğruluk, hem de sıdk-ı cenanî
+@@3450
+O demiri parçalar. Şu meyelanlar bütün birer emr-i tekvinî, birer hükm-ü Yezdanî,
+@@3451
+Birer fıtrî şeriat, birer cilve-i irade. İrade-i İlahî, idare-i ekvanî
+@@3452
+Emirleri şunlardır: Birer birer meyelan, birer birer imtisal, evamir-i Rabbanî.
+@@3453
+Vicdandaki tecelli aynen böyle cilvedir; ki incizab ve cezbe iki musaffa canı
+@@3454
+İki mücellâ camdır, akseder içinde Cemal-i Lâyezalî, hem de nur-u imanî.
+@@3455
+Nübüvvet beşerde zaruriyedir
+@@3456
+Karıncayı emîrsiz, arıları ya'subsuz bırakmayan kudret-i ezeliye elbette
+@@3457
+Beşeri de bırakmaz şeriatsız, nebisiz. Sırr-ı nizam-ı âlem, böyle ister elbette.
+@@3458
+Meleklerde Mi'rac, insanlarda Şakk-ı Kamer gibidir
+@@3459
+Bir mi'racî kerametle melekler, gördüler elhak ki müsellem bir nübüvvette muazzam bir velayet var.
+@@3460
+O parlak zât, buraka binmiş de berk olmuş. Kamervari seraser, âlem-i nuru da görmüştür.
+@@3461
+Şu şehadet âleminde münteşir insanlara hissî büyük bir mu'cize nasılki
+⟦A1: اِنْشَقَّ الْقَمَرُ [Meali: "Ay yarıldı." Kamer Sûresi, 54:1.]⟧
+dir.
+@@3462
+Bu mi'racdır, âlem-i ervahtaki sâkinlere en büyük bir mu'cize ki,
+⟦c1⟧⟦A1: سُبْحَانَ الَّذ۪ٓى اَسْرٰى [Meali: "Gece seyahat ettiren Allah, her türlü noksandan münezzehtir." İsrâ Sûresi, 17:1]⟧
+dır.
+@@3463
+Kelime-i şehadetin bürhanı içindedir
+@@3464
+Kelime-i şehadet vardır iki kelâmı. Birbirine şahiddir, hem delil ve bürhandır.
+@@3465
+Birincisi, sâniye bir bürhan-ı limmîdir. İkincisi, evvele bir bürhan-ı innîdir.
+@@3466
+Hayat bir çeşit tecelli-i vahdettir
+@@3467
+Hayat bir nur-u vahdettir. Şu kesrette eder tevhid tecelli. Evet, bir cilve-i vahdet eder kesretleri tevhid ve yekta.
+@@3468
+Hayat bir şeyi herşeye eder mâlik. Hayatsız şey, ona nisbet ademdir cümle eşya.
+@@3469
+Ruh, vücud-u haricî giydirilmiş bir kanundur
+@@3470
+Ruh bir nuranî kanundur, vücud-u haricî giymiş bir namustur; şuuru başına takmış.
+@@3471
+Bu mevcud ruh, şu makul kanuna olmuş iki kardeş, iki yoldaş.
+@@3472
+Sabit ve hem daim fıtrî kanunlar gibi, ruh dahi hem âlem-i emir, hem irade vasfından gelir.
+@@3473
+Kudret vücud-u hissî giydirir, şuuru başına takar, bir seyyâle-i latifeyi o cevhere sadef eder.
+@@3474
+Eğer enva'daki kanunlara kudret-i Hâlık vücud-u haricî giydirirse, herbiri bir ruh olur.
+@@3475
+Ger vücudu ruh çıkarsa, başından şuuru indirirse, yine lâyemut kanun olur.
+@@3476
+Hayatsız vücud, adem gibidir
+@@3477
+Ziya ile hayatın herbiri, mevcudatın birer keşşafıdır. Bak nur-u hayat olmazsa, ⟦c1⟧Vücud, adem-âlûddur; belki adem gibidir. Evet garib, yetimdir; hayatsız ger Kamer'se...
+@@3478
+Hayat sebebiyle karınca küreden büyük olur
+@@3479
+Ger mizan-ül vücudla karıncayı tartarsan, ondan çıkan kâinat küremize sıkışmaz.
+@@3480
+Bence küre hayevandır, başkaların zannınca meyyit olan küreyi ger getirip koyarsan
+@@3481
+Karıncanın karşısına, o zîşuur başının nısfı bile olamaz.
+@@3482
+Nasraniyet İslâmiyete teslim olacak
+@@3483
+Nasraniyet, ya intıfa ya ıstıfa bulacak. İslâm'a karşı teslim olup terk-i silâh edecek.
+@@3484
+Mükerreren yırtıldı, purutluğa tâ geldi, purutlukta görmedi ona salah verecek.
+@@3485
+Perde yine yırtıldı, mutlak dalale düştü. Bir kısmı lâkin, bazı yakınlaştı tevhide; onda felâh görecek.
+@@3486
+Hazırlanır şimdiden
+@@3487
+{(*): Bu dehşetli Harb-i Umumî neticesindeki vaziyete işaret eder. Belki, İkinci Harb-i Umumîden tam haber verir.}
+yırtılmaya başlıyor. Sönmezse safvet bulup İslâm'a mal olacak.
+@@3488
+Bu bir sırr-ı azîmdir, ona remz u işaret; Fahr-i Rusül demiştir: "İsa, Şer'im ile amel edip ümmetimden olacak."
+@@3489
+Tebaî nazar, muhali mümkün görür
+@@3490
+Meşhurdur ki: Îdin hilâline bakardı cemaat-ı kesîre. Kimse bir şey görmedi.
+@@3491
+Zevalî bir ihtiyar yemin etti ki: "Gördüm." Halbuki gördüğü, kirpiğinin tekavvüs etmiş beyaz bir kılı idi.
+@@3492
+O kıl oldu onun hilâli. O mukavves kıl nerede? Hilâl olmuş Kamer nerede? Ger anladın şu remzi:
+@@3493
+Zerrattaki harekât; kirpik-i aklın olmuş, birer kıl-ı zulmettar.. kör etmiş maddî gözü.
+@@3494
+Teşkil-i cümle enva' fâilini göremez, düşer başına dalal.
+@@3495
+O hareket nerede? Nazzam-ı kevn nerede? Onu ona vehmetmek, muhal ender muhal!..
+@@3496
+Kur'an âyine ister, vekil istemez
+@@3497
+Ümmetteki cumhuru, hem avamın umumu; bürhandan ziyade me'hazdaki kudsiyet şevk-i itaat verir, sevkeder imtisale.
+@@3498
+Şeriat yüzde doksanı; müsellemat-ı şer'î, zaruriyat-ı dinî birer elmas sütundur.
+@@3499
+İçtihadî, hilafî, fer'î olan mesail; yüzde ancak on olur. Doksan elmas sütunu, on altunun sahibi
+@@3500
+Kesesine koyamaz, ona tâbi kılamaz. Elmasların madeni: Kur'an ve hem Hadîstir. Onun malı.. oradan, her zaman istemeli.
+@@3501
+Kitablar, içtihadlar Kur'anın âyinesi, yahut dûrbîn olmalı. Gölge, vekil istemez o Şems-i Mu'cizbeyan.
+@@3502
+Mübtıl, bâtılı hak nazarıyla alır
+@@3503
+İnsandaki fıtratı mükerrem olduğundan, kasden hakkı arıyor. Bazan gelir eline, bâtılı hak zanneder, koynunda saklıyor.
+@@3504
+Hakikatı kazarken ihtiyarı olmadan dalal düşer başına; hakikattır zanneder, kafasına geçirir.
+@@3505
+Kudretin âyineleri çoktur
+@@3506
+Kudret-i Zülcelal'in pekçoktur mir'atleri. Herbiri ötekinden daha eşeff ve eltaf pencereler açıyor bir âlem-i misale.
+@@3507
+Sudan havaya kadar, havadan tâ esîre, esîrden tâ misale, misalden tâ ervaha, ervahtan tâ zamana, zamandan tâ hayale,
+@@3508
+Hayalden fikre kadar muhtelif âyineler, daima temsil eder şuunat-ı seyyale.
+@@3509
+Kulağınla nazar et âyine-i havaya: Kelime-i vâhide, olur milyon kelimat!
+@@3510
+Acib istinsah eder o kudretin kalemi.. şu sırr-ı tenasülât...
+@@3511
+Temessülün aksamı muhtelifedir
+@@3512
+Âyinede temessül, münkasım dört surete: Ya yalnız hüviyet; ya beraber hâsiyet; ya hüviyet hem şu'le-i mahiyet; ya mahiyet, hüviyet.
+@@3513
+Eğer misal istersen, işte insan ve hem şems, melek ve hem kelime. Kesifin timsalleri, âyinede oluyor birer müteharrik meyyit.
+@@3514
+Bir ruh-u nuranînin, kendi mir'atlarında timsalleri oluyor birer hayy-ı murtabıt; aynı olmazsa eğer, gayrı dahi olmayıp
+@@3515
+Birer nur-u münbasit. Ger şems hayevan olaydı; olur harareti hayatı, ziya onun şuuru.. şu havassa mâliktir âyinede timsali.
+@@3516
+İşte budur şu esrarın miftahı: Cebrail hem Sidre'de, hem suret-i Dıhye'de meclis-i Nebevî'de,
+@@3517
+Hem kim bilir kaç yerde!.. Azrail'in bir anda Allah bilir kaç yerde, ruhları kabzediyor. Peygamber'in bir anda,
+@@3518
+Hem keşf-i evliyada, hem sadık rü'yalarda ümmetine görünür, hem haşirde umum ile şefaatle görüşür.
+@@3519
+Velilerin ebdalı, çok yerlerde bir anda zuhur eder, görünür.
+@@3520
+Müstaid, müçtehid olabilir; müşerri' olamaz
+@@3521
+İçtihadın şartını haiz olan her müstaid, ediyor nefsi için, nass olmayanda içtihad. Ona lâzım, gayre ilzam edemez.
+@@3522
+Ümmeti davetle teşri' edemez. Fehmi, şeriattan olur; lâkin şeriat olamaz. Müçtehid olabilir, fakat müşerri' olamaz.
+@@3523
+İcma' ile cumhurdur, sikke-i şer'i görür. Bir fikre davet etmek; zann-ı kabul-ü cumhur, şart-ı evvel oluyor.
+@@3524
+Yoksa davet bid'attır, reddedilir. Ağzına tıkılır, onda daha çıkamaz...
+@@3525
+Nur-u akıl, kalbden gelir
+@@3526
+Zulmetli münevverler bu sözü bilmeliler: Ziya-yı kalbsiz olmaz nur-u fikir münevver.
+@@3527
+O nur ile bu ziya mezcolmazsa zulmettir, zulüm ve cehli fışkırır. Nurun libasını giymiş bir zulmet-i müzevver.
+@@3528
+Gözünde bir nehar var, lâkin ebyaz ve muzlim. İçinde bir sevad var ki, bir leyl-i münevver.
+@@3529
+O içinde bulunmazsa, o şahm-pare göz olmaz; sen de birşey göremez. Basiretsiz basar da para etmez.
+@@3530
+Ger fikret-i beyzada süveyda-i kalb olmazsa, halita-i dimağî ilim ve basiret olmaz. Kalbsiz akıl olamaz.
+@@3531
+Dimağda meratib-i ilim muhtelifedir, mültebise
+@@3532
+Dimağda meratib var; birbiriyle mültebis, ahkâmları muhtelif. Evvel tahayyül olur, sonra tasavvur gelir,
+@@3533
+Sonra gelir taakkul, sonra tasdik ediyor, sonra iz'an oluyor, sonra gelir iltizam, sonra itikad gelir.
+@@3534
+İtikadın başkadır, iltizamın başkadır. Herbirinden çıkar bir halet: Salabet itikaddan,
+@@3535
+Taassub iltizamdan, imtisal iz'andan, tasdikten iltizam, taakkulde bîtaraf, bîbehre tasavvurda.
+@@3536
+Tahayyülde safsata hasıl olur, mezcine eğer olmaz muktedir. Bâtıl şeyleri güzel tasvir etmek, her demde
+@@3537
+Safi olan zihinleri cerhdir, hem idlâli.
+@@3538
+Hazmolmayan ilim telkin edilmemeli
+@@3539
+Hakikî mürşid-i âlim koyun olur, kuş olmaz. Hasbî verir ilmini.
+@@3540
+Koyun verir kuzusuna hazmolmuş musaffâ sütünü.
+@@3541
+Kuş veriyor ferhine lüab-âlûd kayyını.
+@@3542
+Tahrib esheldir; zaîf, tahribci olur
+@@3543
+Vücud-u cümle-ecza, şart-ı vücud-u külldür. Adem ise, oluyor bir cüz'ün ademiyle; tahrib eshel oluyor.
+@@3544
+Bundandır ki: Âciz adam, sebeb-i zuhur-u iktidar müsbete hiç yanaşmaz. Menfîce müteharrik, daim tahribkâr olur.
+@@3545
+Kuvvet hakka hizmetkâr olmalı
+@@3546
+Hikmetteki desatir, hükûmette nevamis, hakta olan kavanin, kuvvetteki ⟦c1⟧kavaid birbiriyle olmazsa müstenid ve müstemid
+@@3547
+Cumhur-u nâsta olmaz, ne müsmir ve müessir. Şeriatta şeair; kalır mühmel, muattal. Umûr-u nâsta olmaz, müstenid ve mu'temid.
+@@3548
+Bazan zıd, zıddını tazammun eder
+@@3549
+Zaman olur zıd, zıddını saklarmış. Lisan-ı siyasette lafz, mananın zıddıdır. Adalet külahını
+@@3550
+{(*): Bu zamanı tam görmüş gibi bahseder.}
+@@3551
+Zulüm başına geçirmiş. Hamiyet libasını, hıyanet ucuz giymiş. Cihad ve hem gazâya, bagy ismi takılmış. Esaret-i hayvanî,
+@@3552
+İstibdad-ı şeytanî; hürriyet nam verilmiş. Zıdlarda emsal olmuş, suretlerde tebadül, isimlerde tekabül, makamlarda becayiş-i mekânî.
+@@3553
+Menfaatı esas tutan siyaset canavardır
+@@3554
+Menfaat üzere çarkı kurulmuş olan siyaset-i hazıra; müfteristir, canavar.
+@@3555
+Aç olan canavara karşı tahabbüb etsen; merhametini değil, iştihasını açar.
+@@3556
+Sonra döner, geliyor; tırnağının, hem dişinin kirasını senden ister.
+@@3557
+Kuva-yı insaniye tahdid edilmediğinden cinayeti büyük olur
+@@3558
+Hayvanın hilafına, insandaki kuvveler, fıtrî tahdid olmamış. Onda çıkan hayr u şerr, lâ-yetenahî gider.
+@@3559
+Onda olan hodgâmlık, bundan çıkan hodbinlik, gurur, inad birleşse; öyle günah oluyor
+@@3560
+{(**): Bunda da bir işaret-i gaybiye var.}
+ki beşer şimdiye kadar
+@@3561
+Ona isim bulmamış. Cehennem'in lüzumuna delil olduğu gibi, cezası da yalnız Cehennem olabilir.
+@@3562
+Hem meselâ: Bir adam, tek yalancı sözünü doğru göstermek için, İslâm'ın felâketini kalben arzu eder.
+@@3563
+Şu zaman da gösterdi: Cehennem lüzumsuz olmaz, Cennet ucuz değildir.
+@@3564
+Bazan hayır, şerre vasıta olur
+@@3565
+Havastaki meziyet filhakika sebebdir tevazu', mahviyete. Olmuş maatteessüf sebeb tahakküme,
+@@3566
+Tekebbüre hem illet. Fakirlerdeki aczi, âmilerdeki fakrı filhakika sebebdir ihsan ve merhamete.
+@@3567
+Lâkin maatteessüf müncer olmuştur şimdi, zillet ve esarete. Bir şeyde hasıl olan mehasin ve şerefse;
+@@3568
+Havas ve rüesaya o şey peşkeş edilir. O şeyden neş'et eden seyyiat ve şerr ise; efrad ve hem avama
+@@3569
+Taksim, tevzi' edilir. Aşiret-i galibde hasıl olan şerefse: "Hasan Ağa, âferin!" Hasıl olan şerr ise,
+@@3570
+Efrada olur nefrin. Beşerde şerr-i hazîn!..
+@@3571
+Gaye-i hayal olmazsa, enaniyet kuvvetleşir
+@@3572
+Bir gaye-i hayal olmazsa, yahut nisyan basarsa, ya tenasi edilse; elbette zihinler enelere dönerler,
+@@3573
+Etrafında gezerler. Ene kuvvetleşiyor, bazan sinirleniyor. Delinmez, tâ "nahnü" olsun. Enesini sevenler, başkaları sevmezler.
+@@3574
+Hayat-ı ihtilal; mevt-i zekat, hayat-ı ribadan çıkmış
+@@3575
+Bilcümle ihtilalat, bütün herc ü fesadat; hem asıl, hem madeni.. rezail ve seyyiat, bütün fasid hasletler,
+@@3576
+Muharrik ve menbaı iki kelimedir tek.. yahut iki kelâmdır. Birincisi şudur ki: "Ben tok olsam, başkalar
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· Acından ölse neme lâzım!.." İkincisi: "Rahatım için zahmet çek; sen çalış, ben yiyeyim. Benden yemek, senden emekler!"
+· Birinci kelimede olan semm-i katili, hem kökünü kesecek, şâfî deva olacak tek bir devası vardır.
+· O da zekat-ı şer'î ki, bir rükn-ü İslâmdır. İkinci kelimede, zakkum-şecer ⟦c1⟧münderic. Onun ırkını kesecek, ribanın hurmetidir.

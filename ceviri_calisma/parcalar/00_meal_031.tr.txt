@@ -1,0 +1,325 @@
+# PARÇA 00_meal_031 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] قَدْ جَٓاءَكُمْ مِنَ اللّٰهِ نُورٌ وَكِتَابٌ مُب۪ينٌ يَهْد۪ى بِهِ اللّٰهُ
+@@M1836
+"Gerçekten size bir nur ve hakkı ap açık bildiren bir kitap gelmiştir. Allah o kitap vasıtasıyla selâmet yollarına eriştirir." Mâide Sûresi, 5:15-16.
+# [Arapça] اَفَمَنْ شَرَحَ اللّٰهُ
+@@M1837
+Zümer Sûresi, 39:22.
+# [Arapça] مِنَ اللّٰهِ
+@@M1838
+"Allahtan." Mâide Sûresi, 5:15.
+# [Arapça] وَ كِتَابٌ مُب۪ينٌ
+@@M1839
+"Hakkı ap açık bildiren bir kitap." Mâide Sûresi, 5:15.
+# [Arapça] يَهْد۪ى بِهِ اللّٰهُ
+@@M1840
+"Allah o kitap vasıtasıyla dosdoğru bir yola iletir." Mâide Sûresi, 5: 16.
+# [Arapça] اَيُحِبُّ اَحَدُكُمْ
+@@M1841
+"Sizden biri hoşlanır mı?.." Hucurât Sûresi, 49:12.
+# [Arapça] كَمَنْ مَثَلُهُ فِى الظُّلُمَاتِ
+@@M1842
+"…İnkâr karanlıkları içinde kalıp da ondan hiçbir zaman çıkmayacak olan kimse gibi…" Enâm Sûresi, 6:122.
+# [Arapça] اِذَا الشَّمْسُ كُوِّرَتْ
+@@M1843
+"Güneş dürülüp toplandığında." Tekvîr Sûresi, 81:1.
+# [Arapça] فَاسْئَلْ لِمَوْلَاكَ الْعَظ۪يمِ الشَّانِ يَا مُدْرِكًا لِذٰلِكَ الزَّمَانِ بِاَنْ يَق۪يكَ شَرَّ تِلْكَ الْفِتْنَةِ وَ شَرَّ كُلِّ كُرْبَةٍ وَ مِحْنَةٍ
+@@M1844
+Ey fitne ve felâket asrına yetişen kişi! Şanı yüce Mevlâdan, her türlü fitne, bela ve musibetin şerrinden korunmayı iste ve yalvar ki o fitne, sıkıntı ve azabın şerrinden seni korusun
+# [Arapça] ثَلَاثُونَ سَنَةً
+@@M1845
+Otuz sene.
+# [Arapça] اِنَّا فَتَحْنَا لَكَ
+@@M1846
+"Biz sana (fetih yolu) açtık." Fetih Sûresi, 48:1.
+# [Arapça] وَ اِنِ اسْتَقَامَتْ اُمَّت۪ى فَلَهَا يَوْمٌ وَ اِلَّا فَنِصْفُ يَوْمٍ
+@@M1847
+Eğer ümmetim istikamet üzere olursa ömrü (İslâmiyetin hakimiyeti) bir gün (bin sene), aksi halde yarım gün (beş yüz sene) olacaktır.
+# [Arapça] اِنَّ الْخِلَافَةَ بَعْد۪ى
+@@M1848
+Benden sonra hilâfet…
+# [Arapça] نَظَرْتُ بِعَيْنِ الْفِكْرِ ف۪ى حَانِ حَضْرَت۪ى.. حَب۪يبًا تَجَلّٰى لِلْقُلُوبِ فَجَنَّتِ
+@@M1849
+Huzur ânımda fikren gittim, kalplerde tecelli eden ve bütün zamanları dahi kaplayacak bir sevgili gördüm.
+# [Arapça] مُر۪يد۪ى اِذَا مَا كَانَ شَرْقًا وَ مَغْرِبًا ٭ اَغِثْهُ اِذَا مَا سَارَ ف۪ى اَىِّ بَلْدَةٍ
+@@M1850
+Doğuda, batıda ve hangi beldede olursa olsun, Allahın izniyle ve kuvvetiyle müridimin imdadına yetişirim.
+# [Arapça] وَكُنْ قَادِرِىَّ الْوَقْتِ لِلّٰهِ مُخْلِصًا ٭ تَع۪يشُ سَع۪يدًا صَادِقًا بِمُحَبَّت۪ى
+@@M1851
+Zamanın Abdülkadirîsi ol. Muhabbetimde sâdık olduğundan ve ihlâsa çalıştığından, geçiminde dahi ismin gibi mesud olasın.
+# [Arapça] وَ جَدّ۪ى رَسُولُ اللّٰهِ اَعْن۪ى مُحَمَّدًا ٭ اَنَا عَبْدُ الْقَادِرِ دَامَ عِزّ۪ى وَ رِفْعَت۪ى
+@@M1852
+Ben Abdülkadir-i Geylâniyim. Ceddim Allahın Resûlu Muhammed-i Arabidir. Şeref ve hükümranlığım mânen devam edecek.
+# [Arapça] تَع۪يشُ سَع۪يدًا
+@@M1853
+Geçiminde mesud olacaksın.
+# [Arapça] كُنْ قَادِرِىَّ الْوَقْتِ
+@@M1854
+Zamanın kâdirîsi ol.
+# [Arapça] قُلْ وَلَا تَخَفْ
+@@M1855
+De: "Korkma!"
+# [Arapça] مَحْرُوسٌ بِعَيْنِ الْعِنَايَةِ
+@@M1856
+Sen, inâyet gözüyle gözetilip korunmaktasın.
+# [Arapça] اَفَلَتْ شُمُوسُ الْاَوَّل۪ينَ وَ شَمْسُنَا ٭ اَبَدًا عَلٰى فَلَكِ الْعُلٰى لَا تَغْرُبُ
+@@M1857
+Bizden öncekilerin güneşleri battı, bizim güneşimiz ise ebediyete kadar batmayacaktır.
+# [Arapça] اَنَا لِمُر۪يد۪ى
+@@M1858
+Ben müridime…
+# [Arapça] مُر۪يد۪ى
+@@M1859
+Müridim.
+# [Arapça] لِمُر۪يد۪ى
+@@M1860
+Müridime.
+# [Arapça] لِلّٰهِ مُخْلِصًا تَع۪يشُ سَع۪يدًا صَادِقًا بِمُحَبَّت۪ى
+@@M1861
+Muhabbetimde sadık olduğundan ve ihlâsa çalıştığından, geçiminde dahi ismin gibi mesud olasın.
+# [Arapça] اِنَّمَا الْاَعْمَالُ بِالنِّيَّاتِ
+@@M1862
+"Ameller niyetlere göredir." Buharî, Bedül-Vahy:1, İman: 41, Nikâh: 5, Talâk: 11, Menâkıbul-Ensâr: 45, Itk: 6, Eymân: 23, Hıyel: 1; Müslim, İmâra: 155; Ebû Dâvud, Talâk: 11; Tirmizî, Fedâilül-Cihâd: 16; Neseî, Tahâret: 59, Talâk: 24, Eymân: 19; İbn-iMâce, Zühd: 26; Müsned, 1:25, 43.
+# [Arapça] رِسَالَةُ النُّورِ
+@@M1863
+Risaletün-Nurun eczâlarını yazmak için harcadığınız zaman dakikalarının âşireleri sayısınca, Allahın selâmı, rahmeti ve bereketi üzerinize olsun
+# [Arapça] يَا مُؤَلِّفَ رِسَالَةِ النُّورِ جَاهِدْ بِهَا فَقُلْ وَلَا تَخَفْ
+@@M1864
+Ey Risaletün-Nurun müellifi, mücahede et, korkma sözlerini söyle!
+# [Arapça] فَقُلْهُ وَلَا تَخَفْ
+@@M1865
+Onu söyle! Korkma!
+# [Arapça] اَنَا لِمُر۪يد۪ى حَافِظًا
+@@M1866
+Allahın izniyle ve havl-i kuvvetiyle müridimin muhafızıyım.
+# [Arapça] وَاَحْرُسُهُ ف۪ى كُلِّ شَرٍّ وَ فِتْنَةٍ
+@@M1867
+O fitne ve belâ asrının her şer ve fitnesinden, Allahın izniyle ve havl-i kuvvetiyle onun muhafızıyım.
+# [Arapça] اَحْرُسُهُ ف۪ى كُلِّ فِتْنَةٍ
+@@M1868
+O fitne ve belâ asrının her şer ve fitnesinden, Allahın izniyle onu korurum.
+# [Arapça] اِذَا مَا كَانَ مُر۪يد۪ى اَس۪يرًا ف۪ى شَرْقٍ
+@@M1869
+Müridim, şarkta (doğuda, Rusyada) esarette olduğu zaman…
+# [Arapça] مَا كَانَ مَغْرِبًا
+@@M1870
+Batıda iken.
+# [Arapça] مَغْرِبًا
+@@M1871
+Batı.
+# [Arapça] دَعَان۪ى بِغَرْبٍ
+@@M1872
+Batıda beni çağırdı.
+# [Arapça] وَ ذُو الْهَلَاكِ هُوَ الشَّقِىُّ الْمُبَعَّدُ وَ الْمُعَذَّبُ
+@@M1873
+Kurtuluşa eren ve başkasını da selâmet sahiline ulaştıran kimse, Allahın kendine yakın kıldığı mutlu (sâîd) kimsedir.
+# [Arapça] فَمِنْهُمْ شَقِىٌّ
+@@M1874
+Onlardan bedbaht (şakî) olan.
+# [Arapça] ذُو الْهَلَاكِ هُوَ الشَّقِىُّ الْمُبَعَّدُ
+@@M1875
+Helâk olanlar ise, Allahın hayırdan uzaklaştırdığı azaba atılacak olan bedbaht (şâki) kimselerdir.
+# [Arapça] فَالْوَاصِلُ اِلٰى سَاحِلِ السَّلَامَةِ
+@@M1876
+Kurtuluşa eren ve başkasını da selâmet sahiline ulaştıran kimse.
+# [Arapça] ذُو الْهَلَاكِ هُوَ الشَّقِىُّ الْمُبَعَّدُ وَ الْمُعَذَّبُ
+@@M1877
+Helâk olanlar ise, Allahın hayırdan uzaklaştırdığı, azaba atılacak olan bedbaht (şakî) kimselerdir.
+# [Arapça] اَلَمْ نَشْرَحْ لَكَ صَدْرَكَ
+@@M1878
+"Biz senin göğsüne genişlik vermedik mi?" İnşirah Sûresi, 94:1.
+# [Arapça] اِذَا جَٓاءَ نَصْرُ اللّٰهِ
+@@M1879
+"Allahın yardımı geldiği zaman..." Nasr Sûresi, 110:1.
+# [Arapça] اَلْفُ اَلْفِ اَلْحَمْدُ لِلّٰهِ هٰذَا مِنْ فَضْلِ رَبّ۪ى
+@@M1880
+Allaha milyonlarca kez hamd olsun ki, bu Rabbimin bir ihsânıdır.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ عَلَى الرِّسَالَةِ النُّورِيَّةِ
+@@M1881
+Kurân güneşinin nurları hükmünde olan Risale-i Nuru ihsan eden Allaha hamd olsun.
+# [Arapça] اَلْمُؤَيَّدُ بِالدَّلَائِلِ الْعَقْلِيَّةِ وَ التَّسْل۪يمِيَّةِ
+@@M1882
+Akıl ve teslimiyetle ilgili delillerle desteklenmiş…
+# [Arapça] وَ مَا مَدَحْتُ رِسَالَةَ النُّورِ بِمَقَالَت۪ى ٭ وَ لٰكِنْ مَدَحْتُ مَقَالَت۪ى بِرِسَالَةِ النُّورِ
+@@M1883
+Ben sözlerimle Risale-i Nuru övmüş olmadım; aslında sözlerimi Risale-i Nurla övmüş ve güzelleştirmiş oldum.
+# [Arapça] گَرْ نَه خَواه۪ى دَادْ نَه دَاد۪ى خَواهْ
+@@M1884
+Eğer vermek istemeseydi, istemek vermezdi.
+# [Arapça] يَٓا اَرْضُ ابْلَع۪ى...وَاسْتَوَتْ عَلَى الْجُودِىِّ الخ
+@@M1885
+"Ey yer suyunu yut ... Gemi Cûdî dağına oturdu." Hûd Sûresi, 11:44.
+# [Arapça] اَلْحُبُّ فِى اللّٰهِ وَ الْبُغْضُ فِى اللّٰهِ
+@@M1886
+"Allah için sevmek, Allah için buğz etmek." Buharî, Îmân: 1.
+# [Arapça] اَلْحُبُّ فِى السِّيَاسَةِ وَ الْبُغْضُ لِلسِّيَاسَةِ
+@@M1887
+Siyaset için sevmek, siyaset için buğz etmek.
+# [Arapça] يَسْتَحِبُّونَ الْحَيَاةَ الدُّنْيَا عَلَى اْلاٰخِرَةِ
+@@M1888
+"Onlar dünya hayatını seve seve âhirete tercih ederler." İbrahim Sûresi, 14:3.
+# [Arapça] لَا تَزَالُ طَٓائِفَةٌ مِنْ اُمَّت۪ى ... حَتّٰى يَاْتِىَ اللّٰهُ بِاَمْرِه۪
+@@M1889
+"Ümmetimden bir taife, Allahın emri gelinceye kadar (yani kıyâmetin kopmasına kadar) hak üzere galip olacaktır." Bu hadis-i şerif, hadis kaynaklarında bu lafızlarla rivayet edildiği gibi, aynı mânâyı ifade eden farklı lâfızlarla da rivayet edilmiştir. Buhari, İtisam: 10; Müslim, İman: 247, İmâre: 170, 173, 174; Ebu Davud, Fiten: 1; Tirmizî, Fiten: 27, 51; İbni Mâce, Mukaddime: 1, Fiten: 9; Müsned, 5:34,269, 278, 279; el-Hâkim, el-Müstedrek, 4:449-450, 550.
+# [Arapça] فَاِنَّكَ مَحْرُوسٌ بِعَيْنِ الْعِنَايَةِ
+@@M1890
+Sen inayet altında gözetilip korunanlardansın.
+# [Arapça] اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ حُرُوفَاتِ رَسَٓائِلِ النُّورِ
+@@M1891
+Risale-i Nur harflerinin sayısınca Allahın selâmı, rahmeti ve bereketi üzerinize olsun.
+# [Arapça] اَلسَّلَامُ عَلَيْكُمْ بِعَدَدِ قَطَرَاتِ الْمَطَرِ ف۪ى لَيْلَةِ الرَّغَٓائِبِ
+@@M1892
+Regaib gecesindeki yağmurun damlaları sayısınca Allahın selâmı üzerinize olsun.
+# [Arapça] مَا ازْدَدْتُ يَق۪ينًا
+@@M1893
+(Gayb perdesi açılsa) yakînim (şüphesizliğim) artmayacaktır. [Hz. Ali (r.a.)]
+# [Arapça] يَا مُدْرِكًا
+@@M1894
+Ey (felâket asrına) ulaşan!
+# [Arapça] رَحِمَهُ اللّٰهُ بِعَدَدِ حُرُوفِ رَسَٓائِلِ الْمَكْتُوبَةِ و الْمَقْرُوئَةِ اٰم۪ينَ
+@@M1895
+Yazılan ve okunan Risale-i Nur harfleri sayısınca Allahın rahmeti onun üzerine olsun! Amin.
+# [Arapça] اَللّٰهُمَّ بِسِرِّ اسْمِكَ الْاَعْظَمِ اِجْعَلْ نَاشِرَ هٰذِهِ الرِّسَالَةِ مَظْهَرِ عِنَايَتِكَ وَ كَرَامَاتِ فُرْقَانِكَ اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M1896
+Allahım! İsm-i Âzamın hürmetine, bu risaleyi neşredeni inayetinin ve Furkànının (Kurânının) kerâmetlerinin mazharı eyle! Âmin, âmin, âmin.
+# [Arapça] بِاسْمِه۪ سُبْحَانَهُ اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ اَبَدًا دَائِمًا
+@@M1897
+Her türlü noksan sıfatlardan yüce olan Allahın adıyla. Allahın selâmı, rahmeti ve bereketi, sonsuza kadar sürekli üzerinize olsun.
+# [Arapça] سَقٰيهُمْ
+@@M1898
+"Rableri onlara tertemiz bir içki içirir." İnsan Sûresi, 76:21.
+# [Arapça] سَوْفَ تَرٰين۪ى
+@@M1899
+"Sen de beni görürsün." Arâf Sûresi, 7:143.
+# [Arapça] وَالَّذ۪ينَ جَاهَدُوا ف۪ينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا وَاِنَّ اللّٰهَ لَمَعَ الْمُحْسِن۪ينَ
+@@M1900
+Ankebût Sûresi, 29:69.
+# [Arapça] سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَٓا اِلٰهَ اِلَّا اللّٰهُ وَاللّٰهُ اَكْبَرُ
+@@M1901
+Allah, her türlü noksandan münezzehtir. Ve Allaha hamdolsun Allahtan başka ibâdete lâyık hiçbir ilâh yoktur. Allah yüceler yücesidir.
+# [Arapça] وَ مِنَ اللّٰهِ التَّوْف۪يقُ
+@@M1902
+Muvaffakiyet de Allahtandır.
+# [Arapça] دَعْ مَا يُر۪يبُكَ اِلٰى مَالَا يُر۪يبُكَ
+@@M1903
+Sana şüphe veren şeyleri bırakıp, şüphe vermeyen şeylere bak.Buharî, Büyû: 3; Tirmizî, Kıyâme: 60; Müsned, 3:152; el-Münâvî, Fezül-Kadîr, 3:528-529, Hadis no: 4211-4214.
+# [Arapça] قَدْ جَمَعَ ف۪ى حِفْظِهِ جَمْعُ الْجَوَامِعِ جَم۪يعَهُ ف۪ى جُمْعَةٍ
+@@M1904
+Cemül-Cevâmi kitabının tamamını bir Cumada hıfzında cem etmiştir.
+# [Arapça] يَا لَيْتَن۪ى كُنْتُ تُرَابًا
+@@M1905
+"Ne olurdu, keşke toprak olaydım!" Nebe Sûresi, 78:40.
+# [Arapça] نُكَلِّمُ مَنْ كَانَ فِى الْمَهْدِ صَبِيًّا
+@@M1906
+"Beşikte olan bir bebekle konuşuyoruz." Meryem Sûresi, 19:29.
+# [Arapça] اِنَّ اللّٰهَ هُوَ الْقَوِىُّ الْمَت۪ينُ
+@@M1907
+Şüphesiz ki Allah, mutlak kuvvet ve kudret sahibidir.
+# [Arapça] يَوْمَ تُبْلَى السَّرَٓائِرُ
+@@M1908
+"O gün ki, bütün sırlar ortaya serilir." Târık Sûresi, 86:9.
+# [Arapça] سَيِّدُ الْقَوْمِ خَادِمُهُمْ
+@@M1909
+"Milletin efendisi, onlara hizmet edendir." el-Mağribî, Câmiuş-Şeml, 1:450, hadis no: 1668, el-Aclûnî, Keşfül-Hafâ, 2:463.
+# [Arapça] اَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ وَ السِّيَاسَةِ
+@@M1910
+Şeytandan ve siyasetten Allaha sığınırım.
+# [Arapça] هَن۪يئًا لَكُمْ
+@@M1911
+Size âfiyet olsun!
+# [Arapça] وَاِنْ مِتُّ عَطْشًا فَلَا نَزَلَ الْقَطْرُ
+@@M1912
+Ben susuzluktan ölürsem, tek damla yağmur bile yağmasın!
+# [Arapça] وَالْمَوْتُ يَوْمُ نَوْرُوزِنَا
+@@M1913
+Ölüm, Nevruz günümüzdür, baharımızdır.
+# [Arapça] فَعَلَيْكُمْ بِالتَّدَارُكِ لِمَا ضَيَّعْتُمْ فِى الصَّيْفِ
+@@M1914
+Vakit geçmiş değil, eskiden kaybettiklerinizi şimdi tadârik edin.
+# [Arapça] لَا تَقْنَطُوا مِنْ رَحْمَةِ اللّٰهِ
+@@M1915
+"Allahın rahmetinden ümidinizi kesmeyin." Zümer Sûresi, 39:53.
+# [Arapça] مَا لَا يُدْرَكُ كُلُّهُ لَا يُتْرَكُ كُلُّهُ
+@@M1916
+Birşey bütünüyle elde edilmezse, bütünüyle de terk edilmez.
+# [Arapça] اَنَا عِنْدَ حُسْنِ ظَنِّ عَبْد۪ى ب۪ى
+@@M1917
+"Kulum Beni nasıl tanırsa, onunla öyle muamele ederim." Buharî, Tevhid: 15, 35; Müslim, Tevbe: 2, 19; Tirmizî, Zühd: 51, Daavât: 131; İbn-i Mâce, Edeb: 58; Dârimî, Rikak: 22; Müsned, 2:251, 315, 391, 412, 445, 482, 516, 517, 524, 534, 539, 3:210, 277, 491, 4:106.
+# [Arapça] وَ اَمْرُهُمْ شُورٰى بَيْنَهُمْ
+@@M1918
+"Onların yönetimi, aralarında yaptıkları istişare iledir." Şûrâ Sûresi, 42: 38.
+# [Arapça] اَلْمَلَامُ عَلٰى مَنِ اتَّبَعَ الْهَوٰى وَالسَّلَامُ عَلٰى مَنِ اتَّبَعَ الْهُدٰى
+@@M1919
+Bütün levm ve itâb ve nefret, hevâ ve hevese tâbi olanlara olsun. Selâm ve selâmet, hüdâya tâbi olanlar üstüne olsun.
+# [Arapça] يَٓا اَيُّهَا الْمَبْعُوثُونَ اِنَّكُمْ لَمَبْعُوثُونَ لِيَوْمٍ عَظ۪يمٍ
+@@M1920
+Ey mahşer misali büyük bir günde tekrar dirilmiş olan milletvekilleri!
+# [Arapça] شَجَرَةٌ مُبَارَكَةٌ
+@@M1921
+"Mübârek bir ağaç." Nur Sûresi, 24:35.
+# [Arapça] فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ
+@@M1922
+"Rabbine şöyle niyaz etmişti: ‘Bana gerçekten zarar dokundu. Sen ise merhametlilerin en merhametlisisin." Enbiyâ Sûresi, 21:83.
+# [Arapça] هُوَ الَّذ۪ى جَعَلَ الشَّمْسَ ضِيَٓاءً وَ الْقَمَرَ نُورًا
+@@M1923
+"Güneşi bir ışık, ayı bir nur yapan Odur." Yûnus Sûresi, 10:5.
+# [Arapça] نُورُ الْقَمَرِ مُسْتَفَادٌ مِنَ الشَّمْسِ
+@@M1924
+Ayın ışığı güneşten gelir.
+# [Arapça] مَنْ تَوَاضَعَ رَفَعَهُ اللّٰهُ
+@@M1925
+"Tevâzu göstereni Allah yüceltir." el-Münâvî, Feyzül-Kadîr, 6:108, hadis no: 8605; Aynı manayı ifade eden diğer rivayetler için bk. İbn-i Mâce, Zühd: 16; Müsned, 3:76.
+# [Arapça] وَالصَّاحِبِ بِالْجَنْبِ
+@@M1926
+"Yanınızdaki arkadaşa..." Nisâ Sûresi, 4:36.
+# [Arapça] سُبْحَانَ اللّٰهِ ٭ سُبْحَانَ اللّٰهِ
+@@M1927
+Allah bütün kusurlardan, noksan sıfatlardan, aczden ve şerikten münezzehtir
+# [Arapça] اَلْحَمْدُ لِلّٰهِ ٭ اَلْحَمْدُ لِلّٰهِ
+@@M1928
+Bütün hamd, minnet ve şükürler Allaha aittir.
+# [Arapça] اَللّٰهُ اَكْبَرُ ٭ اَللّٰهُ اَكْبَرُ
+@@M1929
+Allah en büyüktür (Akla gelebilecek her şeyden daha büyüktür).
+# [Arapça] عَلَى اْلاٰخِرَةِ
+@@M1930
+"…Âhirete…" İbrahim Sûresi, 14:3.
+# [Arapça] اَجِرْنَا اِرْحَمْنَا اِغْفِرْلَنَا
+@@M1931
+Bizi koru, bize merhamet et, bizi bağışla.
+# [Arapça] اَلسَّلَامُ عَلَيْكُمْ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ بِعَدَدِ رَسَٓائِلِ النُّورِ الْمَقْرُوئَةِ وَ الْمَكْتُوبَةِ
+@@M1932
+Risale-i Nurun yazılan ve okunan harfleri adedince Allahın selâmı, rahmeti ve bereketi üzerinize olsun.
+# [Arapça] اَشَدُّ الْبَلَٓاءِ عَلَى الْاَنْبِيَٓاءِ ثُمَّ الْاَوْلِيَٓاءِ
+@@M1933
+"Belâların en şiddetlisi insanların en iyisi, en kâmilleri olan peygamberlerin, sonra derecelerine göre Allahın velî kullarının üzerine gelir." Buharî, Merdâ: 3: Tirmizî, Zühd: 57; İbni Mâce, Fiten: 23; Dârimî, Rikâk: 67; Müsned, 1:172, 174, 180, 185, 6:369; el-Münâvî, Feyzül-Kadîr, 1:519, hadis no: 1056; el-Hâkim, el-Müstedrek, 3:343.
+# [Arapça] اَلسَّع۪يدُ سَع۪يدٌ ف۪ى بَطنِ اُمِّه۪
+@@M1934
+"Said olan annesinin karnında saîddir." el-Aclûnî, Keşfül-Hafâ, 452, hadis no: 1475; Süyûtî, el-Fethül-Kebîr, 2:171.
+# [Arapça] وَيُسَبِّحُ الرَّعْدُ بِحَمْدِه۪
+@@M1935
+"Şimşeğin parıltısı ise neredeyse gözleri alıverir." Nur Sûresi, 24:43.
+# [Arapça] يَكَادُ سَنَا بَرْقِه۪ يَذْهَبُ بِالْاَبْصَارِ
+@@M1936
+"Gök gürültüsü Onu hamd ederek, tesbih eder." Rad Sûresi, 13:13.
+# [Arapça] الْحَمْدُ لِلّٰهِ عَلٰى نِعْمَةِ اْلا۪يمَانِ
+@@M1937
+İmân nimeti için Allaha hamdolsun.
+# [Arapça] نِصْفِ الْاَرْضِ وَ خُمُسِ الْبَشَرِ ف۪ى اَرْبَعَةَ عَشَرَ عَصْرًا بِكَمَالِ اْلاِحْتِشَامِ .. وَ كَذَا شَهِدَ وَ بَرْهَنَ بِاِجْمَاعِ سُوَرِهِ الْقُدْسِيَّةِ السَّمَاوِيَّةِ وَ بِاِتِّفَاقِ اٰيَاتِهِ النُّورَانِيَّةِ اْلاِلٰهِيَّةِ وَ بِتَوَافُقِ اَسْرَارِهِ وَ اَنْوَارِهِ وَ بِتَطَابُقِ حَقَائِقِهِ وَ ثَمَرَاتِهِ وَ اٰثَارِهِ بِالْمُشَاهَدَةِ وَ الْعَيَانِ
+@@M1938
+Allahtan başka ilâh yoktur. O Vâcibül-Vücud ve Vâhid-i Ehad ki, melek ve ins ve cin türlerinin makbulü ve mergubu olan, her dakikada bütün âyetleri nev-i insandan yüz milyonların lisanında kemâl-i ihtiramla okunan, saltanat-ı kudsiyesi arzın ve âlemlerin aktarında ve zamanın ve asırların yüzlerinde devam eden, nuranî hâkimiyet-i mâneviyesi arzın yarısında ve beşerin beşte birinde on dört asırdır kemâl-i ihtişamla cârî olan Kurân-ı Mucizül-Beyan, Onun vahdet içindeki vücub-u vücuduna delâlet eder. Kezâ, Kurân, müşahede ve ayân ile, kudsî ve semâvî sûrelerinin icmâı ve nurânî ve İlâhî âyetlerinin ittifakı ve esrar ve envârının tevafuku ve hakaik ve semerât ve âsârının tetabukuyla Onun vahdet içindeki vücub-u vücuduna şehadet ve onu ispat eder.
+# [Arapça] رَبُّ السَّمٰوَاتِ وَ الْاَرْضِ
+@@M1939
+Göklerin ve yerin Rabbi.
+# [Arapça] لَا يَضُرُّكُمْ مَنْ ضَلَّ اِذَا اهْتَدَيْتُمْ
+@@M1940
+Mâide Sûresi, 5:105.
+# [Arapça] لَهُ الْحَمْدُ وَ الْمِنَّةُ
+@@M1941
+Hamd ve minnet Allaha mahsustur.
+# [Arapça] هٰذَا مِنْ فَضْلِ رَبّ۪ى
+@@M1942
+Bu Rabbimin bir ihsânıdır.
+# [Arapça] مِنْ مَحَاسِنِ الشَّر۪يعَةِ سَدُّ اَبْوَابِ الْفِتَنِ
+@@M1943
+Fitne kapılarını kapatmak şeriatın güzelliklerindendir.

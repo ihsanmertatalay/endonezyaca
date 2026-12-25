@@ -1,0 +1,85 @@
+# PARÇA 00_meal_011 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَللّٰهُمَّ بِحَقِّ مَنِ انْشَقَّ الْقَمَرُ بِاِشَارَتِهِ اجْعَلْ قَلْب۪ى وَ قُلُوبَ طَلَبَةِ رَسَائِلِ النُّورِ الصَّادِق۪ينَ كَالْقَمَرِ ف۪ى مُقَابَلَةِ شَمْسِ الْقُرْاٰنِ اٰم۪ينَ اٰم۪ينَ
+@@M527
+Allahım! Bir işaretiyle ay parçalanan zâtın hürmetine, benim kalbimi ve Risale-i Nurun sadık talebelerinin kalblerini, Kurân güneşine mukabil bir ay hükmüne getir. Âmin, âmin.
+# [Arapça] لَوْ كَانَ ف۪يهِمَٓا اٰلِهَةٌ اِلَّا اللّٰهُ لَفَسَدَتَا ٭ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَ اِلَيْهِ الْمَص۪يرُ
+@@M528
+"Eğer göklerde ve yerde Allahtan başka ilâhlar olsaydı, ikisi de harap olup giderdi." Enbiyâ Sûresi, 21:22. "Allahtan başka ibadete lâyık hiçbir ilâh yoktur. O birdir ve hiçbir şeriki yoktur. Mülk umumen Onundur; hamd bütünüyle Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölüm ârız olmayan Hayy-ı Ezelîdir. Bütün hayır Onun elindedir. Onun kudreti herşeye yeter. Herkesin ve herşeyin dönüşü de Onadır." Buharî, Ezân 155, Teheccüd 21, Umre 12, Cihad 133, Bedül-Halk 11, Mağâzî 29, Daavât 18, 52, Rikâk 11, Itisâm 3; Müslim, Zikir 28, 30, 74, 75, 76, Vitir 24, Cihad 158, Edeb 101; Tirmizî, Mevâkıt 108, Hac 104, Daavât 35, 36; Nesâî, Sehiv 83-86, Menâsik 163, 170, Îmân 12; İbni Mâce, Ticârât 40, Menâsik 84, Edeb 58, Dua 10, 14, 16; Ebû Dâvud, Menâsik 56; Dârîmî, Salât 88, 90, Menâsik 34, İstizân 53, 57; Muvatta, Hac 127, 243, Kurân 20, 22
+# [Arapça] لَا شَر۪يكَ لَهُ
+@@M529
+"Onun hiçbir ortağı yoktur." Buharî, Ezân: 155; Teheccüd: 21; Müslim, Zikir: 28, 30, 74, 75, 76; Tirmizî, Mevâkıt: 108; Hac: 104; Nesâî, Sehiv: 83-86; İbni Mâce, Dua: 10, 14, 16.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ سِرَاجِ وَحْدَتِكَ ف۪ى كَثْرَةِ مَخْلُوقَاتِكَ وَ دَلَّا لِ وَحْدَانِيَّتِكَ ف۪ى مَشْهَرِ كَٓائِنَاتِكَ وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ٓ اَجْمَع۪ينَ
+@@M530
+Allahım! Mahlûkatının kesret daireleri içinde sirâc-ı vahdetin ve kâinatının meşherinde dellâl-ı vahdâniyetin olan Efendimiz Muhammed’e ve bütün âl ve ashabına salât ve selâm olsun
+# [Arapça] وَ نَزَّلْنَا مِنَ السَّمَٓاءِ مَٓاءً مُبَارَكًا
+@@M531
+"Gökten bereketli bir su indirdik." Kaf Sûresi, 50:9.
+# [Arapça] اَفَلَمْ يَنْظُرُٓوا اِلَى السَّمَٓاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا وَ زَيَّنَّاهَا...الخ
+@@M532
+“Üstlerindeki göğe bakmazlar mı, onu nasıl bina edip süsledik.” Kaf Sûresi, 50:6.
+# [Arapça] ثُمَّ انْظُرْ اِلٰى وَجْهِ السَّمَٓاءِ كَيْفَ تَرٰى سُكُوتًا ف۪ى سُكُونَةٍ حَرَكَةً ف۪ى حِكْمَةٍ تَلَئُْ۫لأً ف۪ى حِشْمَةٍ تَبَسُّمًا ف۪ى ز۪ينَةٍ مَعَ اِنْتِظَامِ الْخِلْقَةِ مَعَ اِتِّزَانِ الصَّنْعَةِ تَشَعْشُعُ سِرَاجِهَا تَهَلْهُلُ مِصْبَاحِهَا تَلَئْلُؤُ نُجُومِهَا تُعْلِنُ لِاَهْلِ النُّهٰى سَلْطَنَةً بِلَٓا اِنْتِهَٓاءٍ
+@@M533
+"Üstlerindeki göğe bakmazlar mı, onu nasıl bina edip süsledik." Kaf Sûresi, 50:6. Sonra göğün yüzüne bak, nasıl sükûnet içerisinde bir sessizlik, hikmet içerisinde bir hareket, haşmet içerisinde bir parıldama, zînet içerisinde bir tebessüm göreceksin. Bunlar intizam-ı hilkat, ittizân-ı sanat ile beraber olmaktadır. Kandilinin parlaması, lâmbasının ışık vermesi, yıldızlarının parıldamaları akıl sahiplerine sonsuz bir saltanatın varlığını ilân eder.
+# [Arapça] وَلَئِنْ سَاَلْتَهُمْ مَنْ خَلَقَ السَّمٰوَاتِ وَالْاَرْضَ لَيَقُولُنَّ اللّٰهُ ٭ وَمِنْ اٰيَاتِه۪ خَلْقُ السَّمٰوَاتِ وَالْاَرْضِ وَاخْتِلَافُ اَلْسِنَتِكُمْ وَ اَلْوَانِكُمْ
+@@M534
+"Onlara ‘Gökleri ve yeri kim yarattı? diye sorsan, elbette ‘Allah diyecekler." Zümer Sûresi, 39:38. "Göklerin ve yerin yaratılışı ile dillerinizin ve renklerinizin farklılığı da Onun âyetlerindendir." Rum Sûresi, 30:22
+# [Arapça] لَيَقُولُنَّ اللّٰهُ
+@@M535
+Lokman Sûresi, 31:25.
+# [Arapça] وَمِنْ اٰيَاتِه۪ خَلْقُ السَّمٰوَاتِ وَالْاَرْضِ وَاخْتِلَافُ اَلْسِنَتِكُمْ وَ اَلْوَانِكُمْ اِنَّ ف۪ى ذٰلِكَ لَاٰيَاتٍ لِلْعَالِم۪ينَ
+@@M536
+"Göklerin ve yerin yaratılışı ile dillerinizin ve renklerinizin farklılığı da Onun âyetlerindendir. İlim sahipleri için elbette bunda deliller vardır." Rum Sûresi, 30:22.
+# [Arapça] اَحْسَنُ الْخَالِق۪ينَ اَرْحَمُ الرَّاحِم۪ينَ
+@@M537
+Yanlış anlaşılan zâhirî mânâ: “Yaratıcıların en güzeli.” Mü’minûn Sûresi, 23:14; Sâffât Sûresi, 37:125.Yanlış anlaşılan zâhirî mânâ: “Merhametlilerin en merhametlisi.” A’râf Sûresi, 7:151; Yûsuf Sûresi,
+# [Arapça] اَحْسَنُ الْخَالِق۪ينَ
+@@M538
+Yanlış anlaşılan zâhirî mânâ: “Yaratıcıların en güzeli.” Mü’minûn Sûresi, 23:14; Sâffât Sûresi, 37:125.
+# [Arapça] اَحْسَنُ الْخَالِق۪ينَ اَللّٰهُ اَكْبَرُ خَيْرُ الْفَاصِل۪ينَ خَيْرُ الْمُحْسِن۪ينَ
+@@M539
+Yanlış anlaşılan zâhirî mânâ: "Allah en büyüktür." Ebû Hanîfe, el-Müsned s. 148; Ebû Yûsuf, Kitabul-Âsâr s. 18; eş Şafiî, es-Sünenul-Mesûra s. 290; İbni Ebî Şeybe, el-Musannef 6:75; et-Taberânî, el-Mucemül-Evsat 5:28. Yanlış anlaşılan zâhirî mânâ: "Ayırt edenlerin en hayırlısı." Enâm Sûresi, 6:57. Yanlış anlaşılan zâhirî mânâ: "İhsan edenlerin en hayırlısı."
+# [Arapça] اَحْسَنُ الْخَالِق۪ينَ اَرْحَمُ الرَّاحِم۪ينَ اَللّٰهُ اَكْبَرُ
+@@M540
+Yanlış anlaşılan zâhirî mânâ: “Yaratıcıların en güzeli.” Mü’minûn Sûresi, 23:14; Sâffât Sûresi, 37:125.Yanlış anlaşılan zâhirî mânâ: “Merhametlilerin en merhametlisi.” A’râf Sûresi, 7:151; Yûsuf Sûresi, 12:64.Yanlış anlaşılan zâhirî mânâ: “Allah en büyüktür.” Ebû Hanîfe, el-Müsned s. 148; Ebû Yûsuf, Kitabu’l-Âsâr s. 18; eş Şafiî, es-Sünenu’l-Me’sûra s. 290; et-Taberânî, el-Mu’cemü’l-Evsat 5:28.
+# [Arapça] نَعَمْ تَفَانِى الْمِرْاٰتِ زَوَالُ الْمَوْجُودَاتِ مَعَ تَجَلِّى الدَّائِمِ مَعَ الْفَيْضِ الْمُلَازِمِ مِنْ اَظْهَرِ الظَّوَاهِرِ اَنَّ الْجَمَالَ الظَّاهِرَ لَيْسَ مُلْكَ الْمَظَاهِرِ مِنْ اَفْصَحِ تِبْيَانٍ مِنْ اَوْضَحِ بُرْهَانٍ لِلْجَمَالِ الْمُجَرَّدِ ِلْلاِحْسَانِ الْمُجَدَّدِ لِلْوَاجِبِ الْوُجُودِ لِلْبَاقِى الْوَدُودِ
+@@M541
+Evet, âyinelerin fâniliği ve mevcudatın zevâliyle beraber tecelliyâtın ve füyuzâtın devam etmesi, bütün zuhurattan daha zâhir bir surette, onlarda görünen cemâlin mazharlara ait olmadığına delâlet eder ve en fasih bir lisanla ve en vâzıh bir burhanla gösterir ki, o tecelliyat, Vâcibül-Vücudun ve Bâkî-i Vedûdun mücerred cemâlinin ve mazharlar üzerinde daimî yenilenen ihsânâtının cilveleridir.
+# [Arapça] فَلَكْ مَسْتْ مَلَكْ مَسْتْ نُجُومْ مَسْتْ سَمٰوَاتْ مَسْتْ شَمْسْ مَسْتْ قَمَرْ مَسْتْ زَم۪ينْ مَسْتْ عَنَاصِرْ مَسْتْ نَبَاتْ مَسْتْ شَجَرْ مَسْتْ بَشَرْ مَسْتْ سَرَاسَرْ ذ۪ى حَيَاتْ مَسْتْ هَمَه ذَرَّاتِ مَوْجُودَاتْ بَرَابَرْ مَسْتْ دَرْمَسْتَسْتْ
+@@M542
+Felek mest, melek mest, yıldızlar mest, gökler mest. Bütün canlılar baştan başa mest. Bütün varlıkların zerreleri beraber ve iç içe mesttirler.
+# [Arapça] وَ هُوَ الْعَز۪يزُ الْحَك۪يمُ ٭ وَ هُوَ الْغَفُورُ الرَّح۪يمُ ٭ وَ هُوَ الْعَل۪يمُ الْقَد۪يرُ
+@@M543
+“Sadece Onun kudreti herşeye galiptir ve O herşeyi hikmetle yapar.” Rum Sûresi, 30:27.“Sadece O çok bağışlayıcı ve çok merhamet edicidir.” Yûnus Sûresi, 10:107.“Sadece O herşeyi hakkıyla bilir ve herşeye hakkıyla kâdirdir.” Rum Sûresi, 30:54.
+# [Arapça] فَمَا بَكَتْ عَلَيْهِمُ السَّمَٓاءُ وَ الْاَرْضُ
+@@M544
+"Gök ve yer onlara ağlamadı." Duhan Sûresi, 44:29.
+# [Arapça] اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَٓا اَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَٓا اُفٍّ
+@@M545
+"Onlardan biri veya her ikisi senin yanında ihtiyarlık çağına erişecek olursa, sakın onlara ‘Öf bile deme." İsrâ Sûresi, 17:23.
+# [Arapça] اَللّٰهُمَّ ارْزُقْنَا حُبَّكَ وَ حُبَّ مَا يُقَرِّبُنَا اِلَيْكَ
+@@M546
+Allahım! Bize Senin muhabbetini ve bizi Sana yaklaştıracak şeylerin muhabbetini nasip et!
+# [Arapça] اَلْحَمْدُ لِلّٰهِ عَلٰى رَحْمَانِيَّتِهِ وَ عَلٰى رَح۪يمِيَّتِهِ
+@@M547
+"Şefkat ve merhameti dünya ve âhireti kuşatmasından ve rahmetinin çok özel cilveleri olmasından dolayı Allaha hamd ve senâlar olsun."
+# [Arapça] لَيْتَ الشَّبَابَةَ يَعُودُ يَوْمًا فَاُخْبِرُهُ بِمَا فَعَلَ الْمَش۪يبُ
+@@M548
+“Keşke gençliğim birgün dönseydi, ihtiyarlık benim başıma neler getirdiğini şekvâ ederek haber verecektim.”
+# [Arapça] اَصْدَقُ الْكَلَامِ وَاَبْلَغُ النِّظَامِ كَلَامُ اللّٰهِ الْمَلِكِ الْعَز۪يزِ الْعَلَّا مِ
+@@M549
+Sözün en doğrusu ve nazmın en beliği, bütün mülkün hakikî Mâliki olan, kudreti herşeye galip bulunan ve ilmi herşeyi kuşatan Allahın kelâmıdır
+# [Arapça] وِلْدَانٌ مُخَلَّدُونَ
+@@M550
+"Ebediyen yaşlanmayacak çocuklar." İnsan Sûresi, 76:19; Vakıa Sûresi, 56:17.
+# [Arapça] عَلٰى سُرُرٍ مُتَقَابِل۪ينَ
+@@M551
+"Karşılıklı tahtlarda." Hicr Sûresi, 15:47.
+# [Arapça] اَللّٰهُمَّ ارْزُقْنَا فِى الدُّنْيَا حُبَّكَ وَ حُبَّ مَا يُقَرِّبُنَا اِلَيْكَ وَ اْلاِسْتِقَامَةَ كَمَا اَمَرْتَ وَ فِى اْلاٰخِرَةِ رَحْمَتَكَ وَ رُؤْيَتَكَ
+@@M552
+Allahım! Bize, dünyada Senin muhabbetini ve bizi Sana ve yaklaştıracak şeylerin muhabbetini ve Senin emrettiğin şekilde istikameti, âhirette de rahmetini ve rüyetini nasip et!
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى مَنْ اَرْسَلْتَهُ رَحْمَةً لِلْعَالَم۪ينَ وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ اَجْمَع۪ينَ اٰم۪ينَ
+@@M553
+Allahım! Âlemlere rahmet olarak gönderdiğin zâta ve bütün âl ve ashabına salât ve selâm et. Âmin.
+# [Arapça] اَنْتَ الْقَوِىُّ وَ اَنَا الضَّع۪يفُ ٭ وَ اَنْتَ الْمُعْطِى وَ اَنَا السَّٓائِلُ
+@@M554
+Ey İlâhım! Rabbim Sensin. Çünkü ben bir kulum. Nefsimin terbiyesinden âcizim. Demek beni terbiye eden Sensin. • Hem Sensin Yaratıcı. Çünkü ben yaratılmış bir varlığım, yapılıyorum. • Hem rızık veren Sensin. Çünkü ben rızka muhtacım ve ona elim yetişmiyor. Demek rızkımı veren Sensin. • Hem Sensin Mâlik, Mülkün gerçek sahibisin. Çünkü ben bir memluk ve köleyim; benden başkası bende tasarruf ediyor. Demek benim sahibim Sensin. • Hem Sen izzet sahibisin, yücesin. Ben ise zelilim; Halbuki üzerimde bir izzet ve bir onur cilvesi görünüyor. Demek Senin izzetinin aynasıyım. • Hem Sensin sınırsız zengin. Çünkü ben muhtaç ve fakirim; bana bu fakir hâlimle ulaşamayacağım bir zenginlik veriliyor. Demek mutlak zengin Sensin, veren Sensin. • Hem ölümü olmayan devamlı hayat sahibi Sensin. Çünkü ben ölümlüyüm; dirilmem ve ölmemde Senin daimî hayat sıfatının cilvesi görünüyor. • Hem Sensin Bâkî. Çünkü ben fâniyim; ömrümün sona ermesinde Senin varlığının devamlı ve bâkî olduğunu anlıyorum. • Hem Sen şeref sahibi yüceler yücesisin. Çünkü ben kötülükler içinde bocalıyorum; Demek şeref ve haysiyet Senden geliyor. • Hem sonsuz ihsan sahibi Sensin. Ben ise günâh işleyen bir kulum. Fakat pişman olup tevbe edince bana ihsan kapıları açılıyor. Demek ihsanınla bağışlayıp sonsuz güzellikler bahşeden Sensin. • Hem günahları affeden yalnız Sensin. Ben ise, günahkârım. Demek günahları affedecek Senin kapından başka kapı yoktur. • Hem büyüklük ve azamet sahibi Sensin. Ben ise hakir ve küçüğüm. Küçüklüğüme bakarak Senin büyüklüğünün her türlü övgüden daha yüce olduğunu anlıyorum. • Hem kuvveti bütün kâinatı kaplamış ve bütün varlıkları zapt ederek hükmü altına almış olan Sensin. Çünkü ben aciz ve zayıfım; bende zayıflığın aksine bir güç görünüyor. Demek güç ve kuvvet Senden geliyor. • Hem kâinatı rahmet hediyeleriyle dolduran ve istekleri en güzel şekilde karşılayan Sensin. Çünkü ben sözlerimle ve hâlimle daima yalvararak istiyorum, dileniyorum. Demek veren ve hediye eden Sensin.

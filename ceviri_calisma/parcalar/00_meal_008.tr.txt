@@ -1,0 +1,139 @@
+# PARÇA 00_meal_008 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَللّٰهُ الَّذ۪ى خَلَقَ السَّمٰوَاتِ وَالْاَرْضَ وَاَنْزَلَ مِنَ السَّمَٓاءِ مَٓاءً فَاَخْرَجَ بِه۪ مِنَ الثَّمَرَاتِ رِزْقًا لَكُمْ وَسَخَّرَ لَكُمُ الْفُلْكَ لِتَجْرِىَ فِى الْبَحْرِ بِاَمْرِه۪ وَسَخَّرَ لَكُمُ الْاَنْهَارَ ٭ وَسَخَّرَ لَكُمُ الشَّمْسَ وَالْقَمَرَ دَٓائِبَيْنِ وَسَخَّرَ لَكُمُ الَّيْلَ وَالنَّهَارَ ٭ وَاٰتٰيكُمْ مِنْ كُلِّ مَا سَاَلْتُمُوهُ وَاِنْ تَعُدُّوا نِعْمَتَ اللّٰهِ لَا تُحْصُوهَا
+@@M392
+“O Allah ki, gökleri ve yeri yarattı, gökten de bir su indirdi ki, onunla sizin için rızık olarak meyvelerden bitirdi. Onun emriyle denizde seyretsinler diye gemileri sizin hizmetinize verdi. Nehirleri de yine sizin hizmetinize verdi. Birbiri ardınca dönüp duran güneşi ve ayı da sizin hizmetinize verdi. Geceyi ve gündüzü de sizin hizmetinize verdi. O, sözünüz ve halinizle istediğiniz herşeyden size verdi. Allah’ın nimetlerini saymaya kalksanız, saymakla bitiremezsiniz.” İbrahim Sûresi, 14:32-34.
+# [Arapça] وَاٰتٰيكُمْ مِنْ كُلِّ مَا سَاَلْتُمُوهُ وَاِنْ تَعُدُّوا نِعْمَتَ اللّٰهِ لَا تُحْصُوهَا
+@@M393
+"Gökten de bir su indirdi ki, onunla sizin için rızık olarak meyvelerden bitirdi. Onun emriyle denizde seyretsinler diye gemileri sizin hizmetinize verdi. Nehirleri de yine sizin hizmetinize verdi. • Birbiri ardınca dönüp duran güneşi ve ayı da sizin hizmetinize verdi. Geceyi ve gündüzü de sizin hizmetinize verdi. • O, sözünüz ve halinizle istediğiniz herşeyden size verdi. Allahın nimetlerini saymaya kalksanız, saymakla bitiremezsiniz." İbrahim Sûresi, 14:32-34.
+# [Arapça] فَلْيَنْظُرِ اْلاِنْسَانُ اِلٰى طَعَامِه۪ ٭ اَنَّا صَبَبْنَا الْمَٓاءَ صَبًّا ٭ ثُمَّ شَقَقْنَا الْاَرْضَ شَقًّا ٭ فَاَنْبَتْنَا ف۪يهَا حَبًّا ٭ وَ عِنَبًا وَ قَضْبًا ٭ وَ زَيْتُونًا وَ نَخْلاً ٭ وَ حَدَٓائِقَ غُلْبًا ٭ وَ فَاكِهَةً وَ اَبًّا ٭ مَتَاعًا لَكُمْ وَ لِاَنْعَامِكُمْ
+@@M394
+"İnsan, yediklerine bir baksın. Biz suyu bol bol indirdik. Toprağı yardıkça yardık. Ondan daneler, üzümler, sebzeler, zeytinlikler, hurmalıklar, bol ağaçlı bahçeler, çeşit çeşit meyveler ve otlar bitirdik size ve hayvanlarınıza rızık olsun diye." Abese Sûresi, 80:24-32.
+# [Arapça] مَتَاعًا لَكُمْ
+@@M395
+size ve hayvanlarınıza
+# [Arapça] مَتَاعًا لَكُمْ وَ لِاَنْعَامِكُمْ
+@@M396
+"size ve hayvanlarınıza rızık olsun diye." Abese Sûresi, 80:24-32.
+# [Arapça] اَلَمْ تَرَ اَنَّ اللّٰهَ يُزْج۪ى سَحَابًا ثُمَّ يُؤَلِّفُ بَيْنَهُ ثُمَّ يَجْعَلُهُ رُكَامًا فَتَرَى الْوَدْقَ يَخْرُجُ مِنْ خِلَالِه۪ وَ يُنَزِّلُ مِنَ السَّمَٓاءِ مِنْ جِبَالٍ ف۪يهَا مِنْ بَرَدٍ فَيُص۪يبُ بِه۪ مَنْ يَشَٓاءُ وَ يَصْرِفُهُ عَنْ مَنْ يَشَٓاءُ يَكَادُ سَنَا بَرْقِه۪ يَذْهَبُ بِالْاَبْصَارِ ٭
+@@M397
+“Görmedin mi ki Allah bulutları dilediği yere sevk eder, sonra onları birleştirir ve üst üste yığar. Sonra da onun arasından yağmur tanelerinin süzüldüğünü görürsün. Gökteki dağ gibi bulutlardan, Allah, dolu taneleri indirir ki, onu dilediğine isabet ettirir, dilediğinden de onu uzak tutar. Şimşeğin parıltısı ise neredeyse gözleri alıverir.Nur Sûresi, 24:43
+# [Arapça] يُقَلِّبُ اللّٰهُ الَّيْلَ وَ النَّهَارَ اِنَّ ف۪ى ذٰلِكَ لَعِبْرَةً لِاُولِى الْاَبْصَارِ ٭ وَاللّٰهُ خَلَقَ كُلَّ دَٓابَّةٍ مِنْ مَٓاءٍ فَمِنْهُمْ مَنْ يَمْش۪ى عَلٰى بَطْنِه۪ وَ مِنْهُمْ مَنْ يَمْش۪ى عَلٰى رِجْلَيْنِ وَ مِنْهُمْ مَنْ يَمْش۪ى عَلٰٓى اَرْبَعٍ يَخْلُقُ اللّٰهُ مَا يَشَٓاءُ اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M398
+"Allah geceyi ve gündüzü birbirine çevirir. Şüphesiz ki bunda gören gözler için bir ibret vardır. Allah, hareket eden her canlıyı bir çeşit sudan yaratmıştır. Onlardan kimi karnı üstünde sürünür, kimi iki ayak üstünde yürür, kimi dört ayak üstünde yürür. Allah dilediğini dilediği şekilde yaratır. Allahın kudreti muhakkak ki herşeye yeter." Nur Sûresi, 24:44-45.
+# [Arapça] قَدْ سَمِعَ اللّٰهُ قَوْلَ الَّت۪ى تُجَادِلُكَ ف۪ى زَوْجِهَا وَتَشْتَك۪ٓى اِلَى اللّٰهِ وَاللّٰهُ يَسْمَعُ تَحَاوُرَكُمَا اِنَّ اللّٰهَ سَم۪يعٌ بَص۪يرٌ
+@@M399
+“Kocası hakkında sana müracaat eden ve Allah’a şikâyette bulunan kadının sözünü Allah işitti. Zaten Allah sizin konuşmalarınızı işitiyordu. Muhakkak ki Allah herşeyi hakkıyla işitir, herşeyi hakkıyla görür.” Mücâdele Sûresi, 58:1.
+# [Arapça] اِنَّ اللّٰهَ سَم۪يعٌ بَص۪يرٌ
+@@M400
+Muhakkak ki Allah herşeyi hakkıyla işitir, herşeyi hakkıyla görür.” Mücâdele Sûresi, 58:1.
+# [Arapça] سُبْحَانَ الَّذ۪ٓى اَسْرٰى بِعَبْدِه۪ لَيْلاً مِنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَى الَّذ۪ى بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ اٰيَاتِنَا اِنَّهُ هُوَ السَّم۪يعُ الْبَص۪يرُ
+@@M401
+"Âyetlerimizden bir kısmını ona göstermek için kulunu bir gece Mescid-i Haramdan alıp, çevresini mübarek kıldığımız Mescid-i Aksâya seyahat ettiren Allah, her türlü noksandan münezzehtir. Şüphesiz ki O herşeyi hakkıyla işiten, herşeyi hakkıyla görendir." İsrâ Sûresi, 17:1.
+# [Arapça] اِنَّهُ هُوَ السَّم۪يعُ الْبَص۪يرُ
+@@M402
+"Şüphesiz ki O herşeyi hakkıyla işiten, herşeyi hakkıyla görendir." İsrâ Sûresi, 17:1.
+# [Arapça] اِنَّهُ
+@@M403
+"Şüphesiz ki O…" İsrâ Sûresi, 17:1.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ فَاطِرِ السَّمٰوَاتِ وَالْاَرْضِ جَاعِلِ الْمَلٰٓئِكَةِ رُسُلاً اُ۬ول۪ٓى اَجْنِحَةٍ مَثْنٰى وَثُلَاثَ وَرُبَاعَ يَز۪يدُ فِى الْخَلْقِ مَا يَشَٓاءُ اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M404
+"Hamd o Allaha mahsustur ki, gökleri ve yeri yoktan yaratmış, melekleri de ikişer, üçer, dörder kanatlı elçiler kılmıştır. O, yarattıkları için neyi dilerse onu arttırır. Muhakkak ki Allah herşeye hakkıyla kadirdir." Fâtır Sûresi, 35:1.
+# [Arapça] مَثْنٰى وَثُلَاثَ وَرُبَاعَ
+@@M405
+"İkişer, üçer, dörder." Fâtır Sûresi, 35:1.
+# [Arapça] اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M406
+"Muhakkak ki Allah herşeye hakkıyla kàdirdir." Bakara Sûresi, 2:20.
+# [Arapça] قُلْ لَوْ كَانَ مَعَهُٓ اٰلِهَةٌ كَمَا يَقُولُونَ اِذًا لَابْتَغَوْا اِلٰى ذِى الْعَرْشِ سَب۪يلاً ٭ سُبْحَانَهُ وَتَعَالٰى عَمَّا يَقُولُونَ عُلُوًّا كَب۪يرًا ٭ تُسَبِّحُ لَهُ السَّمٰوَاتُ السَّبْعُ وَالْاَرْضُ وَمَنْ ف۪يهِنَّ وَ اِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ وَ لٰكِنْ لَا تَفْقَهُونَ تَسْب۪يحَهُمْ اِنَّهُ كَانَ حَل۪يمًا غَفُورًا
+@@M407
+“De ki: Eğer onların dedikleri gibi, Allah ile beraber başka ilâhlar da bulunsaydı, Arşın sahibi olan Allah’a üstün gelmek için elbette bir yol ararlardı. • Allah, onların söyledikleri şeylerden pek münezzehtir ve pek büyük bir yücelikle yücedir. • Yedi gökle yer ve onların içindekiler Onu tesbih eder. Hiçbir şey yoktur ki Onu övüp Onu tesbih etmesin; lâkin siz onların tesbihini anlamazsınız. Şüphesiz ki O halîmdir, ceza vermekte acele etmez; gafûrdur, günahları çokça bağışlar.” İsrâ Sûresi, 17:42-44.
+# [Arapça] اِنَّهُ كَانَ حَل۪يمًا غَفُورًا
+@@M408
+"Şüphesiz ki O halîmdir, ceza vermekte acele etmez; gafûrdur, günahları çokça bağışlar." İsrâ Sûresi, 17:44.
+# [Arapça] مَا هٰذَا كَلَامُ الْبَشَرِ
+@@M409
+Bu beşer kelamı değildir.
+# [Arapça] فَقَالَ لَهَا وَ لِْلَارْضِ ائْتِيَا طَوْعًا اَوْ كَرْهًا قَالَتَٓا اَتَيْنَا طَٓائِع۪ينَ
+@@M410
+Fussilet Sûresi, 41:11.
+# [Arapça] اُسْكُن۪ى يَٓا اَرْضُ وَانْشَقّ۪ى يَا سَمَٓاءُ وَقُوم۪ى اَيَّتُهَا الْقِيَامَةُ
+@@M411
+Ey yer, sâkin ol; ey gök, yarıl; ey kıyamet, kop!
+# [Arapça] وَاِذْ قُلْنَا لِلْمَلٰٓئِكَةِ اسْجُدُوا ِلاٰدَمَ
+@@M412
+"Meleklere, ‘Âdeme secde edin dediğimizde..." Bakara Sûresi, 2:34.
+# [Arapça] اَفَلَمْ يَنْظُرُٓوا اِلَى السَّمَٓاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا وَ زَيَّنَّاهَا وَمَا لَهَا مِنْ فُرُوجٍ ٭ وَالْاَرْضَ مَدَدْنَاهَا وَ اَلْقَيْنَا ف۪يهَا رَوَاسِىَ وَ اَنْبَتْنَا ف۪يهَا مِنْ كُلِّ زَوْجٍ بَه۪يجٍ ٭ تَبْصِرَةً وَ ذِكْرٰى لِكُلِّ عَبْدٍ مُن۪يبٍ ٭ وَ نَزَّلْنَا مِنَ السَّمَٓاءِ مَٓاءً مُبَارَكًا فَاَنْبَتْنَا بِه۪ جَنَّاتٍ وَ حَبَّ الْحَص۪يدِ ٭ وَالنَّخْلَ بَاسِقَاتٍ لَهَا طَلْعٌ نَض۪يدٌ ٭ رِزْقًا لِلْعِبَادِ وَ اَحْيَيْنَا بِه۪ بَلْدَةً مَيْتًا كَذٰلِكَ الْخُرُوجُ
+@@M413
+“Üstlerindeki göğe bakmazlar mı, onu nasıl binâ edip süsledik ki, hiçbir gediği yoktur. • Yeryüzüne döşedik, onda sabit dağlar yarattık, onda her güzel çiftten bitkiler yeşerttik. • Hakka yönelen herbir kul için bunlar görüp ibret alınacak delillerdir. Gökten de bereketli bir su indirdik ve kullar için rızık olsun diye onunla bağları, daneli ekinleri, salkımları üst üste binmiş yüksek hurma ağaçlarını bitirdik. O suyla ölü bir beldeye can verdik. İşte kabrinizden çıkışınız da böyle olacaktır.” Kaf Sûresi, 50:6-11.
+# [Arapça] اَفَلَمْ يَنْظُرُوا
+@@M414
+bakmazlar mı
+# [Arapça] اَيْنَ الثَّرَا مِنَ الثُّرَيَّا
+@@M415
+Aralarında çok fark var, yerle gök arası gibi birbirine uzak, o nerde bu nerde.
+# [Arapça] سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ وَهُوَ الْعَز۪يزُ الْحَك۪يمُ ٭ يُسَبِّحُ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَمَا فِى الْاَرْضِ الْمَلِكِ الْقُدُّوسِ الْعَز۪يزِ الْحَك۪يمِ
+@@M416
+“Göklerde ve yerde ne varsa Allah’ı tesbih eder. Onun kudreti herşeye galiptir ve hikmeti herşeyi kuşatır.” Hadid Sûresi, 57:1.“Göklerde ne var, yerde ne varsa, hepsi o Allah’ı tesbih eder ki, herşeyin hakikî sahibidir, her türlü noksandan münezzehtir, kudreti herşeye galiptir ve hikmeti herşeyi kuşatır.” Cum’a Sûresi, 62:1.
+# [Arapça] سَبَّحَ يُسَبِّحُ
+@@M417
+Tesbih etti, tesbih ediyor.
+# [Arapça] يَحُولُ بَيْنَ الْمَرْءِ وَقَلْبِه۪ ٭ فَالِقُ الْحَبِّ وَالنَّوٰى
+@@M418
+“O, kişiyle kalbinin arasına girer.” Enfâl Sûresi, 8:24. “Daneleri ve çekirdekleri çatlatan Odur.” En’âm Sûresi, 6:95.
+# [Arapça] وَالسَّمٰوَاتُ مَطْوِيَّاتٌ بِيَم۪ينِه۪ ٭ خَلَقَ السَّمٰوَاتِ وَالْاَرْضَ ف۪ى سِتَّةِ اَيَّامٍ
+@@M419
+"Gökleri ve yeri altı günde yarattı." Hûd Sûresi, 11:7. "Gökler Onun kudret eliyle dürülmüştür." Zümer Sûresi, 39:67.
+# [Arapça] اَلْقَارِعَةُ مَا الْقَارِعَةُ ٭ اِذَا وَقَعَتِ الْوَاقِعَةُ ٭ وَ الطّوُرِ وَ كِتَابٍ مَسْطوُرٍ
+@@M420
+“Çarpacak olan felâket. Nedir o çarpacak olan felâket?” Kària Sûresi, 101:1-2.“Kıyamet koptuğu zaman.” Vâkıa Sûresi, 56:1.“Yemin olsun Tûr’a ve satır satır yazılı kitaba.” Tûr Sûresi, 52:1-2.
+# [Arapça] اَوَلَمْ يَنْظُرُوا فِى مَلَكوُتِ السَّمٰوَاتِ وَ الْاَرْضِ ٭ اَفَلَمْ يَنْظُرُٓوا اِلَى السَّمَٓاءِ فَوْقَهُمْ كَيْفَ بَنَيْنَاهَا ٭ اَوَلَمْ يَرَ الَّذ۪ينَ كَفَرُٓوا اَنَّ السَّمٰوَاتِ وَالْاَرْضَ كَانَتَا رَتْقًا
+@@M421
+“Onlar göklerin ve yerin ifade ettiği mânâlara bakmazlar mı?” A’râf Sûresi, 7:185.“Üstlerindeki göğe bakmazlar mı, onu nasıl bina etmişiz?” Kaf Sûresi, 50:6.“İnkâr edenler görmedi mi ki, gökler ve yer bitişik idi?” Enbiyâ Sûresi, 21:30.
+# [Arapça] اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ ٭ وَمَا الْحَيٰوةُ الدُّنْيَٓا اِلَّا لَعِبٌ وَ لَهْوٌ
+@@M422
+“Dünya hayatı ancak bir oyun ve bir oyalanmadan ibarettir.” En’âm Sûresi, 6:32. “Allah göklerin ve yerin nurudur.” Nur Sûresi, 24:35.
+# [Arapça] اِذَا السَّمَٓاءُ انْشَقَّتْ ٭ وَنُفِخَ فِى الصُّورِ فَصَعِقَ مَنْ فِى السَّمٰوَاتِ وَمَنْ فِى الْاَرْضِ اِلَّا مَنْ شَٓاءَ اللّٰهُ
+@@M423
+“Güneş dürülüp toplandığında.” Tekvir Sûresi, 81:1.“Sûra üfürülür. Ve Allah’ın dilediklerinden başka göklerde kim var, yerde kim varsa düşüp ölür.” Zümer Sûresi, 39:68.
+# [Arapça] يَعْلَمُ مَا يَلِجُ فِى الْاَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَٓاءِ وَمَا يَعْرُجُ ف۪يهَا وَهُوَ مَعَكُمْ اَيْنَ مَا كُنْتُمْ وَاللّٰهُ بِمَا تَعْمَلُونَ بَص۪يرٌ ٭ وَقُلِ الْحَمْدُ لِلّٰهِ سَيُر۪يكُمْ اٰيَاتِه۪ فَتَعْرِفُونَهَا وَمَا رَبُّكَ بِغَافِلٍ عَمَّا تَعْمَلُونَ
+@@M424
+“O, yere gireni ve yerden çıkanı, gökten ineni ve göğe yükseleni bilir. Nerede olsanız O sizinledir. Allah yaptıklarınızı hakkıyla görür.” Hadid Sûresi, 57:4.
+# [Arapça] وَالْاَرْضُ جَم۪يعًا قَبْضَتُهُ يَوْمَ الْقِيَامَةِ وَالسَّمٰوَاتُ مَطْوِيَّاتٌ بِيَم۪ينِه۪ ٭ يَوْمَ نَطْوِى السَّمَٓاءَ كَطَىِّ السِّجِلِّ لِلْكُتُبِ
+@@M425
+“Kıyamet gününde yeryüzü bütünüyle Onun kabza-i tasarrufundadır. Gökler de Onun yed-i kudretinde dürülmüştür.” Zümer Sûresi, 39:67.“O gün semâyı, kitap sahifelerini dürer gibi düreriz.” Enbiyâ Sûresi, 21:104.
+# [Arapça] اِنَّ اللّٰهَ لَا يَخْفٰى عَلَيْهِ شَيْءٌ فِى الْاَرْضِ وَلَا فِى السَّمَٓاءِ ٭ هُوَ الَّذ۪ى يُصَوِّرُكُمْ فِى الْاَرْحَامِ كَيْفَ يَشَٓاءُ ٭ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا ٭ وَكَاَيِّنْ مِنْ دَٓابَّةٍ لَا تَحْمِلُ رِزْقَهَا اَللّٰهُ يَرْزُقُهَا وَاِيَّاكُمْ
+@@M426
+“Ne yerde ve ne de gökte hiçbir şey Allah’tan gizli kalmaz. Annelerinizin rahimlerinde size dilediği gibi bir suret veren de Odur.” Âl-i İmrân Sûresi, 3:5-6.“Hiçbir canlı yoktur ki, Allah onu alnından tutup kudretine boyun eğdirmiş olmasın.” Hûd Sûresi, 11:56.“Yeryüzünde yürüyen ve kendi rızkını yüklenemeyen nice canlının ve sizin rızkınızı Allah verir.” Ankebut Sûresi, 29:60.
+# [Arapça] خَلَقَ السَّمٰوَاتِ وَالْاَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ
+@@M427
+“Gökleri ve yeri yarattı, karanlıkları ve aydınlığı var etti.” En’âm Sûresi, 6:1.
+# [Arapça] يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا
+@@M428
+"Bak Allahın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor." Rum Sûresi, 30:50.
+# [Arapça] وَ اَوْحٰى رَبُّكَ اِلَى النَّحْلِ
+@@M429
+"Rabbin balarısına ilham etti." Nahl Sûresi, 16:68.
+# [Arapça] اَوَ لَمْ يَرَوْا اِلَى الطَّيْرِ فَوْقَهُمْ صَٓافَّاتٍ وَيَقْبِضْنَ مَا ُيمْسِكُهُنَّ اِلَّا الرَّحْمٰنُ اِنَّهُ بِكُلِّ شَيْءٍ بَص۪يرٌ
+@@M430
+"Üzerlerinde dizi dizi kanat çırpıp duran kuşları da mı görmüyorlar? Onları havada tutan Rahmândan başkası değildir. O herşeyi hakkıyla görür." Mülk Sûresi, 67:19.
+# [Arapça] وَسِعَ كُرْسِيُّهُ السَّمٰوَاتِ وَالْاَرْضَ وَلَا يَؤُدُهُ حِفْظُهُمَا
+@@M431
+"Onun hâkimiyet ve saltanatı gökleri ve yeri kuşatmıştır. Gökleri ve yeri tasarrufu altında tutmak Onun kudretine ağır gelmez." Bakara Sûresi, 2:255.
+# [Arapça] وَهُوَ مَعَكُمْ اَيْنَ مَا كُنْتُمْ
+@@M432
+"Nerede olsanız O sizinledir." Hadid Sûresi, 57:4.
+# [Arapça] هُوَ الْاَوَّلُ وَاْلاٰخِرُ وَالظَّاهِرُ وَالْبَاطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَل۪يمٌ
+@@M433
+"O Evveldir, Âhirdir, Zâhirdir, Bâtındır. O herşeyi hakkıyla bilendir." Hadid Sûresi, 57:3.
+# [Arapça] وَلَقَدْ خَلَقْنَا اْلاِنْسَانَ وَنَعْلَمُ مَا تُوَسْوِسُ بِه۪ نَفْسُهُ وَ نَحْنُ اَقْرَبُ اِلَيْهِ مِنْ حَبْلِ الْوَر۪يدِ
+@@M434
+“And olsun ki insanı Biz yarattık; nefsinin ona ne vesvese verdiğini de biliriz. Çünkü Biz ona şahdamarından daha yakınız.” Kaf Sûresi, 50:16.
+# [Arapça] تَعْرُجُ الْمَلٰٓئِكَةُ وَالرُّوحُ اِلَيْهِ ف۪ى يَوْمٍ كَانَ مِقْدَارُهُ خَمْس۪ينَ اَلْفَ سَنَةٍ
+@@M435
+"Melekler ve Cebrâil, elli bin sene uzunluğunda bir gün olan kıyamet gününde, Allahın emrini almak üzere Arşa yükselirler." Meâric Sûresi, 70:4.
+# [Arapça] اِنَّ اللّٰهَ يَاْمُرُ بِالْعَدْلِ وَاْلاِحْسَانِ وَا۪يتَٓائِ ذِى الْقُرْبٰى وَيَنْهٰى عَنِ الْفَحْشَٓاءِ وَالْمُنْكَرِ وَالْبَغْىِ
+@@M436
+“Allah adaleti, iyilik yapmayı ve iyi kullukta bulunmayı, akrabaya ikram etmeyi emreder; fuhşiyâtı, kötülüğü ve azgınlığı yasaklar.” Nahl Sûresi, 16:90.
+# [Arapça] رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا ٭ رَبِّ اشْرَحْ ل۪ى صَدْر۪ى ٭ وَيَسِّرْل۪ٓى اَمْر۪ى ٭ وَاحْلُلْ عُقْدَةً مِنْ لِسَان۪ى ٭ يَفْقَهُوا قَوْل۪ى
+@@M437
+“Ey Rabbimiz, unutur veya hataya düşer de bir kusur işlersek bizi onunla hesaba çekme.” Bakara Sûresi, 2:286.“Ey Rabbim, gönlüme genişlik ver. İşimi kolaylaştır. Dilimdeki tutukluğu çöz-tâ ki sözümü iyice anlasınlar.” Tâhâ Sûresi, 20:25-28.

@@ -1,0 +1,196 @@
+# PARÇA 00_meal_034 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَلتَّحِيَّاتُ اَلْمُبَارَكَاتُ
+@@M2119
+Tesbihler, hayat hediyeleri, fıtrî ibadetler; mübarek şeyler, tebrik ve berekete sebep olan yaratıklar.
+# [Arapça] لَوْ
+@@M2120
+Şayet.
+# [Arapça] لَوْ كَانُوا يَعْلَمُونَ
+@@M2121
+"Eğer bilmiş olsalardı." Ankebut Sûresi, 29:41.
+# [Arapça] رُوبَه اَزْ ح۪يلَه چِه سَانْ بِگُسَلَدْ ا۪ينْ سِلْسِلَه رَا
+@@M2122
+Cihanın bütün arslanlarının bağlandıkları bir zinciri hilekâr bir tilkinin koparmasına imkân var mıdır?
+# [Arapça] بَيْنَ الصَّدَفَيْنِ
+@@M2123
+"İki dağın arası." Kehf Sûresi, 18:96.
+# [Arapça] عَلٰى رَغْمِ اُنُوفِ الْاَعْدَاءِ
+@@M2124
+Düşmanların engellemelerine rağmen.
+# [Arapça] اَفَلَا يَنْظُرُونَ
+@@M2125
+"Bakmazlar mı?" Gàşiye Sûresi, 88:17.
+# [Arapça] اَفَلَا يَتَدَبَّرُونَ
+@@M2126
+"Gereği gibi düşünmezler mi?" Nisâ Sûresi, 4:82.
+# [Arapça] اَفَلَا يَتَذَكَّرُونَ
+@@M2127
+"Tefekkür etmez misiniz?" Enâm Sûresi, 6:50.
+# [Arapça] مَا يَشْعُرُونَ
+@@M2128
+"Farkında değiller." Bakara Sûresi, 2:9; Âl-i İmrân Sûresi, 3:69; Enâm Sûresi, 6:26, 123; Nahl Sûresi, 16:2.
+# [Arapça] يَعْقِلُونَ
+@@M2129
+"Aklını kullanıyorlar." Bakara Sûresi, 2:164; Rad Sûresi, 13:4; Nahl Sûresi, 16:12, 67; Hac Sûresi, 22:46; Furkân Sûresi, 25:44; Ankebût Sûresi, 29:35; Rum Sûresi, 30:24, 28; Câsiye Sûresi, 45:5.
+# [Arapça] فَاعْتَبِرُوا يَٓا اُولِى الْاَلْبَابِ
+@@M2130
+"Bundan ibret alın, ey akıl sahipleri!" bk. Haşir Sûresi, 59:2.
+# [Arapça] يَدُ اللّٰهِ فَوْقَ اَيْد۪يهِمْ
+@@M2131
+"Allahın eli (kudreti) onların ellerinin (güçlerinin) üstündedir." Fecr Sûresi, 89:22.
+# [Arapça] وَ اِلَى اللّٰهِ الْمُشْتَكٰى
+@@M2132
+Şikâyetler yalnızca Allahadır.
+# [Arapça] دَحٰيهَا
+@@M2133
+"Yeri yayıp döşedi." Nâziât Sûresi, 79:30.
+# [Arapça] سُطِحَتْ
+@@M2134
+"Yayılmış." Gàşiye Sûresi, 88:20.
+# [Arapça] يُنَزِّلُ مِنَ السَّمَٓاءِ مِنْ جِبَالٍ ف۪يهَا مِنْ بَرَدٍ
+@@M2135
+"O, gökten, oradaki dağ gibi bulutlardan dolu indirir." Nur Sûresi, 24:43.
+# [Arapça] اِذْ لَا مُؤَثِّرَ فِى الْكَوْنِ اِلَّا اللّٰهُ
+@@M2136
+Kâinatta Allahtan başka Müessir-i Hakiki yoktur.
+# [Arapça] تَلَقَّى السَّامِعُ بِغَيْرِ الْمُتَرَقَّبِ
+@@M2137
+İşitenin, beklemediği bir cevapla karşılaşması (Beklenilmeyen şeyi işitmek).
+# [Arapça] يَسْئَلُونَكَ عَنِ الْاَهِلَّةِ قُلْ هِىَ مَوَاق۪يتُ لِلنَّاسِ
+@@M2138
+"Sana yeni doğan aylardan soruyorlar. De ki: Onlar insanlar için birer zaman ölçüsüdür." Bakara Sûresi, 2:189.
+# [Arapça] لَا اَصْلَ لَهُ
+@@M2139
+Hadis tahrîci yapan âlimlerin, kaynağını tesbit edemedikleri hadisler için "Bu hadisin kaynağı yoktur veya bu hadis, temel kaynaklarda yer almamaktadır" anlamında Hadis ilminde kullanılan bir ifade.
+# [Arapça] وَ تَغْرُبُ ﴿الشَّمْسُ﴾ ف۪ى عَيْنٍ حَمِئَةٍ
+@@M2140
+"(Nihayet gün batısına vardı) ve güneşin hararetli ve çamurlu bir çeşme suyunda gurub ettiğini (gördü)." Kehf Sûresi, 18: 86.
+# [Arapça] وَلٰكِنْ بَكَوْا قَبْل۪ى فَهَيَّجُوا لِىَ الْبُكَاءَ وَ هَيْهَاتَ ذُو رَحْمٍ يَرُقُّ لِبُكَائ۪ى
+@@M2141
+Fakat benden önce ağladılar, ağlamak için beni heyecana getirdiler. Benim ağıtlarıma acıyan merhamet sahipleri nerede?
+# [Arapça] قَوَار۪يرَ مِنْ فِضَّةٍ
+@@M2142
+"Gümüş beyazlığında, billûr berraklığında kaplar..." İnsan Sûresi, 76:16.
+# [Arapça] مِنْ جِبَالٍ ف۪يهَا مِنْ بَرَدٍ
+@@M2143
+"Oradaki dağ gibi bulutlardan dolu indirir." Nur Sûresi, 24:43.
+# [Arapça] كُلِ الْعَسَلْ وَلَا تَسَلْ
+@@M2144
+Balı ye, kaynağını sorma.
+# [Arapça] تَمَّ تَمَّ
+@@M2145
+Tamamlandı, tamamlandı.
+# [Arapça] اَلطَّيِّبَاتُ لِلّٰهِ وَ الصَّلَوَاتُ عَلٰى نَبِيِّهِ
+@@M2146
+Bütün kelimat-ı tayyibeler Allaha mahsustur ve bütün salâvat ve dualar Onun Nebisinin üzerine olsun.
+# [Arapça] وَاسْتَفْرِغِ الدَّمْعَ مِنْ عَيْنٍ قَدِ اْمَتَلَاتْ مِنَ الْمَحَارِمِ وَالْزَمْ حِمْيَةَ النَّدَمِ
+@@M2147
+Haramla dolmuş olan gözlerinden gözyaşı akıt ve pişmanlık perhizine sarıl.
+# [Arapça] مَنْ يَبْرُزُ اِلَى الْمَيْدَانِ
+@@M2148
+Var mı meydana çıkan!
+# [Arapça] اَلنَّارُ الْمُوقَدَةُ عَلَى الْاَفْئِدَةِ
+@@M2149
+Allahın tutuşturduğu, tâ kalplerin üstüne çıkacak bir ateş.
+# [Arapça] فَلِلْعَيْنِ وَالْاَحْشَاءِ اَوَّلَ هَلْ اَتٰى تَلَاعَائِدِىَ اْلاٰسِى وَ ثَالِثَ تَبَّتِ
+@@M2150
+Beni ziyaret eden doktor, göz ve iç organlarım için "Hel etâ" Sûresinin birinci âyetiyle "Tebbet" Sûresinin üçüncü âyetini okudu.
+# [Arapça] صَدٌّ حَمَا ظَمَائ۪ى لُمَاكَ لِمَاذَا وَ هَوَاكَ قَلْب۪ى صَارَ مِنْهُ جُذَاذًا
+@@M2151
+Niçin dudağındaki koyu renk, benim seni şiddetle sevmeme engel oldu. Halbuki aşkından kalbim param parça olmuştur.
+# [Arapça] حُشَاىَ عَلٰى جَمْرٍ ذَكِىٍّ مِنَ الْغَضَا وَ عَيْنَاىَ ف۪ى رَوْضٍ مِنَ الْحُسْنِ تَرْتَعُ
+@@M2152
+İç organlarım dikenli ağaçtan tutuşmuş ateş koru üzerindedir. Gözlerim ise güzellikten oluşan bir bahçede dolaşmaktadır.
+# [Arapça] تَجْر۪ى فِى الْبَحْرِ
+@@M2153
+"Denizde akıp gider." Bakara Sûresi, 2:164.
+# [Arapça] فَانْظُرْ اِلٰى كَلَامِ الرَّحْمٰنِ الَّذ۪ى عَلَّمَ الْقُرْاٰنَ فَبِاَىِّ اٰيَاتِ رَبِّكَ لَا تَتَجَلّٰى هٰذِهِ الْحَق۪يقَةُ فَوَيْلٌ ح۪ينَئِذٍ لِلظَّاهِرِيّ۪ينَ الَّذ۪ينَ يَحْمِلُونَ مَا لَا يَفْهَمُونَ عَلَى التَّكْرَارِ
+@@M2154
+Kurânı öğreten Rahmânın kelâmına bir bak: Rabbinin âyetlerinden hangi biri var ki, bu hakikat onda tecellî etmesin? Yazıklar olsun o zahirperestlere ki, anlamadıkları şeyi tekrara hamlederler.
+# [Arapça] فَانْظُرْ اِلٰى قِصَّةِ مُوسٰى فَاِنَّهَا اَجْدٰى مِنْ تَفَار۪يقِ الْعَصَا اَخَذَهَا الْقُرْاٰنُ بِيَدِهَا الْبَيْضَاءِ فَخَرَّتْ سَحَرَةُ الْبَيَانِ سَاجِد۪ينَ لِبَلَاغَتِهِ
+@@M2155
+Kıssa-i Mûsâya bir bak. Bu kıssanın tamamında, büyük bir kuvvet vardır ki, Kurân onu yed-i beyzâsına aldığı vakit, ilm-i beyanın sâhirleri, onun belâgati karşısında secdeye varmışlardır.
+# [Arapça] وَالْعُذْرُ عِنْدَ كِرَامِ النَّاسِ مَقْبُولٌ
+@@M2156
+Özür, büyük insanların yanında makbuldür.
+# [Arapça] مَا الدَّل۪يلُ الْوَاضِحُ عَلٰى وُجُودِ اْلاِلٰهِ الَّذ۪ى تَدْعُونَنَا اِلَيْهِ وَالْخَلْقُ مِنْ اَىِّ شَيْءٍ اَمِنَ الْعَدَمِ اَوِ الْمَادَّةِ اَوْ ذَاتِهِ اِلٰى اٰخِرِ سُؤَالَاتِهِمُ الْمُرَدَّدَةِ
+@@M2157
+Bizi, kendisine iman etmeye çağırdığınız Allahın varlığına delâlet eden açık delil nedir? Mahlukat neden yaratılmıştır? Yoktan mı? Maddeden mi? Yoksa onun zâtından mı? Ve diğer tereddütlü sorular...
+# [Arapça] كَلَّا وَاللّٰهِ اَيْنَ الثَّرٰى مِنَ الثُّرَيَّا وَ اَيْنَ الضِّيَاءُ السَّاطِعُ مِنَ الظُّلْمَةِ الطَّامِسَةِ
+@@M2158
+Allaha yemin olsun ki hayır. Serâ nerede, Süreyyâ nerede? Herşeyi gösteren ışık nerede, herşeyi örtüp saklayan zulmet nerede?
+# [Arapça] آنْ خَيَالَات۪ى كِه دَامِ اَوْلِيَاسْت عَكْسِ مَهْرُويَانِ بُوسْتَانِ خُدَاسْت
+@@M2159
+"Evliyaya tuzak olan hayaller, İlahî bahçelerin ay yüzlü güzellerinin akisleridir."
+# [Arapça] لَيْسَ كَمِثْلِه۪ شَيْءٌ جَلَّ جَلَالُهُ
+@@M2160
+Onun benzeri hiçbir şey yoktur, celle celâluhu.
+# [Arapça] الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِكَ
+@@M2161
+Allahım, Senin Vücub-u Vücuduna delâlet eden Muhammede (a.s.m.) salât ve selam et.
+# [Arapça] لِلْكُلِّ حُكْمٌ لَيْسَ لِكُلٍّ
+@@M2162
+Mecmûda bulunan bir kuvvet ve hasiyet var ki, eczâda bulunmaz. Yani, cemaatte bulunan kuvvet fertte yoktur.
+# [Arapça] وَالَّذ۪ى قَصَّ عَلَيْهِ الْقِصَصَ لِلْحِصَصِ وَسَيَّرَ رُوحَهُ ف۪ى اَعْمَاقِ الْمَاض۪ى وَ ف۪ى شَوَاهِقِ الْمُسْتَقْبَلِ فَكَشَفَ لَهُ الْاَسْرَارَ مِنْ زَوَايَا الْوَاقِعَاتِ اِنَّ نَظَرَهُ النَّقَّادَ اَدَقُّ مِنْ اَنْ يُدَلِّسَ عَلَيْهِ وَ مَسْلَكَهُ الْحَقَّ اَغْنٰى مِنْ اَنْ يُدَلِّسَ عَلَى النَّاسِ
+@@M2163
+Ona bu kıssaları hikâye ederek ruhunu mâzinin derinliklerinde ve istikbalin şahikalarında gezdiren ve hadisatın karanlık köşelerindeki esrar perdesini onun için kaldırana yemin olsun ki, onun keskin gözü kendisini şaşırtmayacak kadar dikkatli, onun hak olan mesleği ise insanları aldatmaktan uzaktır.
+# [Arapça] وَالَّذ۪ى عَلَّمَ الْقُرْاٰنَ الْمُعْجِزَ اِنَّ نَظَرَ الْبَش۪يرِ النَّذ۪يرِ وَ بَص۪يرَتَهُ النَّقَّادَةَ اَدَقُّ وَ اَجَلُّ وَ اَجْلٰى وَ اَنْفَذُ مِنْ اَنْ يَلْتَبِسَ اَوْ يَشْتَبِهَ عَلَيْهِ الْحَق۪يقَةُ بِالْخَيَالِ وَاِنَّ مَسْلَكَهُ الْحَقَّ اَغْنٰى وَ اَعْلٰى وَ اَنْزَهُ وَ اَرْفَعُ مِنْ اَنْ يُدَلِّسَ اَوْ يُغَالِطَ عَلَى النَّاسِ
+@@M2164
+Kurân-ı Mucizül-Beyânı öğretene and olsun ki, beşîr ve nezîr olan zâtın nazarı ve herşeyi inceden inceye tetkik eden basireti, hakikati hayale karıştırmak veya benzetmekten yüce, dakik ve parlak; hak olan mesleği ise, insanları aldatmak veya yanıltmaktan müstağni, münezzeh ve yücedir.
+# [Arapça] مَا الدَّل۪يلُ الْوَاضِحُ عَلٰى وُجُودِ اْلاِلٰهِ الَّذ۪ى تَدْعُونَنَا اِلَيْهِ
+@@M2165
+Bizi, kendisine iman etmeye çağırdığınız Allahın varlığına delâlet eden açık delil nedir?
+# [Arapça] بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ
+@@M2166
+Rahmân ve Rahîm olan Allah'ın adıyla.
+# [Arapça] وَ بِاْلاٰيَةِ الْكُبْرٰى اَمِنّ۪ى مِنَ الْفَجَتْ
+@@M2167
+Ey Mevlâm! Âyetü'l-Kübrâ hürmetine, beni tüm sıkıntılardan kurtar.
+# [Arapça] اَلْعَظَمَةُ اِزَار۪ى وَ الْكِبْرِيَٓاءُ رِدَائ۪ى
+@@M2168
+"Azamet gömleğim, Kibriyâ ise kaftanımdır." Müslim, Birr: 136; Ebû Dâvud, Libâs: 25; İbn-i Mâce, Zühd: 16; Müsned: 2:248, 376, 414, 427, 442, 4:416; İbn-i Hibban, Sahih, 1:272, 7:473; Alâuddin el-Hindî, Kenzü'l-Ummâl: 3:534.
+# [Arapça] يَا مَنْ لَا مُلْكَ اِلَّا مُلْكَهُ ٭ يَا مَنْ لَا يُحْصِى الْعِبَادُ ثَنَائَهُ ٭ يَا مَنْ لَا تَصِفُ الْخَلَٓائِقُ جَلَالَهُ ٭ يَا مَنْ لَا يَنَالُ الْاَوْهَامُ كُنْهَهُ ٭ يَا مَنْ لَا يُدْرِكُ الْاَبْصَارُ كَمَالَهُ ٭
+@@M2169
+Ey mülkünden başka mülk olmayan! Ey kulların senasını sayamadığı! Ey mahlukatın celalini vasfedemediği! Ey vehimlerin künhüne eremediği! Ey gözlerin kemalini idrak edemediği!
+# [Arapça] يَا مَنْ لَا يَبْلُغُ الْاَفْهَامُ صِفَاتَهُ ٭ يَا مَنْ لَا يَنَالُ الْاَفْكَارُ كِبْرِيَٓائَهُ ٭ يَا مَنْ لَا ٭ يُحْسِنُ اْلاِنْسَانُ نُعُوتَهُ ٭ يَا مَنْ لَا يَرُدُّ الْعِبَادُ قَضَٓائَهُ ٭ يَا مَنْ ظَهَرَ ف۪ى كُلِّ شَىْءٍ اٰيَاتُهُ
+@@M2170
+Ey anlayışların sıfatlarına ulaşamadığı! Ey fikirlerin kibriyasına eremediği! Ey insanın vasıflarını hakkıyla tavsif edemediği! Ey kulların kazasını geri çeviremediği! Ey her şeyde âyetleri zâhir olan!
+# [Arapça] سُبْحَانَكَ يَا لَٓا اِلٰهَ اِلَّآ اَنْتَ الْاَمَانُ الْاَمَانُ نَجِّنَا مِنَ النَّارِ
+@@M2171
+Sen aczden ve şerikten münezzeh ve mukaddessin. Senden başka ilâh yok ki bize imdad etsin. El-aman, el-aman, bizi azap ateşinden ve Cehennemden kurtar. Âmin.
+# [Arapça] تُسَبِّحُ لَهُ السَّمٰوَاتُ السَّبْعُ وَالْاَرْضُ وَمَنْ ف۪يهِنَّ وَ اِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪ وَلٰكِنْ لَا تَفْقَهُونَ تَسْب۪يحَهُمْ اِنَّهُ كَانَ حَل۪يمًا غَفُورًا
+@@M2172
+"Yedi gökle yer ve onların içindekileri Onu tesbih eder. Hiçbir şey yoktur ki Onu övüp Onu tesbih etmesin; Şüphesiz ki O Halîmdir, cezâ vermekte acele etmez; Gafûrdur, günahları çokça bağışlar." İsrâ Sûresi, 17:44.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ السَّمٰوَاتُ بِجَم۪يعِ مَا ف۪يهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ التَّدْب۪يرِ وَ التَّدْو۪يرِ وَ التَّنْظ۪يمِ وَ التَّنْظ۪يفِ وَ التَّوْظ۪يفِ الْوَاسِعَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M2173
+Allah'tan başka ilâh yoktur. O Vâcibü'l-Vücud ki, vüs'at ve mükemmeliyeti bilmüşahede görünen teshir ve tedbir ve tedvir (döndürme) ve tanzim ve tanzif ve tavzif hakikatlerinin azamet-i ihatasının şehadetiyle, semâvât bütün içindekilerle beraber Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] وَتَصْر۪يفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَٓاءِ وَالْاَرْضِ
+@@M2174
+"... Ve rüzgârları sevk etmesinde ve gökle yer arasında Allah'ın emrine boyun eğmiş bulutlarda..." Bakara Sûresi, 2:164.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ الْجَوُّ بِجَم۪يعِ مَا ف۪يهِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ التَّصْر۪يفِ وَ التَّنْز۪يلِ وَ التَّدْب۪يرِ الْوَاسِعَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M2175
+Allah'tan başka ilâh yoktur. O Vâcibü'l-Vücud ki, vüs'at ve mükemmeliyeti bilmüşahede görünen teshir ve tasrif ve tenzil ve tedbir hakikatlerinin azamet-i ihatasının şehadetiyle, cevv-i semâ bütün içindekilerle beraber Onun vücub-u vücuduna delâlet eder.
+# [Arapça] فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلَى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M2176
+"Şimdi bak Allah'ın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kadirdir." Rum Sûresi, 30:50.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ الْاَرْضُ بِجَم۪يعِ مَا ف۪يهَا وَ مَا عَلَيْهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ التَّدْب۪يرِ وَ التَّرْبِيَةِ وَ الْفَتَّاحِيَّةِ وَ تَوْز۪يعِ الْبُذُورِ وَ الْمُحَافَظَةِ وَ اْلاِدَارَةِ وَ اْلاِعَاشَةِ لِجَم۪يعِ ذَوِى الْحَيَاةِ وَ الرَّحْمَانِيَّةِ وَ الرَّح۪يمِيَّةِ الْعَامَّةِ الشَّامِلَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M2177
+Allah'tan başka ilâh yoktur. O Vâcibü'l-Vücud ki, umumiyet ve şümul ve mükemmeliyeti bilmüşahede görünen, bütün zevilhayatın iaşesi için tohumların teshir ve tedbir ve terbiye ve feth ve tevzi ve muhafaza ve idaresi ve Rahmâniyet ve Rahîmiyet hakikatlerinin azamet-i ihatasının şehadetiyle, arz bütün içindekiler ve üzerindekilerle Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعِ الْبِحَارِ وَ الْاَنْهَارِ بِجَم۪يعِ مَا ف۪يهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ التَّسْخ۪يرِ وَ الْمُحَافَظَةِ وَ اْلاِدِّخَارِ وَ اْلاِدَارَةِ الْوَاسِعَةِ الْمُنْتَظَمَةِ بِالْمُشَاهَدَةِ
+@@M2178
+Allah'tan başka ilâh yoktur. O Vâcibü'l-Vücud ki, genişlik ve intizamı gözle görünen teshir ve muhafaza ve iddihar ve idare hakikatlerindeki ihatanın büyüklüğünün şehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] وَ الْجِبَالَ اَوْتَادًا ٭ وَاَلْقَيْنَا ف۪يهَا رَوَاسِىَ ٭ وَالْجِبَالَ اَرْسٰيهَا
+@@M2179
+"Dağları direk (yapmadık mı?)" Nebe' Sûresi, 78:7. "Yeryüzünde sâbit dağlar diktik." Hicr Sûresi, 15:19. "Dağları sapa sağlam dikti." Nâziât Sûresi, 79:32.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ جَم۪يعُ الْجِبَالِ وَ الصَّحَارٰى بِجَم۪يعِ مَا ف۪يهَا وَ عَلَيْهَا بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ اْلاِدِّخَارِ وَ اْلاِدَارَةِ وَ نَشْرِ الْبُذُورِ وَ الْمُحَافَظَةِ وَ التَّدْب۪يرِ اْلاِحْتِيَاطِيَّةِ الرَّبَّانِيَّةِ الْوَاسِعَةِ الْعَامَّةِ الْمُنْتَظَمَةِ الْمُكَمَّلَةِ بِالْمُشَاهَدَةِ
+@@M2180
+Allah'tan başka ilâh yoktur. O Vâcibü'l-Vücud ki, Rabbânî ihtiyat maddelerinin bilmüşahede vâsi ve âmm ve muntazam ve mükemmel iddihar ve idare ve muhafaza ve tedbiri ve tohumların neşri hakikatlerinin azamet-i ihatasının şehadetiyle, bütün dağlar ve sahrâlar bütün içindekiler ve üzerindekilerle beraber Onun vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِجْمَاعُ جَم۪يعِ اَنْوَاعِ الْاَشْجَارِ وَ النَّبَاتَاتِ الْمُسَبِّحَاتِ النَّاطِقَاتِ بِكَلِمَاتِ اَوْرَاقِهَا الْمَوْزُونَاتِ الْفَص۪يحَاتِ وَ اَزْهَارِهَا الْمُزَيَّنَاتِ الْجَز۪يلَاتِ وَ اَثْمَارِهَا الْمُنْتَظَمَاتِ الْبَل۪يغَاتِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ اْلاِنْعَامِ وَ اْلاِكْرَامِ وَ اْلاِحْسَانِ بِقَصْدٍ وَ رَحْمَةٍ وَ حَق۪يقَةِ التَّمْي۪يزِ وَ التَّزْي۪ينِ وَ التَّصْو۪يرِ بِاِرَادَةٍ وَ حِكْمَةٍ مَعَ قَطْعِيَّةِ دَلَالَةِ حَق۪يقَةِ فَتْحِ جَم۪يعِ صُوَرِهَا الْمَوْزُونَاتِ الْمُزَيَّنَاتِ الْمُتَبَايِنَةِ الْمُتَنَوِّعَةِ الْغَيْرِ الْمَحْدُودَةِ مِنْ نُوَاتَاتٍ وَ حَبَّاتٍ مُتَمَاثِلَةٍ مُتَشَابِهَةٍ مَحْصُورَةٍ مَعْدُودَةٍ
+@@M2181
+Allah’tan başka ilâh yoktur. O Vâcibü’l-Vücud ki, mizanlı ve fesahatli yapraklarının ve süslü ve cezaletli çiçeklerinin ve intizamlı ve belâğatli meyvelerinin kelimeleriyle konuşan ve tesbih eden bütün ağaç ve nebat nevilerinin icmâı, birbirinin misli ve benzeri olan mahdut çekirdek ve habbeciklerden süslü ve birbirinden farklı ve mütenevvi, gayr-ı mahdut suretlerinin hepsinin birden fethi hakikatinin kat’î delâletiyle beraber, kasdî ve rahmetli in’âm ve ikram ve ihsan hakikatinin ve iradeli ve hikmetli temyiz ve tezyin ve tasvir hakikatinin azamet-i ihatasının şehadetiyle, icmâ ile Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِتِّفَاقُ جَم۪يعِ اَنْوَاعِ الْحَيَوَانَاتِ وَ الطُّيُورِ الْحَامِدَاتِ الشَّاهِدَاتِ بِكَلِمَاتِ حَوَاسِّهَا وَ قُوَاهَا وَ حِسِّيَّاتِهَا وَ لَطَٓائِفِهَا الْمَوْزُونَاتِ الْمُنْتَظَمَاتِ الْفَص۪يحَاتِ وَ بِكَلِمَاتِ جِهَازَاتِهَا وَ جَوَارِحِهَا وَ اَعْضَٓائِهَا وَاٰلَاتِهَا الْمُكَمَّلَةِ الْبَل۪يغَاتِ بِشَهَادَةِ عَظَمَةِ اِحَاطَةِ حَق۪يقَةِ اْلا۪يجَادِ وَ الصُّنْعِ وَ اْلاِبْدَاعِ بِاْلاِرَادَةِ وَ حَق۪يقَةِ التَّمْي۪يزِ وَ التَّزْي۪ينِ بِالْقَصْدِ وَ حَق۪يقَةِ التَّقد۪يرِ وَ التَّصْو۪يرِ بِالْحِكْمَةِ مَعَ قَطْعِيَّةِ دَلَالَةِ حَق۪يقَةِ فَتْحِ جَم۪يعِ صُوَرِهَا الْمُنْتَظَمَةِ الْمُتَخَالِفَةِ الْمُتَنَوِّعَةِ الْغَيْرِ الْمَحْصُورَةِ مِنْ بَيْضَاتٍ وَ قَطَرَاتٍ مُتَمَاثِلَةٍ مُتَشَابِهَةٍ مَحْصُورَةٍ مَحْدُودَةٍ
+@@M2182
+Allah'tan başka ilâh yoktur. O Vâcibü'l-Vücud ki, mevzun ve muntazam ve fasih hasselerinin ve kuvvelerinin ve hissiyat ve lâtifelerinin kelimeleriyle ve mükemmel ve beliğ cihazat ve cevarih ve âlât ve âzâlarının kelimeleriyle hamd ve şehadet eden bütün hayvanat ve tuyur nevilerinin ittifakı, birbirinin misli ve benzeri, mahsur ve mahdut sayıda yumurta ve katrelerden muntazam, muhtelif, mütenevvi ve gayr-ı mahsur suretlerinin fethi hakikatinin kat'î delâletiyle beraber, iradeli icad ve sun' ve ibdâ' hakikatinin ve kasdî temyiz ve tezyin hakikatinin ve hikmetli takdir ve tasvir hakikatinin azamet-i ihatasının şehadetiyle, Onun vahdet içindeki vücub-u vücuduna delâlet eder.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ اِجْمَاعُ جَم۪يعِ الْاَنْبِيَٓاءِ بِقُوَّةِ مُعْجِزَاتِهِمُ الْبَاهِرَةِ الْمُصَدِّقَةِ الْمُصَدَّقَةِ
+@@M2183
+Allah'tan başka ilâh yoktur. O Allah ki, bütün enbiyanın, tasdik edici ve tasdike mazhar mu'cizât-ı bâhirelerinin kuvvetiyle ittifakları, Onun vahdet içindeki vücub-u vücuduna delâlet eder.

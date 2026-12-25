@@ -1,0 +1,196 @@
+# PARÇA 00_meal_005 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَللّٰهُمَّ اجْعَلِ الْقُرْاٰنَ شِفَٓاءً لَنَا وَ لِكَاتِبِه۪ وَ اَمْثَالِه۪ مِنْ كُلِّ دَٓاءٍ وَ مُونِسًا لَنَا وَ لَهُمْ ف۪ى حَيَاتِنَا وَ بَعْدَ مَوْتِنَا وَ فِى الدُّنْيَا قَر۪ينًا وَ فِى الْقَبْرِ مُونِسًا وَ فِى الْقِيَامَةِ شَف۪يعًا وَ عَلَى الصِّرَاطِ نُورًا وَ مِنَ النَّارِ سِتْرًا وَ حِجَابًا وَ فِى الْجَنَّةِ رَف۪يقًا وَ اِلَى الْخَيْرَاتِ كُلِّهَا دَل۪يلاً وَ اِمَامًا بِفَضْلِكَ وَ جُودِكَ وَ كَرَمِكَ وَ رَحْمَتِكَ يَا اَكْرَمَ الْاَكْرَم۪ينَ وَ يَا اَرْحَمَ الرَّاحِمِينَ اٰم۪ينَ ٭ اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى مَنْ اُنْزِلَ عَلَيْهِ الْفُرْقَانُ الْحَك۪يمُ وَ عَلٰٓى اٰلِه۪ وَ صَحْبِه۪ٓ اَجْمَع۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M194
+Allahım! Kurânı bize, bu risalenin kâtibine ve onun emsali olan zatlara her türlü dert için şifa kıl. Bize ve onlara, hayatımızda ve ölümümüzden sonra Kurân ile ünsiyet ettir. Kurânı bu dünyada bir dost, kabirde bir mûnis, kıyamette bir şefaatçi, sırat üzerinde bir nur, ateşe karşı bir siper ve hicap, Cennette bir refik ve bütün hayırlar için bir yol gösterici ve imam kıl. Bütün bunları bize fazlınla, cûdunla, kereminle ve rahmetinle ihsan et, ey kerem sahiplerinin en kerîmi ve merhametlilerin en merhametlisi olan Rabbimiz. Âmin. Allahım! Furkan-ı Hakîmin kendisine indirildiği zâta ve bütün âl ve ashâbına salât ve selâm et. Âmin.
+# [Arapça] وَاِذْ قُلْنَا لِلْمَلٰٓئِكَةِ اسْجُدُوا ِلاٰدَمَ فَسَجَدُٓوا اِلَّا ٓ اِبْل۪يسَ ٭ اِنَّ اللّٰهَ يَاْمُرُكُمْ اَنْ تَذْبَحُوا بَقَرَةً ٭ ثُمَّ قَسَتْ قُلُوبُكُمْ مِنْ بَعْدِ ذٰلِكَ فَهِىَ كَالْحِجَارَةِ اَوْ اَشَدُّ قَسْوَةً ٭
+@@M195
+"Meleklere ‘Âdeme secde edin dediğimizde, İblis hariç hepsi secde etti." Bakara Sûresi, 2:34. "Allah size bir inek kesmenizi emrediyor." Bakara Sûresi, 2:67. "Sonra, bütün bunların ardından kalbiniz yine katılaştı. Sanki taş kesildi, hattâ taştan da katılaştı." Bakara Sûresi, 2:74.
+# [Arapça] اَفَلَا يَعْقِلُونَ
+@@M196
+"Akıl etmezler mi?" Yâsin Sûresi, 36:68.
+# [Arapça] عَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا
+@@M197
+"Âdeme bütün isimleri öğretti." Bakara Sûresi, 2:31.
+# [Arapça] ثُمَّ قَسَتْ قُلُوبُكُمْ مِنْ بَعْدِ ذٰلِكَ فَهِىَ كَالْحِجَارَةِ اَوْ اَشَدُّ قَسْوَةً وَاِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْاَنْهَارُ وَاِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَٓاءُ وَاِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللّٰهِ وَمَا اللّٰهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ
+@@M198
+"Sonra, bütün bunların ardından kalbiniz yine katılaştı. Sanki taş kesildi, hattâ taştan da katılaştı. Çünkü öyle taşlar vardır, bağrından nehirler çağlar. Öyleleri var ki, yarılır da aralarından sular akar. Öyleleri var ki, Allah korkusundan parçalanıp aşağılara yuvarlanır. Allah ise sizin yaptıklarınızdan asla habersiz değildir." Bakara Sûresi, 2:74.
+# [Arapça] وَاِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللّٰهِ
+@@M199
+"Taşlardan öyleleri var ki, Allah korkusundan parçalanıp aşağılara yuvarlanır." Bakara Sûresi, 2:74.
+# [Arapça] وَاِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ الْمَٓاءُ
+@@M200
+"Taşlardan öyleleri var ki, yarılır da aralarından sular akar." Bakara Sûresi, 2:74.
+# [Arapça] وَاِنَّ مِنَ الْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ الْاَنْهَارُ
+@@M201
+"Taşlardan öyleleri var ki, bağrından nehirler çağlar." Bakara Sûresi: 2:74.
+# [Arapça] وَلَا رَطْبٍ وَلَا يَابِسٍٍ اِلَّا ف۪ى كِتَابٍ مُب۪ينٍٍ
+@@M202
+"Yaş ve kuru ne varsa ap açık bir kitapta yazılmıştır." Enâm Sûresi, 6:59.
+# [Arapça] قُتِلَ اَصْحَابُ اْلاُخْدُودِ ٭ اَلنَّارِ ذَاتِ الْوَقُودِ ٭ اِذْ هُمْ عَلَيْهَا قُعُودٌ ٭ وَهُمْ عَلٰى مَا يَفْعَلُونَ بِالْمُؤْمِن۪ينَ شُهُودٌ ٭ وَمَا نَقَمُوا مِنْهُمْ اِلَّا ٓ اَنْ يُؤْمِنُوا بِاللّٰهِ الْعَز۪يزِ الْحَم۪يدِ ٭
+@@M203
+"Uhdud Ashabına lânet olundu. Onlar tutuşturdukları ateşin karşısına oturur, müminlere yaptıkları işkenceyi seyrederlerdi. O müminlerden intikam almalarının sebebi ise, kudreti herşeye galip olan ve her türlü övgüye lâyık bulunan Allaha iman etmiş olmalarından başka birşey değildi." Burûc Sûresi, 85:4-8.
+# [Arapça] فِى الْفُلْكِ الْمَشْحُونِ ٭ وَخَلَقْنَا لَهُمْ مِنْ مِثْلِه۪ مَا يَرْكَبُونَ
+@@M204
+"Onlar için bir delil de, insan neslini, dolu gemilerde taşımamız ve bunun gibi daha nice binekleri onlar için yaratmış olmamızdır." Yâsin Sûresi, 36:41-42.
+# [Arapça] اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ
+@@M205
+"Allah göklerin ve yerin nurudur. Onun nurunun misali, bir lâmba yuvası gibidir ki, onda bir kandil vardır. Kandil de cam fanus içindedir. Cam fanus ise, inci gibi parlayan bir yıldıza benzer ki, ne doğuya, ne de batıya ait olmayan mübarek bir ağacın yakıtından tutuşturulur. Onun yakıtı, kendisine ateş dokunmasa bile ışık verecek kabiliyettedir. O nur üstüne nurdur. Allah dilediğini nuruna kavuşturur." Nur Sûresi, 24:35.
+# [Arapça] وَ لِسُلَيْمٰنَ الرّ۪يحَ غُدُوُّهَا شَهْرٌ وَرَوَاحُهَا شَهْرٌ
+@@M206
+"Rüzgârı da Süleymana boyun eğdirdik ki, sabahtan bir aylık, öğleden sonra da bir aylık yol giderdi." Sebe Sûresi, 34:12.
+# [Arapça] فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ فَانْفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا
+@@M207
+"[Mûsâya] ‘Vur asânı taşa buyurduk. Asâsını vurduğu yerden, on iki pınar fışkırıverdi." Bakara Sûresi, 2:60.
+# [Arapça] وَاُبْرِئُ الْاَكْمَهَ وَالْاَبْرَصَ وَاُحْيِى الْمَوْتٰى بِاِذْنِ اللّٰهِ
+@@M208
+"Allahın izniyle, anadan doğma körleri ve alaca hastalığına tutulanları iyileştirir ve ölüleri diriltirim." Âl-i İmrân Sûresi, 3:49.
+# [Arapça] وَاَلَنَّا لَهُ الْحَد۪يدَ ٭ وَاٰتَيْنَاهُ الْحِكْمَةَ وَفَصْلَ الْخِطَابِ
+@@M209
+"Demiri de onun için yumuşattık." Sebe Sûresi, 34:10.
+# [Arapça] وَاَسَلْنَا لَهُ عَيْنَ الْقِطْرِ
+@@M210
+"Erimiş bakırı ona sel gibi akıttık." Sebe Sûresi, 34:12.
+# [Arapça] قَالَ الَّذ۪ى عِنْدَهُ عِلْمٌ مِنَ الْكِتَابِ اَنَا اٰت۪يكَ بِه۪ قَبْلَ اَنْ يَرْتَدَّ اِلَيْكَ طَرْفُكَ فَلَمَّا رَاٰهُ مُسْتَقِرًّا عِنْدَهُ
+@@M211
+"Semâvî kitapların esrarına vakıf bir âlim, ‘Sen daha gözünü açıp kapamadan ben onu sana getiririm dedi." Neml Sûresi, 27:40.
+# [Arapça] هُوَ الَّذ۪ى جَعَلَ لَكُمُ الْاَرْضَ ذَلُولاً فَامْشُوا ف۪ى مَنَاكِبِهَا وَكُلُوا مِنْ رِزْقِه۪ وَاِلَيْهِ النُّشُورُ
+@@M212
+"Üzerinde gezin ve Allahın verdiği rızıktan yiyin diye, yeryüzünü sizin emrinize veren Odur. Sonra dönüşünüz yine Onadır." Mülk Sûresi, 67:15.
+# [Arapça] مُقَرَّن۪ينَ فِى الْاَصْفَادِ
+@@M213
+"Âsi şeytanları zincirlerle bağlı olarak ona boyun eğdirdik." Sâd Sûresi, 38:38.
+# [Arapça] وَمِنَ الشَّيَاط۪ينِ مَنْ يَغُوصُونَ لَهُ وَيَعْمَلُونَ عَمَلاً دُونَ ذٰلِكَ
+@@M214
+"Denize dalarak onun için cevherler çıkaran ve başka işler de gören şeytanları yine onun emrine verdik." Enbiyâ Sûresi, 21:82.
+# [Arapça] فَاَرْسَلْنَٓا اِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا
+@@M215
+"Meryeme Cebrâili gönderdik; o da aynen bir beşer suretinde ona görünüverdi." Meryem Sûresi, 19:17.
+# [Arapça] عُلِّمْنَا مَنْطِقَ الطَّيْرِ
+@@M216
+"Bize kuşların dili öğretildi." Neml Sûresi, 27:16.
+# [Arapça] وَالطَّيْرَ مَحْشُورَةً ٭ عُلِّمْنَا مَنْطِقَ الطَّيْرِ
+@@M217
+"Bize kuşların dilleri öğretildi." Neml Sûresi, 27:16. "Kuşlar da onun etrafında toplanırdı." Sâd Sûresi, 38:19.
+# [Arapça] قُلْنَا يَا نَارُ كُون۪ى بَرْدًا وَسَلَامًا عَلٰٓى اِبْرَاه۪يمَ
+@@M218
+"Ey ateş, dedik, ‘İbrahim için serin ve selâmetli ol." Enbiyâ Sûresi, 21:69.
+# [Arapça] وَعَلَّمَ اٰدَمَ الْاَسْمَٓاءَ كُلَّهَا
+@@M219
+"Allah, Âdeme bütün isimleri öğretti." Bakara Sûresi, 2:31.
+# [Arapça] قُلْ لَئِنِ اجْتَمَعَتِ اْلاِنْسُ وَالْجِنُّ عَلٰٓى اَنْ يَاْتُوا بِمِثْلِ هٰذَا الْقُرْاٰنِ لَا يَاْتُونَ بِمِثْلِه۪ وَلَوْ كَانَ بَعْضُهُمْ لِبَعْضٍ ظَه۪يرًا
+@@M220
+"De ki: And olsun, eğer bu Kurânın benzerini getirmek için insanlar ve cinler bir araya toplanıp da hepsi birbirine yardımcı olsalar, yine de onun benzerini getiremezler." İsrâ Sûresi, 17:88.
+# [Arapça] اِنَّ الَّذ۪ينَ تَدْعُونَ مِنْ دُونِ اللّٰهِ لَنْ يَخْلُقُوا ذُبَابًا وَلَوِ اجْتَمَعُوا لَهُ
+@@M221
+"Allahı bırakıp da taptıklarınızın hepsi bir araya gelse, bir sinek bile yaratamazlar." Hac Sûresi, 22:73.
+# [Arapça] وَ نَبِيِّكَ وَ رَسُولِكَ النَّبِىِّ اْلاُمِّىِّ وَ عَلٰٓى اٰلِه۪ وَ اَصْحَابِه۪ وَ اَزْوَاجِه۪ وَ ذُرِّيَّاتِه۪ وَ عَلَى النَّبِيّ۪نَ وَ الْمُرْسَل۪ينَ وَ الْمَلٰٓئِكَةِ الْمُقَرَّب۪ينَ وَ الْاَوْلِيَٓاءِ وَ الصَّالِح۪ينَ ٭ اَفْضَلَ صَلَاةٍ وَ اَزْكٰى سَلَامٍ وَ اَنْمٰى بَرَكَاتٍ بِعَدَدِ سُوَرِ الْقُرْاٰنِ وَ اٰيَاتِه۪ وَ حُرُوفِه۪ وَ كَلِمَاتِه۪ وَ مَعَانِيه۪ وَ اِشَارَاتِه۪ وَ رُمُوزِه۪ وَ دَلَالَاتِه۪ وَاغْفِرْلَنَا وَارْحَمْنَا وَ الْطُفْ بِنَا يَٓا اِلٰهَنَا يَا خَالِقَنَا بِكُلِّ صَلَاةٍ مِنْهَا بِرَحْمَتِكَ يَٓا اَرْحَمَ الرَّاحِم۪ينَ ٭ وَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ ٭ اٰم۪ينَ
+@@M222
+Allahım! Seyyidimiz, mevlâmız, kulun, nebîn ve resulün olan ümmî peygamber Muhammede, âline, ashâbına, zevcelerine, mübarek nesline, sair enbiya ve mürselîne, mukarreb meleklere, evliya ve salih kullarına salâvâtın en üstünü, selâmetin en temizi, bereketlerin en bereketlisiyle, Kurânın sûreleri, âyetleri, harfleri, kelimeleri, mânâları, işaretleri, remizleri ve delâletleri adedince salât ve selâm et, bereket ihsan et, ikramda bulun. Ey İlâhımız, ey Yaratıcımız, bütün bu salâvatlardan herbiri için bizi bağışla, bize merhamet et, bize iltifat et. Rahmetinle, ey merhamet edenlerin en merhametlisi. Âlemlerin Rabbi olan Allaha hamd olsun. Âmin.
+# [Arapça] اِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِن۪ينَ كِتَابًا مَوْقُوتًا
+@@M223
+"Şüphesiz namaz, müminler üzerine belli vakitler için farz olarak yazılmıştır." Nisâ Sûresi, 4:103.
+# [Arapça] اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ
+@@M224
+"Allah göklerin ve yerin nurudur." Nur Sûresi, 24:35.
+# [Arapça] رَبِّ اَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاط۪ينِ ٭ وَاَعُوذُ بِكَ رَبِّ اَنْ يَحْضُرُونِ
+@@M225
+"Ey Rabbim, şeytanların vesveselerinden Sana sığınırım. Onların yanımda bulunmalarından da, ey Rabbim, Sana sığınırım." Müminûn Sûresi, 23:97-98.
+# [Arapça] لَا حَرَجَ فِى الدّ۪ينِ
+@@M226
+"Dinde zorluk yoktur." (Şerî bir hükümdür.)
+# [Arapça] لَا عِبْرَةَ ِلْلاِحْتِمَالِ الْغَيْرِ النَّاشِئِ عَنْ دَل۪يلٍ
+@@M227
+bk. Ömer Nasuhî Bilmen, Hukuk-i İslâmiye ve Istılahât-ı Fıkhiyye Kamusu 1:279.
+# [Arapça] وَيَضْرِبُ اللّٰهُ الْاَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ ٭ وَ تِلْكَ الْاَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ
+@@M228
+"Düşünsünler diye, insanlara Biz böyle misaller veriyoruz." Haşir Sûresi, 59:21.
+# [Arapça] وَ مِنَ اللّٰهِ التَّوْف۪يقُ وَ الْهِدَايَةُ
+@@M229
+Tevfik ve hidayet ancak Allahtandır.
+# [Arapça] اَللّٰهُ خَالِقُ كُلِّ شَيْءٍ وَهُوَ عَلٰى كُلِّ شَيْءٍ وَك۪يلٌ ٭ لَهُ مَقَال۪يدُ السَّمٰوَاتِ وَ الْاَرْضِ ٭ فَسُبْحَانَ الَّذ۪ى بِيَدِه۪ مَلَكُوتُ كُلِّ شَيْءٍ وَاِلَيْهِ تُرْجَعُونَ ٭ وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ وَمَا نُنَزِّلُهُٓ اِلَّا بِقَدَرٍ مَعْلُومٍ ٭ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا اِنَّ رَبّ۪ى عَلٰى صِرَاطٍ مُسْتَق۪يمٍ
+@@M230
+"Allah herşeyin yaratıcısıdır. O herşey üzerinde hakkıyla görüp gözeticidir. Göklerin ve yerin tedbir ve tasarrufu Ona aittir." Zümer Sûresi, 39:62-63.
+# [Arapça] سُبْحَانَ مَنِ اخْتَفٰى بِشِدَّةِ الظُّهُورِ
+@@M231
+Her türlü kusurdan münezzehtir o Zat ki, şiddet-i zuhurundan gizlenmiştir.
+# [Arapça] كَمَا اَنَّ ف۪ى كُلِّ ذَرَّةٍ شَاهِدَانِ عَلٰى اَنَّهُ وَاجِبٌ وَاحِدٌ كَذٰلِكَ ف۪ى كُلِّ حَىٍّ لَهُ اٰيَتَانِ عَلٰى اَنَّهُ اَحَدٌ صَمَدٌ
+@@M232
+Herbir zerrede, Onun Vâcibül-Vücud ve Vâhid olduğuna iki şahit bulunduğu gibi; herbir zîhayatta da, Onun Ehad ve Samed olduğuna dair iki âyet vardır.
+# [Arapça] نَعَمْ يَكْف۪ى لِكُلِّ شَيْءٍ شَيْءٌ عَنْ كُلِّ شَيْءٍ وَ لَا يَكْف۪ى عَنْهُ كُلُّ شَيْءٍ وَ لَوْ لِشَيْءٍ وَاحِدٍ
+@@M233
+Üstteki cümle bu metnin tercümesidir.
+# [Arapça] قُلْ هُوَ اللّٰهُ اَحَدٌ اَللّٰهُ الصَّمَدُ
+@@M234
+"De ki: O Allah birdir. O Allahtır, Sameddir; herşey Ona muhtaç olduğu halde O hiçbir şeye muhtaç değildir." İhlâs Suresi, 112:1-2.
+# [Arapça] سُبْحَانَ مَنْ تَحَيَّرَ ف۪ى صُنْعِهِ الْعُقُولُ
+@@M235
+Sanatına, akılların hayran olduğu Allah, her türlü kusur ve noksandan münezzehtir.
+# [Arapça] مِنْ حَيْثُ لَا يَحْتَسِبُ
+@@M236
+"Umulmadık yerlerden." Talâk Sûresi, 65:3.
+# [Arapça] هَلْ تَرٰى مِنْ فُطُورٍ
+@@M237
+"En küçük bir kusur görüyor musun?" Mülk Sûresi, 67:3.
+# [Arapça] اَشْهَدُ اَنْ لَٓا اِلٰهَ اِلَّا ٓ اَنْتَ وَحْدَكَ لَا شَر۪يكَ لَكَ
+@@M238
+Senden başka hak mâbud olmadığına şehadet ederim. Sen birsin ve Senin hiçbir şerikin yoktur.
+# [Arapça] لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M239
+Allahtan başka ibadete lâyık hiçbir ilâh yoktur. O birdir. Onun hiçbir ortağı yoktur. Mülk Onundur. Her türlü hamd ve övgü de Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölümün hiçbir çeşidi hiçbir zaman ârız olmayan ezelî hayat sahibidir. Her hayır Onun elindedir. Onun kudreti herşeye yeter. (Bu hadisin kaynakları için bk. Söz Basım Yayın, Mektubat, sh. 317.)
+# [Arapça] وَ اٰخِرُ دَعْوٰيهُمْ اَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M240
+"Onların duaları ise şu sözlerle sona erer: ‘Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, Âlemlerin Rabbi olan Allaha mahsustur." Yûnus Sûresi, 10:10.
+# [Arapça] لَقَدْ خَلَقْنَا اْلاِنْسَانَ ف۪ٓى اَحْسَنِ تَقْو۪يمٍ ٭ ثُمَّ رَدَدْنَاهُ اَسْفَلَ سَافِل۪ينَ ٭ اِلَّا الَّذ۪ينَ اٰمَنُوا وَ عَمِلُوا الصَّالِحَاتِ
+@@M241
+"And olsun ki, Biz insanı en güzel bir şekilde yarattık. Sonra da onu en aşağı seviyeye indirdik-ancak iman eden ve güzel işler yapanlar müstesna." Tîn Sûresi, 95:4-6.
+# [Arapça] اَللّٰهُ وَلِىُّ الَّذ۪ينَ اٰمَنُوا يُخْرِجُهُمْ مِنَ الظُّلُمَاتِ اِلَى النُّورِ
+@@M242
+"Allah, iman edenlerin dostu ve yardımcısıdır; onları inkâr karanlıklarından kurtarıp hidayet nuruna kavuşturur." Bakara Sûresi, 2:257.
+# [Arapça] وَالَّذ۪ينَ كَفَرُٓوا اَوْلِيَٓاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُمْ مِنَ النُّورِ اِلَى الظُّلُمَاتِ
+@@M243
+"İnkâr edenlerin dostu ise tâğutlarıdır; onları iman nurundan mahrum bırakıp inkâr karanlıklarına sürüklerler." Bakara Sûresi, 2:257.
+# [Arapça] قُلْ مَا يَعْبَؤُا بِكُمْ رَبّ۪ى لَوْلَا دُعَٓاؤُكُمْ
+@@M244
+Furkan Sûresi, 25:77.
+# [Arapça] اُدْعُون۪ٓى اَسْتَجِبْ لَكُمْ
+@@M245
+"Bana duâ edin, size cevap vereyim." Mümin Sûresi, 40:60.
+# [Arapça] اِيَّاكَ نَسْتَع۪ينُ
+@@M246
+"Ancak Senden yardım dileriz." Fâtiha Sûresi, 1:5.
+# [Arapça] يُبَدِّلُ اللّٰهُ سَيِّئَاتِهِمْ حَسَنَاتٍ
+@@M247
+"Allah onların günahlarını silip yerlerine iyilikler verir." Furkan Sûresi, 25:70.
+# [Arapça] فَالِقُ الْحَبِّ وَالنَّوٰى
+@@M248
+Taneleri ve çekirdekleri çatlatan (Şüphesiz Allahtır).
+# [Arapça] اِنَّمَٓا اُوت۪يتُهُ عَلٰى عِلْمٍ
+@@M249
+"Bu servet, bilgim sayesinde bana verilmiştir." Kasas Sûresi, 28:78.
+# [Arapça] حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَك۪يلُ
+@@M250
+"Bize Allah yeter. O ne güzel vekildir." Âl-i İmrân Sûresi, 3:173.
+# [Arapça] رَبِّ اشْرَحْ ل۪ى صَدْر۪ى ٭ وَيَسِّرْ ل۪ٓى اَمْر۪ى ٭ وَاحْلُلْ عُقْدَةً مِنْ لِسَان۪ى ٭ يَفْقَهُوا قَوْل۪ى
+@@M251
+"Ey Rabbim, gönlüme genişlik ver. İşimi kolaylaştır. Dilimdeki tutukluğu çöz—tâ ki sözümü iyice anlasınlar." Tâhâ Sûresi, 20:25-28.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلَى الذَّاتِ الْمُحَمَّدِيَّةِ اللَّط۪يفَةِ الْاَحَدِيَّةِ شَمْسِ سَمَٓاءِ الْاَسْرَارِ وَ مَظْهَرِ الْاَنْوَارِ وَ مَرْكَزِ مَدَارِ الْجَلَالِ وَ قُطْبِ فَلَكِ الْجَمَالِ اَللّٰهُمَّ بِسِرِّه۪ لَدَيْكَ وَ بِسَيْرِه۪ٓ اِلَيْكَ اٰمِنْ خَوْف۪ى وَ اَقِلْ عُثْرَت۪ى وَ اَذْهِبْ حُزْن۪ى وَ حِرْص۪ى وَ كُنْ ل۪ى وَ خُذْن۪ٓى اِلَيْكَ مِنّ۪ى وَ ارْزُقْنِى الْفَنَٓاءَ عَنّ۪ى وَ لَا تَجْعَلْن۪ى مَفْتُونًا بِنَفْس۪ى مَحْجُوبًا بِحِسّ۪ى وَاكْشِفْ ل۪ى عَنْ كُلِّ سِرٍّ مَكْتُومٍ يَا حَىُّ يَا قَيُّومُ يَا حَىُّ يَا قَيُّومُ يَا حَىُّ يَا قَيُّومُ ٭ وَ ارْحَمْن۪ى وَارْحَمْ رُفَقَٓائ۪ى وَ ارْحَمْ اَهْلِ اْلا۪يمَانِ وَ الْقُرْاٰنِ اٰم۪ينَ يَٓا اَرْحَمَ الرَّاحِم۪ينَ وَ يَٓا اَكْرَمَ الْاَكْرَم۪ينَ ٭
+@@M252
+Allahım! Sırlar semâsının güneşi, nurların mazharı, celâl dairesinin merkezi ve cemâl sahibinin kutbu olan Muhammedin biricik, lâtif zâtına rahmet et. Allahım! Onun, Senin katındaki sırrı ve Sana olan seyri hürmetine, beni korkularımdan emin kıl, hatalarımı gider, hüznümü ve hırsımı benden gider. Varlığın ve huzurunla beni müşerref kıl. Beni benden kurtarıp kendine al. Kendi varlığımı Sana feda etmekle beni rızıklandır. Beni nefsime düşkün ve hissimle kör eyleme. Herbir gizli sırrı bana aç. Yâ Hayyu yâ Kayyûm, yâ Hayyu yâ Kayyûm, yâ Hayyu yâ Kayyûm! Bana, arkadaşlarıma ve ehl-i iman ve Kurâna merhamet et. Âmin, ey merhametlilerin en merhametlisi ve kerem sahiplerinin en kerîmi olan Allahım!
+# [Arapça] اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ لَهُ الْاَسْمَٓاءُ الْحُسْنٰى
+@@M253
+"O Allah ki, Ondan başka ibadete lâyık hiçbir ilâh yoktur. En güzel isimler Onundur." Tâhâ Sûresi, 20:8.
+# [Arapça] قُلْ اَعُوذُ بِرَبِّ النَّاسِ ٭ مَلِكِ النَّاسِ ٭ اِلٰهِ النَّاسِ ٭ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ
+@@M254
+"De ki: Sığınırım insanların Rabbine, insanların Mâlikine, insanların İlâhına. Sinsice vesvese verenlerin şerrinden..." Nâs Sûresi, 114:1-4.
+# [Arapça] اِنَّ ف۪ى اُمَّت۪ى مُحَدَّثُونَ
+@@M255
+"Ümmetimin içinde muhaddesûn vardır." Buhari, Fadâilüs-Sahâbe: 6, Enbiyâ: 54; Müslim, Fadâilüs-Sahâbe: 23; Tirmizi, Menâkıb: 17; Müsned, 6:55; el-Kurtubî, el-Câmili Ahkâml-Kurân 13:174.
+# [Arapça] مُلْهَمُونَ
+@@M256
+Kendilerine ilhâm olunan kimseler.
+# [Arapça] اِقْتَرَبَتِ السَّاعَةُ
+@@M257
+Kamer Sûresi, 54:1
+# [Arapça] وَالْعِلْمُ عِنْدَ اللّٰهِ
+@@M258
+Gerçek Allah katındadır. Ancak O bilir.

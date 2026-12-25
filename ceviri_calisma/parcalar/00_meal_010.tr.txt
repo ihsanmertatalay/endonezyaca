@@ -1,0 +1,160 @@
+# PARÇA 00_meal_010 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] وَبَشِّرِ الَّذِينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ اَنَّ لَهُمْ جَنَّاتٍ تَجْر۪ى مِنْ تَحْتِهَا الْاَنْهَارُ كُلَّمَا رُزِقُوا مِنْهَا مِنْ ثَمَرَةٍ رِزْقًا قَالُوا هٰذَا الَّذ۪ى رُزِقْنَا مِنْ قَبْلُ وَ اُتُوا بِه۪ مُتَشَابِهًا وَ لَهُمْ ف۪يهَٓا اَزْوَاجٌ مُطَهَّرَةٌ وَهُمْ ف۪يهَا خَالِدُونَ
+@@M474
+İman eden ve güzel işler yapanları müjdele: Altlarından ırmaklar akan Cennetler onlarındır. O Cennetlerden rızık olarak bir meyve yediklerinde, ‘Bu daha önce yediğimiz rızıktandır’ derler. Rızıkları, dünyadakine benzer şekilde kendilerine sunulur. Orada onlar için ter temiz eşler vardır. Onlar orada ebedî olarak kalacaklardır. Bakara Sûresi, 2:25.
+# [Arapça] اِنَّ الدَّارَ اْلاٰخِرَةَ لَهِىَ الْحَيَوَانُ
+@@M475
+"Asıl hayata mazhar olan, elbette âhiret yurdudur." Ankebut Sûresi, 29:64.
+# [Arapça] وَمَا هٰذِهِ الْحَيٰوةُ الدُّنْيَٓا اِلَّا لَهْوٌ وَلَعِبٌ وَاِنَّ الدَّارَ اْلاٰخِرَةَ لَهِىَ الْحَيَوَانُ
+@@M476
+"Bu dünya hayatı bir oyun ve oyalanmadan başka birşey değildir. Asıl hayata mazhar olan ise âhiret yurdudur." Ankebut Sûresi, 29:64.
+# [Arapça] اَلْمَرْءُ مَعَ مَنْ اَحَبَّ
+@@M477
+"Kişi sevdiğiyle beraberdir." (Buhari, Edeb: 96; Müslim, Birr: 165; Tirmizi, Zühd: 50, Daavât: 98; Dârimî, Rikak: 71; Müsned, 1:392, 3:104, 110, 159, 165, 167, 168, 172)
+# [Arapça] وَف۪يهَا مَا تَشْتَه۪يهِ الْاَنْفُسُ وَتَلَذُّ الْاَعْيُنُ
+@@M478
+"Orada canların çekeceği, gözlerin zevk alacağı herşey vardır." Zuhruf Sûresi, 43:71.
+# [Arapça] رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا
+@@M479
+"Ey Rabbimiz! Unutur veya hatâya düşer de bir kusur işlersek, bizi onunla hesaba çekme." Bakara Sûresi, 2:286.
+# [Arapça] اَللّٰهُمَّ صَلِّ عَلٰى حَب۪يبِكَ الَّذ۪ى فَتَحَ اَبْوَابَ الْجَنَّةِ بِحَب۪يبِيَّتِهِ وَ بِصَلَاتِهِ وَ اَيَّدَتْهُ اُمَّتُهُ عَلٰى فَتْحِهَا بِصَلَوَاتِهِمْ عَلَيْهِ عَلَيْهِ الصَّلَاةُ وَ السَّلَامُ اَللّٰهُمَّ اَدْخِلْنَا الْجَنَّةَ مَعَ الْاَبْرَارِ بِشَفَاعَةِ حَب۪يبِكَ الْمُخْتَارِ اٰم۪ينَ
+@@M480
+Allahım! Habibiyeti ve salâtıyla Cennetin kapılarını açan ve ona getirdikleri salâvatlarla ümmeti de onu teyid eden, Habibin Aleyhissalâtü Vesselâma rahmet et. Allahım! Bizi, ebrâr ile beraber, seçkin Habibinin şefaatiyle Cennete idhal et. Âmin.
+# [Arapça] رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلاً سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ
+@@M481
+"Bunları boş yere yaratmadın, ey Rabbimiz. Seni bütün noksanlardan tenzih ederiz. Sen bizi Cehennem ateşinin azabından koru." Âl-i İmrân Sûresi, 3:191.
+# [Arapça] اَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ
+@@M482
+Kovulmuş şeytanın şerrinden Allaha sığınırım.
+# [Arapça] تَنَزَّلُ الْمَلٰٓئِكَةُ وَالرُّوحُ ف۪يهَا بِاِذْنِ رَبِّهِمْ ٭ قُلِ الرُّوحُ مِنْ اَمْرِ رَبّ۪ى
+@@M483
+"Melekler ve Cebrâil o gecede Rablerinin izniyle yeryüzüne iner." Kadir Sûresi, 97:4. "De ki: Ruh, Rabbimin emrindendir." İsra Sûresi,17:85
+# [Arapça] طُيُورٌ خُضْرٌ
+@@M484
+bk. Müslim, İmâre: 121; Ebû Dâvud, Cihad: 25; Tirmizi, Tefsiru Sûreti Âl-i İmrân: 19, Fedâilü’l-Cihâd: 13; İbn-i Mâce, Cenâiz: 4, Dârimî, Cihâd: 18; Müsned, 1:266, 6:386.
+# [Arapça] وَالْمُرْسَلَاتِ عُرْفًا ٭ فَالْعَاصِفَاتِ عَصْفًا ٭ وَالنَّاشِرَاتِ نَشْرًا ٭ فَالْفَارِقَاتِ فَرْقًا ٭ فَالْمُلْقِيَاتِ ذِكْرًا ٭ وَالنَّازِعَاتِ غَرْقًا ٭ وَالنَّاشِطَاتِ نَشْطًا ٭ وَالسَّابِحَاتِ سَبْحًا ٭ فَالسَّابِقَاتِ سَبْقًا ٭ فَالْمُدَبِّرَاتِ اَمْرًا ٭ تَنَزَّلُ الْمَلٰٓئِكَةُ وَالرُّوحُ ف۪يهَا بِاِذْنِ رَبِّهِمْ ٭ عَلَيْهَا مَلٰٓئِكَةٌ غِلَاظٌ شِدَادٌ لَا يَعْصُونَ اللّٰهَ مَٓا اَمَرَهُمْ وَ يَفْعَلُونَ مَا يُؤْمَرُونَ
+@@M485
+"Yemin olsun peş peşe gönderilen meleklere; ve rüzgâr gibi esip her tarafa yayılanlara; ve bulutları yeryüzüne dağıtanlara; ve hak ile bâtılı ayıranlara; ve peygamberlere vahiy getirenlere." Mürselât Sûresi, 77:1-5. "Yemin olsun kâfirin ruhunu tâ derinliklerinden şiddetle söküp alanlara; ve müminin ruhunu kolaylıkla alanlara; ve suda yüzercesine gökten inenlere; ve Allahın emrini yerine getirmek için yarışanlara; ve emrolundukları işi tanzim ve tedbir edenlere." Nâziât Sûresi, 79:1-5. Melekler ve Cebrâil o gecede Rablerinin izniyle yeryüzüne iner." Kadir Sûresi, 97:4. "O ateşin başında, Allahın emrine karşı gelmeyen ve verilen emri yerine getiren haşîn ve şiddetli melekler vardır." Tahrim Sûresi, 66:6
+# [Arapça] سُبْحَانَهُ بَلْ عِبَادٌ مُكْرَمُونَ ٭ لَا يَسْبِقُونَهُ بِالْقَوْلِ وَهُمْ بِاَمْرِه۪ يَعْمَلُونَ
+@@M486
+"O, evlât edinmekten ve her türlü kusurdan münezzehtir. Melekler ise, Allahın ikramda bulunduğu kullardır. Allah emretmedikçe bir söz söylemezler; ancak Onun emriyle hareket ederler." Enbiyâ Sûresi, 21:26-27.
+# [Arapça] قُلْ اُوحِىَ اِلَىَّ اَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ
+@@M487
+"De ki: Cinlerden bir topluluğun Kurânı dinledikleri bana vahyolundu." Cin Sûresi, 72:1
+# [Arapça] اِنَّا سَمِعْنَا قُرْاٰنًا عَجَبًا ٭ يَهْد۪ٓى اِلَى الرُّشْدِ فَاٰمَنَّا بِه۪ وَلَنْ نُشْرِكَ بِرَبِّنَٓا اَحَدًا ٭
+@@M488
+"Biz, doğru yola ileten harikulâde bir Kurân dinledik ve ona iman ettik. Biz Rabbimize hiç kimseyi ortak koşmayacağız." Cin Sûresi, 72:1-2
+# [Arapça] قُلِ الرُّوحُ مِنْ اَمْرِ رَبّ۪ى
+@@M489
+"De ki: Ruh, Rabbimin emrindendir." İsrâ Sûresi, 17:85.
+# [Arapça] وَ قَدْ خَلَقَكُمْ اَطْوَارًا
+@@M490
+"Oysa, sizi türlü merhalelerden geçirerek O yaratmıştır." Nuh Sûresi, 71:14.
+# [Arapça] قُلْ يُحْي۪يهَا الَّذ۪ٓى اَنْشَاَهَٓا اَوَّلَ مَرَّةٍ
+@@M491
+"De ki: Onu hiçten bu derece hikmetli bir surette kim inşa etmişse, Odur ki onu âhirette diriltecektir." Yâsin Sûresi, 36:79.
+# [Arapça] وَ مَا رَبُّكَ بِظَلَّا مٍ لِلْعَبِيدِ
+@@M492
+"Rabbin, kullara zulmedici değildir." Fussilet Sûresi, 41:46.
+# [Arapça] وَهُوَ الَّذ۪ى يَبْدَؤُا الْخَلْقَ ثُمَّ يُع۪يدُهُ وَهُوَ اَهْوَنُ عَلَيْهِ
+@@M493
+"Halkı önce yaratan, sonra tekrar diriltecek olan Odur; bu ise Onun için daha da kolaydır." Rum Sûresi, 30:27.
+# [Arapça] اِذَا الشَّمْسُ كُوِّرَتْ ٭ وَاِذَا النُّجُومُ انْكَدَرَتْ ٭ وَاِذَا الْجِبَالُ سُيِّرَتْ ٭ اِذَا السَّمَٓاءُ انْفَطَرَتْ ٭ وَاِذَا الْكَوَاكِبُ انْتَثَرَتْ ٭ وَاِذَا الْبِحَارُ فُجِّرَتْ
+@@M494
+"Güneş dürülüp toplandığında; yıldızlar döküldüğünde; dağlar yürütüldüğünde." Tekvir Sûresi, 81:1-3. "Gök yarıldığı zaman; yıldızlar saçıldığı zaman; denizler kaynayıp birbirine karıştığı zaman." İnfitar Sûresi, 82:1-3
+# [Arapça] يَوْمَ تُبَدَّلُ الْاَرْضُ غَيْرَ الْاَرْضِ
+@@M495
+"O gün yeryüzü başka bir şekle girer." İbrahim Sûresi, 14:48.
+# [Arapça] وَامْتَازُوا الْيَوْمَ اَيُّهَا الْمُجْرِمُونَ
+@@M496
+Yâsin Sûresi, 36:59.
+# [Arapça] سَلَامٌ عَلَيْكُمْ طِبْتُمْ فَادْخُلُوهَا خَالِد۪ينَ
+@@M497
+"Size selâm olsun. Buraya ter temiz geldiniz, ne mutlu size! Ebediyen kalmak üzere girin Cennete." Zümer Sûresi, 39:73.
+# [Arapça] اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَا ٭ وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَا ٭ وَ قَالَ اْلاِنْسَانُ مَالَهَا ٭ يَوْمَئِذٍ تُحَدِّثُ اَخْبَارَهَا ٭ بِاَنَّ رَبَّكَ اَوْحٰى لَهَا ٭ يَوْمَئِذٍ يَصْدُرُ النَّاسُ اَشْتَاتًا لِيُرَوْا اَعْمَالَهُمْ ٭ فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ٭ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ
+@@M498
+"Ne zaman ki yer müthiş bir sarsıntıyla sarsılır. Ve yeryüzü bütün ağırlıklarını dışarı çıkarır. Ve insan ‘Ne oluyor buna? der. O gün yeryüzü, üzerinde herkesin ne iş yaptığını haber verir. Çünkü Rabbin ona konuşmasını emretmiştir. O gün insanlar yaptıklarının karşılığını görmek için hesap yerinden bölük bölük dönerler. Kim zerre kadar bir iyilik yaparsa onun mükâfatını görür. Kim zerre kadar bir kötülük yaparsa onun cezasını görür." Zilzâl Sûresi, 99:1-8.
+# [Arapça] وَبَشِّرِ الَّذ۪ينَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ اَنَّ لَهُمْ جَنَّاتٍ تَجْر۪ى مِنْ تَحْتِهَا الْاَنْهَارُ كُلَّمَا رُزِقُوا مِنْهَا مِنْ ثَمَرَةٍ رِزْقًا قَالُوا هٰذَا الَّذ۪ى رُزِقْنَا مِنْ قَبْلُ وَاُتُوا بِه۪ مُتَشَابِهًا وَلَهُمْ ف۪يهَٓا اَزْوَاجٌ مُطَهَّرَةٌ وَهُمْ ف۪يهَا خَالِدُونَ
+@@M499
+"İman eden ve güzel işler yapanları müjdele: Altlarından ırmaklar akan Cennetler onlarındır. O Cennetlerden rızık olarak bir meyve yediklerinde, Bu daha önce yediğimiz rızıktandır derler. Rızıkları, dünyadakine benzer şekilde kendilerine sunulur. Orada onlar için ter temiz kadınlar vardır. Onlar orada ebedî olarak kalacaklardır." Bakara Sûresi, 2:25.
+# [Arapça] اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَ عَلٰٓى اٰلِ سَيِّدِنَا مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى سَيِّدِنَا اِبْرَاه۪يمَ وَ عَلٰٓى اٰلِ سَيِّدِنَا اِبْرَاه۪يمَ اِنَّكَ حَم۪يدٌ مَج۪يدٌ
+@@M500
+Allahım! Tıpkı Efendimiz İbrahime ve Efendimiz İbrahimin nesline salât ettiğin gibi, Efendimiz Muhammede ve Efendimiz Muhammedin nesline de salât et. Muhakkak ki Sen her türlü övgüye sonsuz derecede lâyık olan ve şanı herşeyden sonsuz derecede yüce olan Hamîd-i Mecîdsin.
+# [Arapça] اِنَّا عَرَضْنَا الْاَمَانَةَ عَلَى السَّمٰوَاتِ وَالْاَرْضِ وَالْجِبَالِ فَاَبَيْنَ اَنْ يَحْمِلْنَهَا وَاَشْفَقْنَ مِنْهَا وَحَمَلَهَا اْلاِنْسَانُ اِنَّهُ كَانَ ظَلُومًا جَهُولاً
+@@M501
+"Biz emaneti göklere, yere ve dağlara teklif ettik. Hepsi de onu yüklenmekten kaçındı ve ondan korktu. İnsan ise onu yüklendi. Gerçekten insan çok zalim, çok cahildir." Ahzâb Sûresi, 33:72
+# [Arapça] لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ وَ لَهُ الْحُكْمُ وَ اِلَيْهِ تُرْجَعُونَ
+@@M502
+Mülk Ona, hamd Ona, hüküm Ona aittir; siz de Ona döndürüleceksiniz
+# [Arapça] وَ قَدْ خَابَ مَنْ دَسّٰيهَا
+@@M503
+"Nefsini günaha daldıran da hüsrâna düşmüştür." Şems Sûresi, 91:10.
+# [Arapça] تَخَلَّقُوا بِاَخْلَاقِ اللّٰهِ
+@@M504
+bk. Mansur Ali Nâsıf, et-Tâc, 1:13 (Mukaddime); el-Cürcânî, et-Tarifât 1:564; İbni Kayyım el-Cevziyye, Medaricüs-Salikin 3:241; el-Gazâlî, İhyâu Ulûmid-Dîn 4:306; el-Gazâlî, el-Maksadül-Ensâ s. 150; el-Bikaî, Masraut-Tasavvuf s. 240; et-Taberânî, el-Mucemül-Evsat 8:184; el-Hakîm et-Tirmizî, Nevâdirul-Usûl 2:284.
+# [Arapça] اَلْوَاحِدُ لَا يَصْدُرُ اِلَّا عَنِ الْوَاحِدِ
+@@M505
+bk. eş-Şehristanî, el-Milel ven-Nihal 2:124; el-îci, Kitabul-Mevakıf 2:589.
+# [Arapça] اَلْوَاحِدُ لَا يَصْدُرُ عَنْهُ اِلَّا الْوَاحِدُ
+@@M506
+bk. eş-Şehristanî, el-Milel ven-Nihal 2:187; el-îci, Kitabul-Mevakıf 2:689-690.
+# [Arapça] مَنْ يُحْيِى الْعِظَامَ وَ هِىَ رَم۪يمٌ
+@@M507
+"Çürümüş kemikleri kim diriltecek?" Yâsin Sûresi, 36:78.
+# [Arapça] فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللّٰهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقٰى لَا انْفِصَامَ لَهَا وَاللّٰهُ سَم۪يعٌ عَل۪يمٌ
+@@M508
+"Kim tâğûtu reddeder de Allaha iman ederse, işte o kopmaz ve kırılmaz, sapa sağlam bir kulpa yapışmıştır. Allah ise herşeyi hakkıyla işiten, herşeyi hakkıyla bilendir." Bakara Sûresi, 2:256.
+# [Arapça] صِرَاطَ الَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَ لَا الضَّٓالّ۪ينَ
+@@M509
+"Kendilerine inâm ve ihsanda bulunduklarının yolu, gazabına uğrayanların ve sapıtmış olanların yolu değil." Fâtiha Sûresi, 1:7.
+# [Arapça] وَلَا الضَّٓالّ۪ينَ
+@@M510
+"Sapıtmış olanların yoluna değil." Fâtiha Sûresi, 1:7.
+# [Arapça] غَيْرِ الْمَغْضُوبِ
+@@M511
+"Gazabına uğrayanların yoluna değil." Fâtiha Sûresi, 1:7.
+# [Arapça] اَلَّذ۪ينَ اَنْعَمْتَ عَلَيْهِمْ
+@@M512
+"Nimet ve lütfuna mazhar ettiğin kimseler..." Fatiha Sûresi, 1:7.
+# [Arapça] وَقَالَ الَّذ۪ينَ كَفَرُوا لَا تَاْت۪ينَا السَّاعَةُ قُلْ بَلٰى وَ رَبّ۪ى لَتَاْتِيَنَّكُمْ عَالِمِ الْغَيْبِ لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِى السَّمٰوَاتِ وَلَا فِى الْاَرْضِ وَلَٓا اَصْغَرُ مِنْ ذٰلِكَ وَلَٓا اَكْبَرُ اِلَّا ف۪ى كِتَابٍ مُب۪ينٍ
+@@M513
+"İnkâr edenler, ‘Kıyamet başımıza gelmez dediler. Sen de ki: Evet, gaybı bilen Rabbime yemin olsun ki başınıza gelecektir. Ne göklerde ve ne de yerde zerre kadar birşey Ondan uzak kalamaz; bundan küçük veya büyük ne varsa hepsi ap açık bir kitapta yazılmıştır." Sebe Sûresi, 34:3.
+# [Arapça] وَاِنَّ الدَّارَ اْلاٰخِرَةَ لَهِىَ الْحَيَوَانُ
+@@M514
+"Asıl hayata mazhar olan ise âhiret yurdudur." Ankebut Sûresi, 29:64.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M515
+"Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, Âlemlerin Rabbi olan Allaha mahsustur." Fâtiha Sûresi, 1:2.
+# [Arapça] دَعْوٰيهُمْ ف۪يهَا سُبْحَانَكَ اللّٰهُمَّ وَتَحِيَّتُهُمْ ف۪يهَا سَلَامٌ وَ اٰخِرُ دَعْوٰيهُمْ اَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M516
+“Onların Cennetteki duaları şöyledir: ‘Allahım, Seni bütün noksan sıfatlardan tenzih ederiz.’ Aralarındaki dilekleri de hep selâmdır, iyiliktir. Duaları ise şu sözlerle sona erer: ‘Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, Âlemlerin Rabbi olan Allah’a mahsustur.” Yûnus Sûresi, 10:10.
+# [Arapça] سُبْحَانَ الَّذ۪ٓى اَسْرٰى بِعَبْدِه۪ لَيْلاً مِنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَى الَّذ۪ى بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ اٰيَاتِنَا اِنَّهُ هُوَ السَّم۪يعُ الْبَص۪يرُ ٭ اِنْ هُوَ اِلَّا وَحْىٌ يُوحٰى ٭ عَلَّمَهُ شَد۪يدُ الْقُوٰى ٭ ذُو مِرَّةٍ فَاسْتَوٰى ٭ وَ هُوَ بِاْلاُفُقِ الْاَعْلٰى ٭ ثُمَّ دَنَا فَتَدَلّٰى ٭ فَكَانَ قَابَ قَوْسَيْنِ اَوْ اَدْنٰى ٭ فَاَوْحٰٓى اِلٰى عَبْدِه۪ مَٓا اَوْحٰى ٭ مَا كَذَبَ الْفُؤَادُ مَا رَاٰى ٭ اَفَتُمَارُونَهُ عَلٰى مَا يَرٰى ٭ وَلَقَدْ رَاٰهُ نَزْلَةً اُخْرٰى ٭ عِنْدَ سِدْرَةِ الْمُنْتَهٰى ٭ عِنْدَهَا جَنَّةُ الْمَاْوٰى ٭ اِذْ يَغْشَى السِّدْرَةَ مَا يَغْشٰى ٭ مَا زَاغَ الْبَصَرُ وَمَا طَغٰى ٭ لَقَدْ رَاٰى مِنْ اٰيَاتِ رَبِّهِ الْكُبْرٰى ٭
+@@M517
+"Âyetlerimizden bir kısmını ona göstermek için kulunu bir gece Mescid-i Haramdan alıp, çevresini mübarek kıldığımız Mescid-i Aksâya seyahat ettiren Allah, her türlü noksandan münezzehtir. Şüphesiz ki O herşeyi hakkıyla işiten, herşeyi hakkıyla görendir." İsrâ Sûresi, 17:1 "O ancak kendisine vahyolunanı söyler. Onu muazzam kuvvetlere sahip olan öğretti ki, kendisine gerçek suretiyle görünmüştür. O, ufkun en yukarısında idi. Sonra indi ve yaklaştı. Nihayet kendisine iki yay kadar, hattâ daha da yakın oldu. Sonra da vahyolunacak şeyi Kendi kuluna vahyetti. Onun gördüğünü kalbi yalanlamadı. Şimdi onun gördüğü hakkında onunla mücadele mi edeceksiniz? And olsun ki, onu bir kere daha hakikî suretinde, Sidre-i Müntehâda gördü ki, onun yanında Mevâ Cenneti vardır. O zaman Sidreyi Allahın nuru kaplamıştı. Göz ne şaştı, ne de başka birşeye baktı. And olsun ki Rabbinin âyetlerinden en büyüklerini gördü." Necm Sûresi, 53:4-18
+# [Arapça] وَ النَّجْمِ اِذَا هَوٰى
+@@M518
+"Kayan yıldıza yemin olsun ki…" Necm Sûresi, 53:1.
+# [Arapça] ثُمَّ اسْتَوٰٓى اِلَى السَّمَٓاءِ فَسَوّٰيهُنَّ سَبْعَ سَمٰوَاتٍ
+@@M519
+"Sonra da iradesini semâya yöneltti ve gökleri yedi tabaka olarak tanzim etti." Bakara Sûresi, 2:29.
+# [Arapça] اَلسَّمَاءُ مَوْجٌ مَكْفُوفٌ
+@@M520
+Tirmizî, 58. Sûrenin tefsiri: 1; Müsned, 2:370; el-Mubârekforî, Tuhfetül-Ahvezî, 3352; el-Heysemî, Mecmeuz-Zevâid, 8:132.
+# [Arapça] وَ انْشَقَّ الْقَمَرُ
+@@M521
+"Ay yarıldı." Kamer Sûresi, 54:1.
+# [Arapça] اَللّٰهُمَّ صَلِّ عَلٰى مَنِ انْشَقَّ بِاِشَارَتِهِ الْقَمَرُ وَ نَبَعَ مِنْ اَصَابِعِهِ الْمَاءُ كَالْكَوْثَرِ صَاحِبُ الْمِعْرَاجِ وَ مَا زَاغَ الْبَصَرُ سَيِّدِنَا مُحَمَّدٍ وَ عَلٰٓى اٰلِهِ وَ اَصْحَابِهِ اَجْمَِع۪ينَ مِنْ اَوَّلِ الدُّنْيَا اِلٰى اٰخِرِ الْمَحْشَرِ
+@@M522
+Allahım! Onun işaretiyle ay parçalanan, parmaklarından kevser gibi sular akan, gözün asla şaşmadığı Mirac mucizesinin sahibi, Efendimiz Muhammede ve bütün âl ve ashabına, dünyanın iptidâsından mahşerin âhirine kadar salât et.
+# [Arapça] رَبَّنَا تَقَبَّلْ مِنَّا اِنَّكَ اَنْتَ السَّم۪يعُ الْعَل۪يمُ ٭ رَبَّنَا لَا تُؤَاخِذْنَٓا اِنْ نَس۪ينَٓا اَوْ اَخْطَاْنَا ٭ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ اِذْ هَدَيْتَنَا ٭رَبَّنَٓا اَتْمِمْ لَنَا نُورَنَا وَاغْفِرْلَنَا اِنَّكَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M523
+“Dualarımızı kabul et, ey Rabbimiz. Herşeyi hakkıyla işiten de, herşeyi hakkıyla bilen de ancak Sensin.” Bakara Sûresi, 2:127.“Ey Rabbimiz, unutur veya hataya düşersek bizi onunla hesaba çekme.” Bakara Sûresi, 2:286.“Ey Rabbimiz, bizi hidayete eriştirdikten sonra kalblerimizi tekrar sapıklığa meylettirme.” Âl-i İmrân Sûresi, 3:8.“Ey Rabbimiz, nurumuzu tamamla ve bizi bağışla. Muhakkak ki Senin herşeye gücün yeter.” Tahrim Sûresi, 66:8.
+# [Arapça] اِقْتَرَبَتِ السَّاعَةُ وَ انْشَقَّ الْقَمَرُ ٭ وَاِنْ يَرَوْا اٰيَةً يُعْرِضُوا وَ يَقُولُوا سِحْرٌ مُسْتَمِرٌّ
+@@M524
+"Kıyamet yaklaştı, ay yarıldı. Onlar ise, ne zaman bir mucize görseler yüz çevirir ve ‘Bu daimî bir sihirdir derler." Kamer Sûresi, 54:1-2
+# [Arapça] وَ يَقُولُوا سِحْرٌ مُسْتَمِرٌّ
+@@M525
+"Bu daimî bir sihirdir derler." Kamer Sûresi, 54:2.
+# [Arapça] عَلَيْهِ وَ عَلٰٓى اٰلِه۪ الصَّلَاةُ وَ التَّسْل۪يمَاتُ مِْ۫لأَ الْاَرضِ وَ السَّمٰوَاتِ
+@@M526
+Ona ve âline, yer ve gökler genişliğince salât ve selâm olsun.

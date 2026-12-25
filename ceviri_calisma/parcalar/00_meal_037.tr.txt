@@ -1,0 +1,163 @@
+# PARÇA 00_meal_037 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ ٭ الرَّحْمٰنِ الرَّح۪يمِ ٭ مَالِكِ يَوْمِ الدّ۪ينِ
+@@M2266
+"Ezelden ebede her türlü hamd ve övgü, şükür ve minnet, Âlemlerin Rabbi olan Allah'a mahsustur. O Rahmândır; rahmeti bütün varlıkları kuşatır ve bütün yaratıklarının her türlü rızkını merhametle yetiştirir. O hesap gününün sahibidir." Fâtiha Sûresi, 1:2-4.
+# [Arapça] اَعْبُدُ اَسْتَع۪ينُ
+@@M2267
+Ben ibadet ve istiane ederim.
+# [Arapça] نَسْتَع۪ينُ
+@@M2268
+"Yardım dileriz." Fâtiha Sûresi, 1:5.
+# [Arapça] اَلنَّبِيّ۪ينَ
+@@M2269
+Peygamberler
+# [Arapça] وَالصِّدّ۪يق۪ينَ
+@@M2270
+Sıddıklar. (Nisâ, 4/69)
+# [Arapça] وَالشُّهَدَٓاءِ
+@@M2271
+Şehitler. (Nisâ, 4/69)
+# [Arapça] اٰم۪ينَ
+@@M2272
+Ey Rabbimiz! Duamızı kabul buyur!
+# [Arapça] وَ بِهِ نَسْتَع۪ينُ
+@@M2273
+Ve Onun yardımıyla (ancak Ondan yardım dileriz).
+# [Arapça] هُوَ الَّذ۪ٓى اَرْسَلَ رَسُولَهُ بِالْهُدٰى وَد۪ينِ الْحَقِّ لِيُظْهِرَهُ عَلَى الدّ۪ينِ كُلِّه۪ وَ كَفٰى بِاللّٰهِ شَه۪يدًا ٭ مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ اَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ ...الخ
+@@M2274
+“Bütün dinlere üstün kılmak üzere Resulünü hidâyet ve hak din ile gönderen Odur. Buna şâhit olarak Allah yeter. Muhammed Allah’ın Resulüdür. Onunla beraber olanlar da kâfirlere karşı şiddetli, kendi aralarında ise pek merhametlidirler.” Fetih Sûresi, 48:28-29.
+# [Arapça] لَوْلَاكَ لَوْلَاكَ لَمَا خَلَقْتُ الْاَفْلَاكَ
+@@M2275
+"Sen olmasaydın ben âlemleri yaratmazdım." Ali el-Kâri, Şerhü'ş-Şifâ: 1:6; Aclûnî, Keşfü'l-Hafâ: 2:164. Ayrıca el-Hâkim'in el-Müstedrek'inde bu mânâyı teyit eden şu sahih hadis naklediliyor: "Peygamber Efendimiz buyurdu: Allah İsâ'ya (a.s.) şöyle vahyetti, ‘Ey İsâ, Muhammed'e iman et. Ümmetine de emret ki onlardan ona ulaşanlar da iman etsinler. Muhammed olmasaydı Âdem'i yaratmazdım. Muhammed olmasaydı Cennet ve Cehennemi yaratmazdım. Su üzerinde Arşı yarattığımda arş çırpındı. Üzerine Lâ ilâhe İllallah Muhammedun Resûlullah yazdım, sakinleşti." (el-Hâkim, el-Müstedrek, 2:615) Ayrıca bk. et-Taberâni, El-Mu'cemü'l-Evsât, 6:314; et-Taberânî, El-Mu'cemü's-Sağîr, 2:182; El-Hallâl, es-Sünne, 1:237; el-Beyhakî, Delâilü'n-Nübüvve, 5:489.
+# [Arapça] مُحَمَّدٌ رَسُولُ اللّٰهِ صَادِقُ الْوَعْدِ الْاَم۪ينِ بِشَهَادَةِ ظُهُورِهِ دَفْعَةً مَعَ اُمِّيَّتِه۪ بِاَكْمَلِ د۪ينٍ وَ اِسْلَامِيَّةٍ وَ شَر۪يعَةٍ وَ بِاَقْوٰى ا۪يمَانٍ وَ اِعْتِقَادٍ وَ عِبَادَةٍ وَ بِاَعْلٰى دَعْوَةٍ وَ مُنَاجَاةٍ وَ دَعَوَاتٍ وَ بِاَعَمِّ تَبْل۪يغٍ وَ اَتَمِّ مَتَانَةٍ خَارِقَاتٍ مُثْمِرَاتٍ لَا مِثْلَ لَهَا
+@@M2276
+Ümmîliğiyle beraber en ekmel bir din ve İslâmiyet ve şeriatla ve en kavî bir iman ve itikad ve ibadetle ve en yüksek bir dâvet ve münacat ve duâ ile ve en eamm bir tebliğ ve misli görülmemiş harika ve müsmir, en etemm bir metanetle def'aten zuhurunun şehadetiyle, Muhammed Allah'ın resulüdür ve Sâdıku'l-Va'di'l-Emîndir.
+# [Arapça] اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ وَ رَحْمَةُ اللّٰهِ وَ بَرَكَاتُهُ
+@@M2277
+Ey Peygamber, Allah'ın selâmı, rahmeti ve bereketi üzerine olsun.
+# [Arapça] اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِىُّ
+@@M2278
+Ey Peygamber, Allah'ın selâmı üzerine olsun.
+# [Arapça] وَ بِشَهَادَةِ جَم۪يعِ حَقَٓائِقِ اْلا۪يمَانِ عَلٰى تَصْد۪يقِه۪
+@@M2279
+İmanın altı rükünlerinin hakikatleri ve tahakkukları ve hakkaniyetleri, Muhammed'in (asm) risaletine ve hakkaniyetine kat'i şehadet eder.
+# [Arapça] وَ بِشَهَادَةِ ذَاتِه۪ عَلَيْهِ الصَّلَاةُ وَ السَّلَامُ بِاٰلَافِ مُعْجِزَاتِه۪ وَ كَمَالَاتِه۪ وَ عُلُوِّ اَخْلَاقِه۪
+@@M2280
+O zat (asm) güneş gibi kendi kendine delildir. Binler mu'cizat ve kemalat ve yüksek, güzel ahlakıyla risaletine ve sadıkıyetine pek kuvvetli şehadet eder.
+# [Arapça] وَمَا رَمَيْتَ اِذْ رَمَيْتَ وَلٰكِنَّ اللّٰهَ رَمٰى
+@@M2281
+"Attığın zaman sen atmadın; ancak Allah attı." Enfâl Sûresi, 8:17.
+# [Arapça] وَ بِشَهَادَةِ الْقُرْاٰنِ بِمَا لَا يُحَدُّ مِنْ حَقَٓائِقِه۪ وَ بَرَاه۪ينِه۪
+@@M2282
+Had ve hesaba gelmeyen hakikat ve burhanlarıyla beraber Kur'an'ın şehadetiyle...
+# [Arapça] وَ بِشَهَادَةِ الْجَوْشَنِ بِقُدْسِيَّةِ اِشَارَاتِه۪ وَ رَسَٓائِلِ النُّورِ بِقُوَّةِ دَلَٓائِلِه۪ وَ الْمَاض۪ى بِتَوَاتُرِ اِرْهَاصَاتِه۪ وَ اْلاِسْتِقْبَالِ بِتَصْد۪يقِ اٰلَافِ حَادِثَاتِه۪
+@@M2283
+İşaretlerinin kudsiyetiyle Cevşen'in, delillerinin kuvvetiyle Risale-i Nur'un, tevatür kuvvetindeki irhasatlarıyla mâzinin, binler hâdise ve mu'cizesini tasdikiyle istikbalin şehadetiyle.
+# [Arapça] عُلَمَٓاءُ اُمَّت۪ى كَاَنْبِيَٓاءِ بَن۪ٓى اِسْرَٓائ۪يلَ
+@@M2284
+"Ümmetimin alimleri İsrâiloğullarının peygamberleri gibidir." Bu hadîs, kaynaklarda haber-i meşhur olarak geçmektedir. bk. Aclûnî, Keşfü'l-Hafâ: 2:64; Tecrîd-i Sarîh Tercemesi: 1:107 (Diyanet İşleri Yayınları)
+# [Arapça] وَ بِشَهَادَةِ صَاحِبِ الْكَٓائِنَاتِ وَ خَلَّا قِهَا وَ مُتَصَرِّفِهَا عَلَى الرِّسَالَةِ الْمُحَمَّدِيَّةِ بِاَفْعَالِ رَحْمَانِيَّتِهِ وَ بِاِجْرَااٰتِ رُبُوبِيَّتِهِ كَفِعْلِ الرَّحْمَانِيَّةِ بِاِنْزَالِ الْقُرْاٰنِ الْمُعْجِزِ الْبَيَانِ عَلَيْهِ وَ بِاِظْهَارِ اَنْوَاعِ الْمُعْجِزَاتِ عَلٰى يَدَيْهِ وَ بِتَوْف۪يقِهِ وَ حِمَايَتِهِ ف۪ى كُلِّ حَالَاتِهِ وَ بِاِدَامَةِ د۪ينِهِ بِكُلِّ حَقَٓائِقِهِ وَ بِاِعْلَٓاءِ مَقَامِ حُرْمَتِهِ وَ شَرَفِهِ وَ اِكْرَامِهِ عَلٰى جَم۪يعِ الْمَخْلُوقَاتِ بِالْمُشَاهَدَةِ وَ الْعَياَنِ وَ كَفِعْلِ رُبُوبِيَّتِهِ بِجَعْلِ رِسَالَتِهِ شَمْسًا مَعْنَوِيَّةً لِكَٓائِنَاتِهِ وَ بِجَعْلِ د۪ينِهِ فِهْرِسْتَةَ كَمَالَاتِ عِبَادِهِ وَ بِجَعْلِ حَق۪يقَتِهِ مِرْاٰةً جَامِعَةً لِتَجَلِّيَاتِ اُلُوهِيَّتِهِ وَ بِتَوْظ۪يفِهِ بِوَظَٓائِفَ ضَرُورِيَّةٍ لَازِمَةٍ لِوُجُودِ الْمَخْلُوقَاتِ ف۪ى هٰذِهِ الْكَٓائِنَاتِ كَلُزُومِ الرَّحْمَةِ وَ الْحِكْمَةِ وَ الْعَدَالَةِ وَ كَضَرُورَةِ لُزُومِ الْغِذَٓاءِ وَ الْمَٓاءِ وَ الْهَوَٓاءِ وَ الضِّيَٓاءِ
+@@M2285
+Kâinat Sahibi ve Hâlıkı ve Mutasarrıfının, Rahmâniyet ef'âli ve rububiyet icraatıyla, risalet-i Muhammediyeye şehadeti. Meselâ Kur'ân-ı Mu'cizü'l-Beyanı ona indirmek ve onun elinde envâ-ı mu'cizatı izhar etmek ve her türlü halinde onu himaye ve muvaffak ederek onun dinini bütün hakikatleriyle beraber idame ettirmek ve onun makam-ı hürmet ve şerefini yüceltmek ve ona bilmüşahede bütün mahlûkatın üzerinde makam vermek gibi
+# [Arapça] اَللّٰهُ نُورُ السَّموَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ
+@@M2286
+"Allah göklerin ve yerin nûrudur. Onun nûrunun misâli, bir lâmba yuvası gibidir ki, onda bir kandil vardır. Kandil de cam fânus içindedir. Cam fânus ise, inci gibi parlayan bir yıldıza benzer ki, mübârek bir ağacın (yakıtından) tutuşturulmuştur." Nur Sûresi, 24:35.
+# [Arapça] اَوْ كَظُلُمَاتٍ ف۪ى بَحْرٍ لُجِّىٍّ يَغْشٰيهُ مَوْجٌ مِنْ فَوْقِه۪ مَوْجٌ
+@@M2287
+“Yahut onların amelleri, derin bir denizin karanlıklarına benzer ki, o denizi üst üste dalgalar kaplamıştır.” Nur Sûresi, 24:40.
+# [Arapça] هُوَ الَّذ۪ى جَعَلَ لَكُمُ الْاَرْضَ ذَلُولاً فَامْشُوا ف۪ى مَنَاكِبِهَا وَ كُلُوا مِنْ رِزْقِه۪
+@@M2288
+"Üzerinde gezin ve Allah'ın verdiği rızıktan yiyin diye, yeryüzünü sizin emrinize veren Odur." Mülk Sûresi, 67:15.
+# [Arapça] بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ وَ قُلِ الْحَمْدُ لِلّٰهِ الَّذ۪ى لَمْ يَتَّخِذْ وَلَدًا وَ لَمْ يَكُنْ لَهُ شَر۪يكٌ فِى الْمُلْكِ وَ لَمْ يَكُنْ لَهُ وَلِىٌّ مِنَ الذُّلِّ وَ كَبِّرْهُ تَكْب۪يرًا
+@@M2289
+"De ki: Hamd olsun o Allah'a ki evlât edinmekten münezzehtir, mülkünde ortağı bulunmaz ve hiçbir şeyden de âciz değildir ki yardımcıya ihtiyacı olsun. Ve hürmet ve tâzim ile Onun yüceliğini an." İsrâ Sûresi, 17:111.
+# [Arapça] وَ لِلّٰهِ الْمَثَلُ الْاَعْلٰى ﴿كَلُزُومِ الضِّيَٓاءِ الْمُح۪يطِ للِشَّمْسِ﴾
+@@M2290
+En yüce meseller Allah'a aittir. Kuşatıcı ışığın, güneşe lüzumu gibi...
+# [Arapça] اَلتَّحِيَّاتُ اَلْمُبَارَكَاتُ اَلصَّلَوَاتُ اَلطَّيِّبَاتُ لِلّٰهِ
+@@M2291
+"Bütün tahiyyeler, bütün mübarek şeyler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allah'a mahsustur." Buhari, Ezân: 148, 150, el-Amel Fi's-Salât: 4; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Muvatta', Nidâ': 53, 55; Müsned, 1:292, 376, 382-4:409.
+# [Arapça] اَلتَّحِيَّاتُ لِلّٰهِ
+@@M2292
+Bütün tahiyyeler (zîhayatların hayatlarıyla gösterdikleri tesbihat ve Yaratıcılarına takdim ettikleri fıtrî hediyeler) Allah'a mahsustur.
+# [Arapça] اَلطَّيِّبَاتُ
+@@M2293
+Kâmil insanların ve Allah'a yakın meleklerin nurlu ve yüksek ibadetleri.
+# [Arapça] فَاْلاِنْتِظَامَاتُ الْمَوْزُونَةُ
+@@M2294
+mizanlı intizamlar
+# [Arapça] وَاْلاِتِّزَانَاتُ الْمَنْظُومَةُ
+@@M2295
+nizamlı ittizanlar
+# [Arapça] وَالْحِكَمُ الْقَصْدِيَّةُ الْعَامَّةُ
+@@M2296
+kasdî hikmet-i âmme
+# [Arapça] وَالْعِنَايَاتُ الْمَخْصُوصَةُ الشَّامِلَةُ
+@@M2297
+mahsus inâyât-ı şâmile
+# [Arapça] وَالْاَقْضِيَّةُ الْمُنْتَظَمَةُ وَالْاَقْدَارُ الْمُثْمِرَةُ
+@@M2298
+muntazam kazâlar ve müsmir kaderler
+# [Arapça] وَاْلاٰجَالُ الْمُعَيَّنَةُ وَالْاَرْزَاقُ الْمُقَنَّنَةُ
+@@M2299
+muayyen eceller ve mukannen erzaklar
+# [Arapça] وَاْلاِتِّقَانَاتُ الْمُفَنَّنَةُ وَاْلاِهْتِمَامَاتُ الْمُزَيَّنَةُ
+@@M2300
+Düsturlarının sağlamlığıyla kâinattaki fenleri netice veren itkanat ve herşeyi süslendiren ihtimamat
+# [Arapça] وَاْلاِهْتِمَامَاتُ الْمُزَيَّنَةُ
+@@M2301
+her şeyi süslendiren ihtimamat
+# [Arapça] وَغَايَةُ كَمَالِ اْلاِنْتِظَامِ اْلاِتِّزَانِ اْلاِمْتِيَازِ الْمُطْلَقَاتِ فِى السُّهُولَةِ الْمُطْلَقَةِ وَخَلْقُ الْاَشْيَٓاءِ فِى الْكَثْرَةِ الْمُطْلَقَةِ مَعَ اْلاِتِّقَانِ الْمُطْلَقِ وَفِى السُّرْعَةِ الْمُطْلَقَةِ مَعَ اْلاِتِّزَانِ الْمُطْلَقِ وَفِى الْوُسْعَةِ الْمُطْلَقَةِ مَعَ كَمَالِ حُسْنِ الصَّنْعَةِ وَفِى الْبُعْدَةِ الْمُطْلَقَةِ مَعَ اْلاِتِّفَاقِ الْمُطْلَقِ وَفِى الْخِلْطَةِ الْمُطْلَقَةِ مَعَ اْلاِمْتِيَازِ الْمُطْلَقِ
+@@M2302
+Mutlak kolaylık içinde mutlak intizam, ittizan ve imtiyazın son derece kemâli; ve eşyanın mutlak çokluk içinde mutlak itkan ile, mutlak sür'at içinde mutlak ittizan ile, mutlak genişlik içinde kemâl-i hüsn-ü san'at ile, mutlak uzaklık içinde mutlak ittifak ile ve mutlak karışıklık içinde mutlak imtiyaz ile yaratılması.
+# [Arapça] اَللّٰهُ اَكْبَرُ مِنْ كُلِّ شَيْءٍ قُدْرَةً وَعِلْمًا اِذْ هُوَ الْمُر۪يدُ لِكُلِّ شَيْءٍ مَاشَٓاءَ اللّٰهُ كَانَ وَمَا لَمْ يَشَاْ لَمْ يَكُنْ اِذْ تَنْظ۪يمُ ا۪يجَادِ الْمَصْنُوعَاتِ ذَاتًا وَصِفَةً وَمَاهِيَّةً وَهُوِيَّةً مِنْ بَيْنِ اْلاِمْكَانَاتِ الْغَيْرِ الْمَحْدُودَةِ وَالطُّرُقِ الْعَق۪يمَةِ وَاْلاِحْتِمَالَاتِ الْمُشَوَّشَةِ وَسُيُولِ الْعَنَاصِرِ الْمُتَشَاكِسَةِ وَالْاَمْثَالِ الْمُتَشَابِهَةِ بِهٰذَا النِّظَامِ الْاَدَقِّ الْاَرَقِّ وَتَوْز۪ينُهَا بِهٰذَا الْم۪يزَانِ الْحَسَّاسِ الْجَسَّاسِ وَتَمْي۪يزُهَا بِهٰذِهِ التَّعَيُّنَاتِ الْمُزَيَّنَةِ الْمُنْتَظَمَةِ وَخَلْقُ الْمُخْتَلِفَاتِ الْمُنْتَظَمَاتِ الْحَيَوِيَّةِ مِنَ الْبَس۪يطِ الْجَامِدِ الْمَيِّتِ كَاْلاِنْسَانِ بِجِهَازَاتِهِ مِنَ النُّطْفَةِ وَالطَّيْرِ بِجَوَارِحِهِ مِنَ الْبَيْضَةِ وَالشَّجَرَةِ بِاَعْضَٓائِهَا مِنَ النُّوَاةِ وَالْحَبَّةِ تَدُلُّ عَلٰى اَنَّ كُلَّ شَيْءٍ بِاِرَادَتِهِ تَعَالٰى وَاِخْتِيَارِهِ وَقَصْدِهِ وَمَش۪يئَتِهِ سُبْحَانَهُ كَمَا اَنَّ تَوَافُقَ الْاَشْيَٓاءِ ف۪ى اَسَاسَاتِ الْاَعْضَٓاءِ النَّوْعِيَّةِ وَالْجِنْسِيَّةِ يَدُلُّ عَلٰى اَنَّ صَانِعَ تِلْكَ الْاَفْرَادِ وَاحِدٌ اَحَدٌ كَذٰلِكَ اَنَّ تَمَايُزَهَا بِالتَّشَخُّصَاتِ الْمُتَمَايِزَاتِ وَالتَّعَيُّنَاتِ الْمُنْتَظَمَةِ يَدُلُّ عَلٰى اَنَّ ذٰلِكَ الصَّانِعَ الْوَاحِدَ الْاَحَدَ فَاعِلٌ مُخْتَارٌ يَفْعَلُ مَا يَشَٓاءُ وَيَحْكُمُ مَا يُر۪يدُ
+@@M2303
+Allah, kudret ve ilim cihetiyle herşeyden büyüktür. Zira O, herşeyi dileyendir; Allah'ın dilediği olur, dilemediği olmaz. Çünkü masnuatın zat, sıfat, mahiyet ve hüviyet itibarıyla icadlarının; hadsiz imkânlar, neticesiz yollar, karışık ihtimaller, birbirine zıt unsurların selleri ve birbirine benzeyen misaller arasından bu en ince ve en latif nizamla tanzim edilmesi, bu hassas ve dikkatli mizanla tartılması, bu süslü ve muntazam taayyünlerle birbirinden temyiz edilmesi; ve muhtelif, muntazam, hayatlı varlıkların basit, camid ve ölü şeylerden yaratılması -cihazatıyla insanın nutfeden, azalarıyla kuşun yumurtadan, uzuvlarıyla ağacın çekirdek ve tohumdan yaratılması gibi- herşeyin Onun irade, ihtiyar, kasd ve meşietiyle olduğuna delâlet eder. Nasıl ki eşyanın nevî ve cinsî azaların esaslarında birbirine uygun olması, o fertlerin Sâni'inin Vâhid-i Ehad olduğuna delâlet eder; öyle de birbirinden farklı teşahhuslar ve muntazam taayyünlerle birbirinden ayrılmaları, o Vâhid-i Ehad Sâni'in dilediğini yapan, istediği gibi hükmeden bir Fâil-i Muhtar olduğuna delâlet eder.
+# [Arapça] بِسِرِّ مُشَاهَدَةِ غَايَةِ كَمَالِ اْلاِنْتِظَامِ اْلاِتِّزَانِ اْلاِمْتِيَازِ اْلاِتِّقَانِ الْمُطْلَقَاتِ مَعَ السُّهُولَةِ الْمُطْلَقَةِ فِى الْكَثْرَةِ وَ السُّرْعَةِ وَ الْخِلْطَةِ
+@@M2304
+Mutlak çokluk, sür'at ve karışıklık içinde mutlak kolaylıkla beraber mutlak intizam, ittizan, imtiyaz ve itkanın son derece kemâlinin müşahedesi sırrıyla.
+# [Arapça] وَ بِسِرِّ النُّورَانِيَّةِ وَ الشَّفَّافِيَّةِ وَ الْمُقَابَلَةِ وَ الْمُوَازَنَةِ وَ اْلاِنْتِظَامِ وَ اْلاِمْتِثَالِ
+@@M2305
+Nuraniyet, şeffafiyet, mukabele, muvazene, intizam ve imtisal sırrıyla.
+# [Arapça] وَبِسِرِّ اِمْدَادِ الْوَاحِدِيَّةِ وَ يُسْرِ الْوَحْدَةِ وَ تَجَلِّى الْاَحَدِيَّةِ
+@@M2306
+İmdad-ı vâhidiyet, yüsr-ü vahdet ve tecellî-i ehadiyet sırrıyla.
+# [Arapça] وَتَجَلِّى الْاَحَدِيَّةِ
+@@M2307
+Ehadiyetin tecellisi.
+# [Arapça] وَ بِسِرِّ الْوُجُوبِ وَ التَّجَرُّدِ وَ مُبَايَنَةِ الْمَاهِيَّةِ وَ بِسِرِّ عَدَمِ التَّقَيُّدِ وَ عَدَمِ التَّحَيُّزِ وَ عَدَمِ التَّجَزّ۪ى
+@@M2308
+Vücub, tecerrüd ve mübayenet-i mahiyet sırrıyla; adem-i takayyüd, adem-i tahayyüz ve adem-i tecezzî sırrıyla.
+# [Arapça] وَ بِسِرِّ اِنْقِلَابِ الْعَوَٓائِقِ وَ الْمَوَانِعِ اِلٰى حُكْمِ الْوَسَٓائِلِ الْمُسَهِّلَاتِ
+@@M2309
+Mânilerin ve engellerin (avâik ve mevâniin) kolaylaştırıcı vesileler hükmüne inkılâbı sırrıyla.
+# [Arapça] وَ بِسِرِّ اَنَّ الذَّرَّةَ وَ الْجُزْءَ وَ الْجُزْئِىَّ وَ النُّوَاةَ وَ اْلاِنْسَانَ لَيْسَتْ بِاَقَلَّ صَنْعَةً وَ جَزَالَةً مِنَ النَّجْمِ وَ الْكُلِّ وَ الْكُلِّىِّ وَ الشَّجَرِ وَ الْعَالَمِ
+@@M2310
+Zerrenin, cüz'ün, cüz'înin, çekirdeğin ve insanın; san'at ve cezalet itibarıyla yıldızdan, küllden, küllîden, ağaçtan ve âlemden aşağı olmaması sırrıyla.
+# [Arapça] قُلْ هُوَ اللّٰهُ اَحَدٌ اَللّٰهُ الصَّمَدُ
+@@M2311
+"De ki: O Allah birdir. O Allah'tır, Sameddir; herşey O'na muhtaç olduğu halde O hiçbir şeye muhtaç değildir." İhlâs Suresi, 112:1-2.
+# [Arapça] وَبِسِرِّ اَنَّ الْمُحَاطَ وَ الْجُزْئِيَّاتِ كَالْاَمْثِلَةِ الْمَكْتُوبَةِ الْمُصَغَّرَةِ اَوْ كَالنُّقَطِ الْمَحْلُوبَةِ الْمُعَصَّرَةِ فَلَا بُدَّ اَنْ يَكُونَ الْمُح۪يطُ وَ الْكُلِّيَّاتُ ف۪ى قَبْضَةِ خَالِقِ الْمُحَاطِ وَ الْجُزْئِيَّاتِ لِيُدْرِجَ مِثَالَهَا ف۪يهَا بِمَوَاز۪ينِ عِلْمِهِ اَوْ يُعَصِّرَهَا مِنْهَا بِدَسَات۪يرِ حِكْمَتِهِ
+@@M2312
+İhata edilen şeylerin ve cüz'iyatın, yazılmış küçültülmüş misaller yahut sağılıp süzülmüş noktalar gibi olması sırrıyla; öyle ise ihata eden şeylerin ve külliyatın da, o ihata edilenlerin ve cüz'iyatın Hâlıkının kabzasında bulunması lâzımdır ki, ilminin mizanlarıyla onların misalini onlara yerleştirsin veya hikmetinin düsturlarıyla onları onlardan süzüp çıkarsın.
+# [Arapça] وَ بِسِرِّ كَمَا اَنَّ قُرْاٰنَ الْعِزَّةِ الْمَكْتُوبَ عَلَى الذَّرَّةِ الْمُسَمَّاةِ بِالْجَوْهَرِ الْفَرْدِ بِذَرَّاتِ الْاَث۪يرِ لَيْسَ بِاَقَلَّ جَزَالَةً وَ خَارِقِيَّةَ صَنْعَةٍ مِنْ قُرْاٰنِ الْعَظَمَةِ الْمَكْتُوبِ عَلٰى صَح۪يفَةِ السَّمَٓاءِ بِمِدَادِ النُّجُومِ وَ الشُّمُوسِ كَذٰلِكَ اِنَّ وَرْدَ الزُّهْرَةِ لَيْسَتْ بِاَقَلَّ جَزَالَةً وَ صَنْعَةً مِنْ دُرِّىِّ نَجْمِ الزُّهْرَةِ وَ لَا النَّمْلَةُ مِنَ الْف۪يلَةِ وَ لَا الْمِكْرُوبُ مِنَ الْكَرْكَدَانِ وَ لَا النَّحْلَةُ مِنَ النَّخْلَةِ بِالنِّسْبَةِ اِلٰى قُدْرَةِ خَالِقِ الْكَائِنَاتِ فَكَمَا اَنَّ غَايَةَ كَمَالِ السُّرْعَةِ وَ السُّهُولَةِ ف۪ى ا۪يجَادِ الْاَشْيَٓاءِ اَوْقَعَتْ اَهْلَ الضَّلَالَةِ فِى اِلْتِبَاسِ التَّشْك۪يلِ بِالتَّشَكُّلِ الْمُسْتَلْزِمِ لِمُحَالَاتٍ غَيْرِ مَحْدُودَةٍ تَمُجُّهَا الْاَوْهَامُ كَذٰلِكَ اَثْبَتَتْ لِاَهْلِ الْهِدَايَةِ تَسَاوِىَ النُّجُومِ مَعَ الذَّرَّاتِ بِالنِّسْبَةِ اِلٰى قُدْرَةِ خَالِقِ الْكَائِنَاتِ جَلَّ جَلَالُهُ وَ لَٓا اِلٰهَ الَّا هُوَ اللّٰهُ اَكْبَرُ
+@@M2313
+Cevher-i ferd denilen zerre üzerine esir zerreleriyle yazılan Kur'ân-ı İzzetin, gök sahifesine yıldızlar ve güneşler mürekkebiyle yazılan Kur'ân-ı Azametten cezalet ve san'atın hârikalığı itibarıyla aşağı olmaması sırrıyla. Öyle de zühre çiçeği zühre yıldızının incisinden, karınca filden, mikrop gergedandan, arı da hurma ağacından, kâinatın Yaratıcısının kudretine nisbeten aşağı değildir. Nasıl ki eşyanın icadındaki sür'at ve kolaylığın son derece kemâli, dalâlet ehlini, vehimlerin dahi reddettiği sınırsız muhalleri gerektiren bir iltibasla teşkili teşekkül zannetmeye düşürmüşse; öyle de hidayet ehline, yıldızların zerrelerle kâinatın Yaratıcısının kudretine nisbeten eşit olduğunu ispat etmiştir.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى مَنْ اَرْسَلْتَهُ رَحْمَةً لِلْعَالَم۪ينَ وَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M2314
+Allah'ım! Âlemlere rahmet olarak gönderdiğin zâta salât ve selam et. Hamd âlemlerin Rabbine mahsustur.
+# [Arapça] تَخَلَّقُوا بِاَخْلَاقِ اللّٰهِ
+@@M2315
+Allah'ın ahlâkıyla ahlâklanınız. (bk. Mansur Ali Nâsıf, et-Tâc, 1:13 (Mukaddime); el-Cürcânî, et-Ta'rifât 1:564; İbni Kayyım el-Cevziyye, Medaricü's-Salikin 3:241; el-Gazâlî, İhyâu Ulûmi'd-Dîn 4:306; el-Gazâlî, el-Maksadü'l-Ensâ s. 150; el-Bikaî, Masrau't-Tasavvuf s. 240; et-Taberânî, el-Mu'cemü'l-Evsat 8:184; el-Hakîm et-Tirmizî, Nevâdiru'l-Usûl 2:284.)
+# [Arapça] اَلْوَاحِدُ لَا يَصْدُرُ اِلَّا عَنِ الْوَاحِدِ
+@@M2316
+Her birliği bulunan, yalnız birden sudûr edecektir. (bk. eş-Şehristanî, el-Milel ve'n-Nihal 2:124; el-îci, Kitabu'l-Mevakıf 2:589.)
+# [Arapça] اَلْوَاحِدُ لَا يَصْدُرُ عَنْهُ اِلَّا الْوَاحِدُ
+@@M2317
+Birden bir sudûr eder. (bk. eş-Şehristanî, el-Milel ve'n-Nihal 2:187; el-îci, Kitabu'l-Mevakıf 2:689-690.)
+# [Arapça] وَ اِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪
+@@M2318
+"Hiçbir şey yoktur ki Allah'ı hamd ile tesbih etmesin." İsrâ Sûresi, 17:44.
+# [Arapça] فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللّٰهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقٰى لَا نْفِصَامَ لَهَا وَاللّٰهُ سَم۪يعٌ عَل۪يمٌ
+@@M2319
+"Kim tâğûtu tanımayıp Allah'a inanırsa, kopmak bilmeyen sapasağlam bir kulpa yapışmıştır. Allah, hakkıyla işitendir, hakkıyla bilendir." Bakara Sûresi, 2:256.

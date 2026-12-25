@@ -1,0 +1,214 @@
+# PARÇA 00_meal_044 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] لَط۪يفُ الْمَزَايَا وَ النُّقُوشِ ف۪ى صُنْعِه۪ ٭ هُوَ الْفَاطِرُ الْوَدُودُ لَهُ الْحُسْنُ وَ الْبَهَٓاءُ
+@@M2656
+San’atının nakışlarında ve vasıflarında görünen Onun lûtfudur. Fâtır Odur, Vedûd O; mahlûkattaki bütün hüsün ve güzellikler Onundur.
+# [Arapça] جَل۪يلُ الْمَرَايَا وَ الشُّؤُنِ ف۪ى خَلْقِه۪ ٭ هُوَ الْمَلِكُ الْقُدُّوسُ لَهُ الْعِزُّ وَ الْكِبْرِيَٓاءُ
+@@M2657
+Mevcudat aynalarında ve mahlûkatının keyfiyâtında tezahür eden Onun celâlidir. Melik Odur, Kuddûs O; izzet ve kibriyâ da Ona aittir.
+# [Arapça] بَد۪يعُ الْبَرَايَا نَحْنُ مِنْ نَقْشِ صُنْعِه۪ ٭ هُوَ الدَّٓائِمُ الْبَاق۪ى لَهُ الْمُلْكُ وَ الْبَقَٓاءُ
+@@M2658
+Mahlûkatını acaib-i san’at içinde icad eden Odur; biz de Onun san’atının nakışlarıyız. Dâim Odur, Bâkî O; mülk ve bekà Onundur.
+# [Arapça] كَر۪يمُ الْعَطَايَا نَحْنُ مِنْ رَكْبِ ضَيْفِه۪ ٭ هُوَ الرَّزَّاقُ الْكَاف۪ى لَهُ الْحَمْدُ وَ الثَّنَٓاءُ
+@@M2659
+O atâsında pek kerîmdir; biz de Onun misafir kàfilelerindeniz. Rezzâk Odur, her hâcete Kâfi O; hamd ve senâ Ona mahsustur.
+# [Arapça] جَم۪يلُ الْهَدَايَا نَحْنُ مِنْ نَسْجِ عِلْمِه۪ ٭ هُوَ الْخَالِقُ الْوَاف۪ى لَهُ الْجُودُ وَ الْعَطَٓاءُ
+@@M2660
+Rahmet hediyelerinde görünen Onun cemâlidir. Biz de Onun ilminin mensucatındanız. Hâlık Odur, Vâfî O; cûd ve atâ Onundur.
+# [Arapça] سَم۪يعُ الشَّكَايَا وَ الدُّعَٓاءِ لِخَلْقِه۪ ٭ هُوَ الرَّاحِمُ الشَّاف۪ى لَهُ الشُّكْرُ وَ الثَّنَٓاءُ
+@@M2661
+Mahlûkatının şikâyet ve duâlarını işiten Odur. Merhamet eden O, şifâ veren O; şükür ve senâ Ona mahsustur.
+# [Arapça] غَفُورُ الْخَطَايَا وَ الذُّنُوبِ لِعَبْدِه۪ ٭ هُوَ الْغَفَّارُ الرَّح۪يمُ لَهُ الْعَفْوُ وَ الرِّضَٓاءُ
+@@M2662
+Kullarının hatâ ve günahlarını bağışlayan da Odur. Gaffâr Odur, Rahîm O; af da, rızâ da Ondandır.
+# [Arapça] لَا تَتَفَرَّقُوا
+@@M2663
+“Bölünmeyin, ayrılığa düşmeyin.” Şûrâ Sûresi, 42:13.
+# [Arapça] عَلٰى اَنَّ كَمَالَ الْحُرِّيَّةِ اَنْ لَا يَتَفَرْعَنْ وَ اَنْ لَا يَسْتَهْزِىَٔ بِحُرِّيَّةِ غَيْرِهِاِنَّ الْمُرَادَ حَقٌّ لٰكِنَّ الْمُجَاهَدَةَ لَيْسَتْ فِى سَبِيلِهَا
+@@M2664
+Hürriyetin kemâli, firavunluk taslamamak ve başkasının hürriyetini hafife almamaktır. Murad haktır; fakat mücahede o yolda değil...
+# [Arapça] حُرِّيَّةٌ حَرِّيَّةٌ بِالنَّارِ لِاَنَّهَا تَخْتَصُّ بِالْكُفَّارِ
+@@M2665
+Hürriyet, ateşe lâyıktır, çünkü o ancak kâfirlere hastır.
+# [Arapça] حُرِّيَّةٌ عَطِيَّةُ الرَّحْمٰنِ اِذْ اَنَّهَا خَاصِّيَّةُ اْلاِيمَانِ
+@@M2666
+Hürriyet Rahmân'ın ihsânıdır, zira o imanın bir hassası ve seçkin bir özelliğidir.
+# [Arapça] عَاجِلاً
+@@M2667
+Hemen, şimdi.
+# [Arapça] آجِلاً
+@@M2668
+Sonra, bilahare.
+# [Arapça] وَسَيَاْخُذُ اْلاِسْلاَمُ بِيَمِينِهِ مِنَ الْحُجَّةِ سَيْفًا صَارِمًا جَزَّارًا مُهَنَّدًا وَبِشِمَالِهِ مِنَ الْحُرِّيَّةِ لِجَامَ فَرَسٍ عَرَبِىٍّ مُشْرِقِ اللَّوْنِ فَالِقًا بِفَأْسِهِ وَقَوْسِهِ رُؤُسَ اْلاِسْتِبْدَادِ الَّذِي بِهِ انْدَرَسَ بَسَاتِينُنَا
+@@M2669
+Sağlam, keskin ve bilenmiş hüccetten kılıcı sağ eline ve hürriyeti de, parlak renkli Arap atının dizgini gibi sol eline alacak olan İslâm, bağ ve bahçelerimizin kökünü kurutan istibdadın başını parçalayacaktır.
+# [Arapça] عَلٰى رَغْمِ اَنْفِ اَبِى الْيَاْسِ
+@@M2670
+Ümitsizliğin babasının burnu yere sürtmesine rağmen...
+# [Arapça] فَكُلُّ اٰتٍ قَرِيبٌ
+@@M2671
+"Her gelecek (uzak da olsa) yakındır." İbn Mâce, Mukaddime, 7:46
+# [Arapça] لَا تَتَّخِذُوا الْيَهُودَ وَ النَّصَارٰى اَوْلِيَاءَ
+@@M2672
+“Yahudileri ve Hıristiyanları dost edinmeyin.” Mâide Sûresi, 5:51.
+# [Arapça] مَنْ اٰذٰى ذِمِّيًّا
+@@M2673
+"Kim zimmî olan birine eziyet ederse..." Hadis-i şerifin devamı فَاَناَ خَصْمُهُ şeklindedir. Yani, "Ben onun hasmı olurum." el-Münâvî, Feyzü'l-Kadîr: 6:19, hadis no: 8270.
+# [Arapça] اَلْكَاسِبُ حَبِيبُ اللّٰهِ
+@@M2674
+Çalışıp kazanan, Allah'ın sevdiği bir kuldur.
+# [Arapça] مِنْ حَيْثُ هِىَ مَزْرَعَةُ اْلاٰخِرَةِ
+@@M2675
+Âhiretin tarlası olması...
+# [Arapça] بِقَاعِدَةِ اَنَّ زَيْنَ عَيْنِ الرِّضَا حُسْنُ النَّظَرِ بِاللُّطْفِ وَالشَّفْقَةِ وَاَنَّ نُورَ الْفُؤَادِ بِالرِّفْقِ وَالرَّحْمَةِ وَلَقَدْ سَمٰى عَلَى الْحَقِّ بِاِقْدَامِ التَّوْفِيقِ وَسَعِدَ مَنِ اخْتَارَ اْلاِسْتِضَاءَ بِمِصْبَاحِ ﴿اَنَا عِنْدَ حُسْنِ ظَنِّ عَبْدِى بِى﴾
+@@M2676
+Şu kaideye binaendir ki: Hoşgören gözün ziyneti, lütuf ve şefkatle hüsn-ü nazar etmekte ve kalbin nuru dahi rıfk ve rahmettedir. Hakka tevfikle (başarı ihsanıyla) çıkılır. “Kulum Beni nasıl tanırsa, onunla öyle muamele ederim.” (Buharî, Tevhid: 15, 35; Müslim, Tevbe: 1) misbahıyla aydınlanmayı ihtiyar eden, saadete erişir.
+# [Arapça] وَلَقَدْ قَعَدَتِ الْهِمَّةُ بِتِلْكَ النُّقْطَةِ وَلَمْ تَقْتَدِرْ عَلَى النُّهُوضِ وَلَقَدْ شَوَّشَتْ طَنْطَنَةُ الْاَغْرَاضِ صَدَاءَ مُوسِيقَةِ الْحُرِّيَّةِ .. وَلَقَدْ تَقَلَّصَتِ الْمَشْرُوطِيَّةُ مُنْحَصِرَةً اِسْمًا عَلٰى قَلِيلِينَ فَتَفَرَّقَتْ عَنْهَا حُمَاةُ ذِمَارِهَا
+@@M2677
+Himmet bu noktada kaldı, mukavemete güç yetiremedi. Garazların tantanası dahi hürriyet musikisinin sadasını müşevveş etti. Meşrutiyet ise, isme münhasır olarak, ekalliyetin üzerine kaldı ve baştan beri onun şeref ve haysiyetini müdafaa edenler ondan ayrıldılar.
+# [Arapça] وَلَوْ مِنَ الشَّاهِدِ عَلٰى طَيْفِ الضَّيْفِ
+@@M2678
+Misafirin hayali üzerinden yapılan müşahede kabilinden olsa bile...
+# [Arapça] فَفَتَحْنَا السَّمْعَ لِكَلَامِكَ فَمَرْحَبًا بِهِ
+@@M2679
+Sözüne kulağımızı açtık. Hoş geldi safâ geldi.
+# [Arapça] اُنْظُرْ كَيْفَ اَطَالُوا فِيمَا لَا يَلْزَمُ وَكُلَّمَا اَضَائَتْ لَهُمُ السَّعَادَةُ اَثْنَوْا عَلٰى مَنْ سَادَهُمْ وَكُلَّمَا اَظْلَمَ عَلَيْهِمْ شَتَمُوا الزَّمَانَ
+@@M2680
+Bak, gereksiz şeylerin içinde nasıl da kalakaldılar. Ne zaman saadet önlerini aydınlatsa reislerini överler; ne zaman da üzerlerine karanlık çökse zamanı kötülerler.
+# [Arapça] وَلَوْلَا خِلَالُ سُنَّةِ الشِّعْرِ مَا دَرٰى ٭ بُنَاةُ الْمَعَالِى كَيْفَ تُبْنَى الْمَكَارِمُ
+@@M2681
+Şiirin koyduğu o kaide ve yollar olmasaydı, yüce şeyleri yapan ustalar o şeylerin nasıl yapılacağını bilemezlerdi (Suriyeli Ebû Temâm).
+# [Arapça] اِنَّ رِكْسَهُمْ يَغْلِبُ طَاهِرَنَا
+@@M2682
+Onların kirlisi, bizim temizimize (Tahir'e) galebe ediyor.
+# [Arapça] حَقِيقَتِ كَتْم نَمِى كُنَمْ بَرَاىِ دِلِ عَامِى چَنْد
+@@M2683
+Bazı avamın hatırı için hakikatın hatırını kırmayacağım.
+# [Arapça] فَاسْئَلْ وَلَا تَجِدْ بِهِ خَبِيرًا
+@@M2684
+Sor, fakat ondan haberdâr olanı bulamazsın.
+# [Arapça] حَبَّذَا وَنِعْمَتْ اِنْ لَمْ تَذْهَبْ غَائِضَةً بَلْ فَاضَتْ اِلٰى تِلْكَ الْخَزِينَةِ
+@@M2685
+Eğer o su çekilip gitmez de, bu hazineye dökülüp taşarsa ne âlâ!
+# [Arapça] اَجَلْ اِنَّ فِيكُمْ ذَكَاوَةً اِنَّمَا تَتَزَاهَرُ بِالزَّكَاةِ
+@@M2686
+Sizde öyle bir zekâ var ki, ancak zekât ile çiçek açar.
+# [Arapça] وَقَدْ قَطَعَ الطَّرِيقَ عَلَى الشَّقَاوَةِ هٰذَا الْمَيَلَانُ
+@@M2687
+İşte bu meyelân, şakîliğin yolunu kesmiştir.
+# [Arapça] كَمَثَلِ حَبَّةٍ اَنْبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ
+@@M2688
+"Bir daneye benzer ki, ondan yedi başak sümbüllenir; her bir başakta da yüz dane bulunur." Bakara Sûresi, 2:261.
+# [Arapça] قَدْ اَكَلَ الدَّهْرُ عَلَيْهَا وَ شَرِبَ
+@@M2689
+Zaman, işte şu âdetin sırtından yiyip içti.
+# [Arapça] اَلْمِلَّةُ بَاقِيَةٌ وَمَا اَمَدَّهَا وَالْفَرْدُ فَانِى وَمَا يَتَمَثَّلُهُ
+@@M2690
+Millet ve millete destek veren şey bâkîdir. Birey ve bireyi temsil eden şey de fânîdir.
+# [Arapça] مَا تَقُولُ فِى اْلاِحْسَانَاتِ الشَّخْصِيَّةِ فِى السَّلَفِ اُمَنَاءِ اْلاُمَّةِ وَرُشَدَاءِهَا وَسُيُوفِ الدَّوْلَةِ وَصَلَاحِهَا تَجَلَّتِ الْعُبُوسِيَّةُ بِمَكَارِمِهَا بِاِهْدَاءِ عَشَرَةِ دَنَانِيرَ لِشِعْرٍ لَا يُوَازِنُ شَعِيرَةً
+@@M2691
+Ümmetin emin ve reşid kişileri, devletin de kılıç ve salâhı olan selefin, bir arpa tanesi etmeyen bir şiire on dinar bağışta bulunmak gibi ihsanat-ı şahsiyelerinde ortaya çıkan ekşi duruma ne dersin?
+# [Arapça] فِيهِ مَا فِيهِ... مَعَ اَنَّهَا بِالنِّهَايَةِ قَدِ انْجَرَّتْ اِلَى النَّوْعِ وَالْمِلَّةِ لِاَنَّ اللِّسَانَ الَّذِى خَدَمَهُ الشِّعْرُ خَيْطُ الْمِلِّيَّةِ مَعَ اَنَّ هٰذَا الزَّمَانَ هُوَ الَّذِى كَشَفَ عَنْ اِحْتِيَاجِ الْمِلِّيَّةِ وَفَتَحَ الْبَابَ لِهٰذَا الْمَقْصَدِ الْعَالِى
+@@M2692
+Buna bakmak lâzım... Bununla beraber bu bağışlar, nev'e ve millete döner; çünkü şiirin hizmet ettiği lisân, milliyetin ipidir. Nitekim bu zaman, milliyet ihtiyacını ortaya çıkarmış ve bu maksad-ı âlinin kapısını açmıştır.
+# [Arapça] نَعَمْ اَنَّ بَيْنَهُمْ حُمَاةً لِلْمِلِّيَّةِ فَنَشْكُرُهُمْ وَ مُتَكَاسِلِينَ فَنَشْكُوهُمْ وَ مُتَحَيِّرِينَ فَنُرْشِدُهُمْ وَ اَمْوَاتًا فَنُحَافِظُ عَلٰى مِيرَاثِهِمْ لِئَلَّا يَاْخُذَهُ مَنْ
+@@M2693
+Evet, aralarında milliyetin hâmîleri var, onlara teşekkür ederiz; tembeller var, onlardan şikâyet ederiz; şaşkınlar var, onları irşad ederiz; ölmüşler var, miraslarını muhafaza ederiz, tâ yeni çıkmalar almasınlar.
+# [Arapça] وَلَقَدِ انْتَقَشَ فِى سُوَيْدَاءِ قُلُوبِهِمِ الطَّاهِرَةِ الصِّبْغَةُ الرَّبَّانِيَّةُ وَ فِى خَلَدِهِمْ ضِيَاءُ الْحَقِيقَةِ
+@@M2694
+Gerçekten onların temiz kalblerinin merkezine sıbğa-i Rabbâniye ve gönüllerine de hakikatin ziyası nakşolunmuştur.
+# [Arapça] نَدِيمَانْ بَادَهَا خُورْدَنْد رَفْتَنْد تَهِى خُمْخَانَهَا كَرْدَنْدُ و رَفْتَنْد
+@@M2695
+Âşıklar şarabı içip gittiler; şarap mahzenini boşaltıp gittiler.
+# [Arapça] فَتَاَسُّفًا قَدْ اَسَاؤُا مُتَّكِئِينَ وَتَكَاسَلُوا فِى خِدْمَتِهِمْ فَحِينَئِذٍ اُرِيدُ تَحْوِيلَ هِمَمِهِمْ اِلٰى مَجْرَيهَا الْحَقِيقِىِّ الْقَدِيمِ
+@@M2696
+Maatteessüf, onlar oturmakla kötülük ettiler ve hizmetlerinde tembellik gösterdiler. Şimdi ben onların himmetlerini eski ve hakikî mecrâsına yöneltmek istiyorum.
+# [Arapça] ِلَانَّ اْلاِسْتِبْدَادَ كَانَ مَانِعًا لِْ۫لاِتِّحَادِ فَكُنْتُ سَكَتُّ عَلٰى جَمْرِ الْغَضٰى
+@@M2697
+Çünkü istibdad, ittihada mâni idi. Ben de kor üstünde duruyor ve sükût ediyordum!
+# [Arapça] اَلَّا تَخَافُ اَنْ تُصِيبَهُمْ بِجَهَالَةٍ فَتُصْبِحَ عَلٰى مَا فَعَلْتَ مِنَ النَّادِمِينَ
+@@M2698
+Cahillikle onlara dokunup da yaptığına pişman olmaktan hiç korkmaz mısın?
+# [Arapça] اِنَّ الْمَوْلٰى جَلَّ جَلَالُهُ قَدْ وَسَمَ بِقُدْرَتِهِ عَلٰى جِبَاهِهِمِ الرَّفِيعَةِ نَقْشَ الْحَقِيقَةِ وَمُرَادِى اَنْ اُرْشِدَ مَنْ طَاشَ فَهْمُهُ مِنْ ذٰلِكَ النَّقْشِ
+@@M2699
+Mevlâ (celle celâluhu) onların yüksek alınlarına nakş-ı hakikati resmetmiştir. Benim muradım ise, bu nakşın mânâsını anlamakta zorlanan kimseleri irşad etmektir.
+# [Arapça] لَا يُؤْمِنُ اَحَدُكُمْ حَتّٰى يُحِبَّ لِاَخِيهِ مَا يُحِبُّ لِنَفْسِهِ
+@@M2700
+"Sizden hiçbiriniz kendisi için istediğini din kardeşi için istemedikçe tam iman etmiş olamaz." Müslim, İman: 71, 72; Buharî, İman: 7; Tirmizî, Kıyâme: 59; Nesâî, İman: 19, 33; İbn-i Mâce, Mukaddime: 9, Cenâiz: 1; Dârimî, İsti'zân: 5, Rikâk: 29; Müsned, 1:89, 3:176, 206, 251, 272, 278, 289.
+# [Arapça] اِنَّمَا الْاَعْمَالُ بِالنِّيَّاتِ مَا لَا يُدْرَكُ كُلُّهُ لَا يُتْرَكُ كُلُّهُ اَلْمَلَامُ عَلٰى مَنِ اتَّبَعَ الْهَوٰى وَالسَّلَامُ عَلٰى مَنِ اتَّبَعَ الْهُدٰى
+@@M2701
+“Ameller niyetlere göredir.” Buharî, Bed’ü’l-Vahy: 1, İman: 41, Nikâh: 5, Talâk: 11, Menâkıbu’l-Ensâr: 45, Itk: 6, İman: 23, Hıyel: 1; Müslim, İmâra: 155; Ebû Dâvud, Talâk: 11; Tirmizî, Fedâilü’l-Cihâd: 16; Nesâî, Tahâra: 50, Talâk: 24, Eymân: 19; İbn-i Mâce, Zühd: 26; Müsned: 1:25, 43. * Birşey bütünüyle elde edilmezse, tamamen de terk edilmez. * Bütün levm ve itâb ve nefret, hevâ ve hevese tâbi olanlara olsun. Selâm ve selâmet, hüdâya tâbi olanlar üstüne olsun.
+# [Arapça] وَمَنْ لَمْ يَحْكُمْ بِمَا اَنْزَلَ اللّٰهُ
+@@M2702
+"Her kim Allah'ın indirdiğiyle hükmetmezse (yani tasdik etmezse, işte onlar kâfirlerin ta kendisidir.)" Mâide Sûresi, 5:44.
+# [Arapça] مَنْ لَمْ يَحْكُمْ
+@@M2703
+Her kim hükmetmezse.
+# [Arapça] مَنْ لَمْ يُصَدِّقْ
+@@M2704
+Her kim tasdik etmezse.
+# [Arapça] فَرُدُّوا الْاَمَانَاتِ اِلٰى اَهْلِهَا
+@@M2705
+Emanetleri ehline verin.
+# [Arapça] مَا تَقُولُ فِى حَقِّ هٰذِهِ الْحُرِّيَّةِ الْعُثْمَانِيَّةِ وَ الْمَدَنِيَّةِ الْاَوْرُوبَائِيَّةِ
+@@M2706
+Osmanlı hükûmetindeki hürriyete ne diyorsun ve Avrupa hakkında fikrin nedir?
+# [Arapça] وَيَضْرِبُ اللّٰهُ الْاَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ ٭ وَ تِلْكَ الْاَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ
+@@M2707
+"Öğüt alsınlar diye Allah insanlara misaller getirir." İbrahim Sûresi, 14:25 • "İşte misaller! Biz onları insanlara düşünsünler diye veriyoruz." Haşr Sûresi, 59:21.
+# [Arapça] لَوْ كَانَ ف۪يهِمَٓا اٰلِهَةٌ اِلَّا اللّٰهُ لَفَسَدَتَا ٭ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَ اِلَيْهِ الْمَص۪يرُ
+@@M2708
+"Eğer göklerde ve yerde Allah'tan başka ilâhlar olsaydı, ikisi de harap olup giderdi." Enbiyâ Sûresi, 21:22. "Allah'tan başka ibadete lâyık hiçbir ilâh yoktur. O birdir ve hiçbir şeriki yoktur. Mülk umumen Onundur; hamd bütünüyle Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölüm ârız olmayan Hayy-ı Ezelîdir. Bütün hayır Onun elindedir. Onun kudreti herşeye yeter. Herkesin ve herşeyin dönüşü de Onadır." Buharî, Ezân 155, Teheccüd 21, Umre 12, Cihad 133, Bed'ü'l-Halk 11, Mağâzî 29, Daavât 18, 52, Rikâk 11, I'tisâm 3; Müslim, Zikir 28, 30, 74, 75, 76, Vitir 24, Cihad 158, Edeb 101; Tirmizî, Mevâkıt 108, Hac 104, Daavât 35, 36; Nesâî, Sehiv 83-86, Menâsik 163, 170, Îmân 12; İbni Mâce, Ticârât 40, Menâsik 84, Edeb 58, Dua 10, 14, 16; Ebû Dâvud, Menâsik 56; Dârîmî, Salât 88, 90, Menâsik 34, İsti'zân 53, 57; Muvatta', Hac 127, 243, Kur'ân 20, 22
+# [Arapça] فَسُبْحَانَ مَنْ تَحَيَّرَ ف۪ي صُنْعِهِ الْعُقُولُ
+@@M2709
+Sanatında akılların hayrete düştüğü Allah, her türlü kusur ve noksandan uzaktır.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَ سَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ سِرَاجِ وَحْدَتِكَ ف۪ى كَثْرَةِ مَخْلُوقَاتِكَ وَ دَلَّا لِ وَحْدَانِيَّتِكَ ف۪ى مَشْهَرِ كَٓائِنَاتِكَ وَ عَلٰى اٰلِهِ وَ صَحْبِهِ اَجْمَع۪ينَ
+@@M2710
+Allahım! Mahlûkatının kesret daireleri içinde sirâc-ı vahdetin ve kâinatının meşherinde dellâl-ı vahdâniyetin olan Efendimiz Muhammed'e ve bütün âl ve ashabına salât ve selâm olsun
+# [Arapça] اَللّٰهُمَّ صَلِّ عَلٰى شَمْسِ سَمَٓاءِ الرِّسَالَةِ وَ قَمَرِ فَلَكِ النُّبُوَّةِ وَ عَلٰى اٰلِهِ وَ صَحْبِهِ نُجُومِ الْهُدٰى لِمَنِ اهْتَدٰى
+@@M2711
+Allahım! Risalet semâsının güneşi ve nübüvvet feleğinin ayı olan zât ile, doğru yola erişenlerin hidayet yıldızları olan âl ve ashabına salât et.
+# [Arapça] اَللّٰهُمَّ يَا رَبَّ السَّمٰوَاتِ وَ الْاَرْضِ زَيِّنْ قُلُوبَ كَاتِبِ هٰذِهِ الرِّسَالَةِ وَ رُفَقَٓائِهِ بِنُجُومِ حَقَٓائِقِ الْقُرْاٰنِ وَ اْلا۪يمَانِ اٰم۪ينَ
+@@M2712
+Ey göklerin ve yerin Rabbi olan Allahım! Bu risalenin kâtibi ile arkadaşlarının kalblerini Kur'ân ve iman hakikatlerinin yıldızlarıyla süslendir. Âmin.
+# [Arapça] لَيْسَ لِْ۫لاِنْسَانِ اِلَّا مَا سَعٰى ٭ كُلُوا وَ اشْرَبُوا وَ لَا تُسْرِفُوا
+@@M2713
+“İnsan için ancak çalıştığının karşılığı vardır.” Necm Sûresi, 53:39 • “Yiyin, için, fakat israf etmeyin.” A'râf Sûresi, 7:31.
+# [Arapça] يَٓا اَيُّهَا الَّذ۪ينَ اٰمَنُٓوا اَط۪يعُوا اللّٰهَ وَ اَط۪يعُوا الرَّسُولَ وَ اُولِى الْاَمْرِ مِنْكُمْ
+@@M2714
+"Ey îmân edenler! Allah'a itaat edin; Peygambere ve sizden olan idarecilere de itaat edin." Nisâ Sûresi, 4:59.
+# [Arapça] اَلْمُبَارَكَاتُ لِلّٰهِ
+@@M2715
+Bütün mübarekler: suyun katreleri, çekirdekler, tohumlar Allah'a mahsustur.
+# [Arapça] اَلصَّلَوَاتُ لِلّٰهِ
+@@M2716
+Bütün dualar, ricalar, şükürler, namazlar Allah'a mahsustur.
+# [Arapça] اَلسَّلَامُ عَلَيْنَا وَ عَلٰى عِبَادِ اللّٰهِ الصَّالِح۪ينَ
+@@M2717
+Bize ve Allah'ın salih kullarına selâm olsun.
+# [Arapça] اَلسَّلَامُ عَلَيْكُمْ
+@@M2718
+Allah'ın selâmı üzerinize olsun.
+# [Arapça] وَاُزْلِفَتِ الْجَنَّةُ لِلْمُتَّق۪ينَ ٭ وَبُرِّزَتِ الْجَح۪يمُ لِلْغَاو۪ينَ
+@@M2719
+"Cennet, Allah'a karşı gelmekten sakınanlara yaklaştırılacak. Cehennem de azgınlara gösterilecek ve onlara, 'Allah'ı bırakıp da tapmakta olduklarınız nerede? Size yardım ediyorlar mı veya kendilerini kurtarabiliyorlar mı?' denilecek." Şuarâ Sûresi, 26:90-91.
+# [Arapça] اَلَٓا اِنَّ اَوْلِيَٓاءَ اللّٰهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ٭ اَلَّذ۪ينَ اٰمَنُوا وَكَانُوا يَتَّقُونَ ٭ لَهُمُ الْبُشْرٰى فِى الْحَيٰوةِ الدُّنْيَا وَفِى اْلاٰخِرَةِ لَا تَبْد۪يلَ لِكَلِمَاتِ اللّٰهِ ذٰلِكَ هُوَ الْفَوْزُ الْعَظ۪يمُ
+@@M2720
+"Bilin ki, Allah'ın dostları için ne bir korku vardır, ne de onlar mahzun olurlar. "Onlar îmân eden ve Allah'ın emir ve yasaklarına karşı gelmekten sakınan takvâ ehlidir. "Dünya hayatında da, âhirette de onlar için müjde vardır. Allah'ın sözlerinde değişiklik olmaz. En büyük ödül işte budur." Yûnus Sûresi, 10:62-64.
+# [Arapça] اَسْتَغْفِرُ اللّٰهَ
+@@M2721
+"Allah'tan bağışlama dile. Şüphesiz Allah, çok bağışlayandır, çok merhamet edendir." Nisâ Sûresi, 4:106.
+# [Arapça] سُبْحَانَ اللّٰهِ
+@@M2722
+"Sübhanallah"
+# [Arapça] لَا حَوْلَ وَلَا قُوَّةَ اِلَّا بِاللّٰهِ
+@@M2723
+Allah'ın kudret ve gücünden başka kudret ve güç yoktur.
+# [Arapça] مَنْ جَٓاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ اَمْثَالِهَا وَمَنْ جَٓاءَ بِالسَّيِّئَةِ فَلَا يُجْزٰٓى اِلَّا مِثْلَهَا
+@@M2724
+"Kim bir iyilik yaparsa, ona on katı vardır. Kim de bir kötülük yaparsa, o da sadece o kötülüğün misliyle cezalandırılır ve onlara zulmedilmez." En'âm Sûresi, 6:160.
+# [Arapça] وَمَا خَلَقْتُ الْجِنَّ وَاْلاِنْسَ اِلَّا لِيَعْبُدُونِ ٭ مَٓا اُر۪يدُ مِنْهُمْ مِنْ رِزْقٍ وَ مَٓا اُر۪يدُ اَنْ يُطْعِمُونِ ٭ اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَت۪ينُ
+@@M2725
+"Cinleri ve insanları ancak Bana ibadet etsinler diye yarattım. Ben onlardan bir rızık istemiyorum; Beni doyurmalarını da istemiyorum. Şüphesiz ki rızık veren, mutlak kudret ve kuvvet sahibi olan ancak Allah'tır." Zâriyât Sûresi, 51:56-58.
+# [Arapça] نُورٌ عَلٰى نُورٍ
+@@M2726
+Nûr üstüne nûr.

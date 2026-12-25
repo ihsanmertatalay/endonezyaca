@@ -1,0 +1,223 @@
+# PARÇA 00_meal_021 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اِنَّ لِلّٰهِ اَنْ يَخْتَبِرَ عَبْدَهُ وَ لَيْسَ لِلْعَبْدِ اَنْ يَخْتَبِرَ رَبَّهُ
+@@M1055
+Maverdî, Edebüd-Dünyâ ved-Dîn s. 12; Mamer b. Râşid, el-Câmi 11:113; Ebû Nuaym, Hilyetül-Evliyâ 4:12; İbnül-Cevzî, Telbîsü İblîs 1:344; İbni Hacer, el-İsâbe 4:764.
+# [Arapça] وَمَا عَلَى الرَّسُولِ اِلَّا الْبَلَاغُ
+@@M1056
+"Peygambere düşen, ancak tebliğ etmekten ibarettir." Nur Sûresi, 24:54.
+# [Arapça] اِنَّكَ لَا تَهْد۪ى مَنْ اَحْبَبْتَ وَلٰكِنَّ اللّٰهَ يَهْد۪ى مَنْ يَشَٓاءُ
+@@M1057
+"Sen sevdiğin kimseyi hidayete erdiremezsin. Ancak Allah dilediğine hidayet verir." Kasas Sûresi, 28:56.
+# [Arapça] طُوبٰى لِمَنْ عَرَفَ حَدَّهُ وَلَمْ يَتَجَاوَزْ طَوْرَهُ
+@@M1058
+Buhârî, et-Tarihul-Kebîr 3:338; Taberânî, el-Mucemül-Kebîr 5:71; Beyhâkî, es-Sünenül-Kübrâ 4:182.
+# [Arapça] هَلَكَ النَّاسُ اِلَّا الْعَالِمُونَ وَهَلَكَ الْعَالِمُونَ اِلَّا الْعَامِلُونَ وَهَلَكَ الْعَامِلُونَ اِلَّا الْمُخْلِصُونَ وَالْمُخْلِصُونَ عَلٰى خَطَرٍ عَظ۪يمٍ
+@@M1059
+"İnsanlar helâk oldu-âlimler müstesna. Âlimler de helâk oldu-ilmiyle amel edenler müstesna. Amel edenler de helâk oldu-ihlâs sahipleri müstesna. İhlâs sahiplerine gelince, onlar da pek büyük bir tehlike ile karşı karşıyadırlar." bk. Aclûnî, Keşfül-Hafâ 2:415; Gazâlî, İhyâu Ulûmid-Dîn 3:414,4:179, 362.
+# [Arapça] وَ مَا اَنَا بِالْبَاغ۪ى عَلَى الْحُبِّ رِشْوَةً ضَع۪يفٌ هَوًى يُبْغٰى عَلَيْهِ ثَوَابٌ
+@@M1060
+bk. İbni Kays, Kurad-Dayf 1:95, 207; ez-Zehebî, Târihul-İslâm 103.
+# [Arapça] وَلَا تَاْكُلُوا مِمَّا لَمْ يُذْكَرِ اسْمُ اللّٰهِ عَلَيْهِ
+@@M1061
+"Üzerine Allahın adı zikredilmeyen şeylerden yemeyin!" Enâm Sûresi, 6:121.
+# [Arapça] فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ٭ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ
+@@M1062
+"Kim zerre kadar bir iyilik yaparsa onun mükâfâtını görür. Kim zerre kadar bir kötülük yaparsa onun cezasını görür." Zilzâl Sûresi, 99:7-8.
+# [Arapça] كُلُوا وَ اشْرَبُوا وَ لَا تُسْرِفُوا
+@@M1063
+"Yiyin, için, fakat israf etmeyin." Arâf Sûresi, 7:31.
+# [Arapça] لَا يَعُولُ مَنِ اقْتَصَدَ
+@@M1064
+Müsned, 1:447; el-Münâvî, Feyzül-Kadîr, 5:454, no: 7939; el-Hindî, Kenzül-Ummâl, 3:36, 6:49, 56, 57.
+# [Arapça] وَمَا مِنْ دَٓابَّةٍ فِى الْاَرْضِ اِلَّا عَلَى اللّٰهِ رِزْقُهَا
+@@M1065
+"Yeryüzünde hareket eden hiçbir canlı yoktur ki, onun rızkını vermek Allaha ait olmasın." Hûd Sûresi, 11:6.
+# [Arapça] اِنَّ الضَّرُورَةَ تُقَدَّرُ بِقَدْرِهَا
+@@M1066
+Zaruretler zaruret miktarınca sınırlandırılır.
+# [Arapça] اَلْقَنَاعَةُ كَنْزٌ لَا يَفْنٰى
+@@M1067
+"Kanaat, tükenmez bir hazinedir." bk. et-Taberânî, el-Mucemül-Evsat: 7:84; el-Beyhakî, ez-Zühd: 2:88; el-Aclûnî, Keşfül-Hafâ: 2:133.
+# [Arapça] عَزَّ مَنْ قَنَعَ ذَلَّ مَنْ طَمَعَ
+@@M1068
+"Kanaat eden aziz olur; tamah eden zillete düşer." bk. İbnül-Esîr, en-Nihâye fî Ğarîbil-Hadîs: 4:114; ez-Zebîdî, Tâcül-Arûs: 22:90.
+# [Arapça] اِنَّٓا اَنْزَلْنَٓا اِلَيْكَ الْكِتَابَ بِالْحَقِّ فَاعْبُدِ اللّٰهَ مُخْلِصًا لَهُ الدّ۪ينَ ٭ اَلَا لِلّٰهِ الدّ۪ينُ الْخَالِصُ
+@@M1069
+"Muhakkak ki Biz sana kitabı hak ile indirdik. İbadetini ihlâs ile Ona yönelterek sadece Allaha kulluk et. Bilin ki, şirkten ve riyadan uzak hâlis din Allaha mahsustur." Zümer Sûresi, 39:2-3.
+# [Arapça] مَنْ طَلَبَ وَ جَدَّ وَجَدَ
+@@M1070
+Ciddî olarak arayan, aradığını bulur.
+# [Arapça] وَ قَالَ نِسْوَةٌ فِى الْمَد۪ينَةِ
+@@M1071
+"Şehirdeki kadınlar dedi ki:" Yusuf Sûresi, 12:30.
+# [Arapça] قَالَ
+@@M1072
+Dedi-Dediler.
+# [Arapça] قَالَتِ الْاَعْرَابُ
+@@M1073
+"Bedevîler dedi ki:" Hucurât Sûresi, 49:14.
+# [Arapça] وَ قَالَ نِسْوَةٌ
+@@M1074
+"Kadınlar dedi ki:" Yusuf Sûresi, 12:30.
+# [Arapça] وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ ر۪يحُكُمْ
+@@M1075
+"İhtilâfa düşmeyin; sonra cesaretiniz kırılır, kuvvetiniz de elden gider." Enfâl Sûresi, 8:46.
+# [Arapça] وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوٰى
+@@M1076
+"Birbirinizle iyilik ve takvâda yardımlaşın." Mâide Sûresi, 5:2.
+# [Arapça] وَاِذَا مَرُّوا بِاللَّغْوِ مَرُّوا كِرَامًا
+@@M1077
+"Boş sözlerle, çirkin davranışlarla karşılaştıkları zaman, izzet ve şereflerini muhâfaza ederek oradan geçip giderler." Furkan Sûresi, 25:72.
+# [Arapça] وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ ر۪يحُكُمْ ٭ وَ قُومُوا لِلّٰهِ قَانِت۪ينَ ٭ قَدْ اَفْلَحَ مَنْ زَكّٰيهَا ٭ وَ قَدْ خَابَ مَنْ دَسّٰيهَا ٭ وَلَا تَشْتَرُوا بِاٰيَات۪ى ثَمَنًا قَل۪يلاً
+@@M1078
+"İhtilâfa düşmeyin; sonra cesaretiniz kırılır, kuvvetiniz elden gider." Enfâl Sûresi, 8:46. "Allah için kıyamda bulunup Ona kulluk edin." Bakara Sûresi, 2:238. "Nefsini günahlardan arındıran, kurtuluşa ermiştir. Nefsini günaha daldıran ise hüsrana düşmüştür." Şems Sûresi, 91:9-10. "Benim âyetlerimi, az bir dünya menfaatiyle değiştirmeyin." Bakara Sûresi, 2:41.
+# [Arapça] وَلَا تَشْتَرُوا بِاٰيَات۪ى ثَمَنًا قَل۪يلاً
+@@M1079
+"Benim âyetlerimi, az bir dünya menfaatiyle değiştirmeyin." Bakara Sûresi, 2:41.
+# [Arapça] اِنَّ النَّفْسَ لَاَمَّارَةٌ بِالسُّٓوءِ اِلَّا مَا رَحِمَ رَبّ۪ى
+@@M1080
+"Şüphesiz nefis daima kötülüğe sevk eder-ancak Rabbim rahmet ederse o müstesna." Yusuf Sûresi, 12:53.
+# [Arapça] وَ يُؤْثِرُونَ عَلٰٓى اَنْفُسِهِمْ
+@@M1081
+"Başkalarını kendi nefislerine tercih ederler." Haşir Sûresi, 59:9.
+# [Arapça] كُلُّ نَفْسٍ ذَٓائِقَةُ الْمَوْتِ ٭ اِنَّكَ مَيِّتٌ وَاِنَّهُمْ مَيِّتُونَ
+@@M1082
+"Her nefis ölümü tadıcıdır." Âl-i İmrân Sûresi, 3:185. "Muhakkak ki sen de öleceksin, onlar da ölecekler." Zümer Sûresi, 39:30.
+# [Arapça] اَكْثِرُوا ذِكْرَ هَادِمِ اللَّذَّاتِ
+@@M1083
+Tirmizî, Zühd: 4, Kıyâmet: 26; Nesâî, Cenâiz: 3; İbni Mâce, Zühd: 31; el-Hâkim, el-Müstedrek, 4:321.
+# [Arapça] اَللّٰهُمَّ بِحَقِّ سُورَةِ اْلاِخْلَاصِ اِجْعَلْنَا مِنْ عِبَادِكَ الْمُخْلِص۪ينَ الْمُخْلَص۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M1084
+Allahım! İhlâs Sûresinin hakkı için, bizi ihlâs sahibi olan ve ihlâsa eriştirilen kullarından eyle. Âmin, âmin.
+# [Arapça] يُوزَنُ مِدَادُ الْعُلَمَٓاءِ بِدِمَٓاءِ الشُّهَدَٓاءِ
+@@M1085
+"Mahşerde ulema-i hakikatin sarf ettikleri mürekkep şehidlerin kanıyla muvazene edilir, o kıymette olur." Gazâlî, İhyâu Ulûmid-Dîn, 1:6; el-Münâvî, Feyzül-Kadîr, 6:466; el-Aclûnî, Keşfül-Hafâ, 2:561; Süyûtî, Câmius-Sağîr, no: 10026.
+# [Arapça] وَمَنْ يَتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهُ اِنَّ اللّٰهَ بَالِغُ اَمْرِه۪ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا
+@@M1086
+"Allaha tevekkül edene Allah kâfidir. Allah emrini mutlaka gerçekleştirir. Allah herşeye bir ölçü takdir etmiştir." Talâk Sûresi, 65:3.
+# [Arapça] اَللّٰهُمَّ يَا حَافِظُ يَا حَف۪يظُ يَا خَيْرَ الْحَافِظ۪ينَ اِحْفَظْن۪ى وَ احْفَظْ رُفَقَائ۪ى مِنْ شَرِّ النَّفْسِ وَ الشَّيْطَانِ وَ مِنْ شَرِّ الْجِنِّ وَ اْلاِنْسَانِ وَ مِنْ شَرِّ اَهْلِ الضَّلَالَةِ وَ اَهْلِ الطُّغْيَانِ اٰم۪ينَ اٰم۪ينَ اٰم۪ينَ
+@@M1087
+Ey muhafaza edici olan ve koruyucuların en hayırlısı olan Allahım! Beni ve arkadaşlarımı nefsin ve şeytanın şerrinden, insanların ve cinlerin şerrinden, ehl-i dalâlet ve tuğyanın şerrinden muhafaza et. Âmin, âmin, âmin.
+# [Arapça] قَالَتْ رُسُلُهُمْ اَفِى اللهِ شَكٌّ فَاطِرِ السَّمٰوَاتِ وَالْاَرْضِ
+@@M1088
+"Peygamberleri onlara dedi ki: Gökleri ve yeri yoktan var eden Allah hakkında şüphe olur mu?" İbrahim Sûresi, 14:10.
+# [Arapça] اَفِى اللّٰهِ شَكٌّ فَاطِرِ السَّمٰوَاتِ وَالْاَرْضِ
+@@M1089
+"Gökleri ve yeri yoktan var eden Allah hakkında şüphe olur mu?" İbrahim Sûresi, 14:10.
+# [Arapça] مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ اِلَّا كَنَفْسٍ وَاحِدَةٍ ٭ وَمَٓا اَمْرُ السَّاعَةِ اِلَّا كَلَمْحِ الْبَصَرِ اَوْ هُوَ اَقْرَبُ
+@@M1090
+"Sizin yaratılmanız da, diriltilmeniz de, tek bir kişinin yaratılıp diriltilmesi gibidir." Lokman Sûresi, 31:28 "Kıyametin gerçekleşmesi göz açıp kapayıncaya kadar, yahut ondan da yakındır." Nahl Sûresi, 16:77.
+# [Arapça] يَٓا اَيُّهَا النَّبِىُّ قُلْ لِاَزْوَاجِكَ وَبَنَاتِكَ وَنِسَٓاءِ الْمُؤْمِن۪ينَ يُدْن۪ينَ عَلَيْهِنَّ مِنْ جَلَاب۪يبِهِنَّ
+@@M1091
+"Ey Peygamber! Hanımlarına, kızlarına ve müminlerin hanımlarına söyle, (evlerinden çıktıklarında) dış örtülerini üzerlerine alsınlar." Ahzâb Sûresi, 33:59.
+# [Arapça] تَنَاكَحُوا تَكَاثَرُوا فَاِنّ۪ى اُبَاه۪ى بِكُمُ اْلاُمَمَ
+@@M1092
+el-Münâvî, Feyzül-Kadîr, 3:269, no: 3366; el-Aclûnî, Keşfül-Hafâ, 1021.
+# [Arapça] اَلَّذ۪ينَ اِذَٓا اَصَابَتْهُمْ مُص۪يبَةٌ قَالُٓوا اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ ٭ وَالَّذ۪ى هُوَ يُطْعِمُن۪ى وَيَسْق۪ينِ ٭ وَاِذَا مَرِضْتُ فَهُوَ يَشْف۪ينِ
+@@M1093
+"O kimseler ki, başlarına bir musibet geldiğinde ‘Biz Allahın kullarıyız; dönüşümüz de ancak Onadır derler." Bakara Sûresi, 2:156. "Beni yediren ve içiren Odur. Hastalandığımda bana şifa veren de Odur." Şuarâ Sûresi, 26:79-80.
+# [Arapça] اِنَّمَا الْاَشْيَاءُ تُعْرَفُ بِاَضْدَادِهَا
+@@M1094
+Eşyânın hakikati, ancak zıtlarıyla bilinir.
+# [Arapça] اَشَدُّ النَّاسِ بَلَاءً َالْاَنْبِيَٓاءُ ثُمَّ الْاَوْلِيَٓاءُ َالْاَمْثَلُ فَالْاَمْثَلُ
+@@M1095
+el-Münâvî, Feyzül-Kadîr, 1:519, no: 1056; el-Hâkim, el-Müstedrek, 3:343; Buharî, Merdâ: 3; Tirmizî, Zühd: 57; İbni Mâce, Fiten: 23; Dârimî, Rikâk: 67; Müsned, 1:172, 174, 180, 185, 6:369.
+# [Arapça] اِنَّ اْلاِنْسَانَ لَيَطْغٰى ٭ اَنْ رَاٰهُ اسْتَغْنٰى
+@@M1096
+"Şüphesiz ki insan, kendisini ihtiyaçtan uzak görünce azgınlaşıverir." Alâk Sûresi, 96:6-7.
+# [Arapça] لِكُلِّ مُص۪يبَةٍ اِنَّا لِلّٰهِ وَاِنَّٓا اِلَيْهِ رَاجِعُونَ
+@@M1097
+Her musibet karşısında deriz ki: "Biz Allahın kullarıyız; sonunda yine Ona döneceğiz." Bakara Sûresi, 2:156.
+# [Arapça] اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ طِبِّ الْقُلُوبِ وَ دَوَٓائِهَا وَ عَافِيَةِ الْاَبْدَانِ وَ شِفَٓائِهَا وَ نُورِ الْاَبْصَارِ وَ ضِيَٓائِهَا وَ عَلٰٓى اٰلِهِ وَ صَحْبِهِ وَ سَلِّمْ
+@@M1098
+Allahım! Kalblerin derman ve devâsı, bedenlerin âfiyet ve şifası, gözlerin nur ve ziyası olan Efendimiz Muhammede ve âl ve ashabına salât ve selâm eyle.
+# [Arapça] كُلُّ نَفْسٍ ذَٓائِقَةُ الْمَوْتِ
+@@M1099
+"Her nefis ölümü tadıcıdır." Ankebut Sûresi, 29:57.
+# [Arapça] وَ بَشِّرِ الَّذ۪ينَ اٰمَنُوا
+@@M1100
+"İman edenleri müjdele..." Bakara Sûresi, 2:25.
+# [Arapça] حُبُّ الدُّنْيَا رَاْسُ كُلِّ خَط۪يئَةٍ
+@@M1101
+"Dünya sevgisi bütün hataların başıdır." el-Aclûnî, Keşfül-Hafâ, 1099; Süyûtî, ed-Dürerül-Müntesire, 97; İsfehânî, Hılyetül-Evliyâ, 6:388; el-Münâvî, Feyzül-Kadîr, 3:368, no: 3662.
+# [Arapça] يَوْمًا يَجْعَلُ الْوِلْدَانَ ش۪يبًا
+@@M1102
+"Çocukları ihtiyarlatan bir gün..." Müzzemmil Sûresi, 73:17.
+# [Arapça] غَر۪يبَمْ ب۪ى كَسَمْ ضَع۪يفَمْ نَاتُوَانَمْ َالْاَمَانْ گُويَمْ عَفُوْ جُويَمْ مَدَدْ خَواهَمْ زِدَرْگَاهَتْ اِلٰه۪ى
+@@M1103
+Garibim, kimsesizim, zayıfım, güçsüzüm, imdât derim. Affını, yardımını dilerim dergâhından, ey Allahım!
+# [Arapça] لِدُوا لِلْمَوْتِ وَابْنُوا لِلْخَرَابِ
+@@M1104
+el-Aclûnî, Keşfül-Hafâ, 2041; el-Münâvî, Feyzül-Kadir, 5:483, no: 8053; el-Heysemî, Mecmeuz-Zevâid, 1:94.
+# [Arapça] سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ وَهُوَ الْعَز۪يزُ الْحَك۪يمُ ٭ لَهُ مُلْكُ السَّمٰوَاتِ وَ الْاَرْضِ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+@@M1105
+"Göklerde ve yerde ne varsa Allahı tesbih eder. Onun kudreti herşeye galiptir ve hikmeti herşeyi kuşatır. Göklerin ve yerin mülkü Ona aittir. Hayatı da, ölümü de O verir. Onun kudreti herşeye yeter." Hadid Sûresi, 57:1-2.
+# [Arapça] حَسْبُنَا
+@@M1106
+Bize yeter.
+# [Arapça] وَالْكَاظِم۪ينَ الْغَيْظَ وَالْعَاف۪ينَ عَنِ النَّاسِ
+@@M1107
+"Öfkelerini yutanlar ve insanların kusurlarını affedenler..." Âl-i İmrân Sûresi, 3:134.
+# [Arapça] عَسٰٓى اَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ
+@@M1108
+"Belki sevmediğiniz şey hakkınızda hayırlıdır." Bakara Sûresi, 2:216.
+# [Arapça] اَلْخَيْرُ فِى مَا اخْتَارَهُ اللّٰهُ ٭ عَسٰٓى اَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ
+@@M1109
+Hayır, Allahın ihtiyar etmiş olduğu şeydedir. "Bakarsınız, sizin hoşlanmadığınız birşey, hakkınızda hayırlı olur." Bakara Sûresi, 2:216.
+# [Arapça] وَمَا خَلَقْتُ الْجِنَّ وَاْلاِنْسَ اِلَّا لِيَعْبُدُونِ ٭ مَا اُرِيدُ مِنْهُمْ مِنْ رِزْقٍ وَمَا اُرِيدُ اَنْ يُطْعِمُونِ ٭ اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ
+@@M1110
+"Cinleri ve insanları ancak Bana ibadet etsinler diye yarattım. Ben onlardan bir rızık istemiyorum; Beni doyurmalarını da istemiyorum. Şüphesiz ki rızık veren, mutlak kudret ve kuvvet sahibi olan ancak Allahtır." Zâriyât Sûresi, 51:56-58.
+# [Arapça] لَمْ يَلِدْ وَ لَمْ يُولَدْ
+@@M1111
+"O doğmamış ve doğurulmamıştır." İhlâs Sûresi, 112:3.
+# [Arapça] اَوْ هُمْ قَٓائِلُونَ
+@@M1112
+"Veya onlar gündüz uykusunda iken…" Arâf Sûresi, 7:4.
+# [Arapça] اَلْفُ اَلْفِ صَلَاةٍ وَ اَلْفُ اَلْفِ سَلَامٍ عَلَيْكَ يَا رَسُولَ اللّٰهِ
+@@M1113
+Milyon kere salât ile milyon kere selâm Senin üzerine olsun ey Allahın Resûlü.
+# [Arapça] فَيَكْف۪يكَ اَنَّ اللّٰهَ صَلّٰى بِنَفْسِهِ وَ اَمْلَاكَهُ صَلَّتْ عَلَيْهِ وَ سَلَّمَتْ
+@@M1114
+Allahın bizzat sana salât etmesi yeter. Onun melekleri de Peygambere salât ve selâm ederler.
+# [Arapça] اِنَّ النَّفْسَ لَاَمَّارَةٌ بِالسُّوءِ
+@@M1115
+"Yusuf Sûresi, 12:53.
+# [Arapça] خَالِد۪ينَ ف۪يهَٓا اَبَدًا
+@@M1116
+"Onlar orada ebedî olarak kalıcıdırlar." Nisâ Sûresi, 4:169.
+# [Arapça] خَالِد۪ينَ
+@@M1117
+"Ebedî kalıcılar…" Nisâ Sûresi, 4:169.
+# [Arapça] لَعَلَّكُمْ تَتَفَكَّرُونَ ٭ لَعَلَّهُمْ يَتَفَكَّرُونَ ٭ اَوَلَمْ يَتَفَكَّرُوا ف۪ٓى اَنْفُسِهِمْ مَا خَلَقَ اللّٰهُ السَّمٰوَاتِ وَ الْاَرْضَ ٭ لَاٰيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ
+@@M1118
+"Tâ ki tefekkür edin." Bakara Sûresi, 2:219; "Tâ ki tefekkür etsinler." Nahl Sûresi, 16:44. "Onlar kendi üzerlerindeki İlâhî sanat mucizelerini hiç düşünmezler mi? Gökleri, yeri ve ikisi arasındakileri Allah, ancak hak ve hikmetle yaratmıştır...." Rum Sûresi, 30:8. Tefekkür eden bir topluluk için deliller vardır.Yunus Sûresi, 10:24.
+# [Arapça] تَفَكُّرُ سَاعَةٍ خَيْرٌ مِنْ عِبَادَةِ سَنَةٍ
+@@M1119
+"Bir saat tefekkür, bir sene nafile ibadetten daha hayırlıdır." el-Aclûnî, Keşfül-Hafâ, 1:310; Gazâlî, İhyâ u Ulûmid-Dîn, 4:409 (Kitâbut-Tefekkür); el-Heysemî, Mecmeuz-Zevâid, 1:78.
+# [Arapça] وَالْاَرْضَ فَرَشْنَاهَا فَنِعْمَ الْمَاهِدُونَ
+@@M1120
+Yeri de döşeyip düzenledik. Biz ne güzel donatıcıyız ! Zâriyât Sûresi, 51:48.
+# [Arapça] اَلنَّظَافَةُ مِنَ اْلا۪يمَانِ
+@@M1121
+"Temizlik îmândandır." Bu hususta bir çok hadis rivâyet edilmiştir. Müslim, Tahâret: 1; Dârimî, Vudû: 2; Müsned, 5:342, 344; el-Aclûnî, Keşfül-Hafâ, 291.
+# [Arapça] اِنَّ اللّٰهَ يُحِبُّ التَّوَّاب۪ينَ وَيُحِبُّ الْمُتَطَهِّر۪ينَ
+@@M1122
+"Muhakkak ki Allah çok tevbe edenleri ve temiz olanları sever." Bakara Sûresi, 2:222.
+# [Arapça] وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ وَمَا نُنَزِّلُهُٓ اِلَّا بِقَدَرٍ مَعْلُومٍ
+@@M1123
+"Hiçbir şey yoktur ki, hazineleri Bizim yanımızda olmasın. Herşeyi Biz belirli bir miktarla indiririz." Hicr Sûresi, 15:21.
+# [Arapça] وَالسَّمَٓاءَ رَفَعَهَا وَوَضَعَ الْم۪يزَانَ ٭ اَلَّا تَطْغَوْا فِى الْم۪يزَانِ ٭ وَاَق۪يمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْم۪يزَانَ
+@@M1124
+"Gökyüzünü yükseltip nizam ve ölçü verdi. Tâ ki ölçüde sınırı aşmayın. Ölçüyü ve tartıyı adaletle yerine getirin ve âhiretteki mizanınızı ziyana düşürmeyin." Rahmân Sûresi, 55:7-9.
+# [Arapça] اُدْعُ اِلٰى سَبِيلِ رَبِّكَ بِالْحِكْمَةِ
+@@M1125
+"Rabbinin yoluna hikmetle çağır." Nahl Sûresi, 16:125.
+# [Arapça] عَلَيْهِ وَعَلٰٓى اٰلِهِ وَصَحْبِهِ الصَّلَاةُ وَالسَّلَامُ بِعَدَدِ عَاشِرَاتِ الْاَيَّامِ وَذَرَّاتِ الْاَنَامِ
+@@M1126
+Günlerin âşireleri ve mahlûkatın zerreleri sayısınca ona ve âl ve ashabına salât ve selâm olsun.
+# [Arapça] وَهُوَ الَّذ۪ى يُحْي۪ى وَ يُمِيتُ وَلَهُ اخْتِلَافُ الَّيْلِ وَالنَّهَارِ ٭ هُوَ الَّذ۪ى يُحْي۪ى وَ يُم۪يتُ فَاِذَا قَضٰٓى اَمْرًا فَاِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ ٭ فَيُحْي۪ى بِهِ الْاَرْضَ بَعْدَ مَوْتِهَا
+@@M1127
+"Dirilten de, öldüren de Odur. Geceyle gündüzü değiştirmek de Onun eseridir." Müminûn Sûresi, "Dirilten de Odur, öldüren de. O birşeyin olmasını dilediği zaman Onun işi sadece ‘Ol demektir; o da oluverir." Mümin Sûresi, 40:68. "Yeryüzünü ölümünün ardından diriltir." Rum Sûresi, 30:24.
+# [Arapça] هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَت۪ينُ ٭ وَ اِذَا مَرِضْتُ فَهُوَ يَشْف۪ينِ ٭ وَهُوَ الَّذ۪ى يُنَزِّلُ الْغَيْثَ مِنْ بَعْدِ مَا قَنَطُوا
+@@M1128
+"Rızık veren, mutlak kudret ve kuvvet sahibi olan Odur." Zâriyat Sûresi, 51:58. "Hastalandığımda bana şifa veren Odur." Şuarâ Sûresi, 26:80. "İnsanlar ümitsizliğe düştüklerinde yağmuru indiren Odur." Şûrâ Sûresi, 42:28.

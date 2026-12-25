@@ -1,0 +1,274 @@
+# PARÇA 00_meal_027 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] اَلتَّحِيَّاتُ اَلْمُبَارَكَاتُ اَلصَّلَوَاتُ اَلطَّيِّبَاتُ
+@@M1341
+“Bütün tahiyyeler, bütün mübarekler, bütün salâvat ve duâlar ve bütün kelimat-ı tayyibe Allah’a mahsustur.” Buhari, Ezân: 148, 150, el-Amel Fi’s-Salât: 4, İsti’zân: 3, 28, Da’avât: 16, Tevhîd: 5; Müslim, Salât: 56, 60, 62; Ebû Dâvud, Salât: 178; Tirmizî, Salât: 100, Nikâh: 17; Nesâî, Tatbîk: 23, Sehv: 41, 43-45, 56, 100-104; İbn-i Mâce, İkâme: 24; Nikâh: 19; Dârimî, Salât: 84, 92; Muvatta’, Nidâ’: 53, 55; Müsned, 1:292, 376, 382... 4:409.
+# [Arapça] اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى مَنْ اَرْسَلْتَهُ رَحْمَةً لِلْعَالَم۪ينَ وَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَم۪ينَ
+@@M1342
+Allahım! Âlemlere rahmet olarak gönderdiğin zâta salât ve selam et. Hamd âlemlerin Rabbine mahsustur.
+# [Arapça] يَسْتَحِبُّونَ الْحَيٰوةَ الدُّنْيَا
+@@M1343
+"Onlar dünya hayatını severler." İbrahim Sûresi, 14:3.
+# [Arapça] اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِ مَثَلُ نُورِه۪ كَمِشْكَاةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ لَا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ يَكَادُ زَيْتُهَا يُض۪ٓيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ نُورٌ عَلٰى نُورٍ يَهْدِى اللّٰهُ لِنُورِه۪ مَنْ يَشَٓاءُ وَيَضْرِبُ اللّٰهُ الْاَمْثَالَ لِلنَّاسِ وَاللّٰهُ بِكُلِّ شَيْءٍ عَل۪يمٌ
+@@M1344
+"Allah göklerin ve yerin nûrudur. Onun nûrunun misâli, bir lâmba yuvası gibidir ki, onda bir kandil vardır. Kandil de cam fânus içindedir. Cam fânus ise, inci gibi parlayan bir yıldıza benzer ki, ne doğuya, ne de batıya âit olmayan mübârek bir ağacın yakıtından tutuşturulur. Onun yakıtı, kendisine ateş dokunmasa bile ışık verecek kàbiliyettedir. O nûr üstüne nûrdur. Allah dilediğini nûruna kavuşturur. İnsanlara Allah böyle misaller verir. Çünkü Allah herşeyi hakkıyla bilendir." Nur Sûresi, 24:35.
+# [Arapça] مَثَلُ نُورِه۪ كَمِشْكٰوةٍ ف۪يهَا مِصْبَاحٌ
+@@M1345
+"Onun nûrunun misâli, bir lâmba yuvası gibidir ki, onda bir kandil vardır." Nur Sûresi, 24:35.
+# [Arapça] اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ يُوقَدُ
+@@M1346
+"Cam fânus ise, inci gibi parlayan bir yıldıza benzer…" Nur Sûresi, 24:35.
+# [Arapça] اَقِدْ كَوْكَب۪ى بِاْلاِسْمِ نُورًا
+@@M1347
+Yâ Rab! Nur isminle ve cemâlinle parlat yıldızımı.
+# [Arapça] مِنْ فُرْقَانٍ حَك۪يمٍ
+@@M1348
+Hak ile bâtılı ayıran hikmet dolu Kurândan…
+# [Arapça] نُورٌ عَلٰى نُورٍ يَهْدِى اللّٰهُ لِنُورِه۪
+@@M1349
+"O nûr üstüne nûrdur. Allah dilediğini nûruna kavuşturur." Nur Sûresi, 24:35.
+# [Arapça] كَمِشْكٰوةٍ ف۪يهَا مِصْبَاحٌ اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ
+@@M1350
+"…Onda bir kandil vardır. Kandil de cam fânus içindedir." Nur Sûresi, 24:35.
+# [Arapça] اَلْمِصْبَاحُ ف۪ى زُجَاجَةٍ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّىٌّ
+@@M1351
+"Kandil de cam fânus içindedir. Cam fânus ise, inci gibi parlayan bir yıldıza benzer…" Nur Sûresi, 24:35.
+# [Arapça] يَكَادُ زَيْتُهَا يُض۪ٓيءُ
+@@M1352
+"Onun yakıtı ışık verecek kàbiliyettedir…" Nur Sûresi, 24:35.
+# [Arapça] وَلَوْ لَمْ تَمْسَسْهُ نَارٌ نُورٌ
+@@M1353
+"…Kendisine ateş dokunmasa bile." Nur Sûresi, 24:35.
+# [Arapça] يَكَادُ
+@@M1354
+Neredeyse.
+# [Arapça] شَيَّبَتْن۪ى سُورَةُ هُودٍ
+@@M1355
+"Hûd Sûresi beni ihtiyarlattı." Tirmizî, 56. Sûrenin tefsiri; el-Hâkim, el-Müstedrek, 2:343.
+# [Arapça] ِاسْتَقِمْ كَمَٓا اُمِرْتَ
+@@M1356
+"Emrolunduğun gibi dos doğru ol." Şûrâ Sûresi, 42:15.
+# [Arapça] وَاسْتَقِمْ كَمَٓا اُمِرْتَ
+@@M1357
+"Emrolunduğun gibi dosdoğru ol." Şûrâ Sûresi, 42:15.
+# [Arapça] وَالَّذ۪ينَ جَاهَدُوا ف۪ينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا
+@@M1358
+"Bizim uğrumuzda cihad edenlere Biz yollarımızı gösteririz. Muhakkak ki Allah iyilik eden ve iyi kullukta bulunanlarla beraberdir." Ankebut Sûresi, 29:69.
+# [Arapça] وَالَّذ۪ينَ جَاهَدُوا ف۪ينَا
+@@M1359
+"Bizim uğrumuzda cihad edenlere Biz yollarımızı gösteririz." Ankebut Sûresi, 29:69.
+# [Arapça] وَلَقَدْ اٰتَيْنَاكَ سَبْعًا مِنَ الْمَثَان۪ى
+@@M1360
+"And olsun ki Biz sana, Seba Mesânîyi verdik." Hicr Sûresi, 15:87.
+# [Arapça] اٰتَيْنَاكَ سَبْعًا مِنَ الْمَثَان۪ى
+@@M1361
+"…Biz sana, her zaman tekrarlanan yedi âyetli Fâtihayı verdik." Hicr Sûresi, 15:87.
+# [Arapça] اَوَمَنْ كَانَ مَيْتًا فَاَحْيَيْنَاهُ وَجَعَلْنَا لَهُ نُورًا
+@@M1362
+"Ölü iken îmân ile diriltip nûra kavuşturduğumuz…" Enâm Sûresi, 6:122.
+# [Arapça] فَاَحْيَيْنَاهُ وَجَعَلْنَا لَهُ نُورًا يَمْش۪ى بِه۪ فِى النَّاسِ
+@@M1363
+"…îmân ile diriltip nûra kavuşturduğumuz ve halk içinde o nûr ile doğru yolda yürüyen kimse..." Enâm Sûresi, 6:122.
+# [Arapça] اَوَمَنْ كَانَ مَيْتًا
+@@M1364
+"Ölü iken îmân ile diriltip nûra kavuşturduğumuz ve halk içinde o nûr ile doğru yolda yürüyen kimse, inkâr karanlıkları içinde kalıp da ondan hiçbir zaman çıkmayacak olan kimse gibi olur mu?" Enâm Sûresi, 6:122.
+# [Arapça] فَاَمَّا الَّذ۪ينَ شَقُوا
+@@M1365
+"Şakîlere gelince..." Hûd Sûresi, 11:106.
+# [Arapça] وَاَمَّا الَّذ۪ينَ سُعِدُوا فَفِى الْجَنَّةِ
+@@M1366
+"Saidlere gelince, onlar da Cennette kalacaklardır." Hûd Sûresi, 11:108.
+# [Arapça] فَاَمَّا الَّذ۪ينَ شَقُوا فَفِى النَّارِ لَهُمْ ف۪يهَا زَف۪يرٌ وَ شَه۪يقٌ
+@@M1367
+"Bedbaht olanlara gelince, onlar ateştedirler, orada onların (güçlükle ve fecî bir sesle) nefes alıp vermeleri vardır." Hûd Sûresi, 11:106.
+# [Arapça] يُر۪يدُونَ لِيُطْفِؤُا نُورَ اللّٰهِ بِاَفْوَاهِهِمْ
+@@M1368
+"Allahın nûrunu üflemekle söndürmek isterler." Tevbe Sûresi, 9:32.
+# [Arapça] فَفِى النَّارِ لَهُمْ ف۪يهَا زَف۪يرٌ وَ شَه۪يقٌ
+@@M1369
+"…Cehennem ateşinde güçlükle ve fecî bir sesle nefes alıp verirler." Hûd Sûresi, 11:106.
+# [Arapça] وَ السَّمَٓاءِ ذَاتِ الْبُرُوجِ
+@@M1370
+"Yemin olsun burçlarla dolu gökyüzüne." Bürûc Sûresi, 85:1.
+# [Arapça] اِنَّ الَّذ۪ينَ فَتَنُوا الْمُؤْمِن۪ينَ وَالْمُؤْمِنَاتِ ثُمَّ لَمْ يَتُوبُوا فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَر۪يقِ
+@@M1371
+"Mümin erkeklere ve mümin kadınlara eziyet eden, sonra tevbe de etmemiş olan kimseler için Cehennem azâbıyla beraber bir başka yangın azâbı daha vardır." Bürûc Sûresi, 85:10.
+# [Arapça] وَ يَجْعَلْ لَكُمْ نُورًا تَمْشُونَ بِه۪
+@@M1372
+Hadid Sûresi, 57:28.
+# [Arapça] وَ يُحِقُّ اللّٰهُ الْحَقَّ بِكَلِمَاتِه۪
+@@M1373
+"Allah, delil ve mucizeleriyle hakkı ortaya çıkarır." Yûnus Sûresi, 10:82.
+# [Arapça] قُلْ اِنَّن۪ى هَدٰين۪ى رَبّ۪ٓى اِلٰى صِرَاطٍٍ مُسْتَق۪يمٍ
+@@M1374
+"De ki: Elbette Rabbim beni dos doğru bir yola eriştirdi." Enâm Sûresi, 6:161.
+# [Arapça] صِرَاطٍٍ مُسْتَق۪يمٍ
+@@M1375
+"Doğru yol." Fâtiha Sûresi, 1:6.
+# [Arapça] هَدٰين۪ى رَبّ۪ٓى اِلٰى صِرَاطٍٍ مُسْتَق۪يمٍ
+@@M1376
+"…Elbette Rabbim beni dos doğru bir yola eriştirdi." Enâm Sûresi, 6:161.
+# [Arapça] فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقٰى
+@@M1377
+Bakara Sûresi, 2:256; Lokman Sûresi, 31:22.
+# [Arapça] يُؤْتِى الْحِكْمَةَ مَنْ يَشَٓاءُ
+@@M1378
+"Allah hikmeti dilediğine verir de ona hakkı hak, bâtılı bâtıl olarak gösterir." Bakara Sûresi, 2:269.
+# [Arapça] وَ يُعَلِّمُهُمُ الْكِتَابَ وَ الْحِكْمَةَ وَ يُزَكّ۪يهِمْ
+@@M1379
+"Onlara kitabı öğretecek, hikmeti (kâinatın yaratılış sırlarını ve gayesini) bildirecek ve onları inkâr ve isyan kirlerinden temizleyecek..." Bakara Sûresi, 2:129.
+# [Arapça] وَ يُزَكّ۪يكُمْ وَ يُعَلِّمُكُمُ الْكِتَابَ وَ الْحِكْمَةَ
+@@M1380
+"Sizi inkâr ve günah kirlerinden temizler, size Kuranı, kâinatın gayesini ve sırlarını öğretir." Bakara Sûresi, 2:151.
+# [Arapça] اٰلِيَه
+@@M1381
+Ona.
+# [Arapça] لٰكِنِ الرَّاسِخُونَ فِى الْعِلْمِ مِنْهُمْ
+@@M1382
+"Fakat onlardan ilimde derinlik ve istikamet sahibi olanlar..." Nisâ Sûresi, 4:162.
+# [Arapça] اِلَّا اللّٰهُ
+@@M1383
+Allahtan başka
+# [Arapça] اَلرَّاسِخُونَ
+@@M1384
+"Derinlik sahibi olanlar…" Nisa Sûresi, 4:162.
+# [Arapça] اَلرَّاسِخُونَ فِى الْعِلْمِ مِنْهُمْ
+@@M1385
+"İlimde derinlik ve istikamet sahibi olanlar." Nisâ Sûresi, 4:162.
+# [Arapça] يَٓا اَيُّهَا النَّاسُ قَدْ جَٓاءَكُمْ بُرْهَانٌ مِنْ رَبِّكُمْ وَاَنْزَلْنَٓا اِلَيْكُمْ نُورًا مُب۪ينًا
+@@M1386
+"Ey insanlar! Size, Rabbinizden ap açık bir delil olan bir peygamber geldi ve size, (dünyanızı ve ahretinizi) aydınlatıcı ap açık bir nur (olarak Kurânı) indirdik." Nisâ Sûresi, 4:174.
+# [Arapça] قَدْ جَٓاءَكُمْ
+@@M1387
+"Gerçekten size (Nur) gelmiştir." Mâide Sûresi, 5:15.
+# [Arapça] قَدْ جَٓاءَكُمْ بُرْهَانٌ
+@@M1388
+"…Size, ap açık bir delil olan bir peygamber geldi..." Nisâ Sûresi, 4:174.
+# [Arapça] اَنْزَلْنَا اِلَيْكُمْ نُورًا مُب۪ينًا
+@@M1389
+"…Size, ap açık bir nûr olarak Kurânı indirdik." Nisâ Sûresi, 4:174.
+# [Arapça] لِلَّذ۪ينَ اٰمَنُوا هُدًى وَ شِفَٓاءٌ
+@@M1390
+"Îmân edenler için bir hidayet rehberi ve bir şifâ." Fussılet Sûresi, 41:44.
+# [Arapça] فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ
+@@M1391
+"Ey Peygamber, eğer insanlar senden yüz çevirirse, sen de ki: ‘Allah bana yeter. Ondan başka ibâdete lâyık hiçbir ilâh yoktur. Ben Ona tevekkül ettim." Tevbe Sûresi, 9:129.
+# [Arapça] وَ الَّذ۪ينَ اٰمَنُوا مَعَهُ نُورُهُمْ يَسْعٰى بَيْنَ اَيْد۪يهِمْ وَ بِاَيْمَانِهِمْ يَقُولُونَ رَبَّنَٓا اَتْمِمْ لَنَا نُورَنَا وَ اغْفِرْلَنَا
+@@M1392
+"O gün Allahın, peygamberin maiyetinde bulunan müminleri utandırmayacağı gündür. O gün onların nûru önlerinden ve sağlarından koşarak Cennete yol gösterirken, onlar da ‘Ey Rabbimiz, derler. ‘Nûrumuzu tamamla ve bizi bağışla." Tahrîm Sûresi, 66:8.
+# [Arapça] يَقُولُونَ رَبَّنَٓا اَتْمِمْ لَنَا نُورَنَا
+@@M1393
+"‘Ey Rabbimiz, derler. ‘Nûrumuzu tamamla…" Tahrîm Sûresi, 66:8.
+# [Arapça] وَاغْفِرْلَنَا
+@@M1394
+"Bizi bağışla". Tahrîm Sûresi, 66:8.
+# [Arapça] مَا هُوَ شِفَٓاءٌ وَ رَحْمَةٌ لِلْمُؤْمِن۪ينَ
+@@M1395
+"Müminler için bir şifâ ve rahmet olan şey..." İsrâ Sûresi, 17:82.
+# [Arapça] قُلْ اِنَّن۪ى هَدٰين۪ى رَبّ۪ى اِلٰى صِرَاطٍٍ مُسْتَق۪يمٍ ٭ وَ هَدٰيهُ اِلٰى صِرَاطٍ مُسْتَق۪يمٍ
+@@M1396
+"De ki: Elbette Rabbim beni dos doğru bir yola eriştirdi." Enâm Sûresi, 6:161."Allah da onu dos doğru bir yola iletti." Nahl Sûresi, 16:121.
+# [Arapça] فَاَعْرِضْ عَنْهُمْ
+@@M1397
+"Onlardan yüz çevir." Enâm Sûresi, 6:68.
+# [Arapça] اِنَّ رَبّ۪ى عَلٰى صِرَاطٍ مُسْتَق۪يمٍ
+@@M1398
+"Süphesiz ki benim Rabbim hak ve adâlet üzeredir." Hûd Sûresi, 11:56.
+# [Arapça] تِلْكَ اٰيَاتُ الْكِتَابِ
+@@M1399
+"Bu yüce kitabın âyetleridir." Yunus Sûresi, 10:1; Yusuf Sûresi, 12:1; Hicr Sûresi, 15:1; Rad Sûresi, 13:1; Şuara Sûresi, 26:2; Kasas Sûresi, 28:2; Lokman Sûresi, 31:2.
+# [Arapça] طٰسٓ تِلْكَ اٰيَاتُ الْقُرْاٰنِ
+@@M1400
+"Tâ sîn. Bu, yüce Kuranın âyetleridir." Neml Sûresi, 27:1.c
+# [Arapça] تِلْكَ اٰيَاتُ الْكِتَابِ ٭ تِلْكَ اٰيَاتُ الْكِتَابِ ٭ تِلْكَ اٰيَاتُ الْقُرْاٰنِ
+@@M1401
+"Bu, yüce Kuranın âyetleridir." Neml Sûresi, 27:1. Bu yüce kitabın âyetleridir
+# [Arapça] عَسٰى رَبُّنَٓا اَنْ يُبْدِلَنَا خَيْرًا
+@@M1402
+"Umulur ki Rabbimiz bize bundan daha hayırlısını verir." Kalem Sûresi, 68:32.
+# [Arapça] تَنْز۪يلُ الْكِتَابِ مِنَ اللّٰهِ الْعَز۪يزِ الْحَك۪يمِ
+@@M1403
+"Bu Kuran, kudreti herşeye galip olan ve hikmeti herşeyi kuşatan Allah tarafindan indirilmiştir." Zümer Sûresi, 39:1.
+# [Arapça] تَنْز۪يلُ الْكِتَابِ مِنَ اللّٰهِ الْعَز۪يزِ الْعَل۪يمِ
+@@M1404
+"Bu kitap, kudreti herşeye galip olan, ilmi herşeyi kuşatan Allah tarafından indirilmiştir." Mümin Sûresi, 40:2.
+# [Arapça] حٰمٓ ٭ تَنْز۪يلٌ مِنَ الرَّحْمٰنِ الرَّح۪يمِ
+@@M1405
+"Hâ mîm. Bu kitap, Rahmân ve Rahîm olan Allah tarafından indirilmiştir." Fussilet Sûresi, 41:1-2.
+# [Arapça] وَاَمَّا الَّذ۪ينَ سُعِدُوا
+@@M1406
+"Saidlere gelince…" Hûd Sûresi, 11:108.
+# [Arapça] فَفِى الْجَنَّةِ خَالِد۪ينَ
+@@M1407
+"Cennette sonsuza kadar kalacaklardır." Hûd Sûresi, 11:108.
+# [Arapça] خ
+@@M1408
+Fitne ve dalâlet ateşi onunla söndürülecek.
+# [Arapça] يُر۪يدُونَ لِيُطْفِؤُا نُورَ اللّٰهِ بِاَفْوَاهِهِمْ وَاللّٰهُ مُتِمُّ نُورِه۪ وَلَوْ كَرِهَ الْكَافِرُونَ
+@@M1409
+"Onlar Allahın nûrunu ağızlarıyla söndürmek isterler. Fakat Allah nûrunu tamamlayacaktır—kâfirler hoşlanmasa da..." Saf Sûresi, 61:8.
+# [Arapça] نُورَ اللّٰهِ بِاَفْوَاهِهِمْ وَاللّٰهُ مُتِمُّ نُورِه۪
+@@M1410
+"Onlar Allahın nûrunu ağızlarıyla söndürmek isterler. Fakat Allah nûrunu tamamlayacaktır…" Saf Sûresi, 61:8.
+# [Arapça] يُر۪يدُونَ اَنْ يُطْفِئُوا نُورَ اللّٰهِ ِباَفْوَاهِهِمْ وَيَاْبَى اللّٰهُ اِلَّا ٓ اَنْ يُتِمَّ نُورَهُ وَلَوْ كَرِهَ الْكَافِرُونَ
+@@M1411
+"Allahın nurunu üflemekle söndürmek isterler. Allah ise nurunu tamamlamaktan başka birşeye razı olmaz-kâfirler isterse hoşlanmasınlar." Tevbe Sûresi, 9:32.
+# [Arapça] نُورَ اللّٰهِ ِباَفْوَاهِهِمْ وَيَاْبَى اللّٰهُ اِلَّا ٓ اَنْ يُتِمَّ نُورَهُ
+@@M1412
+"Allahın nûrunu üflemekle söndürmek isterler. Allah ise nûrunu tamamlamaktan başka birşeye râzı olmaz…" Tevbe Sûresi, 9:32.
+# [Arapça] اَلْقَطْرَةُ تَدُلُّ عَلَى الْبَحْرِ
+@@M1413
+Bir damla su denize delâlet eder.
+# [Arapça] الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ اِلَى النُّورِ بِاِذْنِ رَبِّهِمْ اِلٰى صِرَاطِ الْعَز۪يزِ الْحَم۪يدِ
+@@M1414
+"Elif lâm râ. Bu bir kitap ki, insanları Rablerinin izniyle zulümattan çıkarman; kudreti herşeye galip olan ve her türlü hamde lâyık Allahın yoluna kavuşturman için onu sana indirdik." İbrahim Sûresi, 14:1.
+# [Arapça] اِلَى النُّورِ بِاِذْنِ رَبِّهِمْ
+@@M1415
+"…İnsanları Rablerinin izniyle inkâr karanlıklarından îman nûruna…" İbrahim Sûresi, 14:1.
+# [Arapça] اِلٰى صِرَاطِ الْعَز۪يزِ الْحَم۪يدِ
+@@M1416
+"…Kudreti herşeye galip olan ve her türlü hamde lâyık olan Allahın yoluna…" İbrahim Sûresi, 14:1.
+# [Arapça] الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ
+@@M1417
+"Elif lâm râ. Bu bir kitap ki, onu sana indirdik…" İbrahim Sûresi, 14:1.
+# [Arapça] اِلَيْكَ
+@@M1418
+Sana.
+# [Arapça] الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ اِلَى النُّورِ بِاِذْنِ رَبِّهِمْ
+@@M1419
+"Elif lâm râ. Bu bir kitap ki, insanları Rablerinin izniyle zulümattan (karanlıklardan) nura çıkarman için onu sana indirdik." İbrahim Sûresi, 14:1.
+# [Arapça] الَّذ۪ينَ يَسْتَحِبُّونَ الْحَيَاةَ الدُّنْيَا عَلَى اْلاٰخِرَةِ وَيَصُدُّونَ عَنْ سَب۪يلِ اللّٰهِ وَيَبْغُونَهَا عِوَجًا اُولٰٓئِكَ ف۪ى ضَلَالٍ بَع۪يدٍ
+@@M1420
+"Onlar dünya hayatını seve seve âhirete tercih ederler, halkı Allah yolundan alıkoyarlar ve doğru yolu eğri göstermeye çalışırlar. Öyleleri, haktan pek uzak bir sapıklık içindedirler." İbrahim Sûresi, 14:3.
+# [Arapça] بِاَيَّامِ اللّٰهِ
+@@M1421
+"Allahın geçmişteki azap günleri" İbrahim Sûresi, 14:5.
+# [Arapça] وَمَٓا اَرْسَلْنَا مِنْ رَسُولٍ اِلَّا بِلِسَانِ قَوْمِه۪ لِيُبَيِّنَ لَهُمْ
+@@M1422
+"Hak dini onlara açıklasın diye, her peygamberi Biz ancak kendi kavminin lisanıyla gönderdik." İbrahim Sûresi, 14:4.
+# [Arapça] اَنْ اَخْرِجْ قَوْمَكَ مِنَ الظُّلُمَاتِ اِلَى النُّورِ وَذَكِّرْهُمْ بِاَيَّامِ اللّٰهِ
+@@M1423
+"Kavmini karanlıklardan nûra çıkar ve Allahın geçmişteki azap günlerini onlara hatırlat." İbrahim Sûresi, 14:5.
+# [Arapça] تُقَادُ سِرَاجُ النُّورِ سِرًّا بَيَانَةً
+@@M1424
+Siracün-Nur (Nur Kandili) gizliden gizliye yanıp intişar eder, yayılır.
+# [Arapça] وَ بِسُوَرِ الْقُرْاٰنِ حِزْبًا وَ اٰيَةً ٭ عَدَدَ مَا قَرَاَ الْقَار۪ى وَمَا قَدْ تَنَزَّلَتْ
+@@M1425
+Tebareke, Nûn, Mearic, Hümeze, Tekvir, Zariyat ve Necm Sûrelerinin hakkı için ve Ikterabet (Ka¬mer) Sûresinin hakkı için, bütün işler bana yaklaşmış oldu. Hizb hizb, âyet âyet Kur’ân sûrelerinin hakkı için, bunları okuyanın okumaları adedince ve nazil olan âyet ve sûreler sayısınca, indirdiğin bütün fazilet¬li kitap¬ların faziletleri hakkı için ey Rabbim, Senden yardım diliyorum.
+# [Arapça] فَاَسْئَلُكَ يَا مَوْلَاىَ بِفَضْلِكَ الَّذ۪ى ٭ عَلٰى كُلِّ مَٓا اَنْزَلْتَ كُتْبًا تَفَضَّلَتْ
+@@M1426
+Ey Mevlâm, lütfunla indirdiğin bütün faziletli kitaplarının hakkı için Senden yardım diliyorum.
+# [Arapça] وَالذَّارِيَاتِ ذَرْوًا
+@@M1427
+"Yemin olsun esip savuran rüzgâra." Zâriyât Sûresi, 51:1.
+# [Arapça] وَ بِاِقْتَرَبَتْ لِىَ اْلاُمُورُ تَقَرَّبَتْ
+@@M1428
+Ve Ikterabet (Kamer) Sûresiyle bütün işler bana yaklaşmış oldu.
+# [Arapça] وَ بِسُوَرِ الْقُرْاٰنِ حِزْبًا وَ اٰيَةً
+@@M1429
+Hizb hizb, âyet âyet Kurân sûrelerinin hakkı için.
+# [Arapça] وَبِسُورَةِ الدُّخَانِ ف۪يهَا سِرًّا قَدْ اُحْكِمَتْ
+@@M1430
+İçine muhkem (sağlam) bir şekilde sırların yerleştirildiği Duhan Sûresinin hakkı için.
+# [Arapça] بِسِرِّ حَوَام۪يمِ الْكِتَابِ جَم۪يعِهَا ٭ عَلَيْكَ بِفَضْلِ النُّورِ يَا نُورُ اُقْسِمَتْ
+@@M1431
+Kurânda geçen bütün "Hâ, Mîm"lerde bulunan sırların hakkı için ve risalelere bölünmüş Nurun hakkı için beni koru ey Nur!..

@@ -1,0 +1,175 @@
+# PARÇA 00_meal_015 — meal listesi. Her birim bağımsızdır; [Arapça] satırı yalnız bilgi içindir.
+# [Arapça] وَيُنَزِّلُ عَلَيْكُمْ مِنَ السَّمَٓاءِ مَٓاءً لِيُطَهِّرَكُمْ بِهِ
+@@M725
+"Sizi temizlemek için üzerinize gökten yağmur indirmişti." Enfal sûresi, 8:11.
+# [Arapça] يَا رَبِّ اَرِن۪ى اٰيَةً لَا اُبَال۪ى مَنْ كَذَّبَن۪ى بَعْدَهَا
+@@M726
+"Ey Rabbim, bana öyle bir âyet göster ki, bundan böyle beni yalanlayanlara aldırmayayım." İbni Mâce, Fiten: 23, no. 4028; Dârîmî, Mukaddime: 3; Müsned, 1:223, 3:113, 4:177; Kadı Iyâz, eş-Şifâ, 1:302; Ali el-Kari, Şerhuş-Şifâ, 1:620; el-Heysemî, Mecmeuz-Zevâid, 9:10; el-Hindî, Kenzül-Ummâl, 2:354.
+# [Arapça] اَنْ تَشْهَدَ اَنْ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ وَاَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
+@@M727
+"Allahtan başka hiçbir ilâh olmadığına, Onun bir olduğuna, hiçbir şeriki bulunmadığına ve Muhammedin, Onun kulu ve resulü olduğuna şehadet etmendir."
+# [Arapça] قُلْ لِتِلْكَ الشَّجَرَةِ رَسُولُ اللّٰهِ يَدْعُوكِ
+@@M728
+"Şu ağaca, ‘Resulullah seni çağırıyor de."
+# [Arapça] اَلسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ
+@@M729
+Selâm sana ey Allahın Resûlü!
+# [Arapça] هَلْ تَرٰى مِنْ نَخْلٍ اَوْ حِجَارَةٍ
+@@M730
+"Ağaç veya taş gibi birşeyler görüyor musun?"
+# [Arapça] قُلْ لَهُنَّ يَفْتَرِقْنَ
+@@M731
+"Onlara söyle, ayrılsınlar."
+# [Arapça] يَقُولُ سَف۪يهُنَا عَلَى اللّٰهِ شَطَطًا
+@@M732
+"Bizim beyinsizimiz ise Allah hakkında yalan yanlış şeyler söylüyor." Cin sûresi, 72:4.
+# [Arapça] اِنْ شِئْتَ اَرُدُّكَ اِلَى الْحَائِطِ الَّذ۪ى كُنْتَ ف۪يهِ تَنْبُتُ لَكَ عُرُوقُكَ وَيَكْمُلُ خَلْقُكَ وَيُجَدَّدُ خُوصُكَ وَثَمَرُكَ وَاِنْ شِئْتَ اَغْرِسُكَ فِى الْجَنَّةِ يَاْكُلُ اَوْلِيَٓاءُ اللّٰهِ مِنْ ثَمَرِكَ
+@@M733
+"İstersen seni eski yerine nakledeyim. Orada kök salar, büyüyüp gelişirsin, yaprakların tazelenir ve defalarca meyve verirsin. Eğer Cenneti istersen seni Cennette dikeyim; orada meyvelerinden Allahın sevgili kulları yer."
+# [Arapça] قَدْ فَعَلْتُ
+@@M734
+"Öyle yaptım."
+# [Arapça] اِخْتَارَ دَارَ الْبَقَٓاءِ عَلٰى دَارِ الْفَنَٓاءِ
+@@M735
+"Bâki olan âhireti fâni dünyaya tercih etti."
+# [Arapça] اِنّ۪ى لَاَعْرِفُ حَجَرًا كَانَ يُسَلِّمُ عَلَىَّ
+@@M736
+"Bana selâm veren bir taş biliyorum." Müslim, Fedâil: 2; Tirmizî, Menâkıb: 5; Müsned, 5:89, 95, 105; İbni Hibban, Sahih, 8:139.
+# [Arapça] لَمَّا اسْتَقْبَلَن۪ى جَبْرَٓائ۪يلُ بِالرِّسَالَةِ جَعَلْتُ لَا اَمُرُّ بِحَجَرٍ وَلَا شَجَرٍ اِلَّا قَالَ اَلسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ
+@@M737
+"Cebrâil bana vahiy getirmeye başladıktan sonra hangi taşın ve hangi ağacın yanından geçsem, bana mutlaka ‘Esselâmü aleyke yâ Resulallah derlerdi." Kadı İyâz, eş-Şifâ, 1:307; Hafâcî, Şerhuş-Şifâ, 3:71; el-Heysemî, Mecmeuz-Zevâid, 8:259.
+# [Arapça] يَا رَبِّ هٰذَا عَمّ۪ى وَصِنْوُ اَب۪ى وَ هٰؤُلَٓاءِ بَنُوهُ فَاسْتُرْهُمْ مِنَ النَّارِ كَسَتْر۪ى اِيَّاهُمْ بِمُلَٓائَت۪ى
+@@M738
+"Yâ Rabbi! Bu benim amcamdır ve babamızın öz kardeşidir. Bunlar da onun çocuklarıdır. Ben abâmla onların üzerlerini örttüğüm gibi, sen de onları örterek ateşten koru." Beyhâkî, Delâilün-Nübüvve, 6:71
+# [Arapça] اُثْبُتْ يَا اُحُدُ فَاِنَّمَا عَلَيْكَ نَبِىٌّ وَ صِدّ۪يقٌ وَ شَه۪يدَانِ
+@@M739
+Dur ey Uhud! Şüphesiz üzerinde bir peygamber, bir sıddık ve iki şehid var.
+# [Arapça] يَا رَسُولَ اللّٰهِ اِلَىَّ
+@@M740
+Kadı Iyâz, eş-Şifâ, 1:308; Hafâci, Şerhuş-Şifâ, 3:75.
+# [Arapça] اِنَّ الْجَبَّارَ يُعَظِّمُ نَفْسَهُ وَيَقُولُ اَنَا الْجَبَّارُ اَنَا الْجَبَّارُ اَنَا الْكَب۪يرُ الْمُتَعَالُ
+@@M741
+"Cebbâr olan Allah kendini tâzîm ediyor ve buyuruyor ki: Cebbar Benim, Cebbar Benim; herşeyden büyük ve herşeyden yüce olan Benim."
+# [Arapça] جَٓاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ اِنَّ الْبَاطِلَ كَانَ زَهُوقًا
+@@M742
+"Hak geldi, bâtıl yok oldu. Muhakkak ki bâtıl yok olup gidicidir." İsrâ Sûresi, 17:81.
+# [Arapça] وَمَا رَمَيْتَ اِذْ رَمَيْتَ وَلٰكِنَّ اللّٰهَ رَمٰى
+@@M743
+"Attığın zaman sen atmadın; ancak Allah attı." Enfâl Sûresi, 6:17.
+# [Arapça] شَاهَتِ الْوُجُوهُ
+@@M744
+"Bu yüzler kahrolsun!"
+# [Arapça] فَانْطَلِقْ وَتَوَضَّاْ ثُمَّ صَلِّ رَكْعَتَيْنِ وَقُلِ اللّٰهُمَّ اِنّ۪ى اَسْئَلُكَ وَاَتَوَجَّهُ اِلَيْكَ بِنَبِىِّ مُحَمَّدٍ نَبِىِّ الرَّحْمَةِ يَا مُحَمَّدُ اِنّ۪ى اَتَوَجَّهُ بِكَ اِلٰى رَبِّكَ اَنْ يَكْشِفَ عَنْ بَصَر۪ى اَللّٰهُمَّ شَفِّعْهُ فِىَّ
+@@M745
+"Şimdi git, abdest al. Sonra iki rekât namaz kıl ve de ki: ‘Allahım! Hâcetimi sana arz ediyor ve nebiyy-i rahmet olan Peygamberin Muhammed ile Sana teveccüh ediyorum. Yâ Muhammed! Gözümden perdeyi kaldırması için senin Rabbine seninle teveccüh ediyorum. Allahım, onu bana şefaatçi kıl." bk. Tirmizî, Deavât: 118; İbni Mâce, İkame: 189; Müsned: 4-138.
+# [Arapça] وَمَا رَمَيْتَ اِذْ رَمَيْتَ
+@@M746
+"(Ey Muhammed) attığın zaman da sen atmadın…" Enfal Sûresi, 8;17.
+# [Arapça] اَللّٰهُمَّ اشْفِهِ
+@@M747
+Allahım ona şifa ver.
+# [Arapça] اَنْتَ رَسُولُ اللّٰهِ
+@@M748
+"Sen Allahın Resulüsün."
+# [Arapça] اَشْهَدُ اَنَّكَ رَسُولُ اللّٰهِ
+@@M749
+"Senin Allah Resulü olduğuna şehadet ederim."
+# [Arapça] اَللّٰهُمَّ اقْطَعْ اَثَرَهُ
+@@M750
+"Allahım, onun yerden izini kes."
+# [Arapça] اَللّٰهُمَّ اَعِزَّ اْلاِسْلَامَ بِعُمَرِ ابْنِ الْخَطَّابِ اَوْ بِعَمْرِو ابْنِ الْهِشَامِ
+@@M751
+"Allahım, İslâmiyeti Ömer ibnil-Hattâb veya Amr ibnil-Hişâm (Ebû Cehil) ile aziz eyle."
+# [Arapça] اَللّٰهُمَّ فَقِّهْهُ فِى الدّ۪ينِ وَعَلِّمْهُ التَّاْو۪يلَ
+@@M752
+"Allahım! Onu dinde fakîh kıl ve ona tefsir ilmini öğret." Buharî, Vudû: 10, İlim: 17, Fedâilül-Eshâb: 24; Müslim, Fedâilüs-Sahâbe: 138; İbni Hibban, Sahih, 9:98; Kadı Iyâz, eş-Şifâ, 1:327; Ali el-Kari, Şerhuş-Şifâ, 1:661; Hafâcî, Şerhuş-Şifâ, 3:130; İbnül-Esîr, Câmiul-Usûl, 9:63; Müsned, 1:264, 314, 328, 330; el-Hâkim, el-Müstedrek, 4:534.
+# [Arapça] اَللّٰهُمَّ اَكْثِرْ مَالَهُ وَوَلَدَهُ وَبَارِكْ لَهُ ف۪ى مَا اَعْطَيْتَهُ
+@@M753
+"Allahım! Onun malını ve evlâdını çoğalt. Ve ona ihsan ettiğin nimetlere bereket ver."
+# [Arapça] اَللّٰهُمَّ اَجِبْ دَعْوَتَهُ
+@@M754
+"Allahım, onun duasını kabul eyle." Tirmizî, Menâkıb: 27, no. 3751; İbn-i Hibbân, Sahih, no. 12215; el-Hâkim, el-Müstedrek, 3:499; Ebû Nuaym, Hilyetül-Evliyâ, 1:93, Ebû Nuaym, Delâilün-Nübüvve, 3:206; el-Elbânî, Mişkâtül-Mesâbîh, 3:251, no. 6116; el-Mubârekforî, Tuhfetül-Ahvezî, 10:253-254, no. 3835; Ahmed ibni Hanbel, Fedâilüs-Sahâbe, 2:750, no. 1038; İbnül-Esîr, Câmiul-Usûl, 10:16, no. 6535.
+# [Arapça] اَفْلَحَ اللّٰهُ وَجْهَكَ اَللّٰهُمَّ بَارِكْ لَهُ فِى شَعْرِه۪ وَ بَشَرِه۪
+@@M755
+"Allah onun yüzünü ak etsin. Allahım, onun tenini ve saçını mübarek kıl."
+# [Arapça] اَللّٰهُمَّ نَوِّرْ لَهُ
+@@M756
+"Allahım, onu nurlandır."
+# [Arapça] اَللّٰهُمَّ لَا تَغْفِرْ لِمُحَلِّمِ
+@@M757
+"Allahım, Muhallimi affetme."
+# [Arapça] مُحَمَّدٌ رَسُولُ اللّٰهِ وَاَبُو بَكْرٍ الصِّدّ۪يقُ وَعُمَرُ الشَّه۪يدُ وَعُثْمَانُ الْبَرُّ الرَّح۪يمُ
+@@M758
+"Muhammed Allahın Resulüdür. Ebû Bekir Sıddıktır. Ömer şehiddir. Osman ise, şefkatli ve iyilikseverdir." Kadı Iyâz, eş-Şifâ, 1:320; Ali el-Kari, Şerhuş-Şifâ, 1:649; İbni Kesîr, el-Bidâye ven-Nihâye, 6:157-158.
+# [Arapça] مُحَمَّدٌ رَسُولُ اللّٰهِ اَلسَّلَامُ عَلَيْكَ يَا رَسُولَ اللّٰهِ
+@@M759
+Muhammed Allahın Resûlüdür, Selâm sana ey Allahın Resûlü!
+# [Arapça] وَاللّٰهُ يَعْصِمُكَ مِنَ النَّاسِ
+@@M760
+"Allah seni insanlardan koruyacaktır." Mâide Sûresi, 5:67.
+# [Arapça] لَا تَحْزَنْ اِنَّ اللّٰهَ مَعَنَا
+@@M761
+Üzülme! Allah bizimle beraberdir.
+# [Arapça] اَللّٰهُمَّ اكْفِن۪يهِ بِمَا شِئْتَ
+@@M762
+"Allahım! Dilediğin bir şeyle beni ondan kurtar."
+# [Arapça] اِنَّا جَعَلْنَا ف۪ى اَعْنَاقِهِمْ اَغْلَالاً فَهِىَ اِلَى الْاَذْقَانِ فَهُمْ مُقْمَحُونَ ٭ وَجَعَلْنَا مِنْ بَيْنِ اَيْد۪يهِمْ سَدًّا وَمِنْ خَلْفِهِمْ سَدًّا فَاَغْشَيْنَاهُمْ فَهُمْ لَا يُبْصِرُونَ
+@@M763
+"Biz onların boyunlarına öyle halkalar geçirdik ki, çenelerine kadar dayanır da hakka boyun eğmezler. Bir de önlerine bir sed, arkalarına bir sed çekip gözlerini kapattık; artık hakkı görmezler." Yâsin Sûresi, 36:8-9.
+# [Arapça] تَبَّتْ يَدَا اَب۪ى لَهَبٍ
+@@M764
+"Elleri kurusun Ebû Lehebin!" Tebbet Sûresi, 111:1.
+# [Arapça] قُلْ فَاْتُوا بِالتَّوْرٰيةِ فَاتْلُوهَٓا اِنْ كُنْتُمْ صَادِق۪ينَ ٭ قُلْ تَعَالَوْا نَدْعُ اَبْنَٓاءَنَا وَاَبْنَٓاءَكُمْ وَنِسَٓاءَنَا وَنِسَٓاءَكُمْ وَاَنْفُسَنَا وَاَنْفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَلْ لَعْنَةَ اللّٰهِ عَلَى الْكَاذِب۪ينَ
+@@M765
+"De ki: Eğer sözünüzde doğru iseniz, getirin Tevratı da okuyun." Âl-i İmrân Sûresi, 3:93. "De ki: Gelin, çocuklarımızı ve çocuklarınızı, kadınlarımızı ve kadınlarınızı, kendimizi ve kendinizi çağırıp toplanalım, sonra niyaz edelim ki, Allahın lâneti yalancılar üzerine olsun." Âl-i İmrân Sûresi, 3:61.
+# [Arapça] قَر۪يبٌ ظُهُورُ نَبِىٍّ هٰذَا دَارُ هِجْرَتِهِ
+@@M766
+"Bir peygamberin zuhuru yakındır. Burası da onun hicret yeridir." Beyhakî, Delâilün-Nübüvve: 1:367, 2:526, 6:240-249; el-Hindî, Kenzül-Ummâl, 11:401, 12:390-408; Kadı Iyâz, eş-Şifâ, 1:364; Ali el-Kari, Şerhuş-Şifâ, 1:739-743; el-Heysemî, Mecmeuz-Zevâid, 8:240.
+# [Arapça] اَللّٰهُمَّ ابْعَثْ لَنَا مُق۪يمَ السُّنَّةِ بَعْدَ الْفَتْرَةِ
+@@M767
+"Allahım! Fetretten sonra bize Sünneti ihyâ edecek olan zâtı gönder." Yusuf Nebhânî, Hüccetullah alel-Âlemîn, 104, 115.
+# [Arapça] اَلْفَارِقُ بَيْنَ الْحَقِّ وَ الْبَاطِلِ
+@@M768
+Hak ile bâtılın arasını ayıran.
+# [Arapça] قَالَ مُوسٰى رَبِّ اِنّ۪ى اَجِدُ فِى التَّوْرٰيةِ اُمَّةً هُمْ خَيْرُ اُمَّةٍ اُخْرِجَتْ لِلنَّاسِ يَاْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنْكَرِ وَيُؤْمِنُونَ بِاللّٰهِ فَاجْعَلْهُمْ اُمَّت۪ى قَالَ تِلْكَ اُمَّةُ مُحَمَّدٍ
+@@M769
+"Mûsâ dedi ki: ‘Ey Rabbim, ben Tevratta, insanlara iyiliği emredip onları kötülükten sakındırmak için çıkarılmış, Allaha iman eden hayırlı bir ümmetin vasıflarını gördüm. Onu benim ümmetim yap. Allah buyurdu ki: ‘O, Muhammed ümmetidir." Ali el-Kari, Şerhuş-Şifâ, 1:746; Yusuf Nebhânî, Hüccetüllah alel-Âlemîn, 107-118; Tevrat, Eşıyâ, Ishah, 42.
+# [Arapça] يَا دَاوُدُ يَاْت۪ى بَعْدَكَ نَبِىٌّ يُسَمّٰى اَحْمَدَ وَمُحَمَّدًا صَادِقًا سَيِّدًا اُمَّتُهُ مَرْحُومَةٌ
+@@M770
+Yâ Davud! Senden sonra, Ahmed, Muhammed, Sâdık ve Seyyid olarak anılacak bir peygamber gelecek. Onun ümmeti Allahın rahmetine mazhar olacak." Halebî, es-Sîretül-Halebiye, 1:353; Kandehlevî, Hayâtüs-Sahâbe, 1:18; İbni Kesîr, el-Bidâye ven-Nihâye, 2:326; Ali el-Kari, Şerhuş-Şifâ, 1:739; Nebhânî, Hüccetüllah alel-Âlemîn, 122.
+# [Arapça] يَٓا اَيُّهَا النَّبِىُّ اِنَّا اَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّرًا وَنَذ۪يرًا وَحِرْزًا لِْ۫لاُمِّيّ۪ينَ اَنْتَ عَبْد۪ى سَمَّيْتُكَ الْمُتَوَكِّلَ لَيْسَ بِفَظٍّ وَلَا غَل۪يظٍ وَلَا صَخَّابٍ فِى الْاَسْوَاقِ وَلَا يَدْفَعُ بِالسَّيِّئَةِ السَّيِّئَةَ بَلْ يَعْفُو وَيَغْفِرُ وَلَنْ يَقْبِضَهُ اللّٰهُ حَتّٰى يُق۪يمَ بِهِ الْمِلَّةَ الْعَوْجَاءَ بِاَنْ يَقُولُوا لَٓا اِلٰهَ اِلَّا اللّٰهُ
+@@M771
+"Ey Peygamber! Muhakkak ki Biz seni bir şahit, bir müjdeleyici, bir sakındırıcı ve ümmîler için bir dayanak olarak gönderdik. Sen Benim kulumsun ve sana Mütevekkil ismini verdim. Sen ne katı kalbli, ne huysuz ve ne de sokaklarda böbürlenerek yürüyen biri değilsin. Sen kötülüğe kötülükle de karşılık vermezsin. Sen affeden ve bağışlayan bir peygambersin. Eğriliğe girmiş olan halk onunla yolunu doğrultuncaya ve ‘Lâilâhe İllallâh deyinceye kadar Allah o peygamberin ruhunu almaz." Buharî, Büyû: 5; Burhâneddin Halebî, es-Sîretül-Halebiye, 1:346; Dârîmî, Mukaddime: 2; Kandehlevî, Hayâtüs-Sahâbe, 1:17; İbni Kesîr, el-Bidâye ven-Nihâye, 2:326; Nebhânî, Hüccetüllah alel-Âlemîn, 105, 135; el-Acurrî, eş-Şerîa, 444, 452; Kastalânî, el-Mevâhibül-Ledünniye, 6:192.
+# [Arapça] مُحَمَّدٌ رَسُولُ اللّٰهِ مَوْلِدُهُ بِمَكَّةَ وَهِجْرَتُهُ بِطَيْبَةَ وَمُلْكُهُ بِالشَّامِ وَاُمَّتُهُ الْحَمَّادُونَ
+@@M772
+"Muhammed, Allahın Resulüdür. Mekke onun doğum yeri, Medine hicret yeri, Şam onun mülküdür. Ümmeti ise hamd edici kimselerdir." Dârîmî, Mukaddime: 2; Halebî, es-Sîretül-Halebiye, 1:346-351; Ali el-Kari, Şerhuş-Şifâ, 1:739; Nebhânî, Hüccetüllah alel-Âlemîn, 116; Ebû Nuaym, Delâilün-Nübüvve, 1:72.
+# [Arapça] اَنْتَ عَبْد۪ى وَرَسُول۪ى سَمَّيْتُكَ الْمُتَوَكِّلَ
+@@M773
+Meâli: "Sen benim kulum ve Resûlümsün. Sana Mütevekkil ismini verdim." Buharî, Büyû: 5; Burhâneddin Halebî, es-Sîretül-Halebiye, 1:346; Dârîmî, Mukaddime: 2; Kandehlevî, Hayâtüs-Sahâbe, 1:17; İbni Kesîr, el-Bidâye ven-Nihâye, 2:326; Nebhânî, Hüccetüllah alel-Âlemîn, 105, 135; el-Acurrî, eş-Şerîa, 444, 452; Kastalânî, el-Mevâhibül-Ledünniye, 6:192.
+# [Arapça] عَبْدِىَ الْمُخْتَارُ لَيْسَ بِفَظٍّ وَلَا غَل۪يظٍ
+@@M774
+"Seçkin kulum, ne katı kalpli ne de huysuz değildir." Dârîmî, Mukaddime: 2; Nebhânî, Hüccetüllah alel-Âlemîn, 105, 119; Ali el-Kari, Şerhuş-Şifâ, 1:739.
+# [Arapça] مَعَهُ قَض۪يبٌ مِنْ حَد۪يدٍ يُقَاتِلُ بِهِ وَاُمَّتُهُ كَذٰلِكَ
+@@M775
+"Onun demirden bir asâsı, yani kılıcı olacak ve onunla savaşacak. Ümmeti de onun gibi olacak." Nebhânî, Hüccetüllah alel-Âlemîn, 99, 114.
+# [Arapça] وَ مَثَلُهُمْ فِى اْلاِنْجِيلِ كَزَرْعٍ اَخْرَجَ شَطْاَهُ فَاٰزَرَهُ فَاسْتَغْلَظَ فَاسْتَوٰى عَلٰى سُوقِهِ يُعْجِبُ الزُّرَّاعَ لِيَغ۪يظَ بِهِمُ الْكُفَّارَ
+@@M776
+"Onların İncildeki vasıfları da şöyledir: Filizini çıkarmış, sonra git gide kuvvet bulmuş, kalınlaşmış ve gövdesi üzerinde yükselmiş bir ekine benzerler ki, ekincilerin pek hoşuna gider. Allahın onları böylece çoğaltıp kuvvetlendirmesi, kâfirleri öfkeye boğmak içindir." Fetih Sûresi, 48:29.
+# [Arapça] ذٰلِكَ مَثَلُهُمْ فِى التَّوْرٰيةِ
+@@M777
+Onların Tevrattaki vasıfları budur. bk. Fetih Sûresi, 48: 29.
+# [Arapça] اِسْم۪ى فِى الْقُرْاٰنِ مُحَمَّدٌ وَ فِى اْلاِنْج۪يلِ اَحْمَدُ وَ فِى التَّوْرٰيةِ اَحْيَدُ
+@@M778
+“Benim ismim Kur’ân’da Muhammed, İncil’de Ahmed, Tevrat’ta Ahyed’dir.” Nebhânî, Hüccetül-lah ale’l-Âlemîn, 108, 112; Halebî, es-Sîretü’l-Halebiye, 1:353; el-Envârü’l-Muhammediyye mine’l-Me¬vâhibü’l-Ledünniyye, s. 143 (İbn-i Abbas’dan r.a rivayet olunmuştur).
+# [Arapça] َواِذْ قَالَ ع۪يسَى ابْنُ مَرْيَمَ يَا بَن۪ٓى اِسْرَٓائ۪يلَ اِنّ۪ى رَسُولُ اللّٰهِ اِلَيْكُمْ مُصَدِّقًا لِمَا بَيْنَ يَدَىَّ مِنَ التَّوْرٰيةِ وَمُبَشِّرًا بِرَسُولٍ يَاْت۪ى مِنْ بَعْدِى اسْمُهُ اَحْمَدُ
+@@M779
+"Hani Meryem oğlu İsa ‘Ey İsrailoğulları, demişti. ‘Ben, daha önce indirilen Tevratı doğrulamak ve benden sonra gelecek Ahmed isminde bir peygamberi müjdelemek üzere size Allah tarafından gönderilmiş bir peygamberim." Saf Sûresi, 61:6.
+# [Arapça] اَرْسَلَ ف۪ينَا اَحْمَدَ خَيْرَ نَبِىٍّ قَدْ بُعِثَ ٭ صَلّٰى عَلَيْهِ اللّٰهُ مَا عَجَّ لَهُ رَكْبٌ وَ حُثَّ
+@@M780
+"Gönderilenlerin ve peygamberlerin en hayırlısı olarak Ahmedi (a.s.m.) bize gönderdi. Kàfileler onun için yollara düştükçe ve bu teşvik edildikçe Allah ona rahmet eylesin." (Süyûtî, el-Fethul-Kebîr, 2:133; İbni Kesîr, el-Bidâye ven-Nihâye, 2:230; Kadı Iyâz, eş-Şifâ, 1:363; Ali el-Kari, Şerhuş-Şifâ, 1:740; Taberanî, el-Mucemul-Kebîr, 12:1254; Beyhakî, Delâilün-Nübüvve: 2:101; Ebû Nuaym, Delâilün-Nübüvve, 1:105.)
+# [Arapça] عَلٰى غَفْلَةٍ يَاْتِى النَّبِىُّ مُحَمَّدٌ فَيُخْبِرُ اَخْبَارًا صَدُوقًا خَب۪يرُهَا
+@@M781
+"Füceten Muhammedün-Nebi gelecek, doğru haberleri verecek." Ebû Nuaym, Delâîlün-Nübüvve, 1:90; İbni Kesîr, el-Bidaye, 2:227.
+# [Arapça] هَدَى اللّٰهُ عُثْمَانًا بِقَوْل۪ى اِلَى الَّت۪ى بِهَا رُشْدُهُ وَ اللّٰهُ يَهْدِى اِلَى الْحَقِّ
+@@M782
+"Allah, Osmana, ona söylediğim bir sözle hidâyet nasip etti. Hakka eriştiren ancak Allahtır." Süyûtî, el-Hasâisül-Kübrâ, 1:258.
