@@ -25,6 +25,8 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 6. Müellif kendine "ben" derken **aku** değil **saya**; nefsine hitapta **engkau/-mu**, okura/talebeye hitapta **kalian /
    engkau** (bağlama göre), mahkeme/makam hitabında **Anda / Tuan-tuan**; Allah'a münacatta **Engkau/-Mu**. Allah'a ait
    zamirler büyük harfle: *-Nya, Dia, Engkau, -Mu, Aku, -Ku*.
+   Anlatımda **saya** ile **-ku** karıştırılmaz: "nafsu saya, kalbu saya, akal saya, ustaz saya, saudara-saudara saya". *-ku* yalnız doğrudan
+   hitapta (*Wahai nafsuku!, Saudara-saudaraku!, Ya Tuhanku!*) ve tırnak içindeki münacat/iç konuşmada *aku* ile birlikte kullanılır.
 
 ## 2. Biçim kuralları (makine denetler)
 
@@ -139,6 +141,7 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 | Elhasıl / Netice-i kelâm / Hülâsa / Ezcümle | Kesimpulannya / Hasil pembicaraan / Ringkasnya / Di antaranya |
 | İfade-i Meram / Takdim / Takriz / Önsöz | Penjelasan Maksud / Pengantar / Kata Sambutan / Prakata |
 | Sual / Elcevab, Cevab / Eğer desen / denilse / Ben de derim | Pertanyaan / Jawaban / Jika engkau berkata / Jika dikatakan / Aku pun menjawab → "Saya menjawab" |
+| S: / C: (S- / C-) kısaltmaları | T: / J: (T- / J-) |
 | Evvelâ, Evvelen / Sâniyen / Sâlisen / Râbian / Hâmisen / Sâdisen | Pertama / Kedua / Ketiga / Keempat / Kelima / Keenam |
 | Birincisi, İkincisi / Birisi, Biri / Diğeri / İkinci bir | Yang pertama, Yang kedua / Yang satu / Yang lainnya / … kedua |
 | Reşha / Katre / Habbe / Zerre / Şemme / Hubab / Zühre / Şu'le | Percikan / Tetesan / Biji / Zarah / Embusan / Gelembung / Bunga / Nyala |
