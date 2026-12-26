@@ -81,3 +81,17 @@ if __name__=='__main__':
         r=[]
         for b in sys.argv[2:]: a=yeni(b,NO[b]); print(b,len(a),file=sys.stderr); r+=a
         print(json.dumps(r))
+    if sys.argv[1]=='karma':   # az özgün birimi olan küçük kitaplar tek parçada: karma <ad> <kitap...>
+        ad=sys.argv[2]; out=['# PARÇA %s — birkaç küçük kitaptan özgün birimler'%ad,'# --- ÇEVRİLECEK BİRİMLER ---']
+        for b in sys.argv[3:]:
+            A=list(akis(b)); goz=-1
+            out.append('# ===== kitap: %s'%b)
+            for i,(t,v) in enumerate(A):
+                if t!='u': continue
+                for j in range(max(goz+1,i-2),i):
+                    if A[j][0]=='x': out.append('# (bağlam, çevrilmez): '+kisalt(A[j][1]))
+                goz=i; u=U[v]
+                if u['refs']: out.append('# benzer birim: %s'%' '.join(map(str,u['refs'][:3])))
+                out+=['@@%d'%v,goster(u)]
+                if i+1<len(A) and A[i+1][0]=='x': out.append('# (bağlam, çevrilmez): '+kisalt(A[i+1][1])); goz=i+1
+        open(P+'/'+ad+'.tr.txt','w').write('\n'.join(out)+'\n'); print(ad)

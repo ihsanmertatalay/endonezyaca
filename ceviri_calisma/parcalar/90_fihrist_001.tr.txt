@@ -1,0 +1,415 @@
+# PARÇA 90_fihrist_001 — kitap adları ve fihrist başlıkları. Her birim bağımsız bir başlıktır; bir satırda kalır.
+# "@" işaretinden sonrası, başlığın metindeki yerini gösteren çapadır (ilk kelimeler ya da #sayfa): @ ve #sayı aynen kalır, @ sonrası kelimeler de çevrilir.
+# Metin içindeki aynı başlığın çevirisiyle aynı ifade kullanılmalı (grep ile parcalar/*.tr.txt ve *.id.txt içinde bakılabilir).
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F0
+Sözler
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F1
+Mektubat
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F2
+Lem'alar
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F3
+Şuâlar
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F4
+Mesnevî-i Nuriye
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F5
+İşârâtü'l-İ'caz
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F6
+Sikke-i Tasdik-i Gaybî
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F7
+Tarihçe-i Hayat
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F8
+Asâ-yı Mûsa
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F9
+İman ve Küfür Muvazeneleri
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F10
+Barla Lâhikası
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F11
+Kastamonu Lâhikası
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F12
+Emirdağ Lâhikası 1
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F13
+Emirdağ Lâhikası 2
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F14
+Muhakemat
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F15
+Âyet-ül Kübra
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F16
+Bediüzzaman Cevap Veriyor
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F17
+Divan-ı Harb-i Örfî
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F18
+Elhüccetüzzehra
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F19
+Ene ve Zerre
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F20
+Gençlik Rehberi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F21
+Hakikat Nurları
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F22
+Hanımlar Rehberi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F23
+Haşir Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F24
+Hastalar Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F25
+Hizmet Rehberi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F26
+Hutbe-i Şamiye
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F27
+İçtihad Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F28
+İhlas Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F29
+İman Hakikatleri
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F30
+Konferans
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F31
+Küçük Sözler
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F32
+Latif Nükteler
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F33
+Meyve Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F34
+Miftah-ul İman
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F35
+Mirac ve Şakk-ı Kamer
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F36
+Mirkat-üs Sünnet
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F37
+Münâcât
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F38
+Münâzarât
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F39
+Nur Çeşmesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F40
+Nur Aleminin Bir Anahtarı
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F41
+Nur'un İlk Kapısı
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F42
+Otuzüç Pencere
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F43
+Rahmet ve Şefkat İlaçları
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F44
+Ramazan İktisad Şükür
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F45
+Sünuhat Tüluhat İşârat
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F46
+Tabiat Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F47
+Uhuvvet Risalesi
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F48
+Yirmi Üçüncü Söz
+# (kitap adı — kılavuzun 5. bölümündeki karşılık)
+@@F49
+Zühret-ün Nur
+@@F50
+Üçüncü mes'ele ki,
+@@F51
+İkinci Mes'ele ki;
+@@F52
+Üçüncü Mes'ele ki;
+@@F53
+Üçüncü Müşkilin
+@@F54
+Mu'cizat-ı Ahmediye'nin Birinci Zeyli
+@@F55
+Birinci Kısım@Yirmidokuzuncu
+@@F56
+Altıncı Desise-i Şeytaniye
+@@F57
+yedinci nükte-i a'zam
+@@F58
+Birinci Alâmet ve Hüccet
+@@F59
+İkinci Alâmet ve Hüccet
+@@F60
+Amma bir dördüncü mes'ele
+@@F61
+İkinci Bürhan'ın
+@@F62
+Üçüncü Bürhan'ın
+@@F63
+1.Mertebe@Bu âyet-i
+@@F64
+2.Mertebe@Sonra, dünya
+@@F65
+3.Mertebe@Sonra o seyahat
+@@F66
+4.Mertebe@Sonra o mütefekkir
+@@F67
+5.Mertebe@Sonra dağlar
+@@F68
+6.Mertebe@Sonra, o yolcu
+@@F69
+7.Mertebe@Sonra, seyahat
+@@F70
+8.Mertebe@Sonra o mütefekkir
+@@F71
+9.Mertebe@Sonra imanın
+@@F72
+10.Mertebe@Sonra, imanın
+@@F73
+11.Mertebe@Sonra kema
+@@F74
+12-13.Mertebe@Sonra, pür
+@@F75
+14-15.Mertebe@Sonra âlem
+@@F76
+16.Mertebe@Sonra o dünya
+@@F77
+17.Mertebe@Sonra, bu
+@@F78
+18.Mertebe@Sonra, bir
+@@F79
+19.Mertebe@Sonra, dünyaya
+@@F80
+Birinci menzil@Beraber gittiler
+@@F81
+Ef'a ve Âsâr menzili@Sonra o sük
+@@F82
+Üçüncü menzil@Sonra, o
+@@F83
+bir tetimme olarak üç küçük mes'eledir.
+@@F84
+İkinci Şehadet
+@@F85
+Üçüncü Küllî Şehadet
+@@F86
+Dördüncü Şehadet
+@@F87
+Onbirinci Delil
+@@F88
+mukaddemesi
+@@F89
+Sure-i Fatiha@Şu makasıd
+@@F90
+Tarihçe-i Hayat
+@@F91
+Divan-ı Harb-i Örfî ve Said Nursî adlı eserden parçalar
+@@F92
+Şarkdaki aşairle muhavere ve münazaraları
+@@F93
+Gönüllü Alay Kumandanı
+@@F94
+Yirmisekizinci Mektub'un Üçüncü Mes'elesinin tetimmesi
+@@F95
+Eskişehir Mahkemesi Müdafaatından bir kısmı
+@@F96
+müdafaatımın birinci tetimmesi
+@@F97
+Mehmed Feyzi ile kıymetdar bir Nur talebesi olan Emin'in bir mektubudur
+@@F98
+Denizli Mahkemesinde yaptığı müdafaadan bazı kısımlar
+@@F99
+BİRİNCİ YOL Kİ
+@@F100
+Yirmibeşinci Söz'den İkinci Cilve@İkinci Cilve
+@@F101
+Meyve Risalesinden 10.meselenin hatimesi iki haşiye@Onuncu mes'elenin
+@@F102
+Üçüncü Mebhas'ın sonu
+@@F103
+Otuzuncu Söz'den Birinci Maksad@Birinci Maksad
+@@F104
+Otuzikinci Söz'den İkinci Nokta'nın İkinci Mebhası@İkinci Nokta
+@@F105
+Onyedinci Lem'adan Beşinci Nota@Beşinci Nota
+@@F106
+Dokuzuncu Mektub'dan
+@@F107
+Yirmidokuzuncu Mektub'dan Beşinci Risale olan Beşinci Kısım@Beşinci Risale
+@@F108
+Yirmidokuzuncu Lem'adan İkinci Bâb@İkinci Bâb
+@@F109
+Kastamonu ve Emirdağı hayatında iken yazılan ve elyazma nüshalarda dercedilen mektublardır.
+@@F110
+1.Mertebe@Evet bu
+@@F111
+23.Söz'ün 1.Mebhasının 4 noktası@İmanda
+@@F112
+32.Söz'den 2.Noktanın 2.Mebhası@Otuzikinci
+@@F113
+Hamiyet-i diniye mi, yoksa hamiyet-i milliye mi daha kuvvetli, daha lâzım?
+@@F114
+Sure-i Nur'da seyahât-ı hayaliye@Birinci âyet-i nur
+@@F115
+İlim Bahsi@İşte o seyyahın
+@@F116
+İlm-i muhiti gösteren arabî parçanın meali@Şimdi sabıkan
+@@F117
+1.Delil@Onbeş Delilden
+@@F118
+2.Delil@İkinci Delil
+@@F119
+3.Delil@Üçüncü Delil
+@@F120
+4.Delil@Dördüncü Delil
+@@F121
+5. ve 6. Delil@Beşinci ve Altıncı
+@@F122
+7. ve 8. Delil@Yedinci, Sekizinci
+@@F123
+9. ve 10. Delil@Dokuzuncu, Onuncu
+@@F124
+11.Delil@Beş küllî
+@@F125
+İrade Bahsi@Şimdi hülâsat
+@@F126
+Kudret Bahsi@Kudrete dair
+@@F127
+1.Basamak@İşte mezkûr
+@@F128
+2.Basamak@İkinci Basamak
+@@F129
+3.Basamak@Üçüncü Basamak
+@@F130
+4. ve 5. Basamak@Dördüncü ve
+@@F131
+6.Basamak@Altıncı Basamak
+@@F132
+7.Basamak@Yedinci Basamak
+@@F133
+8.Basamak@Sekizinci Basamak
+@@F134
+9.Basamak@Dokuzuncu Basamak
+@@F135
+Eskişehir Hapishanesinin Penceresinde
+@@F136
+sorulan bir suale cevab
+@@F137
+Onüçüncü Söz'ün İkinci Makamının Haşiyesidir
+@@F138
+ONUNCU SÖZ'ÜN MÜHİM BİR ZEYLİ
+@@F139
+kadınlar taifesi ile bir muhaveredir
+@@F140
+Mahremdir
+@@F141
+İhtiyarlar Risalesinden@Hanımlar Reh
+@@F142
+Mektublar@#11
+@@F143
+Üstad Bedîüzzaman'ın vefatından önce vermiş olduğu son desrtir
+@@F144
+Nur Talebelerinin mektubu@#238
+@@F145
+Avrupa Nur Talebelerinin mektubu@Pek muhterem
+@@F146
+Zindan-ı atalete düştüğümüzün sebebi nedir
+@@F147
+Nefis daima kötü şeylere sevkeder@#57
+@@F148
+Risale- Nur hakkında verilen bir Konferans@#7
+@@F149
+Câmi-ül Ezher'e yazılan mektub@Bu bayram
+@@F150
+Hasan Feyzi'nin mektubu@#83
+@@F151
+Hasan Feyzi'nin manzumesi@#107
+@@F152
+Mustafa Ramazanoğlu'nun fıkrası@#125
+@@F153
+Risale-i Nur Nedir? Bediüzzaman Kimdir?@Risale-i
+@@F154
+Mehmet Kayalar'ın müdafası@#135
+@@F155
+Başvekil'e verilen bir hakikattır@147
+@@F156
+Üniversiteli bir Nur talebesinin beraetle neticelenen mahkemedeki müdafaası
+@@F157
+Süleyman Rüşdü ile bir muhavere-i latife
+@@F158
+Demir yerden çıkıyor@#17
+@@F159
+Kelâm-ı Ezelî gayr-ı mütenahidir@#25
+@@F160
+Eskişehir Hapsinde yazılmış bir parça
+@@F161
+Kudret hazineleri "Kâf-Nun" dadır@44
+@@F162
+Sekiz nev' hayvanat-ı mübareke Cennet'ten nimet olarak indirilmiştir@#52
+@@F163
+Mahkeme Müdafaatının bir parçası
+@@F164
+Ahlâka dair bir nükte@#65
+@@F165
+Hakikatlı bir teselli
+@@F166
+Onaltıncı Lem'adan
+@@F167
+Senin ikinci sualin hülâsası
+@@F168
+Hüsrev'in "Meyve'nin Onbirinci Mes'elesi" münasebetiyle yazdığı mektub
+@@F169
+Isparta'daki umum Risale-i Nur talebeleri namına
+@@F170
+Elhüccetüzzehra"nın Birinci Makamı'nın Birinci Kısmı
+@@F171
+32. Sözden 3. MEVKIF@#105
+@@F172
+Ondördüncü Lem'anın İkinci Makamı'ndan ALTINCI SIR@ALTINCI SIR
+@@F173
+Yirmiüçüncü Söz'den Beşinci Nokta@Beşinci Nokta
+@@F174
+Onyedinci Lem'adan ONİKİNCİ NOTA@ONİKİNCİ NOTA
+@@F175
+Otuzuncu Lem'anın Beşinci Nüktesi'nden
+@@F176
+bir inkâra kırk sene evvel verdiği kat'î cevab
+@@F177
+Ehl-i Dalaletin Sahife-i Zulmaniyesini Tasvir Eden Levhadır
+@@F178
+Ehl-i Hidayetin Sahife-i Nuraniyesini Tasvir Eden Levhadır
+@@F179
+Zaman ihtiyarlandıkça Kur'an gençleşiyor, rumuzu tavazzuh ediyor.
+@@F180
+Konferanstan bir parça

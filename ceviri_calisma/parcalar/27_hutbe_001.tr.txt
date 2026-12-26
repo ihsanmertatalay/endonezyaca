@@ -1,0 +1,239 @@
+# PARÇA 27_hutbe_001 — kitap: hutbe
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@27360
+HUTBE-İ ŞAMİYE
+# (bağlam, çevrilmez — başka yerde çevrildi): Müellifi
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedîüzzaman
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursi
+@@27361
+Bu Hutbe-i Şamiye eseri, Üstad Bedîüzzaman Said Nursî Hazretlerinin otuzbeş yaşında iken Şam'da, Şam ülemasının ısrarı üzerine Câmi-i Emevî'de îrad ettiği bir hutbedir. Çok büyük bir ehemmiyeti haiz olması hasebiyle o zaman Şam'da bir hafta içinde iki defa tab'edilmiştir. Bilâhere müellif Bedîüzzaman Said Nursî tarafından tercümesi neşredilmiştir.
+@@27362
+Arabî Hutbe-i Şamiye'nin Mukaddimesidir
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# benzer birim: 12098
+@@27363
+Kırk sene evvel Şam'daki Câmi-i Emevî'de Şam ülemasının ısrarıyla içinde yüz ehl-i ilim bulunan onbin adama yakın bir azîm cemaate verilen bu Arabî ders risalesindeki hakikatları bir hiss-i kabl-el vuku' ile Eski Said hissetmiş, kemal-i kat'iyyetle müjdeler vermiş ve pek yakın bir zamanda o hakikatlar görünecek zannetmiş. Halbuki iki harb-i umumî ve yirmibeş sene bir istibdad-ı mutlak, o hiss-i kabl-el vukuun kırk ⟦c1⟧elli sene te'hirine sebeb olmuş ve şimdi o zamandaki verdiği haberlerin aynen tezahürleri âlem-i İslâmiyette başlamış. Demek bu pek ehemmiyetli ders, zamanı geçmiş eski bir hutbe değil, belki doğrudan doğruya 1327'ye bedel, 1371'de ve Câmi-i Emevî yerine âlem-i İslâm câmiinde üçyüz yetmiş milyon bir cemaate hakikatlı ve taze bir ders-i içtimaî ve İslâmîdir, diye tercümesini neşretmek zamanıdır tahmin ederim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Gayet mühim bir suale verilen çok ehemmiyetli bir cevabı burada yazmağa münasebet geldi. Çünki kırk sene evvel Eski Said, o dersin …  vuku' ile Risale-i Nur'un hârika derslerini ve tesiratını görmüş gibi bahsediyor. Onun için o sual ve cevabı yazacağız. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Çoklar tarafından hem bana, hem bazı Nur kardeşlerime sual etmişler ve ediyorlar ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Neden bu kadar muarızlara karşı ve muannid feylesoflara ve ehl-i dalalete mukabil Risale-i Nur mağlub olmuyor? Milyonlar kıymetda …  hariçte kemal-i iştiyak ile kendini okutturması hikmeti nedir? Sebebi nedir?" diye bu mealde çok suallere karşı elcevab deriz ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an-ı Hakîm'in sırr-ı i'cazıyla hakikî bir tefsiri olan Risale-i Nur; bu dünyada bir manevî cehennemi, dalalette gösterdiği gib … yor. Sefahet ehlini ve dalalete düşenlerini -o cihetle- aklı başında olanlarını kurtarıyor. Çünki bu zamanda iki dehşetli hal var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Akibeti görmeyen ve bir dirhem hazır lezzeti, ⟦c1⟧ileride bir batman lezzetlere tercih eden hissiyat-ı insaniye, akıl ve fikre gal … en kurtarmanın çare-i yegânesi, dünyada dahi cehennem azabını ve elemlerini göstermekle olur ki; Risale-i Nur o meslekten gidiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yoksa bu zamandaki küfr-ü mutlakın ve fenden gelen dalaletin ve sefahetten gelen tiryakiliğin inadı karşısında Cenab-ı Hakk'ı tanı … , "Cenab-ı Hak Gafur-ur Rahîm'dir, hem Cehennem pek uzaktır." der, sefahetine devam edebilir. Kalbi, ruhu hissiyatına mağlub olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Risale-i Nur'daki ekser müvazeneler küfür ve dalaletin dünyadaki elîm ve ürkütücü neticelerini göstermekle, en muannid ve nef … rest insanları dahi o menhus, gayr-ı meşru lezzetlerden ve sefahetlerden bir nefret verip, aklı başında olanları tövbeye sevkeder.
+# (bağlam, çevrilmez — başka yerde çevrildi): O müvazenelerden Altıncı, Yedinci, Sekizinci Sözlerdeki küçük müvazeneler ve Otuzikinci Söz'ün Üçüncü Mevkıfı'ndaki uzun müvazene; en sefih ve dalalette giden adamı da ürkütüyor, dersini kabul ettiriyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ: Âyet-i Nur'daki seyahat-ı hayaliye ile hakikat olarak gördüğü vaziyetleri gayet kısaca işaret edeceğiz. Tafsilâtını isteyen Sikke-i Gaybiye'nin âhirindeki 256'dan 259'uncu sahifeye kadar baksın. Ezcümle:
+# (bağlam, çevrilmez — başka yerde çevrildi): O seyahat-ı hayaliyede, rızka muhtaç hayvanat âlemini gördüğüm vakit, maddî felsefe ile baktım. Hadsiz ihtiyacat ve şiddetli açlık … îm gösterdi. Ehl-i dalalet ve gafletin gözüyle baktığımdan feryad eyledim. Birden hikmet-i Kur'aniye ve imanın dûrbîni ile gördüm:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ezcümle: ⟦c1⟧O seyahat-ı hayaliyede, rızka muhtaç hayvanat âlemini gördüğüm vakit, maddî felsefe ile baktım. Hadsiz ihtiyacat ve ş … h" dedim. Ve aynelyakîn gördüm ki; imanda manevî bir Cennet ve dalalette manevî bir Cehennem bu dünyada da vardır, yakînen bildim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra hayvanat âlemi içinde, yavruların za'f ve acz ve ihtiyaç içinde çırpındıkları hazîn ve elîm ve herkesi rikkat ve acımağa get … çevirip ışıklandırdı ki; şekva ve acımak ve hüzünden gelen göz yaşlarımı, sevinç ve şükrün lezzetlerinden gelen damlalara çevirdi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra sinema perdesi gibi insan âlemi bana göründü. Ehl-i dalaletin dûrbîni ile baktım. O âlemi o kadar karanlıklı, dehşetli gördü … ümat-ı ebedî kapısı suretinde görülen- kabre ve mezaristana bakıyorlar. Birer birer ve taife taife o zulümat kuyusuna atılıyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu insan âlemini bu zulümat içinde gördüğüm anda, kalb ve ruh ve aklımla, bütün letaif-i insaniyem, belki bütün zerrat-ı vücu …  ile ağlamağa hazır iken, birden Kur'an'dan gelen Nur ve kuvvet-i iman o dalalet gözlüğünü kırdı, kafama bir göz verdi. Gördüm ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Cenab-ı Hakk'ın Âdil ismi Hakîm burcunda, Rahman ismi Kerim burcunda, Rahîm ismi Gafur burcunda -yani manasında-, Bâis ismi Vâris  … h" dedim. Ve aynelyakîn gördüm ki; imanda manevî bir cennet ve dalalette manevî bir cehennem bu dünyada da vardır, yakînen bildim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra küre-i arzın âlemi göründü. O seyahat-ı hayaliyemde dine itaat etmeyen felsefenin karanlıklı kavanin-i ilmiyeleri, hayalime  … , gözüm karardı. Felsefenin gözlüğünü yere vurdum, kırdım. Birden hikmet-i Kur'aniye ile ışıklanmış bir göz ile baktım, gördüm ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra küre-i arzın âlemi göründü. O seyahat-ı hayaliyemde dine itaat etmeyen felsefenin, karanlıklı kavanin-i ilmiyeleri, hayalime … in bir gemi, bir tayyare, bir şimendifer hükmünde gördüm. Küre-i Arz'ın zerratı adedince "Elhamdülillahi alâ nimet-il iman" dedim.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte buna kıyasen Risale-i Nur'da pekçok müvazenelerle ehl-i sefahet ve dalalet, dünyada dahi bir manevî cehennem içinde azab çekt … ın tecelliyatıyla ve cilveleriyle, ⟦c1⟧manevî cennet lezzetleri tadabilirler. Belki derece-i imanlarına göre istifade edebilirler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Fakat bu fırtınalı zamanın hissi ibtal eden ve beşerin nazarını âfâka dağıtan ve boğan cereyanlar, ibtal-i his nev'inden bir serse … i; ehl-i dalalet manevî azabını muvakkaten tam hissedemiyor. Ehl-i hidayete dahi gaflet basıyor, hakikî lezzetini takdir edemiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu asırda ikinci dehşetli hal:
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda küfr-ü mutlak ve fenden gelen dalaletler ve küfr-ü inadîden gelen temerrüd, bu zamana nisbeten pek azdı. Onun için es … n temellerini parça parça edecek- bir hakikat-ı kudsiye lâzımdır ki; onların tecavüzatını durdursun ve bir kısmını imana getirsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda küfr-ü mutlak ve fenden gelen dalaletler ve küfr-ü inadîden gelen temerrüd, bu zamana nisbeten pek az idi. Onun için  …  küfr-ü mutlakı ve mütemerrid dalaletin inadını kıracak, ⟦c7⟧parçalayacak Risale-i ⟦c8⟧Nur'da tecelli eden hakikat-ı Kur'aniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Risale-i Nur'da iman ve küfür müvazeneleri ve hidayet ve dalalet mukayeseleri, bu mezkûr hakikatı bilmüşahede isbat ediyor. M …  zamanda küfr-ü mutlakı ve mütemerrid dalaletin inadını kıracak, parçalayacak Risale-i Nur'da tecelli eden hakikat-ı Kur'aniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İnşâallah nasıl Tılsımlar Mecmuası'nda, dinin mühim tılsımlarını ve hilkat-i âlemin muammalarını keşfeden parçalar, o mecmuada top … bir tohumu olduğunu gösteren Nur'un o gibi parçaları, kısacık bir tarzda bir mecmuacık olarak yazılacak ve inşâallah neşredilecek.
+@@27369
+Arabî Hutbe-i Şamiye Eserinin Tercümesi
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@27370
+Bütün zîhayatlar hayatlarının lisan-ı halleriyle Hâlıklarına takdim ettikleri manevî hediyelerini ve lisan-ı halle hamd ve şükürlerini, o Zât-ı Vâcib-ül Vücud'a biz de takdim ediyoruz ki, demiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@27371
+Yani, rahmet-i İlahiyeden ümidinizi kesmeyiniz. Hem hadsiz salât ü selâm ol Peygamberimiz Muhammed Mustafa (A.S.M.) üzerine olsun ki, demiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@27372
+Yani; benim insanlara Cenab-ı Hak tarafından bi'setim ve gelmemin ehemmiyetli bir ⟦c1⟧hikmeti, ahlâk-ı haseneyi ve güzel hasletleri tekmil etmek ve beşeri ahlâksızlıktan kurtarmaktır.
+@@27373
+Hamd ve salâttan sonra: Ey bu Câmi-i Emevî'de bu dersi dinleyen Arab kardeşlerim! Ben haddimin fevkinde bu minbere ve bu makama irşadınız için çıkmadım. Çünki size ders vermek haddimin fevkindedir. Belki içinizde yüze yakın ülema bulunan cemaata karşı benim misalim, medreseye giden bir çocuğun misalidir ki; o sabî çocuk sabahleyin medreseye gidip, okuyup, akşam da babasına gelip, okuduğu dersini babasına arzeder. Tâ doğru ders almış mı? Almamış mı? Babasının irşadını veya tasvibini bekler. Evet bizler size nisbeten çocuk hükmündeyiz ve talebeleriniziz. Sizler bizim ve İslâm milletlerinin üstadlarısınız. İşte ben de aldığım dersimin bir kısmını sizler gibi üstadlarımıza şöyle beyan ediyorum:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben bu zaman ve zeminde, beşerin hayat-ı içtimaiye medresesinde ders aldım ve bildim ki: Ecnebiler, Avrupalılar terakkide istikbal … alarıyla beraber bizi maddî cihette kurûn-u vustâda durduran ve tevkif eden altı ⟦c1⟧tane hastalıktır. O hastalıklar da bunlardır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): 1- ⟦c1⟧Ye'sin, ümidsizliğin içimizde hayat bulup dirilmesi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+@@27374
+Sıdkın hayat-ı içtimaiye-i siyasiyede ölmesi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+@@27375
+Adavete muhabbet.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): 4- ⟦c1⟧Ehl-i imanı birbirine bağlayan nuranî rabıtaları bilmemek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): 5- ⟦c1⟧Çeşit çeşit sâri hastalıklar gibi intişar eden istibdad.
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncısı:
+@@27376
+Menfaat-ı şahsiyesine himmeti hasretmek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu altı dehşetli hastalığın ilâcını da, bir tıp fakültesi hükmünde hayat-ı içtimaiyemizde, eczahane-i Kur'aniye'den ders aldığım "altı kelime" ile beyan ediyorum. Mualecenin esasları onları biliyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): BİRİNCİ KELİME:
+# (bağlam, çevrilmez — başka yerde çevrildi): "El-emel".Yani rahmet-i İlahiyeden kuvvetli ümid beslemek. Evet ben kendi hesabıma aldığım dersime binaen: Ey İslâm cemaati! Müjde … saadetinin fecr-i sadıkının emareleri inkişafa başlıyor ve saadet güneşinin de çıkması yakınlaşmış. Ye'sin burnunun rağmına olarak
+# (bağlam, çevrilmez — başka yerde çevrildi): {Haşiye: Eski Said, hiss-i kabl-el vuku' ile 1371'de -başta Arab Devletleri- Âlem-i İslâm'ın ecnebi esaretinden ve istibdadından k … i'de olacak gibi müjde vermiş, te'hirinin sebebini nazara almamış.} / ben dünyaya işittirecek derecede kanaat-ı kat'iyyemle derim:
+# benzer birim: 24986 24987
+@@27379
+İstikbal yalnız ve yalnız İslâmiyet'in olacak. Ve hâkim, hakaik-i Kur'aniye ve imaniye olacak. Öyle ise şimdiki kader-i İlahî ve kısmetimize razı olmalıyız ki, bize parlak bir istikbal, ecnebilere müşevveş bir mazi düşmüş. Bu davama çok bürhanlardan ders almışım. Şimdi o bürhanlardan mukaddematlı bir buçuk bürhanı zikredeceğim. O bürhanın mukaddematına başlıyoruz:
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte İslâmiyetin hakaikı hem manen, hem maddeten terakki etmeye kabil ve mükemmel bir istidadı var.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci cihet / olan manen terakki ise: ⟦c1⟧Biliniz! Hakikî vukuatı kaydeden tarih, hakikata en doğru şahiddir. İşte tarih bize gösteriyor. Hattâ Rus'u mağlub eden Japon başkumandanının İslâmiyetin hakkaniyetine şehadeti de şudur ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci cihet / olan manen terakki ise: ⟦c1⟧Biliniz! Hakikî vukuatı kaydeden tarih, hakikata en doğru şahiddir. İşte tarih bize gösteriyor. Hattâ Rus'u mağlub eden Japon başkumandanının İslâmiyetin hakkaniyetine şehadeti de şudur ki:
+# benzer birim: 17412 17413
+@@27381
+Hakikat-ı İslâmiyetin kuvveti nisbetinde, Müslümanlar o kuvvete göre hareket etmeleri derecesinde ehl-i İslâm temeddün edip terakki ettiğini tarih gösteriyor. Ve ehl-i İslâm'ın hakikat-ı İslâmiye'de za'fiyeti derecesinde tevahhuş ettiklerini, vahşete ve tedenniye düştüklerini ve herc ü merc içinde belalara, mağlubiyetlere düştüklerini tarih gösteriyor. Sair dinler ise bilakistir. Yani salabet ve taassublarının za'fiyeti nisbetinde temeddün ve terakki ettikleri gibi, dinlerine salabet ve taassublarının kuvveti derecesinde de tedenni ve ihtilallere maruz kaldıklarını tarih gösteriyor. Şimdiye kadar zaman böyle geçmiş.
+@@27382
+Hem Asr-ı Saadet'ten şimdiye kadar hiçbir tarih bize göstermiyor ki; bir Müslümanın ⟦c1⟧muhakeme-i akliye ile ve delil-i yakînî ile ve İslâmiyete tercih etmekle eski ve yeni ayrı bir dine girdiğini tarih göstermiyor. Avamın delilsiz, taklidî bir surette başka dine girmesinin bu mes'elede ehemmiyeti yok. Dinsiz olmak da başka mes'eledir. Halbuki, bütün dinlerin etba'ları ise -hattâ en ziyade dinine taassub gösteren İngilizlerin ve eski Rusların- muhakeme-i akliye ile İslâmiyete dâhil olduklarını ve günden güne, bazı zaman takım takım kat'î bürhan ile İslâmiyete girdiklerini tarihler bize bildiriyorlar.
+@@27383
+{Haşiye: İşte bu mezkûr davaya bir delil şudur ki: İki dehşetli harb-i umumînin ve şiddetli bir istibdad-ı mutlakın zuhuruyla beraber, bu davaya kırkbeş sene sonra şimalin İsveç, Norveç, Finlandiya gibi küçük devletleri Kur'anı mekteblerinde ders vermek ve kabul etmek ve komünistliğe, dinsizliğe karşı sed olmak için kabul etmeleri ve İngiliz'in mühim hatiblerinin bir kısmı Kur'an'ı İngiliz'e kabul ettirmeye taraftar çıkmaları ve Küre-i Arz'ın şimdiki en büyük devleti Amerika'nın bütün kuvvetiyle din hakikatlarına taraftar çıkması ve İslâmiyetle Asya ve Afrika'nın saadet ve sükûnet ve musalaha bulacağına karar vermesi ve yeni doğan İslâm devletlerini okşaması ve teşvik etmesi ve onlarla ittifaka çalışması, kırkbeş sene evvel olan bu müddeayı isbat ediyor, kuvvetli bir şahid olur.}
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer biz ahlâk-ı İslâmiyenin ve hakaik-i imaniyenin kemalâtını ef'alimizle izhar etsek, sair dinlerin tâbileri elbette cemaatlerle ⟦c1⟧İslâmiyete girecekler; belki Küre-i Arz'ın bazı kıt'aları ve devletleri de İslâmiyet'e dehalet edecekler.
+@@27384
+Hem nev'-i beşer, hususan medeniyet fenlerinin ikazatıyla uyanmış, intibaha gelmiş, insaniyetin mahiyetini anlamış; elbette ve elbette dinsiz, başıboş yaşamazlar ve olamazlar. Ve en dinsizi de, dine iltica etmeğe mecburdur. Çünki acz-i beşerî ile beraber hadsiz musibetler ve onu inciten haricî ve dâhilî düşmanlara karşı istinad noktası; ve fakrıyla beraber, hadsiz ihtiyacata mübtela ve ebede kadar uzanmış arzularına meded ve yardım edecek istimdad noktası, yalnız ve yalnız Sâni'-i Âlem'i tanımak ve iman etmek ve âhirete inanmak ve tasdik etmekten başka, uyanmış beşerin çaresi yok!..
+@@27385
+Kalbin sadefinde din-i hakkın cevheri bulunmazsa, beşerin başında maddî-manevî kıyametler kopacak ve hayvanatın en bedbahtı, en perişanı olacak.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hasıl-ı kelâm:
+@@27386
+Beşer bu asırda harblerin ve fenlerin ve dehşetli hâdiselerin ikazatıyla ⟦c1⟧uyanmış ve insaniyetin cevherini ve câmi' istidadını hissetmiş. Ve insan, acib cem'iyetli istidadıyla yalnız bu kısacık, dağdağalı dünya hayatı için yaratılmamış; belki ebede meb'ustur ki, ebede uzanan arzular, mahiyetinde var. Ve bu dar, fâni dünya, insanın nihayetsiz emel ve arzularına kâfi gelmediğini herkes bir derece hissetmeğe başlamış.
+@@27387
+Hattâ insaniyetin bir kuvası ve hâdimi olan kuvve-i hayaliyeye denilse: "Sana dünya saltanatı ile beraber bir milyon sene ömür olacak, fakat sonunda hiç dirilmeyecek bir surette bir i'dam senin başına gelecek." Elbette hakikî insaniyetini kaybetmeyen ve intibaha gelmiş o insanın hayali; sevinç ve beşarete bedel, derinden derine teessüf ve eyvahlarla saadet-i ebediyenin bulunmamasına ağlayacak.
+@@27388
+İşte bu nükte içindir ki, herkesin kalbinde derinden derine bir din-i hakkı aramak meyli çıkmış. Herşeyden evvel, ölüm i'damına karşı din-i haktaki bir hakikatı arıyor ki kendini kurtarsın. Şimdiki hâl-i âlem bu hakikata şehadet eder.
+@@27389
+Kırkbeş sene sonra, tamamıyla beşerin bu ⟦c1⟧ihtiyac-ı şedidini dinsizliğin zuhuruyla küre-i arzın kıt'aları ve devletleri birer insan gibi hissetmeğe başlamışlar. Hem âyât-ı Kur'aniye, başlarında ve âhirlerinde beşeri aklına havale eder, "Aklına bak" der, "Fikrine, kalbine müracaat et, meşveret et, onunla görüş ki, bu hakikatı bilesin" diyor.
+@@27390
+Meselâ: Bakınız, o âyetlerin başında ve âhirlerinde diyor ki: "Neden bakmıyorsunuz? İbret almıyorsunuz? Bakınız ki, hakikatı bilesiniz." "Biliniz" ve "Bil" hakikatına dikkat et. "Acaba neden beşer bilemiyorlar, cehl-i mürekkebe düşüyorlar? Neden taakkul etmiyorlar, divaneliğe düşerler? Neden bakmıyorlar, hakkı görmeye kör olmuşlar? Neden insan sergüzeşt-i hayatında, hâdisat-ı âlemden tahattur ve tefekkür etmiyor ki, istikamet yolunu bulsun. Neden tefekkür ve tedebbür ve aklen muhakeme etmiyorlar, dalalete düşüyorlar. Ey insanlar ibret alınız! Geçmiş kurûnlardan ibret alıp gelecek manevî belalardan kurtulmağa çalışınız!" manasında gelen âyetlerin bu cümlelerine kıyasen çok âyetlerde beşeri aklına, fikriyle meşverete havale ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey bu Câmi-i Emevî'deki kardeşlerim gibi âlem-i İslâm'ın câmi-i kebirinde olan kardeşlerim! Siz de ibret alınız. Bu kırkbeş senede …  dehşetli hâdisattan ibret alınız. Tam aklınızı başınıza alınız. Ey mütefekkir ve akıl sahibi ve kendini münevver telakki edenler!
+# (bağlam, çevrilmez — başka yerde çevrildi): Hasıl-ı kelâm:
+# (bağlam, çevrilmez — başka yerde çevrildi): Biz Kur'an şakirdleri olan Müslümanlar, bürhana tâbi oluyoruz. Akıl ve fikir ve kalbimizle hakaik-i imaniyeye giriyoruz. Başka din … lim ve fen hükmettiği istikbalde, elbette bürhan-ı aklîye istinad eden ve bütün hükümlerini akla tesbit ettiren Kur'an hükmedecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem de İslâmiyet güneşinin tutulmasına, inkisafına ve beşeri tenvir etmesine mümanaat eden perdeler açılmaya başlamışlar. O mümana … ündü. Yetmişbir'de fecr-i sadıkı başladı veya başlayacak. Eğer bu fecr-i kâzib de olsa, otuz-kırk sene sonra fecr-i sadık çıkacak.
+# benzer birim: 17417
+@@27393
+Evet hakaik-i İslâmiyet'in mazi kıt'asını ⟦c1⟧tamamen istilasına sekiz dehşetli manialar mümanaat ettiler:
+@@27394
+Birinci, İkinci, Üçüncü Maniler
+# (bağlam, çevrilmez — başka yerde çevrildi): Ecnebilerin cehli ve o zamanda vahşetleri ve dinlerine taassublarıdır. Bu üç mani, marifet ve medeniyetin mehasini ile kırıldı, dağılmağa başlıyor.
+@@27395
+Dördüncü ve Beşinci Maniler
+# (bağlam, çevrilmez — başka yerde çevrildi): Papazların ve ruhanî reislerin riyasetleri ve tahakkümleri ve ecnebilerin körükörüne onları taklid etmeleridir. Bu iki mani dahi fikr-i hürriyet ve meyl-i taharri-i hakikat, nev'-i beşerde başlamasıyla zeval bulmağa başlıyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncı, Yedinci Maniler:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizdeki istibdad ve şeriatın muhalefetinden gelen sû'-i ahlâkımız mümanaat ediyordular. Bir şahıstaki münferid istibdad kuvveti şi … ile ve sû'-i ahlâkın çirkin neticeleri görülmesiyle bu iki mani de zeval buluyor ve bulmağa başlamış. İnşâallah tam zeval bulacak.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sekizinci Mani:
+# (bağlam, çevrilmez — başka yerde çevrildi): Fünun-u cedidenin bazı ⟦c1⟧müsbet mesaili, hakaik-i İslâmiyenin zahirî manalarına muhalif ve muârız tevehhüm ⟦c2⟧edilmesiyle, zama … eyi dehşetli cismanî bir öküz, bir balık tevehhüm edip ehl-i fen ve felsefe hakikatı bilmediklerinden İslâmiyete muârız çıkmışlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu misal gibi yüz misal var ki, hakikatı bilindikten sonra en muannid feylesof da teslim olmağa mecbur oluyor. Hattâ Risale-i Nur, … ur ediyor. Meydandadır, isteyen bakabilir ve baksın. Bu mani, kırkbeş sene evvel söylenen o sözden sonra nasıl kırıldığını görsün.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bazı muhakkikîn-i İslâmiyenin bu yolda te'lifatları var. Bu sekizinci dehşetli ⟦c1⟧manianın zîr ü zeber olacağına emareler görünüyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet şimdi olmasa da otuz-kırk sene sonra fen ve hakikî marifet ve medeniyetin mehasini, ⟦c1⟧bu üç kuvveti tam techiz edip, cihaza … düşman taifesinin sekiz cephesine göndermiş. Şimdi onları kaçırmağa başlamış. İnşâallah yarım asır sonra onları darmadağın edecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet meşhurdur ki: "En kat'î fazilet odur ki, düşmanları dahi o faziletin tasdikine şehadet etsin."
+@@27398
+İşte yüzer misallerinden iki misal:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+@@27399
+Ondokuzuncu Asrın ve Amerika Kıt'asının en meşhur feylesofu Mister Karlayl, en yüksek sadâsıyla çekinmeyerek feylesoflara ve Hristiyan âlimlerine neşriyatıyla bağırarak böyle diyor, eserlerinde şöyle yazmış:
+@@27400
+"İslâmiyet gayet parlak bir ateş gibi doğdu. Sair dinleri kuru ağacın dalları gibi yuttu. Hem bu yutmak, İslâmiyetin hakkı imiş. Çünki sair ⟦c1⟧dinler -fakat Kur'an'ın tasdikine mazhar olmayan kısmı- hiç hükmündedir."
+@@27401
+Hem Mister Karlayl yine diyor: "En evvel kulak verilecek sözlerin en lâyıkı, Muhammed'in (A.S.M.) sözüdür. Çünki hakikî söz onun sözleridir." Hem yine diyor ki:
+@@27402
+"Eğer hakikat-ı İslâmiyette şübhe etsen, bedihiyat ve zaruriyat-ı kat'iyyede iştibah edersin. Çünki en bedihî ve zarurî bir hakikat ise, İslâmiyettir."
+@@27403
+İşte bu meşhur feylesof, İslâmiyet hakkında bu şehadetini eserinde müteferrik yerde yazmış.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci misal:
+@@27404
+Avrupa'nın asr-ı âhirde en meşhur bir feylesofu Prens Bismark diyor ki:
+@@27405
+"Ben bütün Kütüb-ü Semaviyeyi tedkik ettim. Tahrif olmalarına binaen beşerin saadeti için aradığım hakikî hikmeti bulamadım. Fakat Muhammed'in (Aleyhissalâtü Vesselâm) Kur'anını umum kütüblerin fevkinde gördüm. Her kelimesinde bir hikmet buldum. Bunun gibi beşerin saadetine hizmet edecek bir eser yoktur.
+@@27406
+Böyle bir eser beşerin sözü olamaz. Bunu Muhammed'in (Aleyhissalâtü Vesselâm) sözüdür diyenler, ilmin zaruriyatını inkâr etmiş olurlar. Yani Kur'an Allah kelâmı olduğu bedihîdir."
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Amerika ve Avrupa'nın zekâ tarlaları Mister Karlayl ve Bismark gibi böyle dâhî muhakkikleri mahsulât vermesine istinaden ben  … iyetle hâmiledir. Günün birinde bir İslâmî devlet doğuracak. Nasılki Osmanlılar Avrupa ile hâmile olup bir Avrupa devleti doğurdu.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Amerika ve Avrupa'nın zekâ tarlaları Mister Karlayl ve Bismark gibi böyle dâhî muhakkikleri mahsulât vermesine istinaden ben  … iyetle hâmiledir. Günün birinde bir İslâmî devlet doğuracak. Nasılki Osmanlılar Avrupa ile hâmile olup bir Avrupa devleti doğurdu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey Câmi-i Emevî'deki kardeşlerim ve yarım asır sonraki Âlem-i İslâm Câmiindeki ihvanlarım! Acaba baştan buraya kadar olan mukaddem … ve İslâmiyete inkılab etmiş ve hurafattan ve tahrifattan sıyrılacak İsevîlerin hakikî dinidir ki Kur'an'a tâbi olur, ittifak eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci cihet:
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani maddeten İslâmiyet'in terakkisinin kuvvetli sebebleri gösteriyor ki, ⟦c1⟧maddeten dahi İslâmiyet istikbale hükmedecek. Birinc … eriyor. Çünki Âlem-i İslâm'ın şahs-ı manevîsinin kalbinde, gayet kuvvetli ve kırılmaz beş kuvvet içtima ve imtizac edip yerleşmiş.
+@@27409
+{Haşiye: Evet Kur'anın üstadiyetinden ve dersinin işaratından fehmediyoruz ki: Kur'an'da mu'cizat-ı enbiyayı zikretmesiyle; beşerin istikbalde terakki edeceğini ve o mu'cizatın nazireleri istikbalde vücuda geleceğini beşere ders verip teşvik ediyor:
+@@27410
+"Haydi çalış, bu mu'cizatın nümunelerini göster. Süleyman Aleyhisselâm gibi iki aylık yolu bir günde git! İsa Aleyhisselâm gibi en dehşetli hastalığın tedavisine çalış! Hazret-i Musa'nın asâsı gibi taştan âb-ı hayatı çıkar, beşeri susuzluktan kurtar! İbrahim Aleyhisselâm gibi ateş seni yakmayacak maddeleri bul, giy! Bazı enbiyalar gibi şark ve garbda en uzak sesleri işit, suretleri gör! Davud Aleyhisselâm gibi demiri hamur gibi yumuşat, beşerin bütün san'atına medar olmak için demiri balmumu gibi yap! Yusuf Aleyhisselâm ve Nuh Aleyhisselâm'ın birer mu'cizesi olan saat ve gemiden nasıl çok istifade ediyorsunuz. Öyle de, sair enbiyanın size ders verdiği mu'cizelerden dahi o saat ve sefine gibi istifade ediniz, taklidlerini yapınız."
+@@27411
+İşte buna kıyasen Kur'an, her cihetle beşeri maddî - manevî terakkiyata sevk etmek için ders veriyor, üstad-ı küll olduğunu isbat ediyor.}
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bütün kemalâtın üstadı ve üçyüz yetmiş milyon nefisleri bir tek nefis hükmüne getirebilen ve hakikî bir medeniyetle ve müsbet ve doğru fenlerle teçhiz edilmiş olan ve hiçbir kuvvet onu kıramayacak bir mahiyette bulunan hakikat-ı İslâmiyettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Kuvvet:
+# (bağlam, çevrilmez — başka yerde çevrildi): Medeniyet ve san'atın hakikî üstadı ve vesilelerin ve mebadilerin tekemmülüyle cihazlanmış olan şedid bir ihtiyaç ve belimizi kıran tam bir fakr, öyle bir kuvvettir ki, susmaz ve kırılmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Kuvvet:
+# (bağlam, çevrilmez — başka yerde çevrildi): Yüksek şeylere müsabaka suretinde beşere yüksek maksadları ders veren ve o yolda çalıştıran ve istibdadatı parça parça eden ve ulv … len üçüncü kuvvet, yalnız hürriyet-i şer'iyedir. Yani insaniyete lâyık en yüksek kemalâta olan meyl ve arzu ile cihazlanmış olmak.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Kuvvet:
+# (bağlam, çevrilmez — başka yerde çevrildi): Şefkatle cihazlanmış şehamet-i imaniyedir. Yani tezellül etmemek; haksızlara, zalimlere zillet göstermemek, mazlumları da zelil etmemek. Yani hürriyet-i şer'iyenin esasları olan; müstebidlere dalkavukluk etmemek ve bîçarelere tahakküm ve tekebbür etmemektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşinci Kuvvet:
+# (bağlam, çevrilmez — başka yerde çevrildi): İzzet-i İslâmiyedir ki, i'lâ-yı Kelimetullahı ilân ediyor. Ve ⟦c1⟧bu zamanda i'lâ-yı Kelimetullah, maddeten terakkiye mütevakkıf v … man ile kat'î verdiği emri, elbette âlem-i İslâmın şahs-ı manevîsi o kat'î emri, istikbalde tam yerine getireceğine şübhe edilmez.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet nasılki eski zamanda İslâmiyet'in terakkisi, düşmanın taassubunu parçalamak ve inadını kırmak ve tecavüzatını def'etmek, silâ …  silâh, kılınç yerine hakikî medeniyet ve maddî terakki ve hak ve hakkaniyetin manevî kılınçları düşmanları mağlub edip dağıtacak.
+# (bağlam, çevrilmez — başka yerde çevrildi): Biliniz ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizim muradımız medeniyetin mehasini ve ⟦c1⟧beşere menfaati bulunan iyilikleridir. Yoksa medeniyetin günahları, seyyiatları değil  … lâmiyet'in kuvveti ile medeniyetin mehasini galebe edecek, zemin yüzünü pisliklerden temizleyecek, sulh-u umumîyi de temin edecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Avrupa'nın medeniyeti fazilet ve hüda üstüne tesis edilmediğinden, belki heves ve heva, rekabet ve tahakküm üzerine bina edil …  hükmüne girdiği cihetle; Asya medeniyetinin galebesine kuvvetli bir medar, bir delil hükmündedir. Ve az vakitte galebe edecektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Acaba istikbale karşı ehl-i iman ve İslâm için böyle maddî ve manevî terakkiyata vesile ⟦c1⟧ve kuvvetli, sarsılmaz esbab varken ve …  ecnebilere terakki dünyasıdır, fakat yalnız bîçare ehl-i İslâm için tedenni dünyası oldu diye pek yanlış bir hataya düşüyorsunuz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem meyl-ül istikmal (tekâmül meyli) kâinatta fıtrat-ı beşeriyede fıtraten dercedilmiş. Elbette beşerin zulüm ve hatasıyla başın …  hak ve hakikat, âlem-i İslâm'da nev'-i beşerin eski hatiatına keffaret olacak bir saadet-i dünyeviyeyi de gösterecek inşâallah...
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bakınız, zaman hatt-ı müstakim üzerine hareket etmiyor ki, mebde ve müntehası birbirinden uzaklaşsın. Belki küre-i arzın hare …  daire içinde dönüyor. Bazan terakki içinde yaz ve bahar mevsimi gösterir. Bazan tedenni içinde kış ve fırtına mevsimini gösterir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Her kıştan sonra bir bahar, her geceden sonra bir sabah olduğu gibi, nev'-i beşerin dahi bir sabahı, bir baharı olacak ⟦c1⟧inşâallah. Hakikat-ı İslâmiyenin güneşi ile, sulh-u umumî dairesinde hakikî medeniyeti görmeyi, rahmet-i İlahiyeden bekliyebilirsiniz.
+@@27415
+Dersin başında, bir buçuk bürhanı davamıza şahid göstereceğiz demiştik. Şimdi bir bürhan mücmelen bitti. O davanın yarı bürhanı da şudur ki:
+@@27416
+Fenlerin casus gibi tedkikatıyla ve hadsiz tecrübelerle sabit olmuş ki: Kâinatın nizamında galib-i mutlak ve maksud-u bizzât ve Sâni'-i Zülcelal'in hakikî maksadları, hayır ve hüsün ve güzellik ve mükemmeliyettir. Çünki kâinata ait fenlerden herbir fen, küllî kaideleriyle bahsettiği nev' ve taifede öyle bir intizam ve mükemmeliyet gösteriyor ki, ondan daha mükemmel akıl bulamıyor. Meselâ: Tıbba ait teşrih-i beden-i insanî fenni ve Kozmoğrafyaya tâbi Manzume-i Şemsiye fenni; nebatat ve hayvanata ait fenler gibi bütün fenlerin her birisi, küllî kaideleriyle o bahsettiği kısımda Sâni'-i Zülcelal'in o nev'deki nizamında mu'cizat-ı kudretini ve hikmetini ve
+⟦A1: اَحْسَنَ كُلَّ شَيْءٍ خَلَقَهُ [Meali: "O (Allah) ki, yarattığı herşeyi çok güzel yaptı." Secde Sûresi, 32:7.]⟧
+hakikatını gösteriyor.
+@@27417
+Hem istikra-i tâmme ve tecrübe-i umumî gösteriyor, netice veriyor ki:
+@@27418
+Şer, kubh, çirkinlik, bâtıl, fenalık hilkat-i kâinatta cüz'îdir. Maksud değil, tebaîdir ve dolayısıyladır. Yani meselâ çirkinlik, çirkinlik için kâinata girmemiş; belki güzelliğin bir hakikatı çok hakikatlara inkılab etmek için çirkinlik bir vâhid-i kıyasî olarak hilkate girmiş. Şer, hattâ şeytan dahi beşerin hadsiz terakkiyatına müsabaka ile vesile olmak için beşere musallat edilmiş. Bunlar gibi cüz'î şerler, çirkinlikler, küllî güzelliklere, hayırlara vesile olmak için kâinatta halkedilmiş.
+@@27419
+İşte kâinatta hakikî maksad ve netice-i hilkat istikra-i tâmme ile isbat ediyor ki; hayır ve hüsün ve tekemmül esastır ve hakikî maksud onlardır. Elbette beşer bu kadar zulmî küfriyatlarıyla zemin yüzünü mülevves ve perişan ettikleri halde, cezasını görmeden ve kâinattaki maksud-u hakikîye mazhar olmadan, dünyayı bırakıp ademe kaçamayacak. Belki Cehennem hapsine girecek.
+@@27420
+Hem istikra-i tâmme ile ve fenlerin tahkikatıyla sabit olmuş ki; mahlukat içinde en ⟦c1⟧mükerrem, en ehemmiyetli beşerdir. Çünki beşer, hilkat-i kâinattaki zahirî esbab ve neticelerinin mabeynindeki basamakları ve teselsül eden illetlerin ve sebeblerin münasebetlerini aklıyla keşfedip san'at-ı İlahiyeyi ve muntazam hikmetli icadat-ı Rabbaniyenin taklidini san'atçığıyla yapmak ve ef'al-i İlahiyeyi anlamak için ve san'at-ı İlahiyeyi bilmek ve cüz'î ilmiyle ve san'atlarıyla anlamak için bir mizan, bir mikyas, kendi cüz'î ihtiyarıyla işlediği maddelerle, Hâlık-ı Zülcelal'in küllî, muhit ef'al ve sıfatlarını bilerek kâinatın en eşref, en ekrem mahluku beşer olduğunu isbat ediyor.
+@@27421
+Hem İslâmiyet'in kâinata ve beşere ait hakikatlarının şehadetiyle mükerrem beşer içinde en eşref ve en a'lâsı ehl-i hak ve hakikat olan ehl-i İslâmiyet; hem istikra-i tâmme ile, tarihlerin şehadetiyle, en mükerrem beşer içindeki en müşerref olan ehl-i hakkın içinde dahi bin mu'cizatı ve çok yüksek ahlâkının ve İslâmiyet ve Kur'an hakikatlarının şehadetiyle en efdal, en yüksek olan Muhammed Aleyhissalâtü Vesselâm'dır.
+@@27422
+Madem bu yarı bürhanın üç hakikatı böyle haber veriyor. Acaba hiç mümkün müdür ⟦c1⟧ki, nev'-i beşer şekavetiyle bu kadar fenlerin şehadetini cerhedip, bu istikra-i tâmmeyi kırıp, meşiet-i İlahiyeye ve kâinatı içine alan hikmet-i ezeliyeye karşı temerrüd edip, şimdiye kadar ekseriyetle yaptığı gibi o zalimane vahşetinde ve mütemerridane küfründe ve dehşetli tahribatında devam edebilsin? Ve İslâmiyet aleyhinde bu hâlin devam etmesi hiç mümkün müdür?
+@@27423
+Ben bütün kuvvetimle, hadsiz lisanım olsa, o hadsiz lisanlarla kasem ederim ki: Âlemi bu nizam-ı ekmel ile, bu kâinatı zerreden seyyarata kadar, sinek kanadından semavat kandillerine kadar nihayet bir hikmet-i intizam ile halkeden Hakîm-i Zülcelal'e ve Sâni'-i Zülcemal'e o hadsiz lisanlarla kasem ediyoruz ki; beşer hiçbir cihetle bütün enva'-ı kâinata muhalif olarak ve küçük kardeşleri olan sair taifelere zıd olarak kâinattaki nizama, küllî şerleriyle muhalefet edip nev'-i beşerde şerrin hayra galebesine binler senede sebeb olan o zakkumları yiyip hazmetmesi mümkün değil...
+@@27424
+Bunun imkânı ancak ve ancak bu farz-ı muhal ile olabilir ki; beşer bu âleme emanet-i ⟦c1⟧kübra mertebesinde ve halife-i rûy-i zemin makamında sair enva'-ı kâinata büyük ve mükerrem bir kardeş olduğu halde en edna, en berbad, en perişan, en muzır ve ehemmiyetsiz, hırsızcasına ve dolayısıyla bu kâinat içine girmiş, karıştırmış. Bu farz-ı muhal, hiçbir cihetle kabul olunamaz.
+@@27425
+Bu hakikat için, elbette bu yarım bürhanımız netice veriyor ki, âhirette Cennet ve Cehennem'in zarurî vücudları gibi, hayır ve hak din istikbalde mutlak galebe edecektir. Tâ ki, nev'-i beşerde dahi sair neviler gibi hayır ve fazilet galib-i mutlak olacak. Tâ beşer de sair kâinattaki kardeşlerine müsavi olabilsin ve sırr-ı hikmet-i ezeliye nev'-i beşerde dahi takarrur etti denilebilsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl
+@@27426
+Madem mezkûr kat'î hakikatlarla bu kâinatta en müntehab netice ve Hâlık'ın nazarında en ehemmiyetli mahluk beşerdir. Elbette ve elbette ve hayat-ı bâkiyede Cennet ve Cehennem'i, bilbedahe beşerdeki şimdiye kadar zalimane vaziyetler Cehennem'in vücudunu ve fıtratındaki küllî istidadat-ı kemaliyesi ve kâinatı alâkadar eden hakaik-i imaniyesi, Cennet'i bedahetle ⟦c1⟧istilzam ettiği gibi; her halde iki harb-i umumî ile ve kâinatı ağlattıran cinayetleri ve yuttuğu zakkum şerlerini hazmetmediği için kustuğu ve zeminin bütün yüzünü pislendirdiği vaziyetiyle, beşeriyeti en berbad bir dereceye düşürüp bin senelik terakkiyatını zîr ü zeber etmek cinayetini beşer hazmetmeyecek.
+@@27427
+Her halde çabuk başında bir kıyamet kopmazsa, hakaik-i İslâmiye, beşeri esfel-i safilîn derece-i sukutundan kurtarmaya ve rûy-i zemini temizlemeğe ve sulh-u umumîyi temin etmeğe vesile olmasını Rahman-ı Rahîm'in rahmetinden niyaz ediyoruz ve ümid ediyoruz ve bekliyoruz.
+# benzer birim: 17451
+@@27428
+İKİNCİ KELİME
+ki; müddet-i hayatımda tecrübelerimle fikrimde tevellüd eden şudur:
+# (bağlam, çevrilmez — başka yerde çevrildi): Yeis en dehşetli bir hastalıktır ki, Âlem-i İslâm'ın kalbine girmiş. İşte o yeistir ki bizi öldürmüş gibi, garbda bir-iki milyonlu … yeyi yapmıyor. Madem bu derece bu hastalık bize bu zulmü etmiş, bizi öldürüyor; biz de o katilimizden kısâsımızı alıp öldüreceğiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَا تَقْنَطُوا مِنْ رَحْمَةِ اللّٰهِ [Meali: "Allahın rahmetinden ümidinizi kesmeyin." Zümer Sûresi, 39:53.]⟧ / kılıncı ile o yeisin başını parçalayacağız.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَا لَا يُدْرَكُ كُلُّهُ لَا يُتْرَكُ كُلُّهُ [Meali: Birşey bütünüyle elde edilmezse, bütünüyle de terk edilmez.]⟧ / hadîsinin hakikatıyla belini kıracağız inşâallah.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yeis; ümmetlerin, milletlerin "seretan" denilen en dehşetli bir hastalığıdır. Ve kemalâta mani ve / ⟦A1: اَنَا عِنْدَ حُسْنِ ظَنِّ … ordusu olan Türklerle hakikî bir tesanüd ve ittifak ile el ele verip Kur'an'ın bayrağını dünyanın her tarafında ilân edeceklerdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): ÜÇÜNCÜ KELİME / ki; bütün hayatımdaki tahkikatımla ve hayat-ı içtimaiyenin çalkamasıyla hülâsa ve zübdesi bana kat'î bildirmiş ki: … . Öyle ise, hayat-ı içtimaiyemizin esası olan sıdkı, doğruluğu içimizde ihya edip onunla manevî hastalıklarımızı tedavi etmeliyiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet sıdk ve doğruluk, İslâmiyetin hayat-ı içtimaiyesinde ukde-i hayatiyesidir. Riyakârlık, fiilî bir nevi yalancılıktır. Dalkavuk … ir yalancılıktır. Nifak ve münafıklık, muzır bir yalancılıktır. Yalancılık ⟦c1⟧ise, Sâni'-i Zülcelal'in kudretine iftira etmektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Küfür, bütün enva'ıyla kizbdir, yalancılıktır. İman sıdktır, doğruluktur. Bu sırra binaen kizb ve sıdkın ortasında hadsiz bir mesa … ibi birbirine girmemek lâzım. Halbuki gaddar siyaset ve zalim propaganda birbirini karıştırmış, beşerin kemalâtını da karıştırmış.
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye): Ey kardeşlerim! Kırkbeş sene evvel Eski Said'in bu dersinden anlaşılıyor ki; o Said siyasetle, içtimaiyat-ı İslâmiye il … n fikrine yardım etse, rahmet okutacaksın. Senin fikr-i siyasiyene muhalif bir melek olsa, lanet edeceksin." Bunun için Eski Said:
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye): Ey kardeşlerim! Kırkbeş sene evvel Said'in bu dersinden anlaşılıyor ki; o Said siyasetle, içtimaiyat-ı İslâmiye ile ziy … n fikrine yardım etse, rahmet okutacaksın. Senin fikr-i siyasiyene muhalif bir melek olsa, lanet edeceksin." Bunun için Eski Said:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir sâlih âlim kendi fikr-i siyasîsine muvafık bir münafığı hararetle sena etti ve siyasetine muhalif bir sâlih hocayı tenkid ve tefsik etti.
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye): Ey kardeşlerim! Kırkbeş sene evvel Said'in bu dersinden anlaşılıyor ki; o Said siyasetle, içtimaiyat-ı İslâmiye ile ziy … n fikrine yardım etse, rahmet okutacaksın. Senin fikr-i siyasiyene muhalif bir melek olsa, lanet edeceksin." Bunun için Eski Said:
+# benzer birim: 26345
+@@27435
+⟦A1: اَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ وَ السِّيَاسَةِ [Meali: Şeytandan ve siyasetten Allah'a sığınırım.]⟧
+dedi. Ve otuzbeş seneden beri siyaseti terk etti.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî}
+# (bağlam, çevrilmez — başka yerde çevrildi): (Haşiye): Hem üstadımızın yirmi yedi senelik hayatı ve yüzotuz parça kitabı ve mektubları, üç mahkeme (*) ve hükûmet memurları tar … z Nur Şakirdleri ise, bu fevkalâde hâle karşı hayranlık duymakta ve Risale-i Nur dairesindeki hakikî ihlasa bir delil saymaktayız.
+@@27437
+Nur Şakirdleri
+@@27438
+{(Haşiye-1): Siyaseti Yeni Said bütün bütün terkettiği için bakmadığından, Eski Said'in siyasete temas eden Hutbe-i Şamiye dersinin (onun yerine) tercümesi yazıldı.
+@@27439
+(*) Şimdi yüz mahkeme.}
+@@27440
+Bu sıdk ve kizb, küfür ve iman kadar birbirinden uzak. Asr-ı Saadette sıdk vasıtasıyla Muhammed Aleyhissalâtü Vesselâm'ın a'lâ-yı illiyyîne çıkması ve o sıdk anahtarıyla hakaik-i imaniye ve hakaik-i kâinat hazinesi açılması sırrıyla, içtimaiyat-ı beşeriye çarşısında sıdk en revaçlı bir mal ve satın alınacak en kıymetli bir meta hükmüne geçmiş.
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· Ve kizb vasıtasıyla Müseylime-i Kezzab'ın emsali, esfel-i safilîne sukut etmiş. Ve kizb o zamanda küfriyat ve hurafatın anahtarı olduğunu o inkılab-ı azîm gösterdiğinden, kâinat çarşısında en fena, en pis bir m … er. Onlardaki rivayet tezkiyeye muhtaç değil. Peygamber'den (Aleyhissalâtü Vesselâm) rivayet ettikleri hadîsler, bütün sahihtir" diye ehl-i şeriat ve ehl-i hadîsin ittifakına kat'î hüccet, bu mezkûr hakikattır.
+· İşte Asr-ı Saadetteki inkılab-ı azîm, sıdk ile kizb, iman ile küfür kadar birbirinden uzak iken zaman geçtikçe gele gele birbirine yakınlaştı. Ve siyaset propagandası bazan yalana ziyade revaç verdi. Fenalık ve yalancılık bir derece meydan aldı. İşte bu hakikat içindir ki, sahabelere kimse yetişemez. Yirmiyedinci Söz'ün zeyli olan sahabeler hakkındaki risaleye havale edip kısa kesiyoruz.
+· Ey bu Câmi-i Emevî'deki kardeşlerim! Ve kırk-elli sene sonra âlem-i İslâm mescid-i kebirindeki dörtyüz milyon ehl-i iman olan ihva …  vüska" sıdktır. Yani, en muhkem ve onunla bağlanacak zincir doğruluktur. ⟦c1⟧Amma maslahat için kizb ise, zaman onu neshetmiştir.

@@ -1,0 +1,884 @@
+# PARÇA 26_hizmetreh_001 — kitap: hizmetreh
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@27041
+Kur'an Şakirdlerinin
+@@27042
+Hizmet Rehberi
+# (bağlam, çevrilmez — başka yerde çevrildi): Müellifi
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedîüzzaman Said Nursi
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): MUKADDİME
+@@27043
+Risale-i Nur şahs-ı manevîsinin mümessil-i muhteremi, ebedî Kur'an hakikatlarının dellâlı, mübelliği ve naşiri olan ve bütün şahsiyetini Risale-i Nur vasıtasıyla -biiznillah- ebede kadar istifade ve istifazaya medar bir şekilde devam ettiren Üstadımız Bedîüzzaman Said Nursî Hazretlerinin meslek ve meşrebine dair Kur'andan ders aldığı çok muazzam bazı hakikatleri, hizmet-i imaniyede bulunan Nur Şakirdleri için daima tazelenen bir dersimiz ve her vakit temessük edeceğimiz değişmez düsturumuz, maddî - manevî her türlü engeller karşısında muvaffakıyete, rıza-yı İlahîye îsal edici en ehemmiyetli rehberimiz manasıyla neşrediyoruz.
+@@27044
+Çünki Risale-i Nur'un dairesi çok genişlemiş; çok muhtelif efkâr ve mizaç sahibleri, bu hizmet safında yer almışlardır. Elbette ⟦c1⟧bütün efkâr, kanaat, meslek ve meşrebler üstünde makam-ı sıddıkiyette yer tutmuş ve şahs-ı manevî-i Âl-i Beyt'in mümessili olarak hizmet-i Kur'aniyenin başına geçmiş Üstad Bedîüzzaman'ın a'zamî ihlas, a'zamî sadakat ve a'zamî fedakârlık manasını ihtiva eden, gösteren ve işaret eden mesleğini nazara vermek lâzım gelmektedir. Ta ki, hizmet-i Nuriyede bulunacak Kur'an Şakirdleri kıyamete kadar bu düsturlar müvacehesinde hareket etsinler. Muvaffakıyetin ve rıza-yı İlahîye nailiyetin, ancak bu suretle mümkün olacağına kat'i kanaat getirsinler.
+@@27045
+Şimdi câmia-i İslâmiye umumiyetle Risale-i Nur'da tecelli eden hakikat-ı Kur'aniyeye sarılmış bulunmaktadır. Hem nev'-i beşerin dahi cazibedar siyaset hâdiselerinin tevakkufu neticesinde, rahmet-i İlahiye ile hakaik-ı Kur'aniyeye yapışacağı emareleri görünüyor. Hem Kur'anın hak ve hakikata, akıl ve mantığa dayanan delil ve hüccete istinad eden ve bütün mes'elelerini akla tesbit ettiren bir Kitab-ı Mukaddes olduğunu, zeminin her tarafında ve kâinat safahatında neşreden, ilân ve isbat eden Risale-i Nur bugün âlem-i İslâm ve insaniyetin nazar-ı takdir ve tahsinini celbetmiş bulunuyor. Bu itibarla Risale-i ⟦c1⟧Nur'un mazhar olduğu küllî muvaffakıyet ve mahiyetinin ve Hazret-i Üstad'ın mazhariyetinin esaslarını ifade etmek îcab ediyor.
+@@27046
+Risale-i Nur hizmetinde tecelli eden rıza-yı İlahî ve tevfik nurlarının tevali ve devam etmesi için herhalde Hazret-i Üstad Bedîüzzaman'ın takib ettiği meslek ve meşrebi, yarım asra yaklaşan uzun bir hizmet devresinde muhtelif hâdiseler, şiddetli tazyikat ve hücumlar karşısında maddî ve manevî engeller içerisinde takındığı tavır, niyaz ve yaşadığı halet-i ruhiye ve gösterdiği azim ve sadakat gibi ahvali olan "sıddıkiyet mesleğidir" ki; Nur Talebeleri için ehemmiyetle bilinmek, anlaşılmak ve yaşanmak îcab eder.
+@@27047
+Çok dikkatle üzerinde durulması, tefekkür edilmesi gereken bedihî bir hakikat vardır ki, o da şudur: Risalelerde, mektublarda, lâhikalarda defalarca yazıldığı gibi mübarek Üstadımıza müracaat edenler ve ziyarete gelen bütün ziyaretçiler hemen umumiyetle daima görüyorlardı ki:
+@@27048
+Üstadımız onların nazarlarını Risale-i Nur'a tevcih ediyordu. Acaba bunun sırr-ı hikmeti ne idi? Mütemadiyen ne için bu noktada tahşidat yapıyordu?
+@@27049
+Evet bu muazzam bir hakikattır ve Hazret-i Bedîüzzaman'a ⟦c1⟧kâfil bir muazzam hakikatın ifadesidir ki, dersimizi hakaik-ı Kur'aniye ve envâr-ı imaniye hazinesi olan Risale-i Nur'dan aldığımız gibi, birbirimizle manevî münasebet, alâka, uhuvvet ve muhabbet düsturlarımızı da hep o Risale-i Nur'dan ders alacağız.
+@@27050
+Evet bu zamanda, bu dehşetli ve cihanşümul hâdiseler hengâmında Kur'an Şakirdleri cüz'î ve küllî, ferdî ve içtimaî bütün ders ve ikazlarını Risale-i Nur'la tahsil edeceklerdir. Çünki Kur'anın bu asra bakan vechesini ve Resul-i Ekrem Aleyhissalâtü Vesselâm'ın bu zamandaki vezaif-i diniye tavrını küllî bir mana ile şimdi bu suretle Risale-i Nur'la görmüş, anlamış bulunuyoruz.
+@@27051
+Bu Hizmet Rehberi'ndeki yazılar, bahisler, Risale-i Nur'un Mektubat, Lem'alar, Şualar, Müdafaalar ve Lâhika Mektublarından alınan ve hizmet-i Nuriyeye kısmen meslek-i Nuriyeye temas eden kısımlardan ancak birer cüz'üdür. Risale-i Nur baştan başa bütün hakaik ve bahisleriyle Mektubat ve Müdafaat, hepsi de bu asırda bir cadde-i kübra-i Kur'aniye olan bu sırat-ı müstakim âyine-i mücellasını beyan ve ifade ederler. Risale-i Nur müellifi muazzez Üstadımız ⟦c1⟧uzun yıllar boyunca hizmet-i Nuriyenin muhtelif safhalarında talebeleriyle birlikte maruz bırakıldığı çeşitli hallerde zaman ve zemine münasib ve o hallere muvafık ders, ikaz ve irşadlarda bulunmuştur. Risale-i Nur'daki hakaik, nasılki doğrudan doğruya feyz-i Kur'andan mülhem hakaik-ı imaniyedir, zaman ve zemine göre değişmez ebedî hakikatlardır. O kudsî hakaikın ders ve taliminde, neşir ve ilânatında da hizmete taalluk eden irşad, ikaz, teşvik ve tergibi tazammun eden şu gelecek mes'eleler de herhalde değişmez dersler ve esasattır ki, Nur Talebeleri hayatın ve hizmetin muhtelif saha ve safhalarında onlardan istifade ederler, müşkilatlarını giderirler. Daha geniş istifade için bu Hizmet Rehberi'nin menbaı olan Külliyat-ı Nuriye ve mektubatı mütalaa etmelidirler. Bu Hizmet Rehberi ancak o küllî ve muazzam hakikatın bir küçük nümunesidir.
+@@27052
+Bu Rehber'deki bazı kısa bahisler ve cümlelerden derhal o bahis ve cümlelerin alındığı risalelere müracaatla mes'eleleri geniş isbat ve izahatla elde etmek, derketmek lâzımdır.
+@@27053
+Hizmet Rehberi'nde esas umde ve hakaik, İhlas Risaleleri ile Uhuvvet Risaleleri'dir.
+@@27054
+İhlas Risalesi'nin onbeş günde bir defa okunmasının emredilmesiyle, sırr-ı ihlas ve uhuvvetin Nur Talebeleri mabeyninde bizzât istimalinin azameti ve ehemmiyeti anlaşılmaktadır. Bu Hizmet Rehberi, Külliyat-ı Nur'dan ve mektublardan, İhlas ve Uhuvvet Risalelerindeki düsturları ve esasları teyid ve takviye eden bahislerden müteşekkildir.
+# benzer birim: 8351
+@@27055
+Cenab-ı Erhamürrâhimîn'den bütün esma-i hüsnasını şefaatçı yapıp niyaz ederiz ki; bizleri sırr-ı ihlasa muvaffak eylesin. Âmîn.
+# (bağlam, çevrilmez — başka yerde çevrildi): Nur Talebeleri
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Sizler biliyorsunuz ki; bizim mesleğimizde benlik, enaniyet, şan ü şeref perdesi altında makam sahibi olmaktan, öldürücü zehir gib … Sizleri o noktada şiddetle tekdir etmişim. Bana haddimden fazla mevki vermeyiniz, diye sizden darılıyorum... (Tarihçe-i Hayat 302)
+# benzer birim: 22170
+@@27057
+Said tam toprak gibi mahviyet ve terk-i enaniyet ve tevazu-u mutlakta bulunmak şarttır; tâ ki Risalet-ün Nur'u bulandırmasın, tesirini kırmasın... (Kastamonu Lâhikası 18)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra en zaîf bir damar-ı insaniye olan şan ü şeref ve rütbe noktasında bana çok elîm bir tarzda o zaîf damarımı tutmak için ⟦c1⟧e …  câh ve şan ü şeref-i dünyeviyeye beş para ehemmiyet vermiyoruz, belki onları bu cihetle divane biliyoruz... (Tarihçe-i Hayat 515)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bundan otuz sene evvel, Cenab-ı Hakk'ın inayetiyle dünyanın muvakkat şan ü şerefinin ve enaniyetli hodfüruşluk ve şöhretperestliği … zmetkâr bilmesi kat'î isbat ediyor ki; şahsını beğendirmeğe çalışmadığı ve istemediği ve reddettiği halde... (Tarihçe-i Hayat 526)
+# benzer birim: 18568
+@@27060
+Hem bu Yeni Said, Eski Said gibi kendine hürmet ve teveccüh kazanmak ve şan ü şeref bulmak; kat'iyyen aleyhindedir, kabul etmez... (Tarihçe-i Hayat 495)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben nefsimi tebrie etmiyorum, nefsim her fenalığı ister. Fakat şu fâni dünyada, şu muvakkat misafirhanede, ihtiyarlık zamanında, k … hl-i aklın kârı değil. Ehl-i aklın ve zîşuurun kârı olmadığından, nefs-i emmarem ister istemez akla tabi olmuştur... (Mektubat 68)
+# benzer birim: 6256
+@@27062
+Evet nefsini beğenen ve nefsine itimad eden, bedbahttır. Nefsinin ayıbını gören, bahtiyardır... (Mektubat 329)
+# (bağlam, çevrilmez — başka yerde çevrildi): Medar-ı şeref tanıdığı bütün ecdadını ve medar-ı iftihar bildiği bütün geçmişlerini ve ruhen nokta-i istinad telakki ettiği selef- … 'akârane işlerde ve harekâtta bulunsa; manen bütün ehl-i hakikat ve ehl-i imanın nazarında en alçak mevkie düşer... (Mektubat 414)
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Hatvede:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: كُلُّ شَيْءٍ هَالِكٌ اِلَّا وَجْهَهُ [Meali: "Herşey helâk olup gidicidir. Ona bakan yüzü müstesnâ." Kasas Sûresi, 28:88.]⟧ / … z bir vücudu kazanır. Zira bütün mevcudat, esmasının cilvelerine mazhar olan Zât-ı Vâcib-ül Vücud'u bulan bir kalb herşey'i bulur.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: كُلُّ شَيْءٍ هَالِكٌ اِلَّا وَجْهَهُ [Meali: "Herşey helâk olup gidicidir. Ona bakan yüzü müstesnâ." Kasas Sûresi, 28:88.]⟧ / … nihayetsiz bir vücudu kazanır. Zira bütün mevcudat, esmasının cilvelerine mazhar olan Zât-ı Vâcib-ül Vücud'u bulan, herşeyi bulur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani, vücud-u şahsîsine güvenip Mûcid-i Hakikî'den gaflet etse, yıldız böceği gibi bir şahsî ziya-yı vücudu; nihayetsiz zulümat-ı  … nır. Zira bütün mevcudat, esmasının cilvelerine mazhar olan Zât-ı Vâcib-ül Vücud'u bulan bir kalb herşey'i bulur... (Mektubat 460)
+# benzer birim: 7069
+@@27065
+Gaye-i hayal olmazsa veyahut nisyan veya tenasi edilse; ezhan enelere dönüp etrafında gezerler... (Mektubat 472)
+# benzer birim: 7052
+@@27066
+Bir fikre davet, cumhur-u ülemanın kabulüne vâbestedir. Yoksa davet bid'attır, reddedilir... (Mektubat 470)
+# benzer birim: 7092
+@@27067
+İhsan-ı İlahîden fazla ihsan, ihsan değildir. Her şeyi, olduğu gibi tavsif etmek gerektir... (Mektubat 473)
+# benzer birim: 7115 7116
+@@27068
+Cemaatte vâhid-i sahih olmazsa; cem' ve zamm, kesir darbı gibi küçültür... insanlarda sıhhat ve istikamet ile vahdet olmazsa; ziyadeleşmekle küçülür, bozuk olur, kıymetsiz olur... (Mektubat 475)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bilmukabele biz de Ramazanınızı tebrik ediyoruz. Rü'yalarınız pek çok mübarektirler. İnşâallah, Cenab-ı Hak sizi büyük ihsanlara mazhar eyleyecek, diye bir işarettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bence bu zamanda en büyük bir ihsan, bir vazife, imanını kurtarmaktır, başkaların imanına kuvvet verecek bir surette çalışmaktır.  … n ve hodfüruşluktan ileri geldiğinden; ehl-i hak ve hakikat, mahviyetkârane daima kusurunu görmek ve nefsini itham etmek gerektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bence bu zamanda en büyük bir ihsan, bir vazife, imanı kurtarmaktır, başkaların imanına kuvvet verecek bir surette çalışmaktır. Sa …  neticesinde Risale-i Nur'un serbestiyetini tasdik ve mahrem ve gayr-ı mahrem bütün eczalarını sahiblerine teslime karar verdiler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem sizde büyük bir himmet ve kuvvetli bir iman var; tam bir ihlas ve tam bir mahviyetle, sebatkârane Risale-i Nur'a şakird ol.  … eviyelerine hissedar ⟦c1⟧ol. Tâ senin hayırların, iyiliklerin cüz'iyetten çıkıp küllîleşsin, âhirette tam kârlı bir ticaret olsun.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27070
+(Tarihçe-i Hayat 482)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir kardeşimiz kusurunu görmediği münasebetiyle, onu ikaz için yazılmış ince bir mes'eledir. Belki size faidesi olur diye yazdık.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir zaman evliya-i azîmeden nefs-i emmaresinden kurtulanlardan birkaç zâttan, şiddetli mücahede-i nefsiyeler ve nefs-i emmareden ş …  edip veya tam bir fedailikle her hissini maksadına feda etsin. Ve Risale-i Nur'un erkânları gibi herşeyini, enaniyetini bıraksın.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu acib asırda dehşetli bir aşılamak ve şırınga ile hem hakikî, hem mecazî iki nefs-i emmare ittifak edip; öyle seyyiata öyle güna … lümatlı hissiyle, büyük bir şükür ve teşekkür yerine, "Ne için ben atmadım" diye en çirkin bir riya ve rekabet damarını hissettim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem on dakika zarfında, büyük bir mücahede-i manevîde, benim cephemde kırkikilik bir top gibi düşmanlarıma atıp yol açtığı halde;  …  bir istiğfar olan kusurumu bildim. O hatanın muaccel cezası olan içindeki elemden ve azabdan kurtuldum...(Kastamonu Lâhikası 233)
+# (bağlam, çevrilmez — başka yerde çevrildi): Benim bu otuz sene hayatımda ve Yeni Said tabir ettiğim zamanımda bütün Risale-i Nur'da yazdıklarım ve şahsıma temas eden hakikatl … maline binaen korkarak o makamatı da hizmetime feda etmeğe karar verdiğim ve fiilen de öylece hareket ettiğim halde...(Şualar 395)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bunu da size kat'iyyen beyan ediyorum: Şahsıma tahkir ve ihanet ve çürütmek ve işkence, ceza gibi ne gelse; -Risale-i Nur'a ve şak …  Eğer bu bîçare masumlar benimle beraber bu mes'elede hapse girmese idiler, mahkemenizde pek şiddetli konuşacaktım... (Şualar 397)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu mes'ele yalnız şahsıma taalluk etseydi, ben cidden nefs-i emmaremi tam kırmak için ona minnetdar olurdum. Mesleğimiz, bu zamand … işim ki, benim mahvıma ve i'damıma mütemadiyen çalışan zındık feylesoflar ve mülhidler, o davaları cerhedemiyorlar ve edememişler!
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte meydan! En mutaassıb ülemadan ve en büyük veliden tut, tâ en dinsiz feylesoflara ⟦c1⟧ve müdakkik hükemalara, Risale-i Nur'dak … mıma mütemadiyen çalışan zındık feylesoflar ve mülhidler, o davaları cerhedemiyorlar ve edememişler!...(Sikke-i Tasdik-i Gaybî 62)
+# (bağlam, çevrilmez — başka yerde çevrildi): İnsan nisyandan alındığı için, nisyana mübteladır. Nisyanın en kötüsü de nefsin unutulmasıdır. Fakat hizmet, sa'y, tefekkür zamanl …  nefsini ileri sürüyor; fakat neticelerde, faidelerde, menfaatlerde nefsini unutmakla en geriye bırakıyor...(Mesnevi-i Nuriye 238)
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer onun tahkiri ve beyan ettiği kusurlar, şahsıma ve nefsime ait ise; Allah ondan razı olsun ki, benim nefsimin ayıblarını söyle … a yardımdır. Eğer yalan söylemiş ise, beni riyadan ve riyanın esası olan şöhret-i kâzibeden kurtarmaya yardımdır... (Mektubat 64 )
+@@27077
+Üçüncü Hastalık: "Gurur"dur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet gurur ile insan maddî ve manevî kemalât ve mehasinden mahrum kalır. Eğer gurur saikasıyla başkaların kemalâtına tenezzül etme … izamın irşadat ve keşfiyatlarından mahrum kalırlar. Ve evhama maruz kalarak bütün bütün çizgiden çıkarlar... (Mesnevi-i Nuriye 66)
+# (bağlam, çevrilmez — başka yerde çevrildi): Cenab-ı Hak tarafından insanlara verilen benlik ve hürriyet, uluhiyet sıfatlarını fehmetmek üzere bir vâhid-i kıyasî vazifesini görüyor. Maalesef sû'-i ihtiyar ile hâkimiyet ve istiklaliyete âlet ederek tam bir firavun olur... (Mesnevi-i Nuriye 67)
+@@27080
+Mümkinatın da iki vechi vardır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi: Enaniyet ile vücuddur. Bu ise, ademe gider ve ademe kalbolur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi: Enaniyetin terkiyle ademdir. Bu ise ⟦c1⟧Vâcib-ül Vücud'a bakar bir vücud kazanır. Binaenaleyh vücud istersen, mün'adim ol ki vücudu bulasın!..
+# benzer birim: 12880
+@@27081
+Vâcib-ül Vücud'a bakar bir vücud kazanır. Binaenaleyh vücud istersen, mün'adim ol ki vücudu bulasın!... (Mesnevi-i Nuriye 70)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey şan ve şerefi, nam ve şöhreti isteyen adam! Gel, o dersi benden al. Şöhret ayn-ı riyadır ve kalbi öldüren zehirli bir baldır. Ve insanı insanlara abd ve köle yapar. (Mesnevi-i Nuriye 83)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Kastamonu'da ehl-i takva bir zât, şekva tarzında dedi: "Ben sukut etmişim. Eski halimi ve zevkleri ve nurları kaybetmişim." Ben de …  ile uçmuşsun. Evet bir ehemmiyetli ihsan-ı İlahî; ihsanını, enaniyetini bırakmayana ihsas etmemektir.. tâ ucb ve gurura girmesin.
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşlerim! Bu hakikata binaen, bu adam gibi düşünen veya hüsn-ü zannın verdiği parlak makamları nazara alan zâtlar, sizlere bakı … z bırakan bu kudsî hizmet mücahidleri nerede?" diyerek dost ise inkisar-ı hayale uğrar, muarız ise kendi muhalefetini haklı bulur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27083
+(Şualar 317)
+# benzer birim: 13072
+@@27084
+Bazan bir şeye şiddetli muhabbet, o şeyin inkârına sebeb olur. Ve keza şiddet-i havf ve gayet azamet ve aklın ihatasızlığı da inkâra sebeb olur... (Mesnevi-i Nuriye 103)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey nefis! Eğer takva ve amel-i sâlih ile Hâlıkını razı etti isen, halkın rızasını tahsile lüzum yoktur; o kâfidir. Eğer halk da Al … halkın iltimasıyla çok zahmet olur. Maamafih yine sultanın izni lâzımdır. İzni de rızasına mütevakkıftır... (Mesnevi-i Nuriye 185)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nura kuvvet vermek ve genişlemesine çalışmak ve şakirdlerini teşvik etmek ve bir buz parçası olan enaniyetini, tam bir ha … r, hem bu müstakim ve metin cadde-i Kur'aniyeye bilmeyerek zarar verir; belki zındıkaya bilmiyerek bir nevi yardım hesabına geçer.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27087
+(Tarihçe-i Hayat 320)
+# (bağlam, çevrilmez — başka yerde çevrildi): ...Büyüklüğün şe'ni tevazu ve mahviyettir. Tekebbür ve tahakküm değildir. Demek tekebbür eden, sabiyy-i müteşeyyihtir. Siz de büyük tanımayınız...(Münazarat 24)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ: Hem o zât, hem sizler biliniz ki: Ben, Risale-i Nur'un hizmetkârıyım ve o dükkânın bir dellâlıyım. Risale-i Nur, ise Arş-ı … ı olan Kur'an-ı Azîmüşşan ile bağlanmış bir hakikî tefsirdir. Benim şahsımdaki kusurat, ona sirayet etmez... (Tarihçe-i Hayat 313)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ehl-i hakikatın bir kısmı nasılki İsm-i Vedud'a mazhardırlar ve a'zamî bir mertebede o ismin cilveleriyle, mevcudatın pencereleriy … e, İsm-i Rahîm ve İsm-i Hakîm mazhariyetine medar bir vaziyet verilmiş. Bütün Sözler, o mazhariyetin cilveleridir... (Mektubat 19)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un gözüyle bakmak ve ne kadar müşkilât ziyadeleşse kudsî vazife itibariyle daha ziyade ciddiyet ve şevkle hareket etm … meğe sebebdir. Zira gidenlerin vazifelerini de bir derece yapmağa kendini mecbur bilir ve bilmelidirler... (Kastamonu Lâhikası 66)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet dinin ve şeriatın ve Kur'an'ın yüzden ziyade tılsımlarını, muammalarını hall ve keşfeden ve en muannid dinsizleri susturup il … ikbali kendi ile meşgul edecek bir hakikat-ı Kur'aniyedir ve ehl-i iman elinde bir elmas kılınçtır... (Sikke-i Tasdik-i Gaybî 210)
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski Harb-i Umumî'den evvel ve evâilinde, bir vakıa-i sadıkada görüyorum ki: ⟦c1⟧Ararat Dağı denilen meşhur Ağrı Dağı'nın altınday … u i'cazın bir nev'ini şu zamanda izharına, haddimin fevkınde olarak, benim gibi bir adam namzed olacak ve namzed olduğumu anladım.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski Harb-i Umumî'den evvel ve evâilinde, bir vakıa-i sadıkada görüyorum ki: ⟦c1⟧Ararat Dağı denilen meşhur Ağrı Dağı'nın altınday … u i'cazın bir nev'ini şu zamanda izharına, haddimin fevkınde olarak, benim gibi bir adam namzed olacak ve namzed olduğumu anladım.
+# (bağlam, çevrilmez — başka yerde çevrildi): Uyandım, anladım ki: Bir büyük infilâk olacak. O infilâk ve inkılabdan sonra, Kur'an etrafındaki surlar kırılacak. Doğrudan doğruy … 'ini şu zamanda izharına, haddimin fevkınde olarak, benim gibi bir adam namzed olacak ve namzed olduğumu anladım... (Mektubat 368)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sözler hakkında tevazu suretinde demiyorum; belki bir hakikatı beyan etmek için derim ki: Sözler'deki hakaik ve kemalât, benim değ … eye mecburum. Evet lezzetli üzüm salkımlarının hâsiyetleri, kuru çubuğunda aranılmaz. İşte ben de öyle bir kuru çubuk hükmündeyim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem ben öyle biliyorum ve madem ben fâniyim, gideceğim; elbette bâki olacak birşey ve bir eser, benimle bağlanmamak gerektir ve  … t lezzetli üzüm salkımlarının hâsiyetleri, kuru çubuğunda aranılmaz. İşte ben de öyle bir kuru çubuk hükmündeyim... (Mektubat 369)
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bunun gibi, ben de ⟦c1⟧sesim yetişse, bütün Küre-i Arz'a bağırarak derim ki: Sözler güzeldirler, hakikattırlar; fakat benim değildirler, ⟦c2⟧Kur'an-ı Kerim'in hakaikinden telemmu' etmiş şualardır.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ مَا مَدَحْتُ مُحَمَّدًا بِمَقَالَت۪ى ٭ وَ لٰكِنْ مَدَحْتُ مَقَالَت۪ى بِمُحَمَّدٍ [Meali: "Ben sözlerimle Muhammedi (a. s.m.) övmüş olmadım; aslında sözlerimi Muhammed Aleyhissalâtü Vesselâmla övmüş ve güzelleştirmiş oldum."]⟧ / düsturuyla derim ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ مَا مَدَحْتُ الْقُرْاٰنَ بِكَلِمَات۪ى وَ لٰكِنْ مَدَحْتُ كَلِمَات۪ى بِالْقُرْاٰنِ [Meali: "Kur'anın hakaik-i i'cazını ben  … inin güzelliklerini ve o âyinedarlığa terettüb eden inayat-ı İlahiyeyi izhar etmek, makbul bir tahdis-i nimettir... (Mektubat 369)
+# (bağlam, çevrilmez — başka yerde çevrildi): Nev'-i insanın yüzde sekseni ehl-i tahkik değildir ki, hakikata nüfuz etsin ve hakikatı hakikat tanıyıp kabul etsin. Belki surete, … zdan hariç bir kısım inayata ve teshilâta mazhar oluyoruz. Öyle ise, o inayetleri bağırarak ilân etmeye mecburuz... (Mektubat 370)
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşinci İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Risaleler umumiyetle pek çok intişar ettiği halde, en büyük âlimden tut, tâ en âmi adama kadar ve ehl-i kalb büyük bir veliden tut … fikrimi müşevveş eden sıkıntılı inkıbaz vakitlerinde yazılması dahi, bir eser-i inayet ve bir ikram-ı Rabbanîdir... (Mektubat 374)
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncı İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdi bence kat'iyyet peyda etmiştir ki; ekser hayatım ihtiyar ve iktidarımın, şuur ve tedbirimin haricinde öyle bir tarzda geçmiş … elli ve ünsiyet olan mütalaayı bana terkettiren, anladım ki, doğrudan doğruya âyât-ı Kur'aniyenin üstad-ı mutlak olmaları içindir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hattâ şu yedi sene nefyimde ve gurbetimde ve sebebsiz ve arzumun hilafında tecerrüdüm ve meşrebime muhalif yalnız bir köyde imrar- … elli ve ünsiyet olan mütalaayı bana terkettiren, anladım ki, doğrudan doğruya âyât-ı Kur'aniyenin üstad-ı mutlak olmaları içindir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem yazılan eserler, risaleler, -ekseriyet-i mutlakası- hariçten hiçbir sebeb gelmeyerek, ruhumdan tevellüd eden bir hacete binaen … İntişar ettikten sonra ekser kardeşlerimden anladım ki, tam şu zamandaki ihtiyaca muvafık ve derde lâyık bir ilâç hükmüne geçiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ihtiyar ve şuurumun dairesi haricinde, mezkûr haletler ve sergüzeşt-i hayatım ve ulûmların enva'larındaki hilaf-ı âdet ihtiya … iyeye müncer olmak için, kuvvetli bir inayet-i İlahiye ve bir ikram-ı Rabbanî olduğuna bende şübhe bırakmamıştır... (Mektubat 374)
+# (bağlam, çevrilmez — başka yerde çevrildi): Dünya madem fânidir. Hem madem ömür kısadır. Hem madem gayet lüzumlu vazifeler çoktur. Hem madem hayat-ı ebediye burada kazanılaca … utak yoktur. Hem madem zararsız yol, zararlı yola ⟦c2⟧müreccahtır. Hem madem dünyevî dostlar ve rütbeler, kabir kapısına kadardır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elbette en bahtiyar odur ki: Dünya için âhireti unutmasın, âhiretini dünyaya feda etmesin, hayat-ı ebediyesini hayat-ı dünyeviye i … edip misafirhane sahibinin emirlerine göre hareket etsin; selâmetle kabir kapısını açıp saadet-i ebediyeye girsin... (Mektubat 71)
+# benzer birim: 12843
+@@27100
+İnsanın yaptığı kemalât ve iyiliklerde hakkı yoktur; mülkü değildir, onlara güvenemez... (Mesnevi-i Nuriye 65)
+# (bağlam, çevrilmez — başka yerde çevrildi): Şuurî olmaksızın, senin lehine ve aleyhine çok fiiller cereyan etmektedir. O fiiller şuurî oldukları halde, şuurun taalluk etmediğ …  sana yalnız noksan ve kusur vardır. Çünki sû'-i ihtiyarınla, sana verilen kemalâtı bile tağyir ediyorsun... (Mesnevi-i Nuriye 66)
+# (bağlam, çevrilmez — başka yerde çevrildi): "Risale-i Nur'un hakikî şakirdleri hizmet-i imaniyeyi herşeyin fevkinde görür, kutbiyet de verilse ihlas için hizmetkârlığı tercih … i o davada bilfiil tasdik etmesi cihetinden, bütün kuvvetimizle bu gibi kardeşlerimizi tebrik ediyoruz... (Kastamonu Lâhikası 251)
+@@27103
+Habeş padişahı Necaşî demiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# benzer birim: 5487
+@@27104
+Yani: "Keşke şu saltanata bedel Muhammed-i Arabî Aleyhissalâtü Vesselâm'ın hizmetkârı olsaydım. O hizmetkârlık, saltanatın pek fevkindedir."... (Mektubat 174)
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer mesleğimiz şeyhlik olsa idi, makam bir olurdu veyahut mahdud makamlar bulunurdu. O makama müteaddid istidadlar namzed olurdu. … iştir. Gıbtakârane müzahameye medar olamaz. Olsa olsa, kardeş kardeşe muavin ve zahîr olur; hizmetini tekmil eder...(Lem'alar 166)
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye): İhtar: Teveccüh-ü nâs istenilmez, belki verilir. Verilse de onunla hoşlanılmaz. Hoşlansa ihlası kaybeder, riyaya girer. … vî herbir ücrete çok eller uzanabilir. O noktadan müzahame ve rekabet tevellüd edip; vifakı nifaka, ittifakı ihtilafa tebdil eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu müdhiş marazın merhemi, ilâcı ihlastır. Yani hakperestliği nefisperestliğe tercih etmekle ve hakkın hatırı, nefsin ve enan … , 10:72; Hûd Sûresi, 11:29; Sebe Sûresi, 34:42.]⟧ / sırrına mazhar olup, nâstan ⟦c1⟧gelen maddî ve manevî ücretten istiğna etmekle
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye): Sahabelerin sena-i Kur'aniyeye mazhar olan "îsar" hasletini kendine rehber etmek. Yani: Hediye ve sadakanın kabulünde b … ُونَ عَلٰٓى اَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ⟧ / sırrına mazhariyetle, bu müdhiş tehlikeden kurtulup ihlası kazanabilir.}
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَمَا عَلَى الرَّسُولِ اِلَّا الْبَلَاغُ [Meali: "Peygambere düşen, ancak tebliğ etmekten ibarettir." Nur Sûresi, 24:54.]⟧ /  … madığını ve lâzım da olmadığını ve onunla mükellef olmadığını bilmekle ihlasa muvaffak olur. Yoksa ihlası kaçırır...(Lem'alar 149)
+# (bağlam, çevrilmez — başka yerde çevrildi): Amma ehl-i hidayet ve diyanet ve ehl-i ilim ve tarîkat, hak ve hakikata istinad ettikleri için ve herbiri bizzât tarîk-ı hakta yal … ni haksız tevehhüm ederek; ittifak ve muhabbet yerine, ihtilaf ve rekabet ortaya girer. İhlası kaçırır, vazifesi zîr ü zeber olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu müdhiş sebebin verdiği vahîm neticeleri ⟦c1⟧görmemenin yegâne çaresi, "dokuz emirdir."
+# (bağlam, çevrilmez — başka yerde çevrildi): 1 - Müsbet hareket etmektir ki; yani kendi mesleğinin muhabbetiyle hareket etmek. Başka mesleklerin adaveti ve başkalarının tenkisi, onun fikrine ve ilmine müdahale etmesin; onlarla meşgul olmasın.
+# (bağlam, çevrilmez — başka yerde çevrildi): 2 - Belki daire-i İslâmiyet içinde hangi meşrebde olursa olsun, medar-ı muhabbet ve uhuvvet ve ittifak olacak çok rabıta-i vahdet bulunduğunu düşünüp ittifak ederek...
+# (bağlam, çevrilmez — başka yerde çevrildi): 3 - Ve haklı her meslek sahibinin, başkasının mesleğine ilişmemek cihetinde hakkı ise: "Mesleğim haktır yahut daha güzeldir" diyeb … çirkinliğini îma eden, "Hak yalnız benim mesleğimdir" veyahut "Güzel benim meşrebimdir" diyemez olan insaf düsturunu rehber etmek.
+# (bağlam, çevrilmez — başka yerde çevrildi): 4 - Ve ehl-i hakla ittifak, tevfik-i İlahînin bir sebebi ve diyanetteki izzetin bir medarı olduğunu düşünmekle...
+# (bağlam, çevrilmez — başka yerde çevrildi): 5 - Hem ehl-i dalalet ve haksızlık -tesanüd ⟦c1⟧sebebiyle- cemaat suretindeki kuvvetli bir şahs-ı manevînin dehâsıyla hücumu zaman … hl-i hak tarafındaki ittifak ile bir şahs-ı manevî çıkarıp o müdhiş şahs-ı manevî-i dalalete karşı, hakkaniyeti muhafaza ettirmek.
+# (bağlam, çevrilmez — başka yerde çevrildi): 6 - Ve hakkı, bâtılın savletinden kurtarmak için...
+@@27107
+7 - Nefsini ve enaniyetini...
+@@27108
+8 - Ve yanlış düşündüğü izzetini...
+# benzer birim: 8283
+@@27109
+9 - Ve ehemmiyetsiz rekabetkârane hissiyatını terketmekle ihlası kazanır, vazifesini hakkıyla îfa eder. (Lem'alar 150)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Sizin tesanüdünüze benim ziyade ehemmiyet verdiğimin sebebi yalnız bize ve Risale-i Nur'a menfaati için değil, belki tahkikî imanı … ını eğmez, mağlub olmaz diye kuvve-i maneviyesi ve imanı kuvvet bulur, ehl-i dünyaya ve sefahete iltihaktan kurtulur. (Şualar 320)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim Hüsrev ve Mehmed Feyzi, Sabri!
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben sizlere bütün kanaatımla itimad edip istirahat-ı kalble kabre girmek ve Nurların selâmetini size bırakmak bekliyordum ve hiçbi … kellefsiniz. Yoksa kat'iyyen bizlere bu sırada büyük zararlar olacağı gibi, Nur dairesinden ayrılmak ihtimali var diye titriyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üç günden beri hiç görmediğim bir sıkıntı beni tekrar sarsıyordu. Şimdi kat'iyyen bildim ki, göze bir saç düşmek gibi az bir nazla … anevîsi namına istiyorum. Eğer o acib yerde beraber bulunmaktan gizli parmaklar karışıyorlar, biriniz Tahirî'nin koğuşuna gidiniz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27111
+(Şualar 504)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu eski ve yeni iki Medrese-i Yusufiyedeki şiddetli imtihanda sarsılmayan ve dersinden vazgeçmeyen ve yakıcı çorbadan ağızları yan …  olmanız, o maddî sıkıntıları hiçe indirir diye düşünüp ruhumdan ziyade sevdiğim sizler hakkında teselli buluyorum... (Şualar 305)
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Gerçi yeriniz çok dardır, fakat kalbinizin genişliği o sıkıntıya aldırmaz, hem yerlerimize nisbeten daha serbesttir. Biliniz: En e … ar, az zamanda ve az amelde pek çok sevab ve hayrat kazanmağa çalışmalıyız. Oradaki kardeşlerimizin selâmetlerine dualar ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27114
+(Şualar 309)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu dünyada hususan bu zamanda, hususan musibete düşenlere ve bilhâssa Nur şakirdlerindeki dehşetli sıkıntılara ve me'yusiyetlere k … ini birbirine tam sadakat ve muhabbet ve uhuvvet ve şefkatle doldur." diye hem ruhum, hem kalbim, hem aklım feryad edip ağladılar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey demir gibi sarsılmaz kardeşlerim! Bana yardım ediniz. Mes'elemiz çok naziktir. Ben sizlere çok güveniyordum ki, bütün vazifeler … ç, bir zerrecik dahi incitir. Ve bu noktada ehemmiyetlidir ki, maddî üç patlak ve manevî üç müşahedeler tam tamına haber verdiler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27115
+(Şualar 498)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda bir şeyhin müridleri pek çok olmasından, o memleketin hükûmeti siyasetçe telaş edip onun cemaatini dağıtmak istemiş.  … nra bir kadın dahi gitti, başkalar dağıldılar. O zât hükûmet adamlarına dedi: "İşte benim bir buçuk müridim bulunduğunu gördünüz."
+# (bağlam, çevrilmez — başka yerde çevrildi): Cenab-ı Hakk'a yüzbinler şükürler olsun ki; Risale-i Nur, Eskişehir imtihan ve mahkemesinde, şakirdlerinden yalnız bir buçuk kaybe …  dahi hem şark, hem garbın kahramanlarının himmetleriyle, ⟦c1⟧çokları kaybedilmeyecek ve bir giden yerine on girecek. (Şualar 319)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir zaman, müslim olmayan bir zât, tarîkattan hilafet almak için bir çare bulmuş ve irşada başlamış. Terbiyesindeki müridleri tera … k kıymeti var. Buna benzer vukua gelen hâdiseler, ya siyaset-i diniye veya başka sebebler ile umum âlem-i İslâm namına olamadılar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve asıl hüner, kardeşini fena gördüğü vakit onu terketmek değil, belki daha ziyade uhuvvetini kuvvetleştirip ıslahına çalışmak, eh … eti var. Buna ⟦c1⟧benzer vukua gelen hâdiseler, ya siyaset-i diniye veya başka sebebler ile umum âlem-i İslâm namına olamadılar...
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27119
+(Şualar 319)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu defa yazılarınızda İhlas Risalelerini gördüğüm için, sizi o gibi risalelerin dersine havale edip, ziyade bir derse ihtiyaç görm … lanların ve zındık münafıkların tahribatlarına ve kendilerini onların eliyle öldürmesine yardım ediyorlar... (Tarihçe-i Hayat 313)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir taş, taşlığıyla beraber kubbeli binalarda ustanın elinden çıkar çıkmaz başını eğer, arkadaşıyla birleşmeğe meyleder ki, sukut  … nlar, ⟦c1⟧teavün sırrını idrak edememişler. Hiç olmazsa, taşlar arasındaki yardım vaziyetinden ders alsınlar. (İşarat-ül İcaz: 39)
+@@27122
+Aziz kardeşlerim,
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu cuma gününde mühim bir hizb okurken siz hatıra geldiniz. "Bu musibetten kurtulmak için ne yapacağız?" lisan-ı hâl ile dediniz.  … erdim. Fakat, bizi ezmek isteyen gizli kuvvet sizi biliyor, aldanmıyor; za'fınızdan, teberrinizden cesaret alır, daha ziyade ezer.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem mesleğimiz hıllet ve uhuvvet olduğundan, şahsiyet ve enaniyet cihetinden bir rekabet olmaz. Benim gibi çok kusurlu ve çok zaîf bir bîçarenin noksaniyetlerine değil, belki Risale-i Nur'un kemalâtına bakmalı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27123
+(Tarihçe-i Hayat: 431)
+# (bağlam, çevrilmez — başka yerde çevrildi): [Şu mes'ele umum ihvanımın ekseri lisan-ı hal ile ve bir kısmının lisan-ı kal ile ettikleri umumî bir sualin, has ve hususî ve mahremce bir cevabıdır.]
+# (bağlam, çevrilmez — başka yerde çevrildi): Sual:
+# (bağlam, çevrilmez — başka yerde çevrildi): Senin ziyaretine gelen herkese diyorsun ki: "Benim şahsımdan bir himmet beklemeyiniz ve şahsımı mübarek tanımayınız. Ben makam sah …  sahib-i himmet ve sahib-i kemalât lâzım. Eğer hakikat-ı hal dediğin gibi ise, ziyaretinize yanlış geldik." lisan-ı halleri diyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Beş noktayı dinleyiniz, sonra düşününüz. Ziyaretiniz beyhude mi, yoksa faideli midir? O vakit hükmediniz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Nokta: Nasılki bir padişahın âdi bir hizmetkârı ve bîçare bir neferi; padişah namına feriklere, paşalara hedaya-yı şahanes … in, hazine-i hâssa-i İlahiyeden, o hizmetkârın hiç haberi ve medhali olmadan, onlara meded versin ve himmet ederek feyizdar etsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): İmam-ı Rabbanî ve Müceddid-i Elf-i Sâni Ahmed-i Farukî (R.A.) demiş: "Hakaik-i imaniyeden bir tek mes'elenin inkişafı ve vuzuhu, b … aniyeyi kemal-i vuzuh ile beyan eden ve esrar-ı Kur'aniyeden tereşşuh eden Sözler, velayetten matlub olan neticeleri verebilirler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerden ve Tâbiîn ve Tebe-i Tâbiînden en yüksek mertebeli velayet-i kübra sahibi olan zâtlar, nefs-i Kur'andan bütün letaifle … gösteriyor ki: Her vakit Kur'an-ı Hakîm, hakikatları ifade ettiği gibi, velayet-i kübra feyizlerini dahi ehil olanlara ifaza eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet zahirden hakikata geçmek iki suretledir:
+# (bağlam, çevrilmez — başka yerde çevrildi): Biri: Tarîkat berzahına girip, seyr ü sülûk ile kat'-ı meratib ederek hakikata geçmektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Suret: Doğrudan doğruya, tarîkat berzahına uğramadan, lütf-u İlahî ile hakikata geçmektir ki, Sahabeye ve Tâbiîne has ve yü … de Kur'an-ı Hakîm'in kerametli esrarından o hacatımı beklerken, ümid etmediğim ve ummadığım bir tarzda bana çok defa hasıl oluyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27126
+(Mektubat: 354)
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kırk elli sene evvel Eski Said, ziyade ulûm-u akliye ve felsefiyede hareket ettiği için, hakikat-ül hakaike karşı ehl-i tarîkat ve … gaybî bir tarzda "Tevhid-i kıble et!" demiş; yani "Yalnız bir üstadın arkasından git!" O çok yaralı Eski Said'in kalbine geldi ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Üstad-ı hakikî Kur'an'dır. Tevhid-i kıble bu üstadla olur." diye, yalnız o üstad-ı kudsînin irşadıyla hem kalbi, hem ruhu gayet g … en alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.]⟧ / hakikatına mazhar olduğunu, Yeni Said'in Risale-i Nur'uyla göstermiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Mevlâna Celaleddin (R.A.) ve İmam-ı Rabbanî (R.A.) ve İmam-ı Gazalî (R.A.) gibi, akıl ve kalb ittifakıyla gittiği için, her şeyden … del, hariçte muhtaç mütehayyirlere ve dalalette giden ehl-i felsefeye karşı Risale-i Nur, geniş ve küllî Mesnevîler hükmüne geçti.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): O Yeni Said'in münazarasıyla, nefis ve şeytanın tam mağlub ⟦c1⟧edilmesi ve susturulması gibi, Risale-i Nur dahi yaralanmış talib-i … mıyla kurtarıyor. Ve o malûmat ise, meşhudat hükmünde ve ilmelyakîn ise, aynelyakîn derecesinde bir itminan ve bir kanaat veriyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski Said ilm-i hikmet ve ilm-i hakikatın çok derin mes'eleleriyle meşgul olması ve büyük ülemalarla derin mes'eleler üzerinde mün … î daireye bakıp marifetullaha geniş ve her yerde yol açmış. Âdeta Musa Aleyhisselâm'ın asâsı gibi nereye vurmuş ise su çıkarmış...
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem Risale-i Nur, hükema ve ülemanın mesleğinde gitmeyip, Kur'an'ın bir i'caz-ı manevîsiyle, her şeyde bir pencere-i marifet açmış … r sırrı anlamıştır ki, bu dehşetli zamanda hadsiz ehl-i inadın hücumlarına karşı mağlub olmayıp galebe etmiş. (Mesnevi-i Nuriye 7)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu radyo makineciğinde ve manevî kelimat çiçeklerine saksılık eden bu kapçıktaki ⟦c1⟧bir avuç havanın ⟦c2⟧gösterdikleri mu'cizat-ı … ki her bir zerre de mezkûr hakikate binaen aynen kâinat denizindeki cilve-i tevhidi, sıfât-ı kemaliyle kendilerinde gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu radyo makineciğinde ve manevî kelimat çiçeklerine saksılık eden bu kapçıktaki ⟦c1⟧bir avuç havanın ⟦c2⟧gösterdikleri mu'cizat-ı … ki her bir zerre de mezkûr hakikate binaen aynen kâinat denizindeki cilve-i tevhidi, sıfât-ı kemaliyle kendilerinde gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu radyo makineciğinde ve manevî kelimat çiçeklerine saksılık eden bu kapçıktaki ⟦c1⟧bir avuç havanın ⟦c2⟧gösterdikleri mu'cizat-ı … ki her bir zerre de mezkûr hakikate binaen aynen kâinat denizindeki cilve-i tevhidi, sıfât-ı kemaliyle kendilerinde gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Kur'an-ı Hakîm'in manevî mu'cizesinin bir lem'ası olan Risale-i Nur bu hakikatı izahatıyla isbat etmesi içindir ki; müdakkik  … ranil-Azîm, 1:24.]⟧ / parlak hakikatının kudsî penceresi ona kâfi geliyor. ⟦c1⟧Bu kudsî Arabî fıkranın kısacık bir izahı şudur ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Kur'an-ı Hakîm'in manevî mu'cizesinin bir lem'ası olan Risale-i Nur bu hakikatı izahatıyla isbat etmesi içindir ki; müdakkik  …  dünyasını nisyan hapsine sokar, fânilik perdesini üstüne çeker; ⟦c2⟧huzuru bulmakla bütün ömrünü bir nevi ibadet hükmüne getirir.
+# benzer birim: 24703
+@@27128
+Şimdi bu zamanda Kur'anın i'caz-ı manevîsiyle tezahür eden
+⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü'l-Mu'tez'in bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrü'l-Kur'ani'l-Azîm, 1:24.]⟧
+sırrıyla, yani zerrelerden yıldızlara kadar her şeyde bir pencere-i tevhid var ve doğrudan doğruya Zât-ı Vâhid-i Ehad'i sıfâtıyla bildiren âyetleri, yani delaletleri ve işaretleri var.(Emirdağ Lâhikası (II) 68)
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski hocanın sual ettiği üç mes'elenin izahatı, Risale-i Nur'un eczalarında vardır. Şimdilik icmalî bir işaret edeceğiz:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Suali:
+# (bağlam, çevrilmez — başka yerde çevrildi): Muhyiddin-i Arabî, Fahreddin-i Râzî'ye mektubunda demiş: "Allah'ı bilmek, varlığını bilmenin gayrıdır." Bu ne demektir, maksad nedir? soruyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ona okuduğun Yirmiikinci Söz'ün Mukaddemesinde, tevhid-i hakikî ile tevhid-i zahirînin farkındaki misal ve temsil, maksada işaret eder. Otuzikinci Söz'ün İkinci ve Üçüncü Mevkıfları ve Makasıdları, o maksadı izah eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve sâniyen:
+# (bağlam, çevrilmez — başka yerde çevrildi): Usûl-üd Din imamları ve ülema-i İlm-i Kelâm'ın akaide dair ve vücud-u Vâcib-ül Vücud ve tevhid-i İlahîye dair beyanatları, Muhyiddin-i Arabî'nin nazarında kâfi gelmediği ⟦c1⟧için, İlm-i Kelâm'ın imamlarından Fahreddin-i Râzî'ye öyle demiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet İlm-i Kelâm vasıtasıyla kazanılan marifet-i İlahiye, marifet-i kâmile ve huzur-u tam vermiyor. Kur'an-ı Mu'ciz-ül Beyan'ın ta … Risale-i Nur'un bütün eczaları, o Kur'an-ı Mu'ciz-ül ⟦c1⟧Beyan'ın cadde-i nuranîsinde birer elektrik lâmbası hizmetini görüyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem Muhyiddin-i Arabî'nin nazarına, Fahreddin-i Râzî'nin İlm-i Kelâm vasıtasıyla aldığı marifetullah ne kadar noksan görülüyor; öy … er. Belki başıbozukluktan çıkarıp, Cenab-ı Hak namına istihdam eder. Herşey mir'at-ı marifet olur. Sa'dî-i Şirazî'nin dediği gibi:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Herşeyde Cenab-ı Hakk'ın marifetine bir pencere açar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bazı Sözlerde ülema-i İlm-i Kelâm'ın mesleğiyle, Kur'andan alınan minhac-ı hakikînin farkları hakkında şöyle bir temsil söylemişiz … et vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.]⟧ / düsturunu, her şey'e okutturuyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet … ır." İbnü'l-Mu'tez'in bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrü'l-Kur'ani'l-Azîm, 1:24.]⟧ / düsturunu, her şey'e okutturuyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem iman yalnız ilim ile değil, imanda çok letaifin hisseleri var. Nasılki bir yemek mideye girse, o yemek muhtelif a'saba, muhtel … er. Eğer onların hissesi olmazsa, noksandır. İşte Muhyiddin-i Arabî, Fahreddin-i Râzî'ye bu noktayı ihtar ediyor... (Mektubat 330)
+# (bağlam, çevrilmez — başka yerde çevrildi): Mahrem bir suale cevabdır
+# (bağlam, çevrilmez — başka yerde çevrildi): [Şu sırr-ı inayet eskiden mahremce yazılmış, Ondördüncü Söz'ün âhirine ilhak edilmişti. Her nasılsa ekser müstensihler unutup yazmamışlardı. Demek münasib ve lâyık mevkii burası imiş ki, gizli kalmış.]
+# (bağlam, çevrilmez — başka yerde çevrildi): Benden sual ediyorsun:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Neden senin Kur'andan yazdığın Sözler'de bir kuvvet, bir tesir var ki, müfessirlerin ve âriflerin sözlerinde nâdiren bulunur. Bazan bir satırda, bir sahife kadar kuvvet var; bir sahifede, bir kitab kadar tesir bulunuyor?"
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): -Güzel bir cevabdır- Şeref, i'caz-ı Kur'ana ait olduğundan ve bana ait olmadığından, bilâ-perva derim: Ekseriyet itibariyle öyledi … sıl oldu. Akıl ile beraber vehim ve hayal, hattâ nefs ve heva teslime mecbur olduğu gibi, şeytan dahi teslim-i silâha mecbur oldu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu sırrın hikmeti budur ki: ⟦c1⟧Eski zamanda, esasat-ı imaniye mahfuzdu, teslim kavî idi. Teferruatta, âriflerin marifetleri delil … sıl oldu. Akıl ile beraber vehim ve hayal, hattâ nefs ve heva teslime mecbur olduğu gibi, şeytan dahi teslim-i silâha mecbur oldu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl: Yazılarımda ne kadar güzellik ve tesir bulunsa, ancak temsilât-ı Kur'aniyenin lemaatındandır. Benim hissem; yalnız şiddet-i ihtiyacımla talebdir ve gayet aczimle tazarruumdur. Derd benimdir, deva Kur'anındır. (Mektubat 376)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim ve Nur şakirdlerinin küçük pehlivanları!
+# (bağlam, çevrilmez — başka yerde çevrildi): Asâ-yı Musa âhirlerinde -bazı nüshalarında- mübarekler pehlivanı büyük ruhlu Küçük Ali namında bir kardeşimizin sualine karşı verd … li gibi Allah'a iman eder" diye Nurların pek yüksek ve pek çok kıymetdar ve gayet lüzumlu tahşidatını ziyade göstermek istemişler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdi İstanbul'da -daha dehşetli bir fikirde- anarşi fikirli küfr-ü mutlaka düşmüş bir kısım münafıklar, Risale-i Nur gibi, ekmek  … nda yoktur. Belki küfr-ü mutlaktaki manevî cehennemin dünyevî tazibinden kendini bir derece teselliye almak için o sözleri söyler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdi İstanbul'da -daha dehşetli bir fikirde- anarşi fikirli küfr-ü mutlaka düşmüş bir kısım münafıklar, Risale-i Nur gibi, ekmek  … nda yoktur. Belki küfr-ü mutlaktaki manevî cehennemin dünyevî tazibinden kendini bir derece teselliye almak için o sözleri söyler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet inkâr etmemek başkadır, iman etmek bütün bütün başkadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet kâinatta hiçbir zîşuur, kâinatın bütün eczası kadar şahidleri bulunan Hâlık-ı Zülcelal'i inkâr edemez. Etse, bütün kâinat onu … stafa Oruç çok tali'lidir ki, kendi sisteminde ve ruhunda ve ciddiyetinde, az bir zamanda sizleri buldu. Bir iken on Mustafa oldu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evlâdlarım, ehemmiyetli bir hâdise size bu uzun mes'eleyi kısaca beyan etmeye sebeb oldu. Şimdilik sizlere Risale-i Nur'un ehemmiy … i, kendi sisteminde ve ruhunda ve ciddiyetinde, az bir zamanda sizleri buldu. Bir iken on Mustafa oldu. (Emirdağ Lâhikası (I) 202)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz kardeşim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Senin birinci sualin ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabeler nazar-ı velayetle müfsidleri neden keşfedemediler? Tâ Hulefa-yı Raşidîn'in üçünün şehadetini netice verdi. Halbuki küçük Sahabelere, büyük velilerden daha büyük deniliyor?
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bunda iki makam var.
+# (bağlam, çevrilmez — başka yerde çevrildi): BİRİNCİ MAKAM:
+# (bağlam, çevrilmez — başka yerde çevrildi): Dakik bir sırr-ı velayetin beyanıyla sual halledilir. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin velayeti, velayet-i kübra denilen, veraset-i nübüvvetten gelen, berzah tarîkına uğramayarak, doğrudan doğruya zahirden … r. Bir kademde ve bir sohbette zahirden hakikata geçebilirler. Meselâ: Nasılki dün geceki Leyle-i Kadr'e ulaşmak için iki yol var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Biri: Bir sene gezip dolaşıp, tâ o geceye gelmektir. Bu kurbiyeti kazanmak için bir sene mesafeyi tayyetmek lâzım gelir. Şu ise, ehl-i sülûkün mesleğidir ki, ehl-i tarîkatın çoğu bununla gider.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi: Zamanla mukayyed olan cism-i maddî gılafından sıyrılıp, tecerrüdle ruhen yükselip, dün geceki Leyle-i Kadr'i öbür gün Le … çıktığı ⟦c1⟧vakit, o hazır zaman genişlenir. Başkalarına nisbeten mazi ve müstakbel olan vakitler, ona nisbeten hazır hükmündedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu temsile göre, dün geceki Leyle-i Kadr'e geçmek için, mertebe-i ruha çıkıp, maziyi hazır derecesinde görmektir. Şu sırr-ı g … e anladıktan sonra, birinci adamın kendi âyinesinde az bir tefekkürle elde ettiği ⟦c1⟧kurbiyet-i maneviyeyi ancak elde edebiliriz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte şu temsil gibi, nübüvvet ve veraset-i ⟦c1⟧nübüvvetteki velayet, sırr-ı akrebiyetin inkişafına bakar. Velayet-i saire ise, ekseri kurbiyet esası üzerine gider. Bir çok meratibde seyr ü sülûke mecbur olur... (Mektubat 50)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sual:
+# (bağlam, çevrilmez — başka yerde çevrildi): Tarîkatlar, hakikatların yollarıdır. Tarîkatların içerisinde en meşhur ve en yüksek ve cadde-i kübra iddia olunan tarîk-ı Nakşbendî hakkında, o tarîkatın kahramanlarından ve imamlarından bazıları esasını böyle tarif etmişler. Demişler ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani, tarîk-ı Nakşîde dört şeyi bırakmak lâzım. ⟦c1⟧Hem dünyayı, hem nefis hesabına âhireti dahi maksud-u hakikî yapmamak, hem vüc … , hem ucbe, fahre girmemek için bu terkleri düşünmemektir. Demek hakikî marifetullah ve kemalât-ı insaniye terk-i masiva ile olur?
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer insan yalnız bir kalbden ibaret olsaydı; bütün masivayı terk, hattâ esma ve sıfâtı dahi bırakmak, yalnız Cenab-ı Hakk'ın zâtı … yalnız kendini kurtarmak için askerini bırakıp tek başıyla gitmek, medar-ı iftihar değil, belki netice-i ızdırardır...(Sözler 495)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aradığımız hakikî tevhid, yalnız tasavvurdan ibaret bir marifet değildir. Belki ilm-i Mantık'ta tasavvura mukabil ve marifet-i tas … r ki; her bir şeyle Rabbini bulabilir ve her şeyde Hâlıkına giden bir yolu görür ve hiçbir şey huzuruna mani olmaz... (Şualar 154)
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamandan beri ekser yerlerde medrese taifesi, tekyeler taifesine serfüru' etmiş; yani inkıyad gösterip onlara velayet semerel … nmasını, Risale-i Nur Kur'an-ı Mu'ciz-ül Beyan'ın mu'cize-i maneviyesiyle açmış göstermiş, meydandadır... (Kastamonu Lâhikası 228)
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Vecih:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sahabelerin kurbiyet-i İlahiye noktasındaki makamlarına velayet ayağıyla yetişilmez. Çünki Cenab-ı Hak bize akrebdir ve herşeyden  … n enva'ına ve şükür ve hamdin aksamına ⟦c11⟧daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi: Çok meratibden seyr-ü sülûk suretiyle geçmektir. Ehl-i velayet, çendan fena-i nefse muvaffak olurlar, nefs-i emmareyi öl …  ve şükür ve hamdin aksamına daha ziyade mazhardırlar. Fena-i nefisten sonra, ubudiyet-i evliya besatet peyda eder... (Sözler 492)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hakikat ilmini, hakikî hikmeti istersen; Cenab-ı Hakk'ın marifetini kazan. Çünki bütün hakaik-i mevcudat, İsm-i Hakk'ın şuaatı ve  … sanın hakikatı, birer ismin nuruna dayanır ve hakikatına istinad eder. Yoksa hakikatsız, ehemmiyetsiz bir surettir... (Sözler 473)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir nükte-i mühimme ve bir sırr-ı ehemm
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu âyet-i acibe, ⟦c1⟧insanın câmiiyet-i istidadı cihetiyle mazhar olduğu bütün kemalât-ı ilmiye ve terakkiyat-ı fenniye ve havarik … nan o isme dayanmakla o fen, o kemalât, o san'at kemalini bulur, hakikat olur. Yoksa yarım yamalak bir surette nâkıs bir gölgedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ: Hendese bir fendir. Onun hakikatı ve nokta-i müntehası, Cenab-ı Hakk'ın İsm-i Adl ve Mukaddir'ine yetişip, hendese ⟦c1⟧âyinesinde o ismin hakîmane cilvelerini haşmetiyle müşahede etmektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ: Tıb bir fendir, hem bir san'attır. Onun da nihayeti ve hakikatı; Hakîm-i Mutlak'ın Şâfî ismine dayanıp, eczahane-i kübrası olan rûy-i zeminde rahîmane cilvelerini edviyelerde görmekle tıb kemalâtını bulur, hakikat olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ: Hakikat-ı mevcudattan bahseden Hikmet-ül Eşya, Cenab-ı Hakk'ın (Celle Celalühü) "İsm-i Hakîm"inin tecelliyat-ı kübrasını m … a şu hikmet hikmet olabilir. Yoksa, ya hurafata inkılab eder ve malayaniyat olur veya felsefe-i tabiiye misillü dalalete yol açar.
+# benzer birim: 1344
+@@27139
+İşte sana üç misal... Sair kemalât ve fünunu bu üç misale kıyas et...(Sözler 262)
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl: Sair Enbiya Aleyhimüsselâm'ın mu'cizatları, birer havarik-ı san'ata işaret ediyor ve Hazret-i Âdem Aleyhisselâm'ın mu'ciz … ini birbirine icra ettirmek için, en keskin silâhını cezalet-i beyandan ve en mukavemet-sûz kuvvetini belâgat-ı edadan alacaktır."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hüküm ve kuvvet ise, ilmin eline geçecektir." Hem o Kur'an-ı Mu'ciz-ül Beyan, cezalet ve belâgat-ı Kur'aniyeyi mükerreren ileri sü …  icra ettirmek için, en keskin silâhını cezalet-i beyandan ve en mukavemet-sûz kuvvetini belâgat-ı edadan alacaktır." (Sözler 264)
+# (bağlam, çevrilmez — başka yerde çevrildi): [Ziyaretçilere ait bazı dostlar tarafından ihtar ile, bir düstur izah edilmek istenilmiştir. Onun için yazılmıştır.]
+# (bağlam, çevrilmez — başka yerde çevrildi): Malûm olsun ki: Bizi ziyaret eden, ya hayat-ı dünyeviye cihetinde gelir; o kapı kapalıdır. Veya hayat-ı uhreviye cihetinde gelir.  … Bu kapıdan girenleri, alerre'si vel'ayn ⟦c1⟧kabul ediyorum. Onlar da üç tarzda olur: Ya dost olur, ya kardeş olur, ya talebe olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dostun hâssası ve şartı budur ki: Kat'iyyen, Sözler'e ve envâr-ı Kur'aniyeye dair olan hizmetimize ciddî tarafdar olsun; ⟦c1⟧ve haksızlığa ve bid'alara ve dalalete kalben tarafdar olmasın, kendine de istifadeye çalışsın.
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşin hâssası ve şartı şudur ki: Hakikî olarak Sözler'in neşrine ciddî çalışmakla beraber, beş farz namazını eda etmek, yedi kebairi işlememektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Talebeliğin hâssası ve şartı şudur ki: Sözler'i kendi malı ve te'lifi gibi hissedip sahib çıksın ve en mühim vazife-i hayatiyesini … şahsiyetimle alâkadar olur. Talebe ise, Kur'an-ı Hakîm'in dellâlı cihetinde ve hocalık vazifesindeki şahsiyetimle münasebetdardır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu görüşmenin de üç meyvesi var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Dellâllık itibariyle mücevherat-ı Kur'aniyeyi benden veya Sözler'den ders almak. Velev bir ders de olsa.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): İbadet itibariyle uhrevî kazancıma hissedar olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Beraber dergâh-ı İlahiyeye müteveccih olup rabt-ı kalb ederek, Kur'an-ı Hakîm'in hizmetinde el-ele verip, tevfik ve hidayet istemek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer talebe ise; her sabah mütemadiyen ismiyle, bazan hayaliyle dahi yanımda hazır olur, hissedar olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer kardeş ise, birkaç defa hususî ismiyle ve suretiyle dua ve kazancımda hazır olup hissedar olur. Sonra umum ihvanlar içinde dâ … ki, dua vaktinde "ihvetî ve ihvanî" dediğim vakit onlar içinde bulunur. Ben bilmezsem, rahmet-i İlahiye onları biliyor ve görüyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer dost ise ve feraizi kılar ve kebairi terkederse, umumiyet-i ihvan itibariyle duamda dâhildir. Bu üç tabaka dahi, beni manevî dua ve kazançlarında dâhil etmek şarttır. (Mektubat 344)
+# (bağlam, çevrilmez — başka yerde çevrildi): Medar-ı ibret bir mes'ele:
+# (bağlam, çevrilmez — başka yerde çevrildi): [Vehme maruz, fütura düşen bazı dostlarıma kuvve-i maneviyeyi teyid edecek yedi ⟦c1⟧emarenin delaletiyle, sırf hizmet-i Kur'ana ai … ı dünyevî kazansınlar ve başlarından emin olsunlar. Halbuki o üç dostum, maatteessüf o maksadlarının aksiyle birer itab gördüler.]
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelki dört zahirî dost, sonra düşman vaziyeti gösterenlerin
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir müdür, kaç vasıta ile yalvardı. Onuncu Söz'den bir nüsha istedi. Ona verdim. O ise, terfi' için dostluğumu bırakıp düşmanlık vaziyeti aldı. Valiye şekva ve ihbar suretinde verdi. Hizmet-i Kur'aniyenin bir eser-i ikramı olarak terfi' değil, azledildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Diğer bir müdür, dost iken, âmirlerinin hatırı için ve ehl-i dünyanın teveccühünü kazanmak fikriyle şahsıma değil, hizmetkârlığım  … e, iki buçuk seneye mahkûm edildi. Sonra Kur'anın bir hizmetkârından dua istedi. İnşâallah belki kurtulacak, çünki ona dua edildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir muallim, dost görünürken ben de ona dost baktım. Sonra Barla'ya nakledip yerleşmek için düşmanane bir vaziyeti ihtiyar etti; o maksadının aksiyle tokat yedi. Muallimlikten askerliğe atıldı. Barla'dan uzaklaştırıldı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir muallim (hâfız, hem mütedeyyin gördüğüm için) Kur'anın hizmetinde bana bir dostluk edecek niyetiyle ona samimane bir dostluk g … rşı çok soğuk ve korkak vaziyeti aldı. Sonra o maksadının aksiyle tokat yedi. Müfettişinden şiddetli bir tekdir yedi ve azledildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu dört adam düşman vaziyeti almakla böyle tokat yedikleri gibi, üç dostum da ciddî dostluğun iktiza ettiği merdane vaziyeti göstermedikleri için, tokat değil, bir nevi ihtar nev'inde aks-i maksadlarıyla ikaz edildiler:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi: Gayet mühim ve ciddî ve hakikî bir talebem olan bir zât-ı muhterem, mütemadiyen ⟦c1⟧Sözler'i yazar, neşrederdi. Müşevve … etti ve eski vaziyetine döndü; o davasından tebrie etti, lillahilhamd beraet kazandı. Fakr-ı haliyle beraber bin liradan kurtuldu.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi: Beş seneden beri merd ve ciddî ve cesur bir dostum, ehl-i dünyanın ve yeni gelen bir âmirin hüsn-ü zannını ve teveccühün … benim ile görüşmedi. Hattâ bayramda ve ramazanda uğramadı. Halbuki maksadının aksiyle karye mes'elesi neticelendi, nüfuzu kırıldı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü: Haftada bir-iki defa benimle görüşen bir hâfız, imam olmuş. Sarık sarmak için iki ay beni terketti. Hattâ bayramda yanım … . Hilaf-ı me'mul olarak, maksadının aksiyle yedi-sekiz ay imamlık ettiği halde hilaf-ı âdet bir surette ona sarık bağlattırılmadı.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu gibi vukuatlar çok var. Fakat bazılarının hatırlarını kırmamak için zikretmiyorum. Bunlar ne kadar zaîf birer emare ise de … i yâd et." Duhâ Sûresi, 93:11.]⟧ / fermanı var.. bu sırlara binaen, hususî bir surette dostlarıma beyan ediyorum... (Mektubat 338)
+# (bağlam, çevrilmez — başka yerde çevrildi): DOKUZUNCUSU:
+# (bağlam, çevrilmez — başka yerde çevrildi): Büyük Hâfız Zühdü'dür. Bu zât, Ağrus'taki Nur talebelerinin başında nâzırları hükmünde olduğu bir zaman, Sünnet-i Seniyeye ittiba  … hâdise, onun kalbini dünyadan kurtarıp tamamıyla Kur'ana vermek için bir ameliyat-ı cerrahiye-i nâfia hükmüne geçer. (Lem'alar 45)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık, muhlis kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizler imkân dairesinde bütün kuvvetimizle Lem'a-i İhlas'ın düsturlarını ve hakikî ihlasın sırrını mabeynimizde ve birbirimize kar … deleştirmeğe çalışır. Yoksa habbe kubbe olup tamir edilmeyecek bir zarar verebilir. Sizin ferasetinize havale edip kısa kesiyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizler imkân dairesinde bütün kuvvetimizle Lem'a-i İhlas'ın düsturlarını ve hakikî ihlasın sırrını mabeynimizde ve birbirimize kar … deleştirmeğe çalışır. Yoksa habbe kubbe olup tamir edilmeyecek bir zarar verebilir. Sizin ferasetinize havale edip kısa kesiyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizler imkân dairesinde bütün kuvvetimizle Lem'a-i İhlas'ın düsturlarını ve hakikî ihlasın sırrını mabeynimizde ve birbirimize kar … deleştirmeğe çalışır. Yoksa habbe kubbe olup tamir edilmeyecek bir zarar verebilir. Sizin ferasetinize havale edip kısa kesiyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27147
+(Tarihçe-i Hayat 599)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey âhiret kardeşlerim ve ey hizmet-i Kur'aniyede arkadaşlarım! Bilirsiniz ve biliniz: Bu dünyada, hususan uhrevî hizmetlerde en mü … akbul bir dua-yı manevî, en kerametli bir vesile-i makasıd, en yüksek bir haslet, en safi bir ubudiyet: İhlastır... (Lem'alar 159)
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu hatanın ve bu yaranın ve bu müdhiş maraz-ı ruhanînin ilâcı şudur ki: ⟦c1⟧Cenab-ı Hakk'ın rızası ihlas ile kazanılır. ⟦c2⟧K … un istifadelerine tarafdar olmaktır. Yoksa, "Benden ders alıp sevab kazandırsınlar" düşüncesi, nefsin ve enaniyetin bir hilesidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey sevaba hırslı ve a'mal-i uhreviyeye kanaatsız insan! Bazı Peygamberler gelmişler ki, mahdud birkaç kişiden başka ittiba edenler … ul ettirmek, senin etrafına halkı toplamak Cenab-ı Hakk'ın vazifesidir. Vazifeni yap, Allah'ın vazifesine karışma...(Lem'alar 152)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hadîs-i sahihle, âhirzamanda İsevîlerin hakikî dindarları ehl-i Kur'an ile ittifak edip, müşterek düşmanları olan zındıkaya karşı  … en medar-ı münakaşa ve niza' etmeyerek müşterek düşmanları olan mütecaviz dinsizlere karşı ittifaka muhtaçtırlar... (Lem'alar 151)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet dünyevî ve hazır lezzet ve menfaat etrafında aşağı, kalbsiz nefisperestler samimî ittifak ve ittihad ediyorlar. Ehl-i hidayet … an metbuiyete tercih etmekle o marazdan kurtulur ⟦c1⟧ve ihlası kazanır, vazife-i uhreviyesini hakkıyla yapabilir... (Lem'alar 153)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey ehl-i hak! Ey hakperest ehl-i şeriat ve ehl-i hakikat ve ehl-i tarîkat! Bu müdhiş maraz-ı ihtilafa karşı birbirinizin kusurunu görmeyerek, yekdiğerinizin ayıbına karşı gözünüzü yumunuz!
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَاِذَا مَرُّوا بِاللَّغْوِ مَرُّوا كِرَامًا [Meali: "Boş sözlerle, çirkin davranışlarla karşılaştıkları zaman, izzet ve şere … ünyadan daha şiddetli bir surette meslekdaşlarınızla ve dindaşlarınızla ittifak ediniz.. yani, ihtilafa düşmeyiniz. (Lem'alar 155)
+# (bağlam, çevrilmez — başka yerde çevrildi): Cây-ı teessüf bir halet-i içtimaiye ve kalb-i İslâmı ağlatacak müdhiş bir maraz-ı hayat-ı içtimaî:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Haricî düşmanların zuhur ve tehacümünde dâhilî adavetleri unutmak ve bırakmak" olan bir maslahat-ı içtimaiyeyi en bedevi kavimler … düşmanların ⟦c2⟧hücumuna zemin hazır ediyorlar. Şu hal bir sukuttur, bir vahşettir. Hayat-ı içtimaiye-i İslâmiyeye bir hıyanettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ey mü'minler! Ehl-i iman aşiretine karşı tecavüz vaziyetini almış ne kadar aşiret hükmünde düşmanlar olduğunu bilir misiniz?  … i, küçük adavetlerle ve bahanelerle sarsmak; ne kadar hilaf-ı vicdan ve ne kadar hilaf-ı maslahat-ı İslâmiye olduğunu bil, ayıl!..
+# (bağlam, çevrilmez — başka yerde çevrildi): Ehadîs-i şerifede gelmiş ki: Âhirzamanın Süfyan ve Deccal gibi nifak ve zındıka başına geçecek eşhas-ı müdhişe-i muzırraları, İslâ … eşerin hırs ve şikakından istifade ederek az bir kuvvetle nev'-i beşeri herc ü merc eder ve koca Âlem-i İslâmı esaret altına alır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey ehl-i iman! Zillet içinde esaret altına girmemek isterseniz, aklınızı başınıza alınız! İhtilafınızdan istifade eden zalimlere k … 67; Müsned, 4:405, 409.]⟧ / düstur-u âliyeyi düstur-u hayat yapınız, sefalet-i dünyeviyeden ve şekavet-i uhreviyeden kurtulunuz!..
+# (bağlam, çevrilmez — başka yerde çevrildi): Hayat-ı maneviye ve sıhhat-ı ubudiyet, adavet ve inad ile sarsılır. Çünki vasıta-i halas ve vesile-i necat olan "ihlas" zayi' olur … , adalet edemez. İşte ef'al ve a'mal-i hayriyenin esasları olan "ihlas" ve "adalet" husumet ve adavetle kaybolur... (Mektubat 269)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra bizim hizmetimiz itibariyle bizde zaîf damar sayılan, fakat hakikat noktasında herkesin makbulü ve her şahıs onu kazanmağa m … akam-ı maneviyeyi aramamak iktiza ediyor; harekâtında onları istememek ve düşünmemek lâzımdır ki, hakikî ihlasın sırrı bozulmasın.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bunun içindir ki, herkesin aradığı keşf ü keramatı ve kemalât-ı ruhiyeyi Nur hizmetinin haricinde aramadığımı zaîf damarlarımı tutmağa çalışanlar anladılar. Bu noktada dahi mağlub oldular."
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27154
+(Tarihçe-i Hayat 515)
+# (bağlam, çevrilmez — başka yerde çevrildi): O halimin neticesi olarak, sizin gibi kardeşlerim bilirsiniz ki, yirmibeş seneden beri bir gazeteyi ne okudum, ne dinledim ve ne d … çin, bu iki-üç senede dâhilden ve hariçten gelen fırtınalı cereyanlara hiç temas etmedik ve kardeşlerimi de bir derece ikaz ettim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bilirsiniz ki, kendim sadaka ve yardımları kabul etmediğim gibi, öyle yardımlara da vesile olamadığımdan, kendi elbisemi ve lüzuml … lerine Nur kâfidir. Onlar da kanaat etsin, başka şereflere veya manevî, maddî menfaatlere gözünü dikmesin... (Tarihçe-i Hayat 522)
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşlerinizin meziyetlerini şahıslarınızda ve faziletlerini kendinizde tasavvur edip, onların şerefleriyle şâkirane iftihar etme …  bu hılletin gayet yüksek kulesinin başından sukut eder. Gayet derin bir çukura düşmek ihtimali var. Ortada tutunacak yer bulamaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet yol iki görünüyor. Cadde-i Kübra-yı Kur'aniye olan şu mesleğimizden şimdi ayrılanlar, bize düşman olan dinsizlik kuvvetine bilmeyerek yardım etmek ihtimali var... (Lem'alar 162)
+# (bağlam, çevrilmez — başka yerde çevrildi): Mü'minlerde nifak ve şikak, kin ve adavete sebebiyet veren tarafgirlik ve inad ve hased; hakikatça ve hikmetçe ve insaniyet-i kübr … yat-ı içtimaiyece ve hayat-ı maneviyece çirkin ve merduddur, muzır ve zulümdür ve hayat-ı beşeriye için zehirdir... (Mektubat 262)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet tevhid-i imanî, elbette tevhid-i kulûbü ister. Ve vahdet-i itikad dahi, vahdet-i içtimaiyeyi iktiza eder. Evet inkâr edemezsi … sana gösterdiği ve bildirdiği esma-i İlahiye adedince vahdet alâkaları ve ittifak rabıtaları ve uhuvvet münasebetleri var. Meselâ:
+# (bağlam, çevrilmez — başka yerde çevrildi): Her ikinizin Hâlıkınız bir, Mâlikiniz bir, Mabudunuz bir, Râzıkınız bir.. bir bir, bine kadar bir bir. Hem Peygamberiniz bir, dini … sebat-ı uhuvvete karşı ne derece bir zulüm ve i'tisaf olduğunu; kalbin ölmemiş ise, aklın sönmemiş ise anlarsın!... (Mektubat 264)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sen, mesleğini ve efkârını hak bildiğin vakit; "Mesleğim haktır veya daha güzeldir" demeye hakkın var. Fakat "Yalnız hak benim mesleğimdir" demeye hakkın yoktur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Adavet etmek istersen, kalbindeki adavete adavet et; onun ref'ine çalış. Hem en ziyade sana zarar veren nefs-i emmarene ve heva-i  … sılki muhabbet sıfatı, muhabbete ⟦c1⟧lâyıktır; öyle de adavet hasleti, her şeyden evvel kendisi adavete lâyıktır... (Mektubat 265)
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci suale deriz ki: ⟦c1⟧Hadîsteki ihtilaf ise, müsbet ihtilaftır. Yani: Herbiri kendi mesleğinin tamir ve revacına sa'yeder. B … adavetkârane birbirinin tahribine çalışmaktır; hadîsin nazarında merduddur. Çünki birbiriyle boğuşanlar, müsbet hareket edemezler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Tarafgirlik eğer hak namına olsa, haklılara melce' olabilir. Fakat ⟦c1⟧şimdiki gibi garazkârane, nefis hesabına olan tarafgirlik,  … şeytana rahmet okuyacak. Eğer mukabil tarafa melek gibi bir adam gelse, ona hâşâ lanet okuyacak derecede bir haksızlık gösterecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hak namına, hakikat hesabına olan tesadüm-ü efkâr ise; maksadda ve esasta ittifak ile beraber, vesailde ihtilaf eder. Hakikatın he …  için, nihayetsiz müfritane gider. Kabil-i iltiyam olmayan inşikaklara sebebiyet verir. Hâl-i âlem buna şahiddir... (Mektubat 268)
+# (bağlam, çevrilmez — başka yerde çevrildi): Görüyorum ki: Şu dünya hayatında en bahtiyar odur ki: Dünyayı bir misafirhane-i askerî telakki etsin ve öyle de iz'an etsin ve ona … fâni ve kırılacak şişelere, bâki elmas fiatlarını vermek demektir. Şu münasebetle bir nokta hatıra gelmiş, söyleyeceğim. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Aşk, şiddetli bir muhabbettir; fâni mahbublara müteveccih olduğu vakit ya o aşk kendi sahibini daimî bir azab ve elemde bırakır ve … mecazî mahbub, o şiddetli muhabbetin fiatına değmediği için bâki bir mahbubu arattırır; aşk-ı mecazî, aşk-ı hakikîye inkılab eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte insanda binlerle hissiyat var. Herbirisinin aşk gibi iki mertebesi var. Biri mecazî, biri hakikî. Meselâ: Endişe-i istikbal h … ikî mal olan a'mal-i sâlihaya teveccüh eder. Fena haslet olan hırs-ı mecazî ise, âlî bir haslet olan hırs-ı hakikîye inkılab eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem meselâ: Şiddetli bir inad ile; ehemmiyetsiz, zâil, fâni umûrlara karşı hissiyatını sarfeder. Bakar ki, bir dakika inada değmey … i rezile olan inad-ı mecazî, güzel ve âlî bir haslet olan hakikî inada, -yani hakta şiddetli sebata- inkılab eder... (Mektubat 33)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur dünya işlerine âlet olamaz, dünya işlerinde siper edilmez. Çünki, ehemmiyetli bir ibadet-i tefekküriye olduğu cihetle … ırr-ı ubudiyete münafîdir. Bizler, bize zulmedenleri, bizi himaye eden ve Risale-i Nur'da istihdam eden Rabbimize havale ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet dünyaya ait hârika neticeler bazı evrad-ı mühimme gibi, Risale-i Nur'a çokça terettüb ediyor. Fakat onlar istenilmez, belki v …  o ibadeti kısmen ibtal eder. Çabuk bu hâdiseyi ⟦c1⟧teskin ediniz; yoksa münafıklar istifade edecekler, belki onların parmağı var.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Risale-i Nur'un o kadar dehşetli muannidlere karşı galibane mukavemeti, sırr-ı ihlastan ve hiçbir şeye âlet edilmemesinden ve … hibleri olan Sahabîler gibi, veraset-i nübüvvet sırrıyla, yalnız iman nurlarını neşretmek ve ehl-i imanın imanlarını kurtarmaktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Risale-i Nur'un bu dehşetli zamanda kazandırdığı iki netice-i muhakkakası ⟦c1⟧herşeyin fevkindedir, başka şeylere ve makamlara ihtiyaç bırakmıyor.
+# benzer birim: 23283
+@@27162
+Birinci neticesi: Sadakat ve kanaatla Risale-i Nur dairesine giren, imanla kabre gireceğine gayet kuvvetli senedler var.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci neticesi: Risale-i Nur dairesinde, ihtiyarımız olmadan, haberimiz yokken takarrur ve tahakkuk eden şirket-i maneviye-i uhre …  ve harekâtını onlara bina etmezler. Hâlisen, muhlisen çalışırlar, "Vazifemiz hizmettir. O yeter" derler. (Kastamonu Lâhikası 262)
+# (bağlam, çevrilmez — başka yerde çevrildi): Tarîk-ı hakta çalışan ve mücahede edenler, yalnız kendi vazifelerini düşünmek lâzım gelirken, Cenab-ı Hakk'a ait vazifeyi düşünüp, … ve herşey kader-i İlahî iledir; ⟦c2⟧sen kendini bu yüksek yerden at, bak nasıl öleceksin." ⟦c3⟧Hazret-i İsa Aleyhisselâm demiş ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Tarîk-ı hakta çalışan ve mücahede edenler, yalnız kendi vazifelerini düşünmek lâzım gelirken, Cenab-ı Hakk'a ait vazifeyi düşünüp, … ve herşey kader-i İlahî iledir; ⟦c2⟧sen kendini bu yüksek yerden at, bak nasıl öleceksin." ⟦c3⟧Hazret-i İsa Aleyhisselâm demiş ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani: "Cenab-ı Hak abdini tecrübe eder ve der ki: Sen böyle yapsan sana böyle yaparım, göreyim seni yapabilir misin? diye tecrübe  … le işler misin? diye tecrübevari bir surette Cenab-ı Hakk'ın rububiyetine karşı imtihan tarzı sû'-i edebdir, ubudiyete münafîdir."
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem hakikat budur, insan kendi vazifesini yapıp Cenab-ı Hakk'ın vazifesine karışmamalı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meşhurdur ki: Bir zaman İslâm kahramanlarından ve Cengiz'in ordusunu müteaddid defa mağlub eden Celaleddin-i Harzemşah harbe gider … a mağlub etmek onun vazifesidir." ⟦c2⟧İşte o zât bu sırr-ı teslimiyeti anlamasıyla, hârika bir surette çok defa muzaffer olmuştur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meşhurdur ki: Bir zaman İslâm kahramanlarından ve Cengiz'in ordusunu müteaddid defa mağlub eden Celaleddin-i Harzemşah harbe gider … a mağlub etmek onun vazifesidir." ⟦c2⟧İşte o zât bu sırr-ı teslimiyeti anlamasıyla, hârika bir surette çok defa muzaffer olmuştur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meşhurdur ki: Bir zaman İslâm kahramanlarından ve Cengiz'in ordusunu müteaddid defa mağlub eden Celaleddin-i Harzemşah harbe gider … a mağlub etmek onun vazifesidir." ⟦c2⟧İşte o zât bu sırr-ı teslimiyeti anlamasıyla, hârika bir surette çok defa muzaffer olmuştur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet insanın elindeki cüz'-i ihtiyarî ile işledikleri ef'allerinde, Cenab-ı Hakk'a ait netaici düşünmemek gerektir. Meselâ: Kardeş … lerim! Siz de, size ait olmayan vazifeye harekâtınızı bina etmekle karışmayınız ve Hâlık'ınıza karşı tecrübe vaziyetini almayınız!
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Mes'ele: Ubudiyet, emr-i İlahîye ve rıza-yı İlahîye bakar. Ubudiyetin dâîsi emr-i İlahî ve neticesi rıza-yı Hak'tır. Semera … ; çoklar, aktabdan ve selef-i sâlihînden mervî olan faideleri görmediklerinden şübheye düşer, hattâ inkâr da eder...(Lem'Ë×­r 130)
+# (bağlam, çevrilmez — başka yerde çevrildi): Riyaya insanları sevkeden esbabın
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi: Za'f-ı imandır. Allah'ı düşünmeyen, esbaba perestiş eder, halklara hodfüruşlukla riyakârane vaziyet alır. Risale-i Nur  … rsiyle; esbaba ve nâsa ubudiyet noktasında bir kıymet, bir ehemmiyet vermiyor ki, ubudiyetlerinde onlara gösterişle riya etsinler.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Sebeb: Hırs u tama', za'f u fakr noktasında teveccüh-ü nâsı celbine medar riyakârane vaziyet almaya sevkediyor. Risale-i Nu … , Risale-i Nur'un dersinden aldıkları izzet-i imaniye, inşâallah onları riyadan ve dünya menfaatleri için hodfüruşluktan men'eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Sebeb: Hırs-ı şöhret, hubb-u câh, makam sahibi olmak, emsaline tefevvuk etmek gibi hisler ve insanlara iyi görünmek, tasann … manevîsi içinde eritip öyle davrandığı için, inşâallah ehl-i hakikatın riyadan kurtulmaları gibi, bu sır ile onlar da kurtulurlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Nokta: Vazife-i diniye itibariyle, nâsa hüsn-ü kabul ettirmek, o makamın iktiza ⟦c1⟧ettiği yüksek tavırlar ve vaziyetler, hodfüruşluk ve riya sayılmaz ve sayılmamalı. Meğer o adam, o vazifeyi kendi enaniyetine tâbi' edip istimal ede.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bir imam imamet vazifesinde tesbihatları izhar eder, isma' eder; hiçbir cihetle riya olamaz. Fakat vazife haricinde, o tesbihatları aşikâre halklara işittirmeye riya girebildiği için, gizlisi daha sevablıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un hakikî şakirdleri, neşriyat-ı diniyelerinde ve ittiba-ı sünnetteki ibadetlerinde ve içtinab-ı kebairdeki takvaları … ayılırlar. İnşâallah riya olmaz. Meğer ki, Risale-i Nur'a başka bir maksad-ı dünyeviye için girmiş ola... (Kastamonu Lâhikası 184)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık, vefadar ve şefkatli kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): İki gündür hem başımda, hem a'sabımda tesirli bir nezle ağrısı var. Böyle hallerde bir derece dostlarla görüşmekten teselli ve üns … aat etmezlerdi. Şimdi imtihandan sonra, en muannid vesveseli dahi teslime mecbur oluyor. Zahmetiniz bir, kârınız bindir inşâallah.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birden bu sabah kalbe ihtar edildi ki: ⟦c1⟧Siz bu şiddetli imtihana girmek ve inceden inceye sizi kaç defa "Altun mu, bakır mı?" d … aat etmezlerdi. Şimdi imtihandan sonra, en muannid vesveseli dahi teslime mecbur oluyor. Zahmetiniz bir, kârınız bindir inşâallah.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27170
+(Şualar 522)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un hakikî ihlasına ve hiçbir şeye, hattâ manevî ve uhrevî makamata dahi âlet olmamasına bir cihette zarar verdiği gib … duğu için, böyle büyük ve bâki hakikatlar, fâni ve âciz ve sukut edebilir şahsiyetlere bina edilmez!...(Sikke-i Tasdik-i Gaybî 10)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem aynı bu hengâmlarda, en ziyade hayat-ı dünyeviyedeki vazifemi düşünüp vefatımdan sonra şakirdler bu dehşetli zamanda benim bed … ifeye koşup başkaları da ve muallim ve âlimleri koşturdular ki, beni hayret hayret içinde bıraktılar...(Sikke-i Tasdik-i Gaybî 68)
+# benzer birim: 8324
+@@27173
+Bu hizmet-i Kur'aniyede bulunan kardeşlerinizi tenkid etmemek ve onların üstünde faziletfüruşluk nev'inden gıbta damarını tahrik etmemektir...(Lem'alar 160)
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ey musibetzede ve ihtilafa düşmüş ehl-i hak ve ashab-ı hakikat! Bu musibet zamanında ihlası kaçırdığınızdan ve rıza-yı ⟦c1⟧İl … niz. Umûr-u diniye ve uhreviyede rekabet, gıbta, hased ve kıskançlık olmamalı ve hakikat nokta-i nazarında olamaz...(Lem'alar 156)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hakka hizmet, büyük ve ağır bir defineyi taşımak ve muhafaza etmek gibidir. O defineyi omuzunda taşıyanlara ne kadar kuvvetli elle … irken, nedendir ki rekabetkârane o hakikî kardeşlere ve fedakâr yardımcılara bakılıyor ve o hal ile ihlas kaçıyor...(Lem'alar 157)
+# (bağlam, çevrilmez — başka yerde çevrildi): Teveccüh-ü âmmeye mazhar olmak ve halkların nazarında şöhret kazanmak, benim gibi adamlara zarardır zannederim. Benim ile temas ed … se beyhudedir. Zira Kur'an yıldızlarına perde çekilmez. Gözünü kapayan yalnız kendi görmez, başkasına gece yapamaz...(Mektubat 65)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ücret alındığı zaman veya mükâfat tevzi edildiği vakit, rekabet, kıskançlık mikrobu oynamaya başlar. Fakat iş zamanında, hizmet va …  Zaîf olan kavîyi takdir ve tahsin eder. Fakat çalışmasını ister ki, iş hafif olsun, zahmetten kurtulsun... (Mesnevi-i Nuriye 227)
+# benzer birim: 13667
+@@27178
+İnsanın Cenab-ı Hak'tan hiçbir hakkı taleb etmeye hakkı yoktur. Bilakis daima ona şükretmeye medyundur. Çünki mülk onundur. İnsan onun memluküdür... (Mesnevi-i Nuriye 229)
+# (bağlam, çevrilmez — başka yerde çevrildi): İnsanda, ekseriyet itibariyle hubb-u câh denilen hırs-ı şöhret ve hodfüruşluk ve şan ü şeref denilen riyakârane halklara görünmek  … timalidir. Bu hal beni çok düşündürüyor. Hakikî olmayan bazı bîçare dostlarımı o suretle çektiler, manen onları tehlikeye attılar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey kardeşlerim ve ey hizmet-i Kur'anda arkadaşlarım! Bu hubb-u câh cihetinden gelen dessas ehl-i dünyanın hafiyelerine veya ehl-i  …  olmak cihetiyle makbuldür, yoksa arzu edilecek bir şey değildir.. çünki kabir kapısında söner, beş para etmez!" ...(Mektubat 412)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un hakikatı ve şakirdlerinin şahs-ı manevîsi, bu zaman ve zeminde o şiddetli ihtiyacın yüzünü kendine çevirmiş. Benim … biye ile haber verdikleri içinde benim ehemmiyetsiz şahsımı o hakikata hizmetim cihetiyle nazara almışlar... (Tarihçe-i Hayat 575)
+# (bağlam, çevrilmez — başka yerde çevrildi): Âdi, müflis şahsıma karşı medh ü senalarını, asıl mal sahibi ve bir manevî mu'cize-i Kur'aniye olan Risale-i Nur'a ve has şakirdle … viyesine çeviriyordum. Benim haddimden yüz derece ziyade hisse veriyorsunuz diye, bir cihette hatırlarını kırıyordum. (Şualar 452)
+# (bağlam, çevrilmez — başka yerde çevrildi): Benim şahsımın ehemmiyetsizliğini, ihanetler ve tazyiklerle, tecrübelerle gösterip, binler derece şahsımdan ehemmiyetli olan ⟦c1⟧N … ehemmiyet vermiyorlar. Halbuki onun ehemmiyetinden titriyorlar ki, o kubbeleri habbe göstermek istiyorlar... (Tarihçe-i Hayat 595)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zaman, cemaat zamanıdır. Ferdî şahısların dehâsı, ne kadar hârika da olsalar, cemaatın şahs-ı manevîsinden gelen dehâsına karşı … enmez. Yüklense, o kusurlu şahıs ihanet darbeleriyle düşmanları tarafından sarsılsa; o yük düşer, dağılır... (Tarihçe-i Hayat 486)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un hakikî ve hakikatlı bir şakirdi bulunan ve Kur'an-ı Mu'ciz-ül Beyan'ın kâtibi, ⟦c1⟧bu defa yazdığı mektubda, haddi … âdi şahsımda, üstadı noktasından ⟦c2⟧bir cilvesini gördüğünden, bana o hilafet-i maneviyenin bir mazharı nazarıyla bakmak istiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ: Bâki bir hakikat, fâni şahsiyetler üstüne bina edilmez. Edilse, hakikata zulümdür. Her cihetle kemalde ve devamda bulunan  … çürümeye ve çürütülmeye maruz ve mübtela şahsiyetlerle bağlanmaz; bağlansa, vazifeye ehemmiyetli zarardır... (Tarihçe-i Hayat 485)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zaman cemaat zamanıdır. Ehemmiyet ve kıymet, şahs-ı manevîye göre olur. Maddî ve ferdî ve fâni şahsın mahiyeti nazara alınmamal … ehemmiyet vermekle, bir batmanı kaldırmayan zaîf omuzuna, binler batman ağırlığı yüklense altında ezilir... (Kastamonu Lâhikası 6)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zaman ehl-i hakikat için, şahsiyet ve enaniyet zamanı değil. Zaman, cemaat zamanıdır. Cemaatten çıkan bir şahs-ı manevî hükmede … uza atmaktır ve eritmek gerektir. Yoksa o buz parçası erir, zayi' olur; o havuzdan da istifade edilmez... (Kastamonu Lâhikası 143)
+# (bağlam, çevrilmez — başka yerde çevrildi): Fâş etmek hatırıma gelmeyen bir sırrı, fâş etmeye mecbur oldum. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un şahs-ı manevîsi ve o şahs-ı manevîyi temsil eden has şakirdlerinin şahs-ı manevîsi "Ferîd" makamına mazhar oldukla … ünü de kazanmak için, medar-ı itiraz noktaları o büyük üstadlarına karşı izah etmek, ellerini öpmektir... (Kastamonu Lâhikası 196)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hayat-ı kalbî ve ruhîye medar olan marifet-i İlahiye ve muhabbet-i Rabbaniye ve ubudiyet-i Sübhaniye ve marziyat-ı Rahmaniye cihet … da bir saniye, lâyemuttur, çok senelerdir. Ve dünya cihetinde ehl-i gafletin yüz senesi, bir saniye hükmüne geçer... (Lem'alar 16)
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu mes'ele münasebetiyle deriz: ⟦c1⟧Ey insanlar! Fâni, kısa, faidesiz ömrünüzü; bâki, uzun, faideli, meyvedar yapmak ister misiniz … ız. "Lillah, livechillah, lieclillah" rızası dairesinde hareket ediniz. O vakit sizin ömrünüzün dakikaları, seneler hükmüne geçer.
+# (bağlam, çevrilmez — başka yerde çevrildi): Allah için işleyiniz, Allah için görüşünüz, Allah için çalışınız. "Lillah, livechillah, lieclillah" rızası dairesinde hareket ediniz. O vakit sizin ömrünüzün dakikaları, seneler hükmüne geçer... (Lem'alar 17)
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani: ⟦c1⟧"Ne mutlu o adama ki, kendini bilip haddinden tecavüz etmez." Nasıl bir zerre camdan, bir katre sudan, bir havuzdan, den … ıştırmak ⟦c4⟧ve o makamda kendini muhafaza etmek için tasannuata, ⟦c5⟧tekellüfata, manasız hodfüruşluğa ve birçok müşkilâta düşer.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani: ⟦c1⟧Medar-ı necat ve halas, yalnız ihlastır. İhlası kazanmak çok mühimdir. Bir zerre ihlaslı amel, batmanlarla hâlis olmayan … as ile bir zerresi, batmanlarla resmî ve ücretli muhabbete tereccuh eder. ⟦c4⟧İşte bir zât bu ihlaslı muhabbeti böyle tabir etmiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Ben muhabbet üzerine bir rüşvet, bir ücret, bir mukabele, bir mükâfat istemiyorum. Çünki mukabilinde bir mükâfat, bir sevab isten … ermayesi kendi hayatı iken, yavrusunu itin ağzından kurtarmak için -Hüsrev'in müşahedesiyle- kafasını ite kaptırır. (Lem'alar 132)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bazı emarelerle bildim ki, gizli düşmanlarımız Nurların kıymetini düşürmek fikriyle siyaset manasını hatırlatan mehdilik davasını  …  senelik hayatım ve yüzotuz Nur Risaleleri ve benim ile tam arkadaşlık eden binler zâtlar şehadet ederler... (Tarihçe-i Hayat 591)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben değil sizi, belki dünyanızı sevseydim, dünyadan çekilmezdim. Ne sizi ve ne de dünyanızı beğenmiyorum. Fakat karışmıyorum. Çünk … u ediyorum; fakat irade edemiyorum, çünki elimden gelmiyor. Bilfiil teşebbüs edemiyorum; çünki ne vazifemdir, ne de iktidarım var.
+# (bağlam, çevrilmez — başka yerde çevrildi): Öyle de: Hâl-i âlemin salahını temenni ediyorum, dua ediyorum ve ehl-i dünyanın ıslahını arzu ediyorum; fakat irade edemiyorum, çünki elimden gelmiyor. Bilfiil teşebbüs edemiyorum; çünki ne vazifemdir, ne de iktidarım var... (Mektubat 69)
+# (bağlam, çevrilmez — başka yerde çevrildi): İnsanların en büyük zulümlerinden biri de şudur ki: Büyük bir cemaatin mesaîsine ⟦c1⟧terettüb eden hasenatı intac eden semeratı, b … der. Hattâ eski Yunanîlerin ve Vesenîlerin ilaheleri, böyle zalimane tasavvurat-ı şeytaniyenin mahsulüdür... (Mesnevi-i Nuriye 87)
+# (bağlam, çevrilmez — başka yerde çevrildi): Gafil olan insan, kendi vazifesini terkeder, Allah'ın vazifesiyle meşgul olur. Evet insan, gafletten dolayı iktidarı dâhilinde kol … ında ezilir. Ve aynı zamanda bütün istirahatını kaybetmekle âsi, şakî, hâin adamların partisine dâhil olur. (Mesnevi-i Nuriye 224)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelce, hayat-ı dünyeviyeyi hayat-ı uhreviyeye tercih etmeye dair yazılan iki parçaya tetimmedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu acib asrın hayat-ı dünyeviyeyi ağırlaştırması ve yaşamak şeraitini ağırlatması ve çok etmesi ve hacat-ı gayr-ı zaruriyeyi, göre …  veya ikinci, üçüncü derecede bırakır. Bu hatasının cezası olarak öyle dehşetli bir tokat yedi ki, dünyayı başına Cehennem eyledi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu dehşetli musibette, ehl-i diyanet dahi büyük bir vartaya düşüyorlar ve kısmen anlamıyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ezcümle: Ben gördüm ki; ehl-i diyanet belki de ehl-i takva bir kısım zâtlar, bizimle gayet ciddî alâkadarlık peyda ettiler. O bir- … r illet derecesine çıksa ve o amel-i hayrın yapmasına sebeb o faide olsa, o ameli ibtal eder; lâakal ihlası kırılır, sevabı kaçar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu hasta ve gaddar ve bedbaht asrın bela ve vebasından ve zulüm ve zulmetinden en mücerreb bir kurtarıcı, Risale-i Nur'un mizanlar … iği nur olduğunu kırkbin şahid vardır. Demek Risale-i Nur'un dairesine yakın bulunanlar, içine girmezse, tehlike ihtimali kavîdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet / ⟦A1: يَسْتَحِبُّونَ الْحَيٰوةَ الدُّنْيَا عَلَى اْلاٰخِرَةِ [Meali: "Onlar dünya hayatını seve seve âhirete tercih ederler. … be çalmakla, muahede şartlarını, dünyayı dine tercih rejimi mebdeine tevafuk ediyor. İki-üç sene sonra bilfiil neticeleri görüldü.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bin üçyüz otuzdört (1334) tarihinden başlayıp, öyle bir rejim ehl-i İslâm içine de sokuldu. Evet / ⟦A1: عَلَى اْلاٰخِرَةِ [Mea … larını, dünyayı dine tercih rejimi mebdeine tevafuk ediyor. İki-üç sene sonra bilfiil neticeleri görüldü. (Kastamonu Lâhikası 109)
+@@27197
+[Bu mektub gayet ehemmiyetlidir]
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bugünlerde Kur'an-ı Hakîm'in nazarında imandan sonra en ziyade esas tutulan takva ve amel-i sâlih esaslarını düşündüm. Takva, menh … het ve cazibedar hevesat zamanında bu takva olan def'-i mefasid ve terk-i kebair üss-ül esas olup, büyük bir rüchaniyet kesbetmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zamanda tahribat ve menfî cereyan dehşetlendiği için, takva bu tahribata karşı en büyük esastır. Farzlarını yapan, kebireleri i … i azîme içinde amel-i sâlihin ihlasla muvaffakıyeti pek azdır. ⟦c1⟧Hem az bir amel-i sâlih, bu ağır şerait içinde çok hükmündedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem takva içinde bir nevi amel-i sâlih var. Çünki bir haramın terki vâcibdir. Bir vâcibi işlemek, çok sünnetlere mukabil sevabı va …  Bu ehemmiyetli nokta niyetiyle, takva nâmıyla ve günahtan kaçınmak kasdıyla, menfî ibadetten gelen ehemmiyetli a'mal-i sâlihadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur şakirdlerinin bu zamanda en mühim vazifeleri, tahribata ve günahlara karşı takvayı esas tutup davranmak gerektir. Mad … k hârikadır. Eğer bu iki mütekabil kuvvetler bir seviyede olsaydı, onun tamirinde mu'cizevari muvaffakıyet ve fütuhat görülecekti.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ezcümle: Hayat-ı içtimaiyeyi idare eden en mühim esas olan hürmet ve merhamet gayet sarsılmış. Bazı yerlerde gayet elîm ve bîçare  … ticeler veriyor. Cenab-ı Hakk'a şükür ki; Risale-i Nur bu müdhiş tahribata karşı, girdiği yerlerde mukavemet ediyor, tamir ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hayat-ı içtimaiyeyi idare eden en mühim esas olan hürmet ve merhamet gayet sarsılmış. Bazı yerlerde gayet elîm ve bîçare ihtiyarla … cüc ve Me'cüc'den daha müdhiş olarak ahlâkta ve hayatta zulmetli bir anarşilik ve zulümlü bir dinsizlik fesada ve ifsada başlıyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un şakirdleri, böyle bir hâdisede manevî mücahedeleri, inşâallah zaman-ı Sahabedeki gibi az amelle, pek çok büyük sevab ve a'mal-i sâlihaya medar olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz kardeşlerim! İşte böyle bir zamanda, bu dehşetli hâdisata karşı, ihlas kuvvetinden sonra bizim en büyük kuvvetimiz; iştirak-i … t saatte, ⟦c1⟧iştirak-i a'mal-i uhreviye düsturuyla, bazan yüz defadan ziyade Risale-i Nur talebeleri ünvanıyla hissedar ediyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27200
+(Kastamonu Lâhikası 148)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'daki şefkat, vicdan, hakikat, hak, bizi siyasetten men'etmiş. Çünki masumlar belaya düşerler, onlara zulmetmiş oluruz. Bazı zâtlar bunun izahını istediler. Ben de dedim:
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdiki fırtınalı asırda gaddar medeniyetten neş'et eden hodgâmlık ve asabiyet-i unsuriye ve umumî harbden gelen istibdadat-ı aske … er. Eğer ehl-i hak, hak ve adalet yolunda yalnız vuranı vursa, otuz zayiata mukabil yalnız biri kazanır, mağlub vaziyetinde kalır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdiki fırtınalı asırda gaddar medeniyetten neş'et eden hodgâmlık ve asabiyet-i unsuriye ve umumî harbden gelen istibdadat-ı aske … manesiyle, o ehl-i hak dahi bir-ikinin hatasıyla yirmi-otuz bîçareleri ezseler, o vakit hak namına dehşetli bir haksızlık ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Kur'anın emriyle, gayet şiddetle ve nefretle siyasetten ve idareye karışmaktan kaçındığımızın hakikî hikmeti ve sebebi budur. … e, icbar ile sükûtumuzu bozdurmak ise; insafa, adalete, gayret-i vataniyeye ve hamiyet-i milliyeye bütün bütün zıddır, muhaliftir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hülâsa-i kelâm: Ehl-i hükûmetin ve ehl-i siyasetin ve ehl-i idarenin ve inzibatın ve adliye ve zabıtanın bizimle uğraşacak hiçbir  … vketseler, Kur'anın kuvvetiyle, Allah'ın inayetiyle kaçmayız. O irtidadkâr küfr-ü mutlaka ve o zındıkaya teslim-i silâh etmeyiz!..
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27202
+(Şualar 292)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ: ⟦c1⟧Biz, imanı kurtarmak ve Kur'ana hizmet için, Mekke'de olsam da buraya gelmek lâzımdı. Çünki en ziyade burada ihtiyaç v … er ⟦c2⟧çeksem, yine bu milletin imanına ve saadetine hizmet için burada kalmağa Kur'andan aldığım dersle karar verdim ve vermişiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sâniyen: Bana karşı hürmet yerine hakaret görmek noktasını mektubunuzda beyan ediyorsunuz. "Mısır'da, Amerika'da olsaydınız, tarihlerde hürmetle yâdedilecektiniz." dersiniz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, dikkatli kardeşim! Biz, insanların hürmet ve ihtiramından ve şahsımıza ait hüsn-ü zan ve ikram ve tahsinlerinden mesleğimiz  … nın bütün dinsizliklerini mağlub ettiklerini ve edeceklerini bildirmek, göstermek istiyoruz ve onu rahmet-i İlahiyeden bekliyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yalnız Kur'anın feyzinden gelen ve i'caz-ı manevîsinin lemaatı olan ve hakikatlarının tefsiri bulunan ve tılsımlarını açan Risale- … lub ettiklerini ve edeceklerini bildirmek, göstermek istiyoruz ve onu rahmet-i İlahiyeden bekliyoruz... (Emirdağ Lâhikası (I) 195)
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu nefiy zamanımda görüyorum ki: Hodfüruş ve siyaset bataklığına düşmüş bazı insanlar, bana tarafgirane, rakibane bir nazarla bakı … eziyet verip rakibane ilişen adam düşünsün ki; o muamelesi zındıka ve imansızlık namına imana ilişmek hükmüne geçer. (Mektubat 71)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Gayet ehemmiyetli bir mes'eleyi -bundan evvel size icmalen beyan ettiğim mes'eleyi- tekrar size söylememe kuvvetli, manevî bir ihtar aldım. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Perde altındaki düşmanımız münafıklar, şimdiye kadar yaptıkları gibi, adliyeyi ve siyaset ve idareyi zahirî dinsizliğe âlet edip,  … iyorlar. Hattâ bazı genç talebelere, hevesatlarını tahrik için, bazı genç kızları musallat ediyorlar... (Emirdağ Lâhikası (I) 125)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet eğer eski hayatım gibi, izzet-i ilmiyeyi muhafaza etmek için hiçbir hakareti kabul etmemek olsaydı ve vazife-i hakikiyesi, sı … ete çalışmak olsaydı, on Menemen, on Şeyh Said Hâdisesi gibi bir hâdiseye, o anarşilik hesabına çalışanlar sebebiyet vereceklerdi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Fakat Cenab-ı Hakk'a hadsiz şükür olsun ki; benim gibi kabir kapısında, alâkasız, dünyadan usanmış, hürmetten, teveccüh-ü âmmeden  … n, bunların bana karşı kanunsuz ihanetlerinin hiçbir ehemmiyeti kalmadı; Cenab-ı Hakk'a havale ediyorum. (Emirdağ Lâhikası (I) 31)
+# (bağlam, çevrilmez — başka yerde çevrildi): Biz Risale-i Nur şakirdleri, Risale-i Nur'u değil dünya cereyanlarına, belki kâinata da âlet edemeyiz. ⟦c1⟧Hem Kur'an bizi siyaset … eylesofları dahi imana getiren kuvvetli bürhanlar ile Kur'ana hizmet etmektir. Onun için Risale-i Nur'u hiçbir şeye âlet edemeyiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ: Kur'anın elmas gibi hakikatlarını, ehl-i gaflet nazarında bir propaganda-i siyaset tevehhümüyle cam parçalarına indirmemek ve o kıymetdar hakikatlara ihanet etmemektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sâniyen: Risale-i Nur'un esas mesleği olan şefkat, hak ve hakikat ve vicdan, bizleri şiddetle siyasetten ve idareye ilişmekten men … uk olduğu halde, siyaset yoluyla idare ve asayişin zararına hayat-ı içtimaiyeye karışmaktan şiddetle men'edilmişiz... (Şualar 349)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un hizmet-i imaniyede bu zamanda binler tahribatçılara mukabil yüzbinler tamiratçı lâzım gelirken, hem benimle lâakal … k ve hodfüruşluk etmek ise; Risale-i ⟦c2⟧Nur'un ehemmiyetli bir esası olan ihlas sırrını bozmaktır... (Sikke-i Tasdik- i Gaybî 11)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risalet-ün Nur bu asırda, bu tarihte bir "urvet-ül vüska"dır. Yani çok muhkem, kopmaz bir zincir ve bir "hablullah"tır. Ona elini atan, yapışan necat bulur. (Şualar 272)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur doğrudan doğruya Kur'anın bahir bir bürhanı ve kuvvetli bir tefsiri ve parlak bir lem'a-i i'caz-ı manevîsi ve o bahri …  reşhası ve o güneşin bir şuaı ve o maden-i ilm-i hakikattan mülhem ve feyzinden gelen bir tercüme-i maneviyesidir... (Şualar 686)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risalet-ün Nur sair te'lifat gibi ulûm ve fünundan ve başka kitablardan alınmamış. Kur'andan başka me'hazı yok, Kur'andan başka üs … ruya Kur'anın feyzinden mülhemdir ve sema-i Kur'anîden ve âyâtının nücumundan, yıldızlarından iniyor, nüzul ediyor... (Şualar 711)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Kur'anın aleyhinde bin seneden beri müntakimane hazırlanan dinsizlerin itirazlarını ve kâfir feylesofların teraküm edip ⟦c1⟧ş … amanda o kapı dahi kapandı. Hem çabuk, hem herkes anlayacak bir tarzda en derin hakikatları talim eden Risale-i Nur...(Şualar 732)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risalet-in Nur, yalnız bir cüz'î tahribatı, bir küçük haneyi tamir etmiyor. Belki küllî bir tahribatı ve İslâmiyeti içine alan, da … mîyi, Kur'an'ın i'cazıyla o geniş yaralarını Kur'anın ve imanın ⟦c1⟧ilâçlarıyla tedavi etmeğe çalışıyor... (Kastamonu Lâhikası 30)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben itiraf ediyorum ki: Böyle makbul bir eserin mazharı olmak, hiçbir vecihle o makama liyakatım yoktur. Fakat küçük ehemmiyetsiz  … abir kapısında bekleyen bir adam, arkasındaki fâni dünyaya riyakârane bakması, acınacak bir hamakattır ve dehşetli bir hasarettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hâlık-ı Rahîmime yüzbinler şükrolsun ki; kendimi kendime beğendirmemiş, nefsimin ayıblarını ve kusurlarını bana göstermiş ve o nefs-i emmareyi, başkalara beğendirmek arzusu kalmamış. (Şualar 747)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sual:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bütün kıymetdar kitablar içinde Risale-i Nur, Kur'anın işaretine ve iltifatına ve Hazret-i İmam-ı Ali'nin (R.A.) takdir ve tahsini … üh ve tebşirine vech-i ihtisası nedir? O iki zâtın kerametle Risale-i Nur'a bu kadar kıymet ve ehemmiyet vermesinin hikmeti nedir?
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Malûmdur ki, bazı vakit olur bir dakika; bir saat ve belki bir gün, belki seneler kadar.. ve bir saat; bir sene, belki bir ömür ka … adları cesur birer zabit gibi, kuvve-i maneviyeyi ehl-i imanın kalblerine verip, mü'minlere manen mukavemet ve cesaret veriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bu asrın dehşetine karşı, taklidî olan itikadın istinad kal'aları sarsılmış ve uzaklaşmış ve perdelenmiş olduğundan; her mü'm … birer zabit gibi, kuvve-i maneviyeyi ehl-i imanın kalblerine verip, mü'minlere manen mukavemet ve cesaret veriyorlar. (Şualar 748)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz kardeşlerim! Çok defa kalbime geliyordu. Neden İmam-ı Ali (R.A.) Risale-i Nur'a ve bilhâssa Âyet-ül Kübra Risalesi'ne ziyade  … ermiş? diye sırrını beklerdim. Lillahilhamd ihtar edildi. İnkişaf eden o sırra şimdilik yalnız kısa bir işaret ediyorum. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Risalet-ün Nur'un mümtaz bir hâsiyeti, imanın en son ve en küllî istinad noktasını, kuvvetli ve kat'î beyan olduğundan; bu hâsiyet … sanid bir cemaat gönderir. Bütün bütün kuvve-i maneviyesini mahvetmeğe çalıştığı bir hengâmda Hızır gibi biri çıkar, o tabura der:
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un mümtaz bir hâsiyeti, imanın en son ve en küllî istinad noktasını, kuvvetli ve kat'î beyan olduğundan; bu hâsiyet Â … yla bu dehşetli yangından kurtulmaya me'yusane çabalarken, Risale-i Nur Hızır gibi imdada yetişti. Kâinatı ihata eden son ordusunu
+# (bağlam, çevrilmez — başka yerde çevrildi): {*: Kâinatı dağıtamayan bir kuvvet o orduyu bozamaz.} / gösterip ve ondan mukavemetsûz maddî, manevî imdad getirmek hizmetinde hârika bir emirber nefer olarak Âyet-ül Kübra Risalesi'ni İmam-ı Ali (R.A.) keşfen görmüş, ehemmiyetle göstermiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Temsildeki sair noktaları tatbik ediniz, tâ o sırrın bir hülâsası görünsün.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27219
+(Kastamonu Lâhikası 54)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: زَيْتُونَةٍ لَا شَرْقِيَّةٍ وَ لَا غَرْبِيَّةٍ⟧ / cümlesi der: "Nasılki elektriğin kıymetdar metaı, ne şarktan ne de garbdan  … s edilmiş bir nur değildir. Belki semavî olan Kur'an'ın, şark ve garbın fevkindeki yüksek mertebe-i arşîsinden iktibas edilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem meselâ
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: يَكَادُ زَيْتُهَا يُض۪ٓيءُ وَ لَوْ لَمْ تَمْسَسْهُ نَارٌ نُورٌ⟧ / cümlesi, mana-yı remziyle diyor ki: "Onüçüncü ve ondördüncü …  kitabından sonraki medrese usûlünce onbeş sene ders almakla okunan kitabları, Resail-in Nur müellifi yalnız üç ayda tahsil etmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem işaret eder ki; Resail-in Nur müellifi dahi ateşsiz yanar, tahsil için külfet ve ders meşakkatine muhtaç olmadan kendi kendine nurlanır, âlim olur. (Şualar 690)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben tahmin ediyorum ki: Eğer Şeyh Abdülkadir-i Geylanî (R.A.) ve Şah-ı Nakşibend (R.A.) ve İmam-ı Rabbanî (R.A.) gibi zâtlar bu za … i İslâmiyeye en nâfi' bir nur ve dalalet vâdilerinde hayrete düşenler için en doğru bir rehber olduğu itikadındayım. (Mektubat 23)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: حٰمٓ ٭ تَنْز۪يلٌ مِنَ الرَّحْمٰنِ الرَّح۪يمِ [Meali: "Hâ mîm. Bu kitap, Rahmân ve Rahîm olan Allah tarafından indirilmiştir." … le münasebeti çok kuvvetlidir. Bir ciheti ⟦c1⟧şudur ki, ⟦c2⟧Risalet-ün Nur'un ve şakirdlerinin mesleği, dört esas üzerine gidiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi tefekkürdür; Hakîm ismine bakıyor.
+# benzer birim: 12280
+@@27222
+Biri de şefkattir, hadsiz olan fakrını hissetmektir ki; Rahman ve Rahîm isimlerine bakıyor... (Şualar 715)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hayatım, acz ve za'fıyla ve fakr ve ihtiyacıyla Hâlık-ı Hayat'ın kudret ve kuvvetine ve gına ve rahmetine âyinedarlık eder. Evet n … ıkımın hadsiz kudret ve rahmetini bildim; sual ve dua ve iltica ve tezellül ve ubudiyet vazifesini anladım ve aldım... (Şualar 72)
+# benzer birim: 4587
+@@27224
+Acz ve tevekkül ile, fakr ve iltica ile nur kapısı açılır, zulmetler dağılır. (Mektubat 26)
+# benzer birim: 16010
+@@27225
+Şeriat-ı Garra-i Ahmediye Aleyhissalâtü Vesselâm'ın hakaikına, ruhuna nüfuz etmenin en kısa, en hatarsız, en zevkli tarîkı, Risale-i Nur'a intisabladır... (Sikke-i Tasdik-i Gaybî 181)
+# benzer birim: 16031
+@@27226
+Bu memlekette, bu asırda, bu milleti anarşilikten, tereddi ve tedenni-i mutlakdan kurtaracak yegâne çare, Risalet-ün Nur'un esasatıdır... (Sikke-i Tasdik-i Gaybî 185)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem Risalet-ün Nur, en evvel tercümanının nefsini iknaa çalışır, sonra başkalara bakar. Elbette nefs-i emmaresini tam ikna' eden ⟦ … r ki, bu zamanda cemaat şekline girmiş dehşetli bir ⟦c2⟧şahs-ı ⟦c3⟧manevî-i dalalet karşısında tek başıyla galibane mukabele eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem Risalet-ün Nur, sair ülemanın eserleri gibi, yalnız aklın ayağı ve nazarıyla ders vermiyor ve evliya misillü yalnız kalbin keş … efenin değil ayağı, belki gözü yetişemediği yerlere çıkar; hakaik-i imaniyeyi kör gözüne de gösterir. (Sikke-i Tasdik-i Gaybî 188)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+@@27228
+Bu zamanda avam-ı mü'minînin itimad etmesi ve iman hakikatlarını tereddüdsüz alması için öyle muallimler lâzım ki; değil dünya menfaatlerini belki âhiret menfaatlerini dahi ehl-i imanın menfaat-i uhreviyesine feda ederek o ders-i imanîde her cihetle şahsî faidelerini düşünmeyip yalnız ve yalnız hakikatlara, rıza-i İlahî ve aşk-ı hakikat ve hizmet-i imaniyedeki şevk-i hak ve hakkaniyet için çalışsın. Tâ her muhtaç, delilsiz kanaat edebilsin, bizi kandırıyor demesin. Ve hakikat pek çok kuvvetli olduğunu ve hiçbir cihette sarsılmadığını ve ⟦c1⟧hiçbir şeye âlet olmadığını bilsin, tâ imanı kuvvetlensin ve o ders ayn-ı hakikattır desin ve vesvese ve şübheleri zâil olsun. (Siyaset-Neşriyat... 114)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Biz Risale-i Nur şakirdleri ise: Vazifemiz hizmettir, vazife-i İlahiyeye karışmamak ve hizmetimizi onun vazifesine bina etmekle bi … âallah daha edecek. Ve öyle kökleşmiş ki; inşâallah hiçbir kuvvet Anadolu'nun sinesinden onu çıkaramaz... (Kastamonu Lâhikası 107)
+# (bağlam, çevrilmez — başka yerde çevrildi): Cenab-ı Hakk'a hadsiz şükür olsun ki, bu zamanda Risale-i Nur'da, nokta-i istinad olarak avam-ı mü'minînin en ziyade muhtaç oldukl …  edip imanlarını, zındıkların ve dinsizlerin, din aleyhindeki dehşetli feylesofların itirazlarından ve inkârlarından kurtarsınlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet o ehl-i iman, lisan-ı hal ile diyecek ki: Madem bu hakikatı, bu kadar şiddetli düşmanları çürütemediler ve itiraz edemiyorlar … kuvvetlendirir ve kurtarır; ve "İslâmiyet'te bir hakikatsızlık mı var?" diye daha evhama düşmeyecekler. (Emirdağ Lâhikası (I) 214)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): "Neden en ziyade senin şahsın hakkında hüsn-ü zan eden ve sana büyük bir makam veren ve Risale-i Nur'la çok kuvvetli irtibatı ⟦c1⟧ … temiyorsun ve senin hakkında fazla hüsn-ü zan beslemeyeni sohbette tercih ediyorsun, daha ziyade iltifat gösteriyorsun, nedendir?"
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab: Otuzüçüncü Söz'ün İkinci Mektub'unda dediğim gibi: Bu zamanda insanlar, ihsanını, muhtaçlara çok pahalı satarlar. Meselâ: … den ve galebesinden kurtarıp onlara bir nokta-i istinad oldu; taklidî ve aklın haricindeki usûllerini de bir derece muhafaza etti.
+# (bağlam, çevrilmez — başka yerde çevrildi): Teşbihte hatâ olmasın, nasılki Kur'anın gayet kuvvetli ve mantıkî hakikatı, sair dinleri felsefe-i tabiiyenin savletinden ve galeb … şetli dalaletler içinde, yine avam-ı mü'minînin imanını şübhelerden ve İslâmiyetini hakikatsızlık vesveselerinden muhafaza ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet her tarafta, hattâ Hind ve Çin'de ehl-i iman, bu zamanın çok dehşetli dalaletinin galebesinden; acaba İslâmiyet'te bir hakika …  eder, felsefeyi mağlub edip zındıkayı susturuyor, diye anlar. Birden o şübhe ve vesvese zâil olup imanı kurtulur ve kuvvet bulur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27232
+(Emirdağ Lâhikası (I) 90)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Maddî ve manevî bir sual münasebetiyle hatıra gelen bir cevabdır.
+@@27233
+Deniliyor ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Deniliyor ki: ⟦c1⟧Neden Nur şakirdlerinin kuvvetli hüsn-ü zanları ve kat'î kanaatları, senin şahsın hakkında Nurlara daha ziyade ⟦ … ar olan bir makamı ve kemalâtı şahsına kabul etmiyorsun? Yalnız Risale-i Nur'a verip, kendini çok kusurlu bir hâdim gösteriyorsun?
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab: ⟦c1⟧Hadsiz hamd ve şükür olsun ki, Risale-i Nur'un öyle kuvvetli ve sarsılmaz istinad noktaları ve öyle parlak ve keskin  … ı halde, Nurların fütuhatına ve kıymetine zarar veremiyorlar. Yalnız bazı zaîf ve yeni müştakları bulandırsa da vazgeçiremiyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu hakikat için, hem bu zamanda enaniyet ziyade hükmettiği için, haddimden çok ziyade olan hüsn-ü zanları kendime almıyorum. Ve be … bilmesem, onların o hediyesini kabul etmemek lâzım geliyor." Hem kendini makam sahibi bilmek cihetinde enaniyet müdahale edebilir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir şey daha kaldı ki; dünya cihetinde hakaik-i imaniyenin neşrindeki vazifedar, makam sahibi olsa, daha iyi tesir eder denilebilir. Bunda da iki mani' var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi: ⟦c1⟧Farazâ velayet olsa da; bilerek, isteyerek makam yapmak tarzında, velayetin mahiyetindeki ihlas ve mahviyete münafîdir. Nübüvvetin vereseleri olan Sahabeler gibi izhar ve dava edemezler, onlara kıyas edilmez.
+# benzer birim: 18643
+@@27234
+İkinci mani': Pek çok cihetlerle çürütülebilir ve fâni ve cüz'î ve muvakkat ve kusurlu bir şahıs sahib olsa, Nurlara ve hakaik-i imaniyenin fütuhatına zarar gelir. (Emirdağ Lâhikası (I) 227)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim,
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ:
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ: ⟦c1⟧Seksen sene ibadetli bir ömrü bahtiyarlara kazandıran Ramazan-ı mübarekte inşâallah Nur'un şirket-i manevîsi o kazanca … zansa herbiri derecesine göre hissedar olur. En zaîf ve en ağır yükü bulunan bu hasta kardeşinize elbette manevî yardım edersiniz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sâniyen:
+# (bağlam, çevrilmez — başka yerde çevrildi): Nurların erkânlarından bir-iki doktor, benim hastalığımın şiddetiyle beraber o hâlis, sadık zâtlara hastalık noktasında müracaat e … i bir merak onlara geldiğinden, sırlı bir hakikatı izhara mecbur oldum. Belki size de faidesi var diye yazıyorum. Onlara dedim ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Hem gizli düşmanlarım, hem nefsim; şeytanın telkiniyle zaîf bir damarımı arıyorlar ki, beni onunla yakalayıp Nurlara tam ihlas il … lışıyorlar. (Çünki insanın en zaîf damarı olan korku cihetinde bir halt edemediler, i'damlarına beş para vermediğimizi anladılar.)
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra insanın bir zaîf damarı, derd-i maişet ve tama' cihetinde çok soruşturdular. Nihayetinde, o zaîf damardan bir şey çıkaramadı … rca da tahakkuk etmiş. Hattâ bu on sene zarfında yüz defadan ziyade resmen "Ne ile yaşıyor?" diye mahallî hükûmetlerden sormuşlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra en zaîf bir damar-ı insaniye olan şan ü şeref ve rütbe noktasında bana çok elîm bir tarzda o zaîf damarımı tutmak için emred … mmiyet verdikleri hubb-u câh ve şan ü şeref-i dünyeviyeye beş para ehemmiyet vermiyoruz, belki onları bu cihetle divane biliyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra bizim hizmetimiz itibariyle bizde zaîf damar sayılan, fakat hakikat noktasında herkesin makbulü ve her şahıs onu kazanmağa m … akam-ı maneviyeyi aramamak iktiza ediyor; harekâtında onları istememek ve düşünmemek lâzımdır ki, hakikî ihlasın sırrı bozulmasın.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bunun içindir ki, herkesin aradığı keşf ü keramatı ve kemalât-ı ruhiyeyi Nur hizmetinin haricinde aramadığımı zaîf damarlarımı tutmağa çalışanlar anladılar. Bu noktada dahi mağlub oldular."
+# (bağlam, çevrilmez — başka yerde çevrildi): Umum kardeşlerimize birer birer selâm ve gelecek Leyle-i Kadir herbir Nurcu hakkında seksen üç sene ibadetle geçmiş bir ömür hükmüne geçmesini hakikat-ı Leyle-i Kadr'i şefaatçi ederek rahmet-i İlahiyeden niyaz ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşiniz
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27235
+(Tarihçe-i Hayat 514)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelen: Garib bir münazara-i nefsiyemi, bana mahsus iken, bera-yı malûmat size yazmak hatırıma geldi. Şöyle ki: Başım üstündeki s … rar verip razı oluyorsun?" dedi ve dediler. Birden gayet kuvvetli iki hakikat, o ikinci nefs-i emmareyi şeytanla beraber susturdu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi: Madem Risale-i Nur'un vazife-i kudsiye-i imaniyesi benim ölümümle daha ziyade hâlisane inkişaf edecek ve hiçbir cihetle … n ehl-i gayret müteyakkız davranır. Bir nöbetdar yerine, binler bekçi çıkar. Elbette ölüm gelse, baş üstüne geldin demek gerektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem madem Nur şakirdlerinden çokları hem malını, hem istirahatını, hem dünya zevklerini, hem lüzum olsa hayatını Nur'un hizmetinde … , fâni ve zahmetli ihtiyarlık hayatını memnuniyetle bırakmağa lüzum olsa veya vakti gelse, razı olmak gayet lezzetli bir şereftir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi: Nasılki âciz, zaîf bir adam, bir batmanı kaldıramadığı halde on batman yük üstüne yığılmış bulunsa; ve dostları onu çok  …  vakar perdesi altında benliğin zararlı ve fâni zevkini aramak haletleri ise, ey nefsim meftun olduğun o zevkleri hiçe indirirler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey nefis! Ey zevke mübtela bedbaht kör hissiyat! Binler dünyevî zevki alsan, şu vaziyette yine bozulur, o zevk ayn-ı elem olur. Ma …  tam susturuldu, kalb ve ruhtan gelen zevke razı oldu, şeytan dahi sustu. Hattâ damarlarımdaki maddî hastalık da gayet hafifleşti.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl: Ölsem, vazife-i Nuriye daha ziyade ihlas ile rekabetsiz, ittihamsız inkişaf eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bu zamanda aramadığım cüz'î, muvakkat zevk ve bu hayat ve dünya gözüyle fütuhat-ı Nuriye'den gelen lezzet bedeline; çok ağır, soğuk ve nâhoş tekellüf elemlerinden ve hodfüruşluk zahmetlerinden ve tasannu' zararlarından kurtulmak vardır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bu senede bir defa ey nefis; ruh ve kalb ile beraber çok müştak olduklarınız eski zevkli ve hayatımdaki yaşadığım memleketleri … adan evvel ve haydi dışarıya demeden, biz kemal-i izzetle, Allah'a ısmarladık deyip izzetimizle bu fâni zevklerimizi bırakmalıyız.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Umum kardeşlerimize binler selâm ve dua eden, hasta fakat tam mesrur kardeşiniz
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27240
+(Emirdağ Lâhikası (I) 199)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Hiç merak etmeyiniz. Yalnız duanızı almak için şimdilik şiddetli ve sû'-i kasd eseri olarak evvelce size yazdığım gibi hastalığımı … 'f ve ihtiyarlık ve ziyade teessüratıma, bence makbuliyetleri şübhesiz olan dualarınızla yardım ediniz. (Emirdağ Lâhikası (I) 179)
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu sıkıntılı zamanda nefsim sabırsızlıkla beni taciz ederken, bu fıkra onu tam susturdu; şükrettirdi. Size de faidesi olur diye leffen takdim edilen bu fıkra, başımın yanında asılı duruyor:
+# (bağlam, çevrilmez — başka yerde çevrildi): 1- Ey nefsim! Yetmişüç sene, yüzde doksan adamdan ziyade zevklerden hisseni almışsın. Daha hakkın kalmadı.
+# (bağlam, çevrilmez — başka yerde çevrildi): 2- Sen, âni ve fâni zevklerin bekasını arıyorsun; onun için onun zevaliyle ağlamağa başlıyorsun. Kör hissiyatınla bu yanlışının tam tokadını yersin. Bir dakika gülmeye bedel, on saat ağlıyorsun.
+# (bağlam, çevrilmez — başka yerde çevrildi): 3- Senin başına gelen zulümler ve musibetlerin altında kaderin adaleti var. İnsanlar, senin yapmadığın bir işle sana zulüm ediyorlar. ⟦c1⟧Fakat kader senin gizli hatalarına binaen, o musibet eliyle seni hem terbiye, hem hatana keffaret ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): 4- Hem yüzer tecrübenle, ey sabırsız nefsim! Kat'î kanaatın gelmiş ki; zahirî musibetler altında ve neticesinde, inayet-i İlahiye'nin çok tatlı neticeleri var.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: عَسٰٓى اَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ [Meali: "Belki sevmediğiniz şey hakkınızda hayırlıdır." Bakara Sûresi, 2: … ersi daima hatıra getir. Hem feleğin çarkını çeviren kanun-u İlahî, senin hatırın için -o pek geniş kanun-u kaderî- değiştirilmez.
+# (bağlam, çevrilmez — başka yerde çevrildi): 5-
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ اٰمَنَ بِالْقَدَرِ اَمِنَ مِنَ الْكَدَرِ [Meali: Kadere imân eden kederden kurtulur.]⟧ / kudsî düsturunu kendine rehber  … divane olmazsan, muvakkat lezzeti yalnız şükür için arayabilirsin. Zâten lezzetler şükür için verilmiş. (Emirdağ Lâhikası (I) 198)
+@@27243
+Menfaatını ızrar-ı nâsta gören.. hem de müvazenesiz, muhakemesiz mana veren.. ⟦c1⟧hem de meyl-i intikam ve garaz-ı şahsîsini feda etmediği halde, mağrurane millete ruhunu feda etmek davasında bulunan... (Münazarat 13)
+@@27244
+Hiçbir müfsid ben müfsidim demez. Daima suret-i haktan görünür. Yahut bâtılı hak görür. Evet kimse demez ayranım ekşidir. Fakat siz mihenge vurmadan almayınız. Zira çok silik söz ticarette geziyor. Hattâ benim sözümü de, ben söylediğim için hüsn-ü zan edip tamamını kabul etmeyiniz. Belki ben de müfsidim veya bilmediğim halde ifsad ediyorum. Öyle ise her söylenen sözün kalbe girmesine yol vermeyiniz. İşte size söylediğim sözler hayalin elinde kalsın, mihenge vurunuz. Eğer altun çıktı ise kalbde saklayınız. Bakır çıktı ise çok gıybeti üstüne ve bedduayı arkasına takınız, bana reddediniz gönderiniz... (Münazarat 14)
+@@27245
+Hakkı tanıyan, hakkın hatırını hiçbir hatıra feda etmez. Zira, hakkın hatırı âlîdir. Hiçbir hatıra feda edilmemek gerektir. Fakat şu hüsn-ü zannınızı kabul etmem. Zira bir müfside, bir dessasa hüsn-ü zan edebilirsiniz. Delil ve akibete bakınız... (Münazarat 15)
+@@27246
+Muhali taleb etmek, kendine fenalık etmektir....
+@@27247
+Çok iyiler var ki, iyilik zannıyla fenalık yapıyorlar... (Münazarat 17)
+# (bağlam, çevrilmez — başka yerde çevrildi): Nurcular, çok ihtiyat ve dikkat ve temkinde bulunmaları lâzımdır. Çünki manevî fırtınalar var, bazı dessas münafıklar her tarafa s … ka dinsizcesine taraftarken, hürriyet fırkasına girer; tâ onları bozsun ve esrarlarını bilsin, ifna etsin... (Tarihçe-i Hayat 499)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve ihtiyarım olmadan bazan lüzumlu tedbirler ihtar edilir. Ezcümle birisi: Yanımdaki koğuşa masonlar tarafından hem yalancı, hem c … t lâzım ve zarurîdir. ⟦c2⟧Dünya işleriyle meşgul olmak beni incitiyor, sizin dirayetinize itimad edip zaruret olmadan bakamıyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27249
+(Şualar 315)
+# benzer birim: 10623
+@@27250
+Aziz kardeşlerim! Evvel âhir tavsiyemiz: Tesanüdünüzü muhafaza; enaniyet, benlik, rekabetten tahaffuz ve itidal-i dem ve ihtiyattır... (Şualar 312)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet kardeşlerim; bu zamanda öyle dehşetli cereyanlar ve hayatı ve cihanı sarsacak hâdiseler içinde, hadsiz bir metanet ve itidal- … hşetli hatada bulunuyorlar. Cenab-ı Hak ehl-i imanı ve Risale-i Nur şakirdlerini bu musibetlerin şerrinden muhafaza eylesin, âmîn.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: يَسْتَحِبُّونَ الْحَيَاةَ الدُّنْيَا عَلَى اْلاٰخِرَةِ [Meali: "Onlar dünya hayatını seve seve âhirete tercih ederler." İbrah … i lezzeti, ileride bir batman safi lezzete tercih etmek, bu zamanın dehşetli bir marazı, bir musibetidir. (Kastamonu Lâhikası 197)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz ve sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem âhiret için, hayır için, ibadet ve sevab için, iman ve Kur'an için Risale-i Nur ile bağlanmışsınız; elbette bu ağır şerait a … uraya gelmenize şükretmek lâzımdır. Bütün sıkıntılara karşı mezkûr faideleri düşünüp, sabır ve tahammülle mukabele etmek gerektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): (Tarihçe-i Hayat: 431)
+# (bağlam, çevrilmez — başka yerde çevrildi): Maddiyyun felsefesinin ve medeniyetinin cazibedar sefahet ve uyutucu lezzetli zehirleriyle ifsad etmek ile mabeynlerinde tesanüdü  … lânlarını inşâallah tam akîm bırakacak ve meslek-i Risale-i Nur ise tarîkatlara kıyas edilmez diye onları susturacak. (Şualar 302)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu mes'elede benim şahsımın veya bazı kardeşlerimin kusuruyla Risale-i Nur'a hücum edilmez. O doğrudan doğruya Kur'ana bağlanmış v … î ihbarıyla tahakkuk etmiş olan Risale-i Nur; bizim âdi ve şahsî kusurlarımızla mes'ul olmaz ve olamaz ve olmamalı... (Şualar 362)
+# (bağlam, çevrilmez — başka yerde çevrildi): Benim ehemmiyetsiz şahsımın kusurlarıyla beni çürütmek ve ihanetlerle nazar-ı âmmeden düşürmek; Risale-i Nur'a zarar vermez, belki … nlar ile o kudsî ve küllî vazife-i Nuriyeyi şimdiye kadar olduğu gibi, inşâallah kıyamete kadar devam ettirecekler... (Şualar 377)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Nur şakirdleri biliyorlar ve mahkemelerde hüccetlerini göstermişim ki; şahsıma değil bir makam-ı şan ü şeref ve şöhret vermek … ğı bilen ve onlardan daima himmet ve dua bekleyen ve kendi nefsini çok bîçare ve ehemmiyetsiz itikad eden bir adam... (Şualar 387)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık, sarsılmaz, sıkıntıdan usanıp bizlerden çekilmez kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdi maddî, manevî bir sıkıntıdan nefsim sizin hesabınıza beni mahzun eylerken, birden kalbe geldi ki; hem senin, hem buradaki ka … iderler. Sevablarını, meyvelerini bizlere verirler. Biz de inayet-i İlahiyeye itimad edip sabır içinde şükretmeliyiz. (Şualar 503)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bize teslim olunan kitablarımın -yaldızlı kaplı büyük mecmualardan- bir kısmına baktım, gördüm ki: Nur, gül fabrikalarının elmas k … aların kuvvetinden çok ziyade bir kuvvet, hususan müdafaa vaktinde içtima ve tesanüdden ileri geliyor... (Emirdağ Lâhikası (I) 62)
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet ⟦c1⟧inayet-i İlahiye, ihtiyarlığıma merhameten; kuvvetli ve gizli düşmanı bulunmayan gençliğime mahsus olan mağaralarımı, hapishanenin tecrid-i münferid menzillerine çevirmesinde üç hikmet ve hizmet-i Nuriyeye üç ehemmiyetli faidesi var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci hikmet ve faide: Nur talebelerinin bu zamanda toplanmaları; zararsız olarak, Medrese-i Yusufiyede olur. Ve birbirini görüp … azı kardeşlerimi yakından görmek için, hapsin zahmetini severek kabul ederdim. Demek hapis bizim için bir nimettir, bir rahmettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci hikmet ve faide: Bu zamanda Nurlarla hizmet-i imaniye, her tarafta ilânatla ve muhtaç olanların nazar-ı dikkatlerini celbet … muhtaç olanlar onu bulur, imanını kurtarır ve inadı kırılır, tehlikeden kurtulur ve Nur'un dershanesi genişlenir... (Lem'alar 266)
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdi Nurcuları ürkütmek, zaîf bir damar bulup nazarlarını başka tarafa çevirmeğe bazı bahaneleri buluyorlar. İnşâallah demir gibi … nden geri kalmaz ve kaçmazlar. Ve kaçanları da geri çevirmeye, şimdiye kadar çalıştıkları gibi çalışacaklar. (Tarihçe-i Hayat 596)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem benim gibi yetmişbeş yaşında ve alâkasız ve dünyada sevdiği dostlarından, yetmişten ancak hayatta beşi kalmış ve onun vazife-i … aniyeyi yapacak kardeşleri, vârisleri bulunan benim gibi bir adama kabir, bu hapisten yüz derece ziyade hayırlıdır. (Lem'alar 260)
+# benzer birim: 15626
+@@27262
+Demek en hâlis ve en selâmetli ve en mühim ve en muvaffakıyetli hizmet, Risalet-ün Nur şakirdlerinin çalıştıkları daire içindeki kudsî hizmettir. (Sikke-i Tasdik-i Gaybî 50)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Gaflet ve dünyaperestlikten çıkan dehşetli bir enaniyet, bu zamanda hükmediyor. Onun için ehl-i hakikat, -hattâ meşru bir tarzda d … huvvet ve fena fi-l ihvan mesleğinde gittiklerinden, inşâallah bu tecrübeli ve münafıkane plânı da akîm bırakacaklar. (Şualar 318)
+# (bağlam, çevrilmez — başka yerde çevrildi): Nur şakirdlerinin hâlis ve sırf uhrevî, Nurlara ve tercümanına karşı alâkalarına, dünyevî ve siyasî cem'iyet namını verip onları m …  çalışanların ne kadar hakikattan ve adaletten uzak düştüklerine karşı üç mahkemenin o cihette beraet vermesiyle beraber deriz ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hayat-ı içtimaiye-i insaniyenin hususan millet-i İslâmiyenin üss-ül esası: Akrabalar içinde samimane muhabbet ve kabîle ve taifele … de hakikat-ı hali olduğu gibi itiraf ediyorlar. Hile ile, dalkavukluk ile ve yalanlarla kendilerini müdafaaya tenezzül etmiyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Onun için hakikî Nur şakirdleri çekinmeyerek Kur'an hakikatlerine karşı kudsî alâkalarını ve uhrevî kardeşlerine karşı sarsılmaz i … hali olduğu gibi itiraf ediyorlar. Hile ile, dalkavukluk ile ve yalanlarla kendilerini müdafaaya tenezzül etmiyorlar. (Şualar 392)
+# (bağlam, çevrilmez — başka yerde çevrildi): Mevkuf
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Sakın sakın münakaşa etmeyiniz, casus kulaklar istifade ederler. Haklı olsa, haksız ⟦c1⟧olsa bu halimizde münakaşa eden haksızdır. … ahat-ı umumînin yüz dirhem menfaatine feda eder. Haksız ise ekseriyetle enaniyetli olur, feda etmez, gürültü çoğalır. (Şualar 321)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27266
+[Bu parça çok kıymetlidir]
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Nükte:
+@@27267
+Cenab-ı Hak kemal-i kereminden ve merhametinden ve adaletinden, ⟦c1⟧iyilik içinde muaccel bir mükâfat ve fenalıklar içinde muaccel bir mücazat dercetmiştir. Hasenatın içinde, âhiretin sevabını andıracak manevî lezzetler, seyyiatın içinde, âhiretin azabını ihsas edecek manevî cezalar dercetmiş.
+@@27268
+Meselâ: Mü'minler mabeyninde muhabbet, ehl-i iman için güzel bir hasenedir. ⟦c1⟧O hasene içinde, âhiretin maddî sevabını andıracak manevî bir lezzet, bir zevk, bir inşirah-ı kalb dercedilmiştir. Herkes kalbine müracaat etse bu zevki hisseder.
+@@27269
+Meselâ: Mü'minler mabeyninde husumet ve adavet bir seyyiedir. O seyyie içinde kalb, ve ruhu sıkıntılarla boğacak bir azab-ı vicdanîyi, âlîcenab ruhlara hissettirir. Ben kendim, belki yüz defadan fazla tecrübe etmişim ki, bir mü'min kardeşe adavetim vaktinde, o adavetten öyle bir azab çekiyordum, şübhe bırakmıyordu ki, bu seyyieme muaccel bir cezadır, çektiriliyor.
+@@27270
+Meselâ: Hürmete lâyık zâtlara hürmet ve merhamete lâyık olanlara merhamet ve hizmet bir hasenedir, bir iyiliktir. Bu iyilikte sevab-ı uhrevîyi ihsas eder derecede öyle bir zevk, lezzet vardır ki, hayatını feda etmek derecesine o hürmeti, o merhameti ileri götürür. Vâlidenin çocuğa merhametindeki ⟦c1⟧şefkat ⟦c2⟧vasıtasıyla kazandığı zevk ve mükâfat için hayatını o merhamet yolunda feda eder dereceye gider. Yavrusunu kurtarmak için arslana saldıran bir tavuk, hayvanat milletinde bu hakikata bir misaldir. Demek, merhamet ve hürmette muaccel bir mükâfat var; âlîhimmet ve âlîcenab insanlar onları hisseder ki, kahramanane bir vaziyet alıyorlar.
+@@27271
+Hem, meselâ: Hırs ve israfta öyle bir ceza var ki, şekvalı, meraklı, manevî ve kalbî bir ceza insanı sersem eder. Ve hased ve kıskançlıkta öyle bir muaccel ceza var ki, o hased, hased edeni yakar. Hem tevekkül ve kanaatta öyle bir mükâfat var ki, o lezzetli muaccel sevab, fakr u hacetin belasını ve elemini izale eder.
+@@27272
+Hem, meselâ: Gurur ve kibirde öyle bir ağır yük var ki, mağrur adam herkesten hürmet ister, ve o istemek sebebiyle istiskal ⟦c1⟧gördüğünden, daimî azab çeker. Evet hürmet verilir, istenilmez.
+@@27273
+Hem, meselâ: Tevazu'da ve terk-i enaniyette öyle lezzetli bir mükâfat var ki, ağır bir yükten ve kendini soğuk beğendirmekten kurtarır.
+@@27274
+Hem, meselâ: Sû'-i zan ve sû'-i tevilde, bu ⟦c1⟧dünyada muaccel bir ceza var. "Men dakka dukka" kaidesiyle, sû'-i zan eden, sû'-i zanna maruz olur. Mü'min kardeşinin harekâtını sû'-i tevil edenlerin harekâtı, yakın bir zamanda sû'-i tevile uğrar, cezasını çeker. ⟦c2⟧Ve hâkeza bütün ahlâk-ı hasene ve seyyie bu mikyasa göre ölçülmeli. Ben rahmet-i İlahiyeden ümid ederim ki, Risale-i Nur'dan bu zamanda tezahür eden manevî i'caz-ı Kur'anîyi zevk eden zâtlar, bu manevî ezvakı hissederler; sû'-i ahlâka mübtela olmayacaklar, inşâallah⟦c3⟧...(Uhuvvet Risalesi 36)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu dünyanın hayatı pek çabuk değişmesine ve zevaline ve fena ve fâni, akibetsiz lezzetlerine ve firak ve iftirak tokatlarına karşı … mden on sene firaktan sonra bir tekini görmek için bu meşakkati kabul ederdim. Teşekki kaderi tenkid ve teşekkür kadere teslimdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sizi temin ederim ki; şimdi ecel gelse ölsem, kemal-i rahat-ı kalble karşılayacağım. Çünki içinizde kuvvetli, metin, genç çok Said … ldum. Zâten ben onların böyle olacaklarını tahmin ederdim. Cenab-ı Hak onları muvaffak ve başkalara da hüsn-ü misal eylesin, âmîn!
+# (bağlam, çevrilmez — başka yerde çevrildi): Nazif'in puslasında isimleri yazılan ve tesirli bir surette kuvve-i maneviyeyi takviye eden zâtlara çok minnetdar ve çok müferrah  … onların böyle olacaklarını tahmin ederdim. Cenab-ı Hak onları muvaffak ve başkalara da hüsn-ü misal eylesin, âmîn!... (Şualar 310)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim ve hizmet-i Kur'aniyede ve imaniyede hâlis arkadaşlarım ve hak ve hakikat ve berzah ve âhiret yolunda ayrılmaz yoldaşlarım!
+# (bağlam, çevrilmez — başka yerde çevrildi): Biz birbirimizden ayrılmak zamanı yakın olması cihetiyle, sıkıntıdan neş'et eden gerginlikler ve kusurlar yüzünden "İhlas Risalesi … dahi bulunan bir nevi muvakkat enaniyet telakki ediyorum. Siz benim bu hüsn-ü zannımı inad ile kırmayınız, barışınız. (Şualar 345)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir zaman Küçük Isparta namını alan ve her yerden ziyade, geçen mes'elemizde hapis musibetini çeken İnebolu ve civarı kardeşlerimi … vetmek ve benim çok sevdiğim iki kardeşim -benim hatırım için- birbirini tenkid etmemek lâzım geliyor... (Emirdağ Lâhikası (I) 89)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu cildde az ve sair altı cild-i âherde masumların ve ihtiyar ümmilerin yazılarının tashihinde çok zahmet çektim; vakit müsaade et … i ondaki iman-ı tahkikî ilimleri, başka ilimlere ve maariflere benzemez. Akıldan başka çok letaif-i insaniyenin kut ve nurlarıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu mecmuadaki risaleler, bu masum çocukların Risale-i Nur'dan ders aldıkları ve yazdıklarının bir kısmıdır. Onların bu zamand … bu hal gösteriyor ki; Risale-i Nur kökleşiyor. İnşâallah, daha hiçbir şey onu koparamıyacak, ensal-i âtiyede devam edecek gidecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aynen bu masum çocuk şakirdler gibi, Risale-i Nur'un cazibedar dairesine giren ümmi ihtiyarların dahi kırk-elli yaşından sonra Ris … i ondaki iman-ı tahkikî ilimleri, başka ilimlere ve maariflere benzemez. Akıldan başka çok letaif-i insaniyenin kut ve nurlarıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl: ⟦c1⟧Masumların ve ümmi ihtiyarların noksan yazılarında iki faide var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Teenni ve dikkatle okumağa mecbur etmektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# benzer birim: 23487
+@@27278
+O masumane ve hâlisane ve samimî ve tatlı dillerinden, derslerinden Risale-i Nur'un şirin ve derin mes'elelerini lezzetli bir hayretle dinlemek ve ders almaktır. (Emirdağ Lâhikası (I) 64)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşiniz
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@27279
+Risale-i Nur'un yüksek dersleri inceden inceye okunması gayet mühimdir
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim ve bu dünyada medar-ı tesellilerim ve hakikatın hizmetinde yorulmaz arkadaşlarım!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bugünlerde, kısmen müdafaatla zihnen meşguliyetimden teessüf ederken kalbe geldi ki: "O iştigal dahi ilmîdir; hakaik-i imaniyenin  … katlarının bir ma'kesi, bir âyinesi, bir hakikatlı tefsiri olan Nur Risalelerine de in'ikas etmiş bulunuyor. (Tarihçe-i Hayat 597)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# benzer birim: 6428 6429
+@@27281
+Üçüncü Keramet-i Kur'aniye: Bunların okunması dahi usanç vermiyor. Hususan ihtiyaç hissedilse, okundukça zevk alınıyor, usanılmıyor. (Mektubat 359)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Nur-u Muhammedîye ve sahabeye bakan dört sahife çok güzeldir. Âhirinde, Risale-i Nur'a ve dolayısıyla bize bakan kısımlar Hasan Fe …  ta'dil ediniz. Bu fütur zamanında ehemmiyetli bir kamçı-yı teşviktir, arkadaşlara gönderebilirsiniz... (Emirdağ Lâhikası (I) 112)
+# (bağlam, çevrilmez — başka yerde çevrildi): Kasemle itiraf ediyorum. Ben çekirdek gibi çürüdüm ve kurudum. Bütün kıymet ve hayat ve şeref o çekirdekten çıkan şecere-i Risale- … kad ettiğimden i'caz-ı Kur'anî hesabına izhar ederim. Bütün kıymet bir mu'cize-i Kur'aniye olan Risale-i Nur'dadır... (Şualar 749)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ehl-i dalaletin tarafgirleri, enaniyetten istifade edip, kardeşlerimi benden çekmek istiyorlar. Hakikaten insanda en tehlikeli dam … edilen eserler, mîrî malıdır; yani Kur'an-ı Hakîm'in tereşşuhatıdır. Hiç kimse, enesiyle onlara temellük edemez!... (Mektubat 424)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: اَلْخَيْرُ ف۪ى مَا اخْتَارَهُ اللّٰهُ [Meali: Allah'ın, kullarını sevk ettiği ve onlar için seçtiği her şeyde hayır vardır.]⟧ … udur, biz küçücük sıkıntılarımızı kinin gibi bir acı ilâç bilip sabır ve şükretmeliyiz, "Yâhu bu da geçer" demeliyiz. (Şualar 502)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Ehemmiyetli bir taraftan, ehemmiyetli ve manidar bir sual edilmiş. Bana sordular ki: "Sizin cem'iyet olmadığınız, üç mahkeme o cih … lde, Nurcularda öyle hârika bir alâka var ki hiçbir cem'iyette, hiçbir komitede yoktur. Bu müşkili halletmenizi isteriz." dediler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben de cevaben dedim ki: Evet Nurcular cem'iyet memiyet, hususan siyasî ve dünyevî ve menfî ve şahsî ve cemaatî menfaat için teşek … ağıtmak istiyorlar. İnşâallah bir halt edemezler. Belki Nur'un ve imanın fedailerini çoğaltmağa sebebiyet verecekler. (Şualar 520)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Dünkü suale benzer, kırk sene evvel olmuş bir sual ve cevabı size hikâye edeceğim. O eski zamanda, Eski Said'in talebeleri üstadla …  Bizden ellerine geçen onbeş mavzerimizi aldılar. Bir-iki ay sonra harb-i umumî patladı. Ben tüfeklerimi geri aldım. Her ne ise...
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu haller münasebetiyle benden sordular ki: "Dehşetli fedaileri bulunan Ermeni komitesi sizden korkuyorlar ki; siz Van'da ⟦c1⟧Erek Dağı'na çıktığınız zaman, fedailer sizden çekinip dağılıyorlar, başka yere gidiyorlar. Acaba sizde ne kuvvet var ki öyle oluyor?"
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben de cevaben diyordum: "Madem fâni dünya hayatı, küçücük ve menfî milliyetin muvakkat menfaati ve selâmeti için bu hârika fedakâ … yeye ve pek büyük İslâm milliyet-i kudsiyesinin müsbet menfaatlerine çalışan ve "Ecel birdir" itikad eden talebeler, o fedailerden
+# (bağlam, çevrilmez — başka yerde çevrildi): {Haşiye: Kardeşlerim namına âcizane diyorum ki: Lüzum olursa, inşâallah çok ileri geçeceğiz. Bizler dinde olduğu gibi, kahramanlık … ünü, milyonlar sene bir ömre ve milyarlar dindaşların selâmetine ve menfaatine tereddüdsüz, müftehirane feda ederler. (Şualar 521)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Nokta: ⟦c1⟧Sual: Madem Kur'an-ı Hakîm'in feyziyle ve nuruyla en mütemerrid ve müteannid dinsizleri ıslah ve irşad etmeye Kur'anın himmetine güveniyorsun. Hem bilfiil de yapıyorsun. Neden senin yakınında bulunan bu mütecavizleri çağırıp irşad etmiyorsun?
+@@27288
+Elcevab: Usûl-ü şeriatın kaide-i mühimmesindendir:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani: "Bilerek zarara razı olana şefkat edip lehinde bakılmaz." İşte ben çendan Kur'an-ı Hakîm'in kuvvetine istinaden dava ediyoru … alarına mübadele eder derecede münafıklığa girmiş insan suretindeki yılanlara hakaiki söylemek; hakaike karşı bir hürmetsizliktir.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: كَتَعْل۪يقِ الدُّرَرِ ف۪ٓى اَعْنَاقِ الْبَقَرِ [Meali: Öküzün boynuna inci takmak gibi.]⟧ / darb-ı meseli gibi oluyor. Çünki  … lerek, hakikatları zındıka dalaletlerine karşı çürütmek istiyorlar. Böyleler, yılan gibi zehirden lezzet alıyorlar. (Mektubat 362)
+# (bağlam, çevrilmez — başka yerde çevrildi): İnadın gözü, meleği şeytan görür
+# (bağlam, çevrilmez — başka yerde çevrildi): İnadın işi budur: Şeytan yardım ederse birisine "melek" der, rahmeti de okutur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Muhalif tarafında eğer meleği görse; libasını değişmiş, onu şeytan zanneder, adavet lanet eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hakkı bulduktan sonra ehak için ihtilafı çıkarma
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey talib-i hakikat, madem hakta ittifak, ehakta ihtilaftır. Bazan hak, ehaktan ehaktır. Hem de olur hasen, ahsenden ahsen.
+# (bağlam, çevrilmez — başka yerde çevrildi): İslâmiyet, selm ve müsalemettir; dâhilde niza ve husumet istemez
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey Âlem-i İslâmî! Hayatın ittihadda. Ger ittihad istersen düsturun bu olmalı:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Hüvel Hakku" yerine "Hüve Hakkun" olmalı. "Hüvel Hasen" yerine "Hüvel Ahsen" olmalı...
+# (bağlam, çevrilmez — başka yerde çevrildi): Her müslim kendi meslek, mezhebine demeli: "İşte bu haktır, başkasına ilişmem. Başkaları güzelse, benim en güzelidir."
+# (bağlam, çevrilmez — başka yerde çevrildi): Dememeli: "Budur hak, başkaları battaldır." Ya "Yalnız benimkidir güzeli; başkaları yanlıştır, hem çirkindir."
+# (bağlam, çevrilmez — başka yerde çevrildi): Zihniyet-i inhisar, hubb-u nefisten geliyor, sonra maraz oluyor, niza ondan çıkıyor. ⟦c1⟧Derd ile dermanlar
+# (bağlam, çevrilmez — başka yerde çevrildi): Zihniyet-i inhisar, hubb-u nefisten geliyor, sonra maraz oluyor, niza ondan çıkıyor. ⟦c1⟧Derd ile dermanlar Taaddüdü hak olur, hak da taaddüd eder. Hacat ve ağdiyenin tenevvüü hak olur, hak da tenevvü eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İstidad, terbiyeler, tekessürü hak olur, hak da tekessür eder. Bir madde-i vâhide, hem zehir ve hem panzehir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İki mizaca göre mesail-i fer'îde hakikat sabit değil, izafî ve mürekkeb, mükellefîn mizaclar
+# (bağlam, çevrilmez — başka yerde çevrildi): Ona bir hisse verip, ona göre ederek tahakkuk ve terekküb, her mezhebin sahibi mühmel mutlak hükmeder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Mezhebinin hududu tayinini bırakır temayül-ü mizaca; taassub-u mezhebî tamime sebeb olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Tamimin iltizamı sebeb olur nizaa. İslâmiyet'ten evvel tabakat-ı beşerde derin uçurumlar,
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem tebaüd-ü acibi istedi bir vakitte taaddüd-ü enbiya, tenevvü-ü şerâyi', müteaddid mezhebler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşerde bir inkılab İslâmiyet yaptırdı, beşer tekarüb etti, Şer' etti ittihad, vâhid oldu Peygamber.
+# benzer birim: 3768
+@@27290
+Seviye bir olmadı; mezheb taaddüd etti. Terbiye-i vâhide kâfi geldiği zaman, ittihad eder mezhebler... (Sözler 718)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık, sebatkâr, muhlis kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem maddî hem manevî, hem nefsim hem benimle temas edenler gayet ehemmiyetli benden sual ediyorlar ki: "Neden herkese ⟦c1⟧muhalif  … -i Nur şakirdlerinin hasları müttefik oldukları ve senden kabul ettikleri büyük makamları kabul etmiyorsun? Şiddetle çekiniyorsun?
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab: ⟦c1⟧Bu zamanda ehl-i iman öyle bir hakikata muhtaçtırlar ki; kâinatta hiçbir şeye âlet ve tâbi' ve basamak olamaz ve hiçb … hakikatlarını ders versin. Umum ehl-i imanın bin seneden beri teraküm etmiş dalaletlerin hücumuna karşı imanları muhafaza edilsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu nokta içindir ki, dâhilî ve haricî yardımcılara ve ehemmiyetli kuvvetlerine, ⟦c1⟧Risale-i Nur ehemmiyet vermiyor, onları a …  bâkiyeden başka hiçbir şeye âlet olmadığından, fevkalâde kuvveti ve hakikatı, hücum eden şübheleri ve tereddüdleri izale eylesin.
+# (bağlam, çevrilmez — başka yerde çevrildi): "Amma manevî ve makbul ve zararsız ve bütün ehl-i iman ve hakikatın istedikleri nuranî makamlar ve uhrevî rütbelerden, hâlis karde … viyetle, belki şiddet ve hiddetle ve o makamı sana veren kardeşlerinin hatırını kırmakla o rütbelerden ve makamlardan kaçıyorsun?"
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab: Nasılki ehl-i hamiyet bir insan, dostların hayatını kurtarmak için kendini feda eder; öyle de ehl-i imanın hayat-ı ebediy … amları, belki hakikî hayat-ı ebediyenin makamlarını dahi feda etmeye, Risale-i Nur'dan aldığım ders-i şefkat cihetiyle terkederim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Nasılki ehl-i hamiyet bir insan, dostların hayatını kurtarmak için kendini feda eder; öyle de ehl-i imanın hayat-ı ebediyelerini t … ıp, neşrettiği hakikatlar dahi tereddüdler ile revacı zedelenir. Şahsa, makama faidesi bir ise, revaçsızlıkla umuma zararı bindir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl: Hakikat-ı ihlas, benim için şan ü şerefe ve maddî ve manevî rütbelere vesile olabilen şeylerden beni men'ediyor. Hizmet-i … r diye, dedim: "Yâ Rabbi, bunu ıslah et veya cezasını ver. Fakat böyle kerametvari bir surette olmasın." (Emirdağ Lâhikası (I) 74)
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu yaz mevsimi, gaflet zamanı ve derd-i maişet meşgalesi hengâmı ve şuhur-u selâsenin çok sevablı ibadet vakti ve zemin yüzündeki  … tanet ve vazife-i nuriye-i kudsiyede bir sebat olmazsa, Risale-i Nur'un hizmeti zararına bir atalet, bir fütur ve tevakkuf başlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz kardeşlerim, siz kat'î biliniz ki: Risale-i Nur ve şakirdlerinin meşgul oldukları vazife, rûy-i zemindeki bütün muazzam mesai …  bakıp, vazife-i bâkiyenizde fütur getirmeyiniz. Meyve'nin Dördüncü Mes'elesini çok defa okuyunuz, kuvve-i maneviyeniz kırılmasın.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet ehl-i dünyanın bütün muazzam mes'eleleri, fâni hayatta zalimane olan düstur-u cidal dairesinde gaddarane, merhametsiz ve muka … iyelerine birer vesile olduğunu, iki kerre iki dört eder derecesinde kat'î isbat etmektedir. Şimdiye kadar o hakikatı göstermişiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl: ⟦c1⟧Ehl-i dalalet, muvakkat hayata karşı mücadele ediyorlar. Bizler, ölüme karşı nur-u Kur'an ile cidaldeyiz. Onların en  … lan / ⟦A2: اَلرَّاض۪ى بِالضَّرَرِ لَا يُنْظَرُ لَهُ [Meali: Şerî bir kaidedir. "Zarara kendi rızasıyla girene merhamet edilmez."]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani: "Başkasının dalaleti sizin hidayetinize zarar etmez. Sizler lüzumsuz onların dalaletleriyle meşgul olmazsanız." Düsturun man … elimizde nur var; topuz yoktur. Biz tecavüz edemeyiz. Bize tecavüz edilse, nur gösteririz. Vaziyetimiz bir nevi nuranî müdafaadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem bu âyet ve bu düstur bizi, zarara bilerek razı olanlara acımaktan men'ediyor; biz de bütün kuvvetimiz ve merakımızla vaktimi … ur. Biz tecavüz edemeyiz. Bize tecavüz edilse, nur gösteririz. Vaziyetimiz bir nevi nuranî müdafaadır... (Emirdağ Lâhikası (I) 43)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bunu kat'iyyen ilân ediyorum ki: Risale-i Nur, Kur'anın malıdır. Benim ne ⟦c1⟧haddim var ki, sahib olayım; tâ ki kusurlarım on …  ve hodfüruşluk etmemektir. Kendimizi değil, Risale-i Nur'un şahs-ı manevîsini ehl-i imana gösteriyoruz. (Emirdağ Lâhikası (I) 49)
+# benzer birim: 18513
+@@27295
+Kendimizi satmak ve beğendirmek ve temeddüh etmek, hodfüruşluk etmek ise; Risale-i Nur'un ehemmiyetli bir esası olan ihlas sırrını bozmaktır... (Emirdağ Lâhikası (I) 52)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Hapse giren Nur talebeleri birbirinin hallerinden, seciyelerinden, ihlas ve fedakârlıklarından ders almalarıyla beraber, Nurlar hi … e hâlis hizmetler, gözleriyle gördüklerinden, tam ihlasa muvaffak ⟦c2⟧olurlar, daha cüz'î ve hususî menfaatlere tenezzül etmezler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Medrese-i Yusufiyede çok emarelerle her sıkıntı ve zahmetin on, belki yüz misli maddî ve manevî faideler ve güzel neticeler v … , gözleriyle ⟦c1⟧gördüklerinden, tam ihlasa muvaffak olurlar, daha cüz'î ve hususî menfaatlere tenezzül etmezler... (Lem'alar 267)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hattâ ben, fakir ve muhtaç olduğum ve zâhid ve sofi ve riyazetçi olmadığım ve büyük bir şeref ve haysiyet ve hanedanlık haysiyetin … n o halet-i ruhiye bize ihsan edilmişti. Yoksa düşmanlarım, o cihetten büyük bir darbe indirecektiler... (Emirdağ Lâhikası (I) 55)
+# (bağlam, çevrilmez — başka yerde çevrildi): İmam-ı A'zam gibi eazım-ı müçtehidîn hapis çekmiş ve İmam-ı Ahmed İbn-i Hanbel gibi bir mücahid-i ekbere, Kur'anın bir tek mes'ele … atları için pek büyük sevab ve kazanç aldığınız halde, pek az zahmet çektiğinize binler teşekkür etmek borcunuzdur. (Lem'alar 265)
+# (bağlam, çevrilmez — başka yerde çevrildi): Kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Her ihtimale karşı bu sabah ihtar edilen bir mes'eleyi beyan etmek lâzım geldi. ⟦c1⟧Bizim, Kur'andan aldığımız hakikatlar; güneş,  … akiler çıkartılır. Bunlara karşı vahdetimizi, tesanüdümüzü muhafaza edip onlar ile uğraşmamak lâzımdır, münakaşa etmemek gerektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem belki karşımıza aldanmış veya aldatılmış bazı hocalar ve şeyhler ve zahirde ⟦c1⟧müttakiler çıkartılır. Bunlara karşı vahdetimizi, tesanüdümüzü muhafaza edip onlar ile uğraşmamak lâzımdır, münakaşa etmemek gerektir. (Şualar 315)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Sâniyen: O vaiz ve âlim zâta benim tarafımdan selâm söyleyiniz. Benim şahsıma olan tenkidini, itirazını başım üstüne kabul ediyoru …  noktaları medar-ı münakaşa etmemeyi; hem bu acib zaman, hem mesleğimiz, hem kudsî hizmetimiz iktiza ediyor. (Tarihçe-i Hayat 313)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): "Meyve"nin mes'elelerinin tekmil edilmesine meydan vermeyen manilerin zevali ile inşâallah yine başlanacak ki; birisi, soğuk; biri …  ile zulmen hapse atılır. Fakat gizli bir cinayetine binaen, kader dahi hapsine hüküm verir, aynı zulm-ü beşer içinde adalet eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Biri de hakikattır ki; Kader-i İlahî ona göre hükmeder, o aynı hâdisede beşer zulmünün altında adalet eder. Meselâ bir adam, yapma … sızlardan; ve hâlis muhlisler, benlik ve menfaatini bırakmayanlardan ayrılmak için bu şiddetli imtihana girmemizin iki sebebi var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi: Ehl-i dünya ve siyasetin evhamlarına dokunan kuvvetli bir tesanüd ve ihlasla ⟦c1⟧fevkalâde hizmet-i diniyedir; zulm-ü beşer buna baktı.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi: Herkes kendi başına bu kudsî hizmete tam ihlas ve tam tesanüd ile tam liyakat göstermediğimizden, kader dahi buna baktı. … ul oluyorlar; öyle de: Bu derece zarurete giren sıkıntılı hayatımız; yarasıyla kalb ve ruhumuzu kendiyle meşgul eder. (Şualar 300)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un parlak fütuhatını müteşekkirane temaşa etmek ve sevabdarane, mücahidane, bir nevi kumandan hizmetinde bulunmaktan  … anın bu uhrevî ve güzel yüzünde gözünü kapamak ve eceli ve mevti ferahla karşılamağa tam kabul etmesidir. (Kastamonu Lâhikası 261)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): [Hem manevî, hem maddî birkaç cihette sorulan bir suale mecburiyet tahtında bir cevabdır.]
+# (bağlam, çevrilmez — başka yerde çevrildi): Sual:
+# (bağlam, çevrilmez — başka yerde çevrildi): Neden ne dâhilde, ne hariçte bulunan cereyanlara ve bilhâssa siyasetli cemaatlara hiçbir alâka peyda etmiyorsun? Ve Risale-i Nur v …  adam Risale-i ⟦c1⟧Nur dairesine girip parlak hakikatlarını neşredeceklerdi; hem bu kadar sebebsiz sıkıntılara hedef olmayacaktın!
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu alâkasızlık ve içtinabın en ehemmiyetli sebebi: Mesleğimizin esası olan "ihlas" bizi men'ediyor. Çünki bu gaflet zamanında, hus … mek, dinini dünyaya âlet etmemek müşkilleşmiş. En iyi çare, cereyanların kuvveti yerine, inayet ve tevfik-i İlahiyeye dayanmaktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İçtinabımızın çok sebeblerinden bir sebebi de; Risale-i Nur'un dört esasından birisi olan "şefkat etmek", zulüm ve zarar etmemekti …  وَ لَا تَزِرُ وَازِرَةٌ وِزْرَ اُخْرٰى [Meali: Enâm Sûresi, 6:164; İsrâ Sûresi, 17:15; Fâtır Sûresi, 35:18; Zümer Sûresi, 39:7.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani "Birisinin hatasıyla, başkası veya akrabası hatakâr olmaz; cezaya müstehak olmaz" olan düstur-u irade-i İlahiyeye karşı, bu z …  pederlerine tâbi' ve alâkadar olmasından, cihad darbesinde ⟦c2⟧o masumlar memluk ve esir olabilirler... (Emirdağ Lâhikası (I) 38)
+@@27306
+Cerbezenin tavr-ı acibi; zaman ve mekânda müteferrik şeyleri toplar, bir yapar. O siyah perde ile her şeyi temaşa eder. Hakikaten cerbeze, enva'ıyla garaibin makinesidir. (Münazarat 35)
+@@27307
+Bazılarının altında büyük fenalıkları varsa da, hücum edilmemek gerektir. Zira çok fenalık vardır ki; iyilik perdesi altında kaldıkça ve perde yırtılmadıkça ve ondan tegafül edildikçe, mahdud ve mahsur kaldığı gibi, sahibi de perde-i hicab ve hayâ altında kendisinin ıslahına çalışır. Lâkin vakta ki perde yırtılsa, hayâ atılır; hücum gösterilse, fenalık fena tevessü' eder... (Münazarat 42)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey üçyüz seneden sonraki yüksek asrın arkasında gizlenmiş ve sâkitane Nur'un sözünü dinleyen ve bir nazar-ı hafî-i gaybî ile bizi  … ekliyoruz ki: Mazi kıt'asına geçmek için geldiğiniz vakit, mezarımıza uğrayınız; o bahar hediyelerinden birkaç tanesini medresemin
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye-1): ⟦c1⟧Medreset-üz Zehra'nın Van'daki nümunesi olan ve vefat eden Horhor Medresesi'nin mezar taşı hükmünde bulunan Van K … pıcıya tenbih edeceğiz; bizi çağırınız. Mezarımızdan / ⟦A1: هَن۪يئًا لَكُمْ [Meali: Size âfiyet olsun!]⟧ / sadâsını işiteceksiniz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu zamanın memesinden bizimle süt emen ve gözleri arkada maziye bakan ve tasavvuratları kendileri gibi hakikatsız ve ayrılmış olan … r şu kitabın hakaikını hayal tevehhüm etsinler. Zira ben biliyorum ki; şu kitabın mesaili hakikat olarak sizde tahakkuk edecektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey muhatablarım! Ben çok bağırıyorum. Zira asr-ı sâlis-i aşrın (yani onüçüncü asrın) minaresinin başında durmuşum, sureten medenî  … çekiliniz; ta ki, hakikat-ı İslâmiyeyi hakkıyla kâinat üzerinde temevvücsâz edecek olan nesl-i cedid gelsin!... ⟦c3⟧(Münazarat 49)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Bugün, büyük ve merhum kardeşim Molla Abdullah ile Hazret-i Ziyaeddin hakkındaki malûmunuz muhavereyi tahattur ettim. Sonra sizi d … e sıkıntılı vakara mecburiyet hisseder. İşte hadsiz şükür olsun ki, bizler böyle soğuk tekellüflere muhtaç olmuyoruz. (Şualar 307)
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem biz kadere teslim olup, bu sıkıntıları / ⟦A1: خَيْرُ اْلاُمُورِ اَحْمَزُهَا [Meali: "İşlerin en hayırlısı zorlu olanıdır." e … z bu sıkıntılı haller ile müftehirane, müteşekkirane bir mücahede-i maneviye yapıyoruz diye şekva etmemek lâzımdır... (Şualar 312)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem o zât, hem sizler biliniz ki: Ben, Risale-i Nur'un bir hizmetkârıyım ve o dükkânın bir dellâlıyım. O ise (Risale-i Nur), Arş-ı … at, ona sirayet edemez. Benim yırtık dellâllık elbisem, onun bâki elmaslarının kıymetini tenzil edemez... (Kastamonu Lâhikası 247)
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey âhiret dostlarım! Benim Kur'ana hizmetkârlığımdan teberri edip kaçmayınız. Çünki inşâallah benden size zarar gelmez. Eğer faraz … lamazsınız.. o hal ile, musibete ve tokata daha ziyade istihkak kesbedersiniz. Hem ne var ki, evhama düşüyorsunuz?...(Mektubat 70)
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem ben garibim ve gurbetteyim ve gurbete gideceğim; acaba şu misafirhanedeki vazifem bitmiş midir? Tâ ki sizleri ve Sözler'i te … ldi. Onun için sizden sormuştum ki: "Acaba yazılan Sözler kâfi midir, noksanı var mı? Yani: Vazifem bitmiş midir?... (Mektubat 26)
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer korkunuz mesleğimden ve Kur'ana ait dellâllığımdan ve kuvve-i maneviye-i imaniyeden ise; ellibin nefer değil, yanlışsınız! Me … an bütün Avrupa toplansa, Allah'ın tevfikiyle beni o mesleğimin bir mes'elesinden geri çeviremezler; inşâallah mağlub edemezler!..
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem böyledir, ben sizin dünyanıza karışmıyorum, siz de benim âhiretime karışmayınız! Karışsanız da beyhudedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Takdir-i Huda, kuvvet-i bâzu ile dönmez
+# benzer birim: 4832
+@@27315
+Bir şem'a ki, Mevlâ yaka, üflemekle sönmez. (Mektubat 72)
+# (bağlam, çevrilmez — başka yerde çevrildi): Din bir imtihandır. Teklif-i İlahî bir tecrübedir. Tâ, ⟦c1⟧ervah-ı âliye ile ervah-ı safile, müsabaka meydanında ⟦c2⟧birbirinden a …  girecek. O zaman herkes ister istemez tasdik edecek. Müsabaka olmaz, imtihan fevt olur. Kömür gibi bir ruh ile elmas gibi bir ruh
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem Kur'an, bu dâr-ı imtihanda bir tecrübe suretinde, bir müsabaka meydanında beşerin tekemmülü için nâzil olmuştur. Elbette şu  … mez tasdik edecek. Müsabaka olmaz, imtihan fevt olur. Kömür gibi bir ruh ile elmas gibi bir ruh beraber kalacaklar... (Sözler 266)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'un erkânlarının haksız itirazlara karşı haklı fakat zararlı hiddetlerinden kurtarmak lüzumuna binaen; ve ehl-i ilhadı … zmuyor; kendini mazur biliyor, ondan niza çıkıyor. Ehl-i hak zarar eder, ehl-i dalalet istifade ediyor... (Kastamonu Lâhikası 196)
+# benzer birim: 23086
+@@27318
+Bir şahsın tehevvüsü için büyük bir daire-i muhita hareket-i mühimmesinden durdurulmaz... (Kastamonu Lâhikası 220)
+@@27319
+Tedenninin mühim bir sebebi: Bazı rüesa ile haksız olarak millete fedakârlık iddia eden sahtekâr hamiyetfüruşlar veya velayeti dava eden ehliyetsiz bazı müteşeyyihlerdir... (Münazarat 55)
+# (bağlam, çevrilmez — başka yerde çevrildi): Yol ikidir: Ya sükût etmektir. Çünki söylenilen her sözün doğru olması lâzımdır. Veya sıdktır. Çünki İslâmiyetin esası, sıdktır. İ … ren sıdktır. Muhammed-i Hâşimî Aleyhissalâtü Vesselâm'ı meratib-i beşeriyenin en yükseğine çıkaran, sıdktır...(İşarat-ül İ'caz 82)
+# (bağlam, çevrilmez — başka yerde çevrildi): S- Herşeyden evvel bize lâzım olan nedir?
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Doğruluk.
+# (bağlam, çevrilmez — başka yerde çevrildi): S- Daha?
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Yalan söylememek.
+# (bağlam, çevrilmez — başka yerde çevrildi): S- Sonra?
+@@27321
+C- Sıdk, ihlas, sadakat, sebat, tesanüd... ⟦c1⟧(Münazarat 57)
+@@27322
+S- Şimdiki şeyhlerden ne istersin?
+@@27323
+C- Daima onların demdemelerinin mevzuu olan ihlası; hem de tekke denilen manevîleşmiş kışlalarda, tarîkat denilen ruhanîleşmiş askerlikte ona murabıt oldukları cihad-ı ekberi ve terk-i iltizam-ı nefsi; hem de onların şiarı olan, zühdün manası olan terk-i menafi'-i şahsiyeyi; hem de daima iddiasında bulundukları ve mizac-ı İslâmiyetin mayesi olan muhabbeti isterim... Yahut inad, gıybet ve tarafdarlığı mabeynlerinden kaldırsınlar. (Münazarat 75)
+@@27324
+Eğer mesleği tenkis-i gayr ile meziyetini izhar ve husumet-i gayr ile muhabbetini telkin ve inşikak-ı asâyı istilzam eden hiss-i taraftarlık ve meyelan-ı gıybeti intac eden kendine muhabbeti, başkasına olan husumete mütevakkıf gösterilse; o bir müteşeyyih-i müteevviğdir, bir zi'b-i mütegannimdir. Din ile, dünyanın saydına gider. Ya bir lezzet-i menhuse veya bir içtihad-ı hata onu aldatmış, o da kendisini iyi zannedip büyük meşayihe ve zevat-ı mübarekeye sû'-i zan yolunu açmıştır!. (Münazarat 77)
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur, bu mübarek vatanın manevî bir halaskârı olmak cihetiyle; şimdi iki ⟦c1⟧dehşetli manevî belayı def'etmek için matbuat âlemi ile tezahüre başlamak, ders vermek zamanı geldi veya gelecek gibidir zannederim.
+# (bağlam, çevrilmez — başka yerde çevrildi): O dehşetli beladan birisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hristiyan dinini mağlub eden ve anarşiliği yetiştiren şimalde çıkan dehşetli dinsizlik cereyanı, bu vatanı manevî istilasına karşı … ine karşı pek şiddetli itiraz ve ittihamlarını izale etmek için matbuat lisanıyla konuşmak lâzım gelmiş diye kalbime ihtar edildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hristiyan dinini mağlub eden ve anarşiliği yetiştiren şimalde çıkan dehşetli dinsizlik cereyanı, bu vatanı manevî istilasına karşı … i ilim ve imansa, dost olsunlar. "Biz size ilişmiyoruz, siz de bize ilişmeyiniz. Biz ehl-i imanla kardeşiz." deyip yatıştırsınlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Acaba bu yirmi sene zarfında iman-ı tahkikîyi pek kuvvetli bir surette bu vatanda neşreden Risale-i Nur olmasaydı, ⟦c1⟧bu dehşetli … i ilim ve imansa, dost olsunlar. "Biz size ilişmiyoruz, siz de bize ilişmeyiniz. Biz ehl-i imanla kardeşiz." deyip yatıştırsınlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sâniyen:
+# (bağlam, çevrilmez — başka yerde çevrildi): Mübareklerin pehlivanı hem Abdurrahman, hem Lütfü, hem Büyük Hâfız Ali manalarını taşıyan büyük ruhlu Küçük Ali kardeşimiz bir sua … i tahşidatı ne içindir? Bir âmî mü'minin imanı büyük bir velinin imanı ⟦c1⟧gibidir, diye eski hocalar bize ders vermişler?" diyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Başta Âyet-ül Kübra meratib-i imaniye bahislerinde ve âhire yakın müceddid-i elf-i sâni İmam-ı Rabbanî beyanı ve hükmü ki: "Bütün  …  eden Risale-i Nur parçalarının izahatı, büyük ruhlu Küçük Ali'nin mektubuna öyle bir cevabdır ki, bize hiçbir ihtiyaç bırakmıyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Cihet: İman, yalnız icmalî ve taklidî bir tasdike münhasır değil. Bir çekirdekten, tâ büyük hurma ağacına kadar ve ⟦c1⟧elde … yenin en büyüğü imandır ve iman-ı tahkikîden gelen tafsilli ve bürhanlı marifet-i kudsiyedir" diye ehl-i hakikat ittifak etmişler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet iman-ı taklidî, çabuk şübhelere mağlub olur. Ondan çok kuvvetli ve çok geniş olan iman-ı tahkikîde pek çok meratib var. O mer … rtebesi, çok bürhanlarının kuvvetleriyle binler şübhelere karşı dayanır. Halbuki taklidî iman bir şübheye karşı bazan mağlub olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem iman-ı tahkikînin bir mertebesi de aynelyakîn derecesidir ki, pek çok mertebeleri var. Belki esma-i İlahiye adedince tezahür d … n hafî zikre verdiği büyük ehemmiyet, bu nevi tefekküre yetişmek içindir. ⟦c6⟧Umum kardeşlerime birer birer selâm ve dua ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem iman-ı tahkikînin bir mertebesi de aynelyakîn derecesidir ki, pek çok mertebeleri var. Belki esma-i İlahiye adedince tezahür d … n hafî zikre verdiği büyük ehemmiyet, bu nevi tefekküre yetişmek içindir. ⟦c6⟧Umum kardeşlerime birer birer selâm ve dua ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Risale-i Nur bu câmi' ve küllî ve yüksek marifet caddesini tefsir edip, bin seneden beri Kur'an aleyhine ve İslâmiyet ve insa … hayırlı olur." Hattâ Nakşîlerin hafî zikre verdiği büyük ehemmiyet, bu nevi tefekküre yetişmek içindir. (Emirdağ Lâhikası (I) 102)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zamanda gayet kuvvetli ve hakikatlı milyonlarla fedakârları bulunan meşrebler, meslekler, tarîkatlar, bu dehşetli dalalet hücum … atlik risale olan Otuzuncu ⟦c1⟧Söz'ü ne ben ve ne de en müdakkik dindar feylesoflar altı günde o tahkikatı yapamazlar ve hâkeza...
+# (bağlam, çevrilmez — başka yerde çevrildi): Demek biz müflis olduğumuz halde, gayet zengin bir mücevherat dükkânının dellâlı ve bir hizmetçisi olmuşuz. Cenab-ı Hak fazl u ker … sane, muhlisane bizi ve umum Risale-i Nur talebelerini daim ve muvaffak eylesin. Âmîn bihürmeti Seyyid-il Mürselîn... (Şualar 683)
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· Otuzbeş senedir ki siyaseti bırakmıştım ve Nurculara da bırakınız diyordum. Sebebi, siyaset, ihlası kırar. Fakat şimdi hissettim ki; bazı münafıklar dindarları perde yapıp dini siyasete âlet; sonra da siyaseti  … amını alan ve İttihad-ı İslâm içinde bulunan kardeşlerimiz yanlış basmamak için bazı şeyleri söylemek isterdim. Fakat Risale-i Nur, benim bedelime konuşuyor dedim, yine yüzümü çevirdim. (Beyanat ve Tenvirler 7)
+· ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+· Kardeşiniz

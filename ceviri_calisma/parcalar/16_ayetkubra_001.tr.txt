@@ -1,0 +1,638 @@
+# PARÇA 16_ayetkubra_001 — kitap: ayetkubra
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@26041
+ÂYET-ÜL KÜBRA
+# (bağlam, çevrilmez — başka yerde çevrildi): Müellifi
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedîüzzaman Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@26042
+Bu risalenin zeyliyle beraber beşyüz nüshasını on sene evvel Denizli Ağır Ceza Mahkemesi'yle Ankara Ağır Ceza Mahkemesi tam iki sene tedkik ettikten sonra ittifaken beraetine ve bize iadesine karar vermeleri gösteriyor ki; bu eser şimdiki dehşetli tahribata karşı bir hakikat-ı Kur'aniye ve bir sedd-i a'zamdır. Onun için bu mübarek şehrin adliyesine ve makam-ı vilayete ve emniyet dairesine takdim ediyoruz. Münasib görürlerse yeni harfle neşredilsin ki, hariçten gelen manevî tehlikelerden vatandaşları kurtarmağa bir vesile olsun.
+@@26043
+Bu defa bu risaleyi dikkatle mütalaa ettim. Elhak bu risalenin İmam-ı Ali'nin (R.A.) ve evliyanın gaybî işaretleriyle makbuliyetine imza basmalarına tam lâyık bulunduğunu aynelyakîn derecesinde bildim ve şimdiki sıkıntımız yüz derece ziyade olsa da yine ucuzdur. Gam ve keder ve şekva ile değil, ferah ve sabır ve şükür ile karşılamak lâzımdır dedim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@26044
+NOT:
+@@26045
+Bu sahife, teksir makinesi ile çoğaltılmış eski yazı aslından aynen alındı. İlk satırdaki ”beşyüz nüsha" ve "on sene evvel" kayıtları ona mahsustur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Mühim bir ihtar ve bir ifade-i meram
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu ehemmiyetli risalenin, herkes herbir mes'elesini anlamaz. Fakat hissesiz de kalmaz. Büyük bir bahçeye giren bir kimsenin, o bah …  elleri yetişmez. Fakat, eline girdiği mikdar yeter. O bahçe yalnız onun için değil, belki elleri uzun olanların hisseleri de var.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu risalenin fehmini işkal eden beş sebeb var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben kendi müşahedatımı kendi fehmime göre ve kendim için yazdım. Sair kitablar gibi başkalarının fehmine ve telakkisine göre yazmadım.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): İsm-i A'zam cilvesiyle tevhid-i hakikî a'zamî bir surette yazıldığından, mes'eleleri hem gayet geniş, hem gayet derin ve bazan çok uzun olduğundan, herkes birden ihata edemez.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Herbir mes'ele büyük ve uzun bir hakikat olması sebebiyle, hakikatı parçalamamak için bazan bir sahife veya bir yaprak bir tek cümle olur. Bir tek delil hükmünde çok mukaddemat bulunur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ekser mes'elelerinin her birisinin pek çok delilleri ve hüccetleri bulunduğundan; bazan on, bazan yirmi delili bir tek bürhan yapmak cihetiyle mes'ele uzunlaşır; kısa fehimler kavramaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ben Ramazanın feyziyle bu risalenin nurlarına mazhar olmaklığımla beraber, birkaç cihette halim perişan ve birkaç hastalıkla vücud … et aldı. Hem Arabî fıkralar içine çok girdi. Hattâ Birinci Makam baştan başa Arabî olduğundan içinden çıkarıldı, müstakil yazıldı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Medar-ı kusur ve işkal olan bu beş sebeble beraber, bu risalenin öyle bir ehemmiyeti ⟦c1⟧var ki; İmam-ı Ali (R.A.) keramat-ı gaybi …  "Âyet-i Kübra" ve "Asâ-yı Musa" namlarını vermiş. Risale-i Nur'un risaleleri içinde buna hususî bakıp, nazar-ı dikkati celbetmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): {(1): Evet İmam-ı Ali'nin (R.A) Âyet-ül Kübra hakkında verdiği haberi, tam tamına Denizli hâdisesi tasdik etti. Çünki bu risalenin … ِنّ۪ى مِنَ الْفَجَتْ [Meali: Ey Mevlâm! Âyetü'l-Kübrâ hürmetine, beni tüm sıkıntılardan kurtar.]⟧ / duasının kabulünü isbat etti.}
+# (bağlam, çevrilmez — başka yerde çevrildi): "El-Âyet-ül Kübra"nın bir hakikî tefsiri olan bu Âyet-ül Kübra Risalesi, Hazret-i İmam'ın (R.A.) tabirince, "Asâ-yı Musa" namında "Yedinci Şua" kitabıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu "Yedinci Şua" bir mukaddime ve iki makamdır. Mukaddimesi dört mes'ele-i mühimmeyi; Birinci Makamı, Âyet-i Kübra'nın tefsirinden Arabî kısmını; İkinci Makamı, onun bürhanlarını ve tercümesini ve mealini beyan ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu gelen mukaddime lüzumundan fazla izah edilmekle beraber, bir derece uzun olması ihtiyarsız olmuştur. Demek ihtiyaç var ki, öyle yazdırıldı. Belki de bir kısım insanlar bu uzunu kısa görürler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Mukaddeme
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu âyet-i uzmanın sırrıyla, insanın bu dünyaya gönderilmesinin hikmeti ve gayesi; Hâlık-ı Kâinat'ı tanımak ve ona iman edip ibadet … azife-i fıtratı ve farîza-i zimmeti, marifetullah ve iman-ı billahtır ve iz'an ve yakîn ile vücudunu ve vahdetini tasdik etmektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet fıtraten daimî bir hayat ve ebedî yaşamak isteyen ve hadsiz emelleri ve nihayetsiz elemleri bulunan bîçare insana, elbette o  … h ve marifetullah ve vesilelerinden başka olan şeyler ve kemalâtlar, o insana nisbeten aşağıdır. Belki, çoğunun kıymetleri yoktur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'da bu hakikat kuvvetli bürhanlarla isbat edildiğinden, bu hakikatı Risale-i Nur'a havale ederek, yalnız o yakîn-i imanîyi bu asırda sarsan ve tereddüd veren iki vartayı dört mes'ele içinde beyan ederiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci vartadan çare-i necat:
+# (bağlam, çevrilmez — başka yerde çevrildi): İki Mes'eledir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci mes'ele:
+# (bağlam, çevrilmez — başka yerde çevrildi): Otuzbirinci Mektub'un Onüçüncü Lem'asında tafsilen isbat edildiği gibi, umumî mes'elelerde isbata karşı nefyin kıymeti yoktur ve k … eselâ: Misalimizde olduğu gibi, biri dese: "Gökte ay vardır." Diğer arkadaşı parmağını oraya basar, ikisi birleşip kuvvetleşirler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Nefy ve inkârda ise, nefs-ül emre bakmaz ve bakamaz. Çünki, "Hususî olmayan ve has bir yere bakmayan bir nefy isbat edilmez" meşhu … ramak ve göstermek, belki geçmiş zamanların her tarafını dahi görmek lâzım geliyor. Sonra "Yoktur, vuku bulmamıştır" diyebilirsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem nefy ve inkâr edenler nefs-ül emre bakmazlar; belki kendi nefislerine ve akıllarına ve gözlerine bakıp hükmediyorlar. Elbett … mez. Eğer dese, hususan umum kâinata bakan iman mes'elelerinde dünya kadar büyük bir yalan olur ki, doğru diyemez ve doğrultulmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+# (bağlam, çevrilmez — başka yerde çevrildi): İsbatta netice birdir, vâhiddir, tesanüd olur. Nefiyde ise, bir değildir, müteaddiddir. Ya "yanımda ve nazarımda" veya "itikadımda" gibi kayıdların herkese göre taaddüdü ile neticeler dahi taaddüd eder, daha tesanüd olmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu hakikat noktasında imana karşı gelen kâfirlerin ve münkirlerin kesretinin ve zahiren çokluğunun kıymeti yoktur. Ve mü'mini … ihtar etmekle, lezzetli hayatını elîm elemlerle zehirliyor. İşte, iman ne kadar büyük bir nimet ve hayatın hayatı olduğunu anla!..
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci mes'ele:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir fennin veya bir san'atın medar-ı münakaşa olmuş bir mes'elesinde, o fennin ve o san'atın haricindeki adamlar ne kadar büyük ve … rşı gabileşen ve kabalaşan ve aklı gözüne inen en büyük bir feylesofun münkirane sözü, maneviyatta nazara alınmaz ve kıymetsizdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Acaba yerde iken arş-ı a'zamı temaşa eden, hârika bir dehâ-yı kudsî sahibi olan ve doksan sene maneviyatta terakki edip çalışan ve … ğulan feylesofların sözleri kaç para eder ve inkârları ve itirazları, gök gürültüsüne karşı sivrisineğin sesi gibi sönük olmaz mı?
+# (bağlam, çevrilmez — başka yerde çevrildi): Hakaik-i İslâmiyeye zıddiyet gösterip ⟦c1⟧mübareze eden küfrün mahiyeti bir inkârdır, bir cehildir, bir nefiydir. Sureten isbat ve … üm sayılabilir. Yoksa, irtikâbı çok kolay olan yalnız adem-i kabul ve inkâr ve adem-i tasdik ise cehl-i mutlaktır, hükümsüzlüktür.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl, / itikad-ı küfriye iki kısımdır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hakaik-i İslâmiyeye bakmıyor. Kendine mahsus yanlış bir tasdik ve bâtıl bir itikad ve hata bir kabuldür ve zalim bir hükümdür. Bu kısım bahsimizden hariçtir. O bize karışmaz, biz de ona karışmayız.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hakaik-i imaniyeye karşı çıkar, muaraza eder. Bu dahi iki kısımdır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Adem-i kabuldür. Yalnız isbatı tasdik etmemektir. Bu ise bir cehildir, bir ⟦c1⟧hükümsüzlüktür ve kolaydır. Bu da bahsimizden hariçtir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kabul-ü ademdir. Kalben, ademini tasdik etmektir. Bu kısım ise bir hükümdür, bir itikaddır, bir iltizamdır. Hem iltizamı için nefyini isbat etmeğe mecburdur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Nefiy dahi iki kısımdır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Has bir mevkide ve hususî bir cihette yoktur" der. Bu kısım ise isbat edilebilir. Bu kısım da bahsimizden hariçtir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci kısım ise:
+# (bağlam, çevrilmez — başka yerde çevrildi): Dünyaya ve kâinata ve âhirete ve asırlara bakan imanî ve kudsî ve âmm ve muhit olan mes'eleleri nefy ve inkâr etmektir. Bu nefiy i … a edecek ve âhireti görecek ve hadsiz zamanın her tarafını temaşa edecek bir nazar lâzımdır, tâ o gibi nefiyler isbat edilebilsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci varta ve çare-i necat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu dahi iki mes'eledir:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Azamet ve kibriya ve nihayetsizlik noktasında, ya gaflete veya masiyete ⟦c1⟧veya maddiyata dalmak sebebiyle darlaşan akıllar, azam … e, çok geniş ve derin ve ihatalı olan imanî mes'eleleri sığıştıramadıklarından, kendilerini küfre ve dalalete atarlar, boğulurlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer dikkatle kendi küfürlerinin içyüzüne ve dalaletlerinin mahiyetine bakabilseler, görecekler ki; imanda bulunan makul ve lâyık ve lâzım olan azamete karşı, yüz derece muhal ve imkânsızlık ve imtina o küfrün altında ve içindedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur yüzer mizan ve müvazenelerle, bu hakikatı "iki kerre iki dört eder" derecesinde kat'î isbat etmiş. Meselâ; Cenab-ı Ha … hurafatından ve zulmetli cehalatından kurtarıp kemal-i iz'an ve teslimiyetle selim kalblerde ve müstakim akıllarda yerleştirirler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet, ezan ve namaz gibi ekser şeair-i İslâmiyede kesretle / ⟦A1: اَللّهُ اَكْبَرُ ٭ اَللّهُ اَكْبَرُ ٭ اَللّهُ اَكْبَرُ ٭ اَللّهُ …  Alâuddin el-Hindî, Kenzü'l-Ummâl: 3:534.]⟧ / hadîs-i kudsînin fermanı, hem "Cevşen-ül Kebir" münacatının seksenaltıncı ukdesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: يَا مَنْ لَا مُلْكَ اِلَّا مُلْكَهُ ٭ يَا مَنْ لَا يُحْصِى الْعِبَادُ ثَنَٓائَهُ ٭ يَا مَنْ لَا تَصِفُ الْخَلَٓائِقُ جَلَالَه … n kurtar.]⟧ / diye olan gayet ârifane münacat-ı Ahmediyenin (A.S.M.) beyanı gösteriyor ki; azamet ve kibriya lüzumlu bir perdedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Âyet-ül Kübra
+# (bağlam, çevrilmez — başka yerde çevrildi): Kâinattan hâlıkını soran bir seyyahın müşahedatıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu İkinci Makam, bu âyet-i muazzamayı tefsir etmekle beraber, tayyedilen Arabî Birinci Makamın bürhanlarını ve hüccetlerini ve tercümesini ve kısa bir mealini beyan eder. ⟦c1⟧Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu İkinci Makam, bu âyet-i muazzamayı tefsir etmekle beraber, tayyedilen Arabî Birinci Makamın bürhanlarını ve hüccetlerini ve ter … p zevk ile mütalaa ettiği en parlak bir sahife-i tevhid olan semavatı en başta zikretmelerinden, en başta ona başlamak muvafıktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bu dünya memleketine ve misafirhanesine gelen herbir misafir, gözünü açıp baktıkça görür ki: Gayet keremkârane bir ziyafetgâh … ; en başta göklerin nur yaldızı ile yazılan güzel yüzü görünür: "Bana bak, aradığını sana bildireceğim!" der. O da bakar görür ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir kısmı arzımızdan bin defa büyük ve o büyüklerden bir kısmı top güllesinden yetmiş derece sür'atli yüzbinler ecram-ı semaviyeyi … cudiyeti semavatın mevcudiyetinden daha zahir bulunduğuna bilmüşahede şehadet eder manasıyla Birinci Makam'ın birinci basamağında:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, dünyaya gelen o yolcu adama ve misafire, cevv-i sema denilen ve mahşer-i acaib olan feza gürültü ile konuşarak bağırıyor: " … ilir ve bulabilirsin." der. O misafir, onun ekşi fakat merhametli yüzüne bakar; müdhiş fakat müjdeli gürültüsünü dinler, görür ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Zemin ile âsuman ortasında ⟦c1⟧muallakta durdurulan ⟦c2⟧bulut, gayet hakîmane ve rahîmane bir tarzda zemin bahçesini sular ve zemi … arş!" emrini aldığı anda; bir saat, belki birkaç dakika zarfında toplanıp cevvi doldurur, bir kumandanın emrini bekler gibi durur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o yolcu, cevvdeki rüzgâra bakar görür ki: Hava o kadar çok vazifelerle gayet hakîmane ve kerimane istihdam olunur ki, güya o … çok küllî vazifelerde ve hizmetlerde, bir dest-i gaybî tarafından gayet şuurkârane ve alîmane ve hayatperverane istihdam olunuyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra yağmura bakıyor, görür ki: O latif ve berrak ve tatlı ve hiçten ve gaybî bir hazine-i rahmetten gönderilen katrelerde o kada … ahmet tecessüm ederek katreler ⟦c1⟧suretinde hazine-i Rabbaniyeden akıyor manasında olduğundan, yağmura "rahmet" namı verilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra şimşeğe bakar ve ra'dı (gök gürültüsü) dinler, görür ki; pek acib ve garib hizmetlerde çalıştırılıyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra gözünü çeker, aklına bakar, kendi kendine der ki: "Atılmış pamuk gibi bu camid, şuursuz bulut elbette bizleri bilmez ve bize … çiçeklerle güldürür, güneşin şiddet-i ateşini serinlendirir ve sünger gibi bahçelerine su serper ve zemin yüzünü yıkar, temizler."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem o meraklı yolcu kendi aklına der: Bu camid, hayatsız, şuursuz, mütemadiyen çalkanan, kararsız, fırtınalı, dağdağalı, sebatsız, … in yüzünde yüzbinler tarzda bulunan Rabbanî san'atlarda kemal-i intizam ile bir dest-i hikmet tarafından çalıştırılıyor görüyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Demek / ⟦A1: وَتَصْر۪يفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَٓاءِ وَالْاَرْضِ [Meali: "... Ve rüzgârları sevk etmes … rette icad eden, ancak Vâcib-ül Vücud ve Kadir-i Külli Şey ve Âlim-i Külli Şey, bir Rabb-i Zülcelali Ve-l İkram'dır der, hükmeder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra yağmura bakar, görür ki: Yağmurun taneleri sayısınca menfaatler ve katreleri adedince rahmanî cilveler ve reşhaları mikdarın …  da Odur. O, kullarını gözetip koruyan ve her türlü övgüye lâyık olandır." Şûrâ Sûresi, 42:28.]⟧ / âyetini maddeten tefsir ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra ra'dı dinler ve berke (şimşeğe) bakar, görür ki: Bu iki hâdise-i acibe-i cevviye tamtamına / ⟦A1: وَيُسَبِّحُ الرَّعْدُ بِحَ … r.” Nur Sûresi, 24:43.]⟧ / âyetlerini maddeten tefsir etmekle beraber, yağmurun gelmesini haber verip, muhtaçlara müjde ediyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet hiçten, birden hârika bir gürültü ile cevvi konuşturmak ve fevkalâde bir nur ve nar ile zulmetli cevvi ışıkla doldurmak ve da … irisi çok hikmetli vazifeler peşinde koşturuluyorlar. Bir Müdebbir-i Hakîm tarafından istihdam olunuyorlar." diye ihtar ediyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu meraklı yolcu, bu cevvde bulutu teshirden, rüzgârı tasriften, yağmuru tenzilden ve hâdisat-ı cevviyeyi tedbirden terekküb eden bir hakikatın yüksek ve aşikâr şehadetini işitir, "Âmentü billah" der. ⟦c1⟧Birinci Makam'ın ikinci mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ الْجَوُّ بِجَم۪يعِ مَا ف۪يهِ بِشَهَادَ …  içindekilerle beraber Onun vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧fıkrası, bu yolcunun cevve dair mezkûr müşahedatını ifade eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): {(İhtar): Birinci Makam'da geçen otuzüç mertebe-i tevhidi bir parça izah etmek isterdim. Fakat şimdiki vaziyetim ve halimin müsaad … rtebe, delilleriyle, ayrı ayrı tarzlarda, herbir risalede bir kısım mertebeler beyan edildiğinden, tafsili onlara havale edilmiş.}
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o seyahat-ı fikriyeye alışan o mütefekkir misafire, küre-i arz lisan-ı haliyle diyor ki: "Gökte, fezada, havada ne geziyorsu … denizinde kemal-i müvazene ve nizamla gezdiren ⟦c2⟧ve güneş etrafında seyahat eden muhteşem ve müsahhar bir sefine-i Rabbaniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o seyahat-ı fikriyeye alışan o mütefekkir misafire, küre-i arz lisan-ı haliyle diyor ki: "Gökte, fezada, havada ne geziyorsu … denizinde kemal-i müvazene ve nizamla gezdiren ⟦c2⟧ve güneş etrafında seyahat eden muhteşem ve müsahhar bir sefine-i Rabbaniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra sahifelerine bakar, görür ki: bâblarındaki herbir sahifesi, binler âyâtıyla arzın Rabbini tanıttırıyor. Umumunu okumak için  … de görünüyor ki, bilbedahe bir Rahman-ı Rahîm'in gayet müşfikane ve mürebbiyane bir cilve-i rahmeti ve ihsanı olduğunu isbat eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu sahife-i hayatiye-i bahariye, haşr-i a'zamın yüzbin nümunelerini ve misallerini göstermekle / ⟦A1: فَانْظُرْ اِلٰى اٰثَارِ رَحْ … larını mu'cizane ifade eder. Ve arzın, bütün sahifeleriyle, büyüklüğü nisbetinde ve kuvvetinde "Lâ ilahe illâ Hû" dediğini anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte, küre-i arzın yirmiden ziyade büyük sahifelerinden bir tek sahifenin yirmi vechinden bir tek vechinin muhtasar şehadeti ile,  … ahifelerindeki müşahedatı manasında olarak ve o müşahedatları ⟦c1⟧ifade için, Birinci Makam'ın üçüncü mertebesinde böyle denilmiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o mütefekkir yolcu her sahifeyi okudukça saadet anahtarı olan imanı kuvvetlenip ve manevî terakkiyatın miftahı olan marifeti … ki toprağa tecavüz ederler. Demek gayet kudretli ve azametli bir zâtın emriyle ve kuvvetiyle dururlar, gezerler, muhafaza olurlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o mütefekkir yolcu her sahifeyi okudukça saadet anahtarı olan imanı kuvvetlenip ve manevî terakkiyatın miftahı olan marifeti … ki toprağa tecavüz ederler. Demek gayet kudretli ve azametli bir zâtın emriyle ve kuvvetiyle dururlar, gezerler, muhafaza olurlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra denizlerin içlerine bakar, görür ki: Gayet güzel ve zînetli ve muntazam cevherlerinden başka, binlerce çeşit hayvanatın iaşe … natları o kadar mükemmeldir ki, bilbedahe bir Kadîr-i Zülcelal'in, bir Rahîm-i Zülcemal'in idare ve iaşesiyle olduğunu isbat eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o misafir, nehirlere bakar, görür ki: Menfaatleri ve vazifeleri ve vâridat ve sarfiyatları o kadar hakîmane ve rahîmanedir;  …  Nil-i Mübarek âdet-i arziye fevkinde bir gaybî cennetten çıkıyor diye rivayeti, gayet manidar ve güzel bir hakikatı ifade ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte, deniz ve nehirlerin denizler gibi hakikatlarının ⟦c1⟧ve şehadetlerinin binden birisini gördü. Ve umumu bil'icma' denizlerin  … anladı. Ve denizlerin ve nehirlerin umum şehadetlerini irade ederek ifade etmek manasında, Birinci Makam'ın dördüncü mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra dağlar ve sahralar, seyahat-ı fikriyede bulunan o yolcuyu çağırıyorlar, "Sahifelerimizi de oku!" diyorlar. O da bakar, görür … sâbit dağlar diktik." Hicr Sûresi, 15:19. "Dağları sapa sağlam dikti." Nâziât Sûresi, 79:32.]⟧ / gibi çok âyetlerle ferman ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra dağlar ve sahralar, seyahat-ı fikriyede bulunan o yolcuyu çağırıyorlar, "Sahifelerimizi de oku!" diyorlar. O da bakar, görür … sâbit dağlar diktik." Hicr Sûresi, 15:19. "Dağları sapa sağlam dikti." Nâziât Sûresi, 79:32.]⟧ / gibi çok âyetlerle ferman ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem meselâ, dağların içinde zîhayata lâzım olan her nevi menba'lar, sular, madenler, maddeler, ilâçlar o kadar hakîmane ve müdebbi …  ilahe illâ Hû" tevhidini, ⟦c3⟧dağlar kuvvetinde ve sebatında ve sahralar genişliğinde ve büyüklüğünde görür, "Âmentü Billah" der.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu manayı ifade için Birinci Makam'ın beşinci mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, o yolcu dağda ve sahrada fikriyle gezerken, eşcar ve nebatat âleminin kapısı fikrine açıldı. Onu içeriye çağırdılar. "Gel d … raber, müsebbihane şehadet getirdiklerine ve "Lâ ilahe illâ Hû" dediklerine delalet ve şehadet eden üç büyük küllî hakikatı gördü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, o yolcu dağda ve sahrada fikriyle gezerken, eşcar ve nebatat âleminin kapısı fikrine açıldı. Onu içeriye çağırdılar. "Gel d … raber, müsebbihane şehadet getirdiklerine ve "Lâ ilahe illâ Hû" dediklerine delalet ve şehadet eden üç büyük küllî hakikatı gördü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Pek zahir bir surette kasdî bir in'am ve ikram ve ihtiyarî bir ihsan ve imtinan manası ve hakikatı her birisinde hissedildiği gibi; mecmuunda ise, güneşin zuhurundaki ziyası gibi görünüyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Tesadüfe havalesi hiçbir cihet-i imkânı olmayan kasdî ve hakîmane bir temyiz ve tefrik, ihtiyarî ve rahîmane bir tezyin ve tasvir  … ı, o hadsiz enva' ve efradda gündüz gibi ⟦c1⟧aşikâre görünüyor ve bir Sâni'-i Hakîm'in eserleri ve nakışları olduklarını gösterir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): O hadsiz masnuatın yüzbin çeşit ve ayrı ayrı tarz ve şekilde olan suretleri, gayet muntazam, mizanlı, zînetli olarak, mahdud ve ma …  ve yaprakları ve mevcudatı sayısınca o hakikatı isbat eden şahidler var diye, bildi. ⟦c1⟧"Elhamdülillahi alâ nimet-il iman" dedi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu mezkûr hakikatları ve şehadetleri ifade manasıyla, Birinci ⟦c1⟧Makam'ın altıncı mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, seyahat-ı fikriyede bulunan o meraklı ve terakki ile zevki ve şevki artan dünya yolcusu, bahar bahçesinden bir bahar kadar  … ak ve Rezzaklarına şükür ve vahdaniyetine şehadet getirdiklerine kat'î delalet eden üç muazzam ve muhit hakikatları müşahede etti:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, seyahat-ı fikriyede bulunan o meraklı ve terakki ile zevki ve şevki artan dünya yolcusu, bahar bahçesinden bir bahar kadar  … ak ve Rezzaklarına şükür ve vahdaniyetine şehadet getirdiklerine kat'î delalet eden üç muazzam ve muhit hakikatları müşahede etti:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hiçbir cihetle serseri tesadüfe ve kör kuvvete ve şuursuz tabiata havalesi mümkün olmayan hiçten hakîmane icad ve san'at-perverane … hidleri bulunan bir bürhan-ı bahir olarak, Zât-ı Hayy-u Kayyum'un vücub-u vücuduna ve sıfât-ı seb'asına ve vahdetine şehadet eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): O hadsiz masnu'larda birbirinden ⟦c1⟧sîmaca farikalı ve şekilce zînetli ve mikdarca mizanlı ve suretçe intizamlı bir tarzdaki temy …  hiçbir şey, bu her cihetle binlerle hârikaları ve hikmetleri gösteren ihatalı fiile sahib olamaz ve hiçbir imkân ve ihtimali yok.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birbirinin misli ve aynı veya az farklı ve birbirine benzeyen mahsur ve mahdud yumurtalardan ve yumurtacıklardan ve nutfe denilen  … atasız bir heyette açmak ve fethetmek öyle parlak bir hakikattır ki; hayvanlar adedince senedler, deliller o hakikatı tenvir eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu üç hakikatın ittifakıyla, hayvanların bütün enva'ı, beraber öyle bir "Lâ ilahe illâ Hû" deyip şehadet getiriyorlar ki; güy … hline işittiriyor mahiyetinde gördü ve tam ders aldı. Birinci Makam'ın yedinci mertebesinde bu mezkûr hakikatları ifade manasıyla:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o mütefekkir yolcu, marifet-i İlahiyenin hadsiz mertebelerinde ve nihayetsiz ezvakında ve envârında daha ileri gitmek için,  … e çıkarmak için, onları iman-ı billaha davet ile ders veriyorlar gördü. O da, o nurani medresede diz çöküp derse oturdu. Gördü ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Meşahir-i insaniyenin en yüksekleri ve namdarları olan o üstadların herbirisinin elinde Hâlık-ı Kâinat tarafından verilmiş nişane- … tasdik edip iman getirenler ne kadar haklı ve hakikatlı olduklarını bildi; iman kudsiyetinin büyük bir mertebesi daha ona göründü.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet enbiyayı (Aleyhimüsselâm), Cenab-ı Hak tarafından fiilen tasdik hükmünde olan hadsiz mu'cizatlarından ve hakkaniyetlerini gös …  derslerinden çok feyz-i imanî aldı. ⟦c2⟧İşte, bu yolcunun mezkûr dersini ifade manasında Birinci Makam'ın sekizinci mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra imanın kuvvetinden ulvî bir zevk-i hakikat alan o seyyah-ı talib, Enbiya Aleyhimüsselâm'ın meclisinden gelirken, ülemanın il … de ışıklandırdığını bildi. Ve öyle bir kuvve-i maneviyeyi buldu ki, bütün ehl-i inkâr toplansa onu kıl kadar şaşırtmaz ve sarsmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra imanın kuvvetinden ulvî bir zevk-i hakikat alan o seyyah-ı talib, Enbiya Aleyhimüsselâm'ın meclisinden gelirken, ülemanın il … de ışıklandırdığını bildi. Ve öyle bir kuvve-i maneviyeyi buldu ki, bütün ehl-i inkâr toplansa onu kıl kadar şaşırtmaz ve sarsmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra imanın kuvvetinden ulvî bir zevk-i hakikat alan o seyyah-ı talib, Enbiya Aleyhimüsselâm'ın meclisinden gelirken, ülemanın il … de ışıklandırdığını bildi. Ve öyle bir kuvve-i maneviyeyi buldu ki, bütün ehl-i inkâr toplansa onu kıl kadar şaşırtmaz ve sarsmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu yolcunun bu dershaneden aldığı derse bir kısa işaret olarak, Birinci Maksad'ın dokuzuncu mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, imanın daha ziyade kuvvetlenmesinde ve inkişafında ve ilmelyakîn derecesinden aynelyakîn mertebesine terakkisindeki envârı  … lışan ve hakka erişen ve aynelyakîne yetişen binlerle ve milyonlarla kudsî mürşidler onu dergâha çağırdılar. O da girdi, gördü ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): O ehl-i keşf ve keramet mürşidler; keşfiyatlarına ve müşahedelerine ve kerametlerine istinaden bil'icma' müttefikan "Lâ ilahe illâ … e asfiyanın ittifakı ve evliyanın tevafuku ve bu üç icmaın birden ittifakı, güneşi gösteren gündüzün ziyasından daha parlak gördü.
+# (bağlam, çevrilmez — başka yerde çevrildi): O ehl-i keşf ü keramet mürşidler; keşfiyatlarına ve müşahedelerine ve kerametlerine istinaden bil'icma' müttefikan "Lâ ilahe illâ  … ından daha parlak gördü. ⟦c1⟧İşte bu misafirin tekyeden aldığı feyze kısa bir işaret olarak, Birinci Makam'ın onuncu mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra kemalât-ı insaniyenin en mühimmi ve en büyüğü, belki bilcümle kemalât-ı ⟦c1⟧insaniyenin menbaı ve esası, iman-ı billahtan ve … de ve marifetin inkişafında daha ziyade terakki etmesini istemek fikriyle başını kaldırdı ve semavata baktı. Kendi aklına dedi ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Madem kâinatta en kıymetdar şey hayattır ve kâinatın mevcudatı hayata müsahhardır ve madem zîhayatın en kıymetdarı zîruhtur ve zî … arını bilseydim; çünki Hâlık-ı Kâinat hakkında ⟦c1⟧en mühim söz onlarındır." diye düşünürken, birden semavî şöyle bir sesi işitti:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Madem bizim ile görüşmek ve dersimizi dinlemek istersin.. bil ki: Başta Hazret-i Muhammed Aleyhissalâtü Vesselâm ve Kur'an-ı Mu'c … ratın tevafuku ve tetabuku, güneş gibi sana bir rehberdir." dediklerini bildi ve onun nur-u imanı parladı, zeminden göklere çıktı.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu yolcunun melaikeden aldığı derse kısa bir işaret olarak, Birinci Makam'ın onbirinci mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, pür-merak ve pür-iştiyak o misafir, âlem-i şehadet ve cismanî ve maddî cihetinde ve mahsus taifelerin dillerinden ve lisan- … noktasındaki ittisaflarından ve keyfiyet ve renklerinden mütalaamız ile istifade ⟦c3⟧etmeliyiz, dedi. Mütalaaya başladı. Gördü ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): İstidadları gayet muhtelif ve mezhebleri birbirinden uzak ve muhalif olan umum istikametli ve nurlu akılların iman ve tevhiddeki i … arın nokta-i imaniyede ve vücub ve tevhidde icma'ları, hiç kopmaz bir zincir-i nuranidir ve hakikata açılan ışıklı bir penceredir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem gördü ki: Meslekleri birbirinden uzak ve meşrebleri birbirine mübayin olan o umum selim ve nurani kalblerin erkân-ı imaniyedek … nevver kalblerden istifade ettiği marifet-i imaniyeye kısa bir işaret olarak Birinci Makam'ın onikinci ve onüçüncü mertebelerinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَٓا اِلٰهَ اِلَّا اللّٰهُ الْوَاجِبُ الْوُجُودِ الَّذ۪ى دَلَّ عَلٰى وُجُوبِ وُجُودِهِ ف۪ى وَحْدَتِهِ جَم۪يعُ الْبِحَارِ وَ ا … ehadetiyle, denizler ve nehirler bütün içindekilerle beraber Onun birlik içindeki vücub-u vücuduna delâlet eder.]⟧ / ⟦c1⟧denilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, âlem-i gayba yakından bakan ve akıl ve kalbde seyahat eden o yolcu, acaba âlem-i gayb ne diyor diye merakla o kapıyı da şöy … ır, sevdirir. Öyle ise, âlem-i gayb cihetinde onu onun tezahüratından bilmeliyiz dedi; kalbi içeriye girdi, akıl gözüyle gördü ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Gayet kuvvetli bir tezahüratla vahiylerin hakikatı, âlem-i gaybın her tarafında her zamanda hükmediyor. Kâinatın ve mahlukatın şeh … dretiyle hazır ve nâzırın kelâmı dahi hadsizdir ve kelâmının manası onu bildirdiği gibi, tekellümü dahi, onu sıfâtıyla bildiriyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet, yüzbin Peygamberlerin (Aleyhimüsselâm) tevatürleriyle ve ihbaratlarının vahy-i İlahîye mazhariyet noktasında ittifaklarıyla  … uku ve sübutu bedahet derecesine geldiğini bildi ⟦c1⟧ve vahyin hakikatı beş hakikat-ı kudsiyeyi ifade ve ifaza ediyor diye anladı:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: اَلتَّنَزُّلَاتُ اْلاِلٰهِيَّةُ اِلٰى عُقُولِ الْبَشَرِ [Meali: Cenâb-ı Hakkın, insanların anlayışlarına göre hitap etmesi.]⟧ … tını konuşturan ve konuşmalarını bilen, elbette kendisi dahi o konuşmalara konuşmasıyla müdahale etmesi, rububiyetin muktezasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kendini tanıttırmak için kâinatı, bu kadar hadsiz masraflarla, baştan başa hârikalar içinde yaratan ve binler dillerle kemalâtını söylettiren, elbette kendi sözleriyle dahi kendini tanıttıracak.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Mevcudatın en müntehabı ve en muhtacı ve en nazenini ve en müştakı olan hakikî insanların münacatlarına ve şükürlerine fiilen mukabele ettiği gibi, kelâmıyla da mukabele etmek, hâlıkıyetin şe'nidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): İlim ile hayatın zarurî bir lâzımı ve ışıklı bir tezahürü olan mükâleme sıfatı, elbette ihatalı bir ilmi ve sermedî bir hayatı taşıyan zâtta, ihatalı ve sermedî bir surette bulunur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): En sevimli ve muhabbetli ve endişeli ve nokta-i istinada en muhtaç ve sahibini ve mâlikini bulmağa en müştak; hem fakir ve âciz bu … stikbali ve muhabbeti ve perestişi veren bir zât, elbette kendi vücudunu onlara tekellümüyle iş'ar etmek, uluhiyetin muktezasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte, tenezzül-ü İlahî ve taarrüf-ü Rabbanî ve mukabele-i Rahmanî ve mükâleme-i Sübhanî ve iş'ar-ı Samedanî hakikatlarını tazammun … una ve vahdetine delaletleri öyle bir hüccettir ki; gündüzdeki güneşin şuaatının güneşe şehadetinden daha kuvvetlidir diye anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra ilhamlar cihetine baktı, gördü ki: Sadık ilhamlar, gerçi bir cihette vahye benzerler ve bir nevi mükâleme-i Rabbaniyedir, fakat iki fark vardır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): İlhamdan çok yüksek olan vahyin ekseri melaike vasıtasıyla ve ilhamın ekseri vasıtasız olmasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ: Nasılki bir padişahın iki suretle konuşması ve emirleri var. Birisi: Haşmet-i saltanat ve hâkimiyet-i umumiye haysiyetiyle … ünasebeti ve cüz'î bir muamelesi bulunan has bir hizmetçisi ile veya bir âmi raiyetiyle ve hususî telefonuyla hususî konuşmasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Öyle de Padişah-ı Ezelî'nin umum âlemlerin Rabbi ismiyle ve kâinat hâlıkı ünvanıyla, vahiy ile ve vahyin hizmetini gören şümullü i … bbi ve Hâlıkı olmak haysiyetiyle, hususî bir surette fakat perdeler arkasında onların kabiliyetine göre bir tarz-ı mükâlemesi var.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci fark:
+# (bağlam, çevrilmez — başka yerde çevrildi): Vahiy gölgesizdir, safidir, havassa hastır. İlham ise gölgelidir, renkler karışır, umumîdir. Melaike ilhamları ve insan ilhamları  … ibi çeşit çeşit hem pekçok enva'larıyla denizlerin katreleri kadar kelimat-ı Rabbaniyenin teksirine medar bir zemin teşkil ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَوْ كَانَ الْبَحْرُ مِدَادًا لِكَلِمَاتِ رَبّ۪ى لَنَفِدَ الْبَحْرُ قَبْلَ اَنْ تَنْفَدَ كَلِمَاتُ رَبّ۪ى [Meali: "(De ki:) R … ekkep olsa, Rabbimin sözleri tükenmeden o denizler tükenirdi." Kehf Sûresi, 18:109.]⟧ / âyetinin bir vechini tefsir ediyor anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra; ilhamın mahiyetine ve hikmetine ve şehadetine baktı, gördü ki: Mahiyeti ile hikmeti ve neticesi dört nurdan terekküb ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Teveddüd-ü İlahî denilen, kendini mahlukatına fiilen sevdirdiği gibi, kavlen ve huzuran ve sohbeten dahi sevdirmek, vedudiyetin ve rahmaniyetin muktezasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): İbadının dualarına fiilen cevab verdiği gibi, kavlen dahi perdeler arkasında icabet etmesi, rahîmiyetin şe'nidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ağır beliyyelere ve şiddetli hallere düşen mahlukatlarının istimdadlarına ve feryadlarına ve tazarruatlarına fiilen imdad ettiği gibi, bir nevi konuşması hükmünde olan ilhamî kaviller ile de imdada yetişmesi, rububiyetin lâzımıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Çok âciz ve çok zaîf ve çok fakir ve çok ihtiyaçlı ve kendi mâlikini ve hâmisini ve müdebbirini ve hâfızını ⟦c1⟧bulmağa ⟦c2⟧pek ço … kendi huzurunu ve vücudunu ihsas etmesi, şefkat-i uluhiyetin ve rahmet-i rububiyetin zarurî ve vâcib bir muktezasıdır diye anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra ilhamın şehadetine baktı, gördü: Nasılki güneşin -farazâ- şuuru ve hayatı olsaydı ve o halde ziyasındaki yedi rengi yedi sıf … uzuruna ve vücub-u vücuduna ve vahdetine ve ehadiyetine delalet ve şehadet ettiklerini aynelyakîne yakın bir ilmelyakîn ile bildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte, bu meraklı misafirin âlem-i gaybdan aldığı ders-i marifetine kısa bir işaret olarak, Birinci Makam'ın ondördüncü ve onbeşinci mertebelerinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o dünya seyyahı, kendi aklına dedi ki: Madem bu kâinatın mevcudatıyla mâlikimi ve hâlıkımı arıyorum. Elbette her şeyden evve … riye asrı olmuş. Çünki en bedevi ve en ümmi bir kavmi, getirdiği nur vasıtasıyla, kısa bir zamanda dünyaya üstad ve hâkim eylemiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem kendi aklına dedi: Biz, en evvel bu fevkalâde zâtın (A.S.M.) bir derece kıymetini ⟦c1⟧ve sözlerinin hakkaniyetini ve ihbaratın … rmalıyız diyerek taharriye başladı. Bulduğu hadsiz kat'î delillerden, burada, yalnız dokuz külliyetine birer kısa işaret edilecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zâtta (A.S.M.) -hattâ düşmanlarının tasdikiyle dahi- bütün güzel huyların ve hasletlerin bulunması ve / ⟦A1: وَ انْشَقَّ الْقَم … si bulunan bir zât (A.S.M.) elbette en doğru sözlüdür. Ahlâksızların işi olan hileye, yalana, yanlışa tenezzül etmesi kabil değil.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zâtta (A.M.) -hattâ düşmanlarının tasdikiyle dahi- bütün güzel huyların ve hasletlerin bulunması ve / ⟦A1: وَ انْشَقَّ الْقَمَر … si bulunan bir zât (A.S.M.) elbette en doğru sözlüdür. Ahlâksızların işi olan hileye, yalana, yanlışa tenezzül etmesi kabil değil.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Elinde bu kâinat sahibinin bir fermanı bulunduğu ve o fermanı her asırda üçyüz milyondan ziyade insanların kabul ve tasdik ettikle … rcümanı ve tebliğ edicisi bir zâtta (A.S.M.) fermana cinayet ve ferman sahibine hıyanet hükmünde olan yalan olamaz ve bulunamaz!..
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): O zât (A.S.M.), öyle bir şeriat ve bir İslâmiyet ve bir ubudiyet ve bir dua ve bir davet ve bir iman ile meydana ⟦c1⟧çıkmış ki, on … rt asrı ve nev'-i beşerin humsunu, âdilane ve hakkaniyet üzere ve müdakkikane, hadsiz kanunlarıyla idare etmesi emsal kabul etmez.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem ümmi bir zâtın (A.S.M.) ef'al ve akval ve ahvalinden çıkan İslâmiyet; her asırda üçyüz milyon insanın rehberi ve mercii ve akı … fislerinin mürebbisi ve müzekkisi ve ruhlarının medar-ı inkişafı ve maden-i terakkiyatı olması cihetiyle misli olamaz ve olamamış.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem dininde bulunan bütün ibadatın bütün enva'ında en ileri olması ve herkesten ziyade takvada bulunması ve Allah'tan korkması ve  … a ve mübtediyane fakat en mükemmel olarak, hem ibtida ve intihayı birleştirerek yapması; ⟦c1⟧elbette misli görülmez ve görülmemiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem binler dua ve münacatlarından Cevşen-ül Kebir ile, öyle bir ⟦c1⟧marifet-i Rabbaniye ile, öyle bir derecede Rabbini tavsif ediy … n doksandokuz fıkrasından bir fıkrasının kısacık bir mealinin beyan edildiği yere bakan adam, Cevşen'in dahi misli yoktur diyecek.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem tebliğ-i risalette ve nâsı hakka davette o derece metanet ve sebat ve cesaret göstermiş ki; büyük devletler ve büyük dinler, h … kuması ve başa da çıkarması ve İslâmiyeti dünyanın başına geçirmesi isbat eder ki; tebliğ ve davette dahi misli olmamış ve olamaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem imanda, öyle fevkalâde bir kuvvet ve hârika bir yakîn ve mu'cizane bir inkişaf ve cihanı ışıklandıran bir ulvî itikad taşımış  … un her vakit mertebe-i imanından feyz almaları ve onu en yüksek derecede bulmaları, bilbedahe gösterir ki; imanı dahi emsalsizdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem imanda öyle fevkalâde bir kuvvet ve hârika bir yakîn ve mu'cizane bir inkişaf ve cihanı ışıklandıran bir ulvî itikad taşımış k … e bir davet ve mu'cizane bir iman sahibinde, elbette hiçbir cihetle yalan olamaz ve aldatmaz diye anladı ve aklı dahi tasdik etti.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Enbiyaların (Aleyhimüsselâm) icma'ı, nasılki vücud ve vahdaniyet-i İlahiyeye gayet kuvvetli bir delildir; öyle de, bu zâtın (A.S.M … ma' ile vahdaniyete delalet ettikleri gibi, lisan-ı hal ile ve ittifak ile de bu zâtın sadıkıyetine şehadet ediyorlar diye anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zâtın düsturlarıyla ve terbiyesi ve tebaiyetiyle ve arkasından gitmeleriyle hakka, hakikata, kemalâta, keramata, keşfiyata, müş … în suretinde itikad ve tasdik etmeleri; üstadları olan bu zâtın derece-i hakkaniyet ve sadıkıyetini güneş gibi gösterdiğini gördü.
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncısı:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu zâtın ümmiliğiyle beraber getirdiği hakaik-i kudsiye ve ihtira' ettiği ulûm-u âliye ve keşfettiği marifet-i İlahiyenin dersiyle … gündüz gibi bir hüccet-i risaleti ve sadıkıyetidir. Meselâ: Risale-i Nur, yüz parçasıyla, bu zâtın sadakatının bir tek bürhanıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yedincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Âl ve ashab namında ve nev'-i beşerin enbiyadan sonra feraset ve dirayet ve kemalâtla en meşhuru ve en muhterem ⟦c1⟧ve en namdarı  … k ile ve icma' ile sarsılmaz tasdikleri ve kuvvetli imanları, güneşin ziyasına delalet eden gündüz gibi bir delildir, diye anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sekizincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu kâinat, nasılki kendini icad ve idare ve tertib eden ve tasvir ve takdir ve tedbir ile bir saray gibi, bir kitab gibi, bir serg … erkesten ziyade yapan bu zâtın hakkaniyetine ve bu kâinat Hâlıkının en yüksek ve sadık bir memuru olduğuna şehadet ettiğini bildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dokuzuncusu:
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem bu san'atlı ve hikmetli masnuatıyla kendi hünerlerini ve san'atkârlığının kemalâtını teşhir etmek ve bu süslü, zînetli nihay … ⟧tokatlar ile zalimleri ve yalancıları imha etmek cihetiyle, hakkaniyet ve adaletini göstermek isteyen perde arkasında birisi var.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elbette ve herhalde, o gaybî zâtın yanında en sevgili mahluku ve en doğru abdi ve onun mezkûr maksadlarına tam hizmet ederek, hilk … den ve muvaffakıyet isteyen ve onun tarafından imdada ve tevfike mazhar olan ve Muhammed-i Kureyşî denilen bu zât olacak. (A.S.M.)
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem aklına dedi: Madem bu mezkûr dokuz hakikatlar bu zâtın sıdkına şehadet ederler; elbette bu âdem, benî-Âdemin medar-ı şerefi ve … ilası ve şahsî kemalâtı ve yüksek hasletleri gösteriyor ki; bu âlemde en mühim zât budur, Hâlıkımız hakkında en mühim söz onundur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte gel bak: Bu hârika zâtın yüzer zahir ve bahir kat'î mu'cizelerinin kuvvetine ve dinindeki binler âlî ve esaslı hakikatlarına  … k bürhanı, bu Habibullah denilen zâttır ki; onun şehadetini teyid ve tasdik ve imza eden, aldanmaz ve aldatmaz üç büyük icma' var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Demek bu kâinatın manevî güneşi ve Hâlıkımızın en parlak bir bürhanı bu Habibullah denilen zâttır ki; onun şehadetini teyid ve tasdik ve imza eden aldanmaz ve aldatmaz üç büyük icma' var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Eğer perde-i gayb açılsa yakînim ziyadeleşmeyecek" diyen İmam-ı Ali (Radıyallahü Anh) ve yerde iken arş-ı a'zamı ve İsrafil'in az … nler aktab ve evliya-i azîmeyi câmi' ve Âl-i Muhammed namıyla şöhretşiar-ı âlem olan cemaat-ı nuraniyenin icma' ile tasdikleridir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedevi bir kavim ve ümmi bir muhitte, hayat-ı içtimaiyeden ve efkâr-ı siyasiyeden hâlî ve kitabsız ve fetret ⟦c1⟧asrının karanlıkl …  namdar olan cemaat-ı meşhurenin ittifakla can ve mallarını, peder ve aşiretlerini feda ettiren bir kuvvetli imanla tasdikleridir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Her asırda binlerle efradı bulunan ve her fende dâhiyane ileri giden ve muhtelif mesleklerde çalışan, ümmetinde yetişen hadsiz muhakkik ve mütebahhir ülemasının cemaat-ı uzmasının tevafukla ve ilmelyakîn derecesinde tasdikleridir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Her asırda binlerle efradı bulunan ve her fende dâhiyane ileri giden ve muhtelif mesleklerde çalışan ve ümmetinde yetişen hadsiz m … e hayat yolcusunun, o medrese-i nuraniyeden aldığı derse kısa bir ⟦c1⟧işaret olarak, Birinci Makamın Onaltıncı Mertebesinde böyle:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, bu dünyada hayatın gayesi ve hayatın hayatı iman olduğunu bilen bu yorulmaz ve tok olmaz yolcu, kendi kalbine dedi ki: "Ara … ip, o ne diyor, bilelim. Fakat en evvel, bu kitab bizim hâlıkımızın kitabı olduğunu isbat etmek lâzımdır." diye taharriye başladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu seyyah bu zamanda bulunduğu münasebetiyle en evvel manevî i'caz-ı Kur'aniyenin lem'aları olan Risale-i Nur'a baktı ve onun yüzo … ğunu isbat etmek cihetini Risalet-ün Nur'a havale ederek yalnız bir kısa işaretle büyüklüğünü gösteren birkaç noktaya dikkat etti:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Nasılki Kur'an bütün mu'cizatıyla ve hakkaniyetine delil ⟦c1⟧olan bütün hakaikıyla, Muhammed Aleyhissalâtü Vesselâm'ın bir mu'cize … elail-i nübüvvetiyle ve kemalât-ı ⟦c2⟧ilmiyesiyle Kur'anın bir mu'cizesidir ve Kur'an kelâmullah olduğuna bir hüccet-i katıasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an, bu dünyada öyle nuranî ve saadetli ve hakikatlı ⟦c1⟧bir surette bir tebdil-i hayat-ı içtimaiye ile beraber, insanların hem … a istikamet ve nur ve hayata hayat ve saadet veriyor. Elbette böyle bir kitabın misli yoktur, hârikadır, fevkalâdedir, mu'cizedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an, o asırdan ⟦c1⟧tâ şimdiye kadar öyle bir belâgat göstermiş ki, Kâ'be'nin duvarında altun ile yazılan en meşhur ediblerin "M … ni o dereceye ⟦c2⟧indirdi ki, Lebid'in kızı, babasının kasidesini Kâ'be'den indirirken demiş: "Âyâta karşı bunun kıymeti kalmadı."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bedevi bir edib:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: فَاصْدَعْ بِمَا تُؤْمَرُ [Meali: Emrolunduğun şeyi açıkla." Hicr Sûresi, 15:94.]⟧ / âyeti okunurken işittiği vakit secdeye kapanmış. Ona demişler: "Sen müslüman mı oldun?" O demiş: "Hâyır, ben bu âyetin belâgatına secde ettim."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem ilm-i belâgatın dâhîlerinden Abdülkahir-i Cürcanî ve Sekkakî ve Zemahşerî gibi binlerle dâhî imamlar ve mütefennin edibler icma' ve ittifakla karar vermişler ki: "Kur'anın belâgatı, tâkat-ı beşerin fevkindedir, yetişilmez."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem o zamandan beri mütemadiyen meydan-ı muarazaya davet edip, mağrur ve enaniyetli ediblerin ve beliglerin damarlarına dokundurup … p, uzun olan, can ve mallarını tehlikeye atan muharebe yolunu ihtiyar etmeleri isbat eder ki, o kısa yolda gitmek mümkün değildir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem Kur'anın dostları, Kur'ana benzemek ve taklid etmek şevkiyle ⟦c1⟧ve düşmanları dahi Kur'ana mukabele ve tenkid etmek sevkiyle  … munun altında olduğunu dünyada hiçbir ferd, hiçbir kâfir, hattâ hiçbir ahmak diyemez. Demek mertebe-i belâgatı umumun fevkindedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hattâ bir adam
+@@26056
+⟦A1: سَبَّحَ لِلّٰهِ مَا فِى السَّموَاتِ وَالْاَرْضِ [Meali: "Göklerde ve yerde ne varsa Allah'ı tesbih eder." Hadîd Sûresi, 57:1.]⟧
+âyetini okudu. Dedi ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: سَبَّحَ لِلّٰهِ مَا فِى السَّمٰوَاتِ وَالْاَرْضِ [Meali: "Göklerde ve yerde ne varsa Allahı tesbih eder." Hadîd Sûresi, 57:1. … la ederek haşmet-i saltanatı kemal-i ihtiramla ondört asır bilâ-fasıla idame ettiğinin binler hikmetlerinden bir hikmetini anladı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an öyle hakikatlı bir halâvet göstermiş ki, en tatlı birşeyden dahi usandıran çok tekrar, Kur'anı tilavet edenler için değil u … ukları ve üslûb-u ifadesine ittiba ve iktida ettikleri halde o üslûbundaki ve tarz-ı beyanındaki garabetini aynen muhafaza ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'anın bir cenahı mazide, bir cenahı müstakbelde, kökü ve bir kanadı eski Peygamberlerin ittifaklı hakikatları olduğu ve bu onla … slâmiyetin bütün hakikatlı ilimleri, Kur'anın ayn-ı hak ve mecma-i hakaik ve câmiiyette misilsiz bir hârika olduğuna şehadet eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncısı:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'anın altı ciheti nuranidir, sıdk ve hakkaniyetini gösterir. Evet altında hüccet ve bürhan direkleri, üstünde sikke-i i'caz lem … k etmesi ve hiçbir şey onu sarsmaması; Kur'an semavî, hakkaniyetli ve kendi Hâlık-ı Rahîminin mübarek kelâmı olduğunu imza ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem nev'-i insanın humsu, belki kısm-ı a'zamı, göz önünde ona müncezibane ve dindarane irtibatı ve hakikatperestane ve müştakane k … ⟧pervane gibi hakperestane etrafında toplanması, Kur'anın kâinatça makbuliyetine ve en yüksek bir makamda bulunduğuna bir imzadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem nev'-i beşerin umum tabakaları, en gabi ve âmiden tut, tâ en zeki ve âlime kadar herbirisi, Kur'anın dersinden tam hisse almal … mlerine ait bütün hacatını ve cevablarını Kur'andan istihrac etmeleri, Kur'an menba-ı hak ve maden-i hakikat olduğuna bir imzadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem edebiyatça en ileri bulunan Arab edibleri, -İslâmiyete girmeyenler- şimdiye kadar muarazaya pekçok muhtaç oldukları halde Kur' … bir vech-i i'cazına karşı çıkamamaları ve âcizane sükût etmeleri; Kur'an mu'cize ve tâkat-ı beşerin fevkinde olduğuna bir imzadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bir kelâm "Kimden gelmiş ve kime gelmiş ve ne için?" denilmesiyle kıymeti ve ulviyeti ve belâgatı tezahür etmesi noktasından, … tavrıyla ifade ve talim eden Kur'an-ı Mu'ciz-ül Beyan'ın elbette mislini getirmek mümkün değildir ve derece-i i'cazına yetişilmez.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem, Kur'anı tefsir eden ve bir kısmı otuz-kırk hattâ yetmiş cild olarak birer tefsir yazan yüksek zekâlı müdakkik binlerle mütefe … ve mu'cize ve hârika olduğuna ve bu âlem-i şehadette âlem-i gaybın lisanı ve bir Allâm-ül Guyub'un kelâmı bulunduğuna bir imzadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte altı noktada ve altı cihette ve altı makamda işaret edilen, Kur'anın mezkûr meziyetleri ve hâsiyetleri içindir ki; haşmetli ⟦ … na deliller ile isbat suretinde öyle şehadet etmiş ki, bütün ehl-i imanın hadsiz şehadetleri, onun şehadetinden tereşşuh etmişler.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu yolcunun Kur'andan aldığı ders-i tevhid ve imana kısa bir işaret olarak, Birinci Makamın Onyedinci Mertebesinde böyle:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, bir fakir insana değil fâni ve muvakkat bir tarlayı, bir haneyi, belki koca kâinatı ve dünya kadar bir mülk-ü bâkiyi kazand … ve eczasından aldığımız dersleri tekmil ve tenvir etmeliyiz." diye, Kur'andan aldığı geniş ve ihatalı bir dûrbîn ile baktı, gördü:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu kâinat, o kadar manidar ve muntazamdır ki; mücessem bir kitab-ı Sübhanî ve cismanî bir Kur'an-ı Rabbanî ve müzeyyen bir saray-ı … iyorlar. ⟦c3⟧Ve kâinatın azametine münasib iki büyük ve geniş hakikatın şehadetleri, kâinatın bu büyük şehadetini isbat ediyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Usûl-üd din ve ilm-i Kelâm'ın dâhî ülemasının ve hükema-i İslâmiyenin gördükleri ve hadsiz bürhanlarla isbat ettikleri "hudûs" ve  … r ⟦c2⟧Vâcib-ül Vücud'un mevcudiyeti lâzımdır ki, naziri mümteni', misli muhal ve bütün maadası mümkün ve masivası mahluku olacak."
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet hudûs hakikatı kâinatı istila etmiş. Çoğunu göz görüyor, diğer kısmını akıl görüyor. Çünki gözümüzün önünde her sene güz mevs … : وَاِذَا الصُّحُفُ نُشِرَتْ [Meali: "Amel defterleri açıldığında…" Tekvir Sûresi, 81:10.]⟧ / âyetinin bir misalini gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem heyet-i mecmua cihetinde, her güzde ve her baharda büyük bir âlem vefat eder ve taze bir âlem vücuda gelir. Ve o vefat ve hudû … ş gibi, akıllara görünüyor. "Hudûs" mesailini Risale-i Nur'a ve muhakkikîn-i Kelâmiyenin kitablarına havale ile o bahsi kapıyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Amma "imkân" ciheti ise; o da kâinatı istila ve ihata etmiş. Çünki görüyoruz ki; herşey, küllî ve cüz'î bulunsun, büyük ve küçük ⟦ … er ve Yirminci ve Otuzüçüncü Mektublar tamamıyla isbat ve izah ettiklerinden onlara havale ederek bu pek uzun kıssayı kısa kestik.
+# (bağlam, çevrilmez — başka yerde çevrildi): Kâinatın heyet-i mecmuasından gelen büyük ve küllî şehadetin ikinci kanadını isbat eden:
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu mütemadiyen çalkanan inkılablar ve tahavvülâtlar içinde vücudunu ve hizmetini ve zîhayat ise hayatını muhafazaya ve vazifesini  … leri doğrudan doğruya, bütün kâinatı bir saray gibi idare eden bir Rabb-ül Âlemîn'in umumî ve rahîmane rububiyetini gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet camid ve şuursuz ve şefkatsiz olan ve birbirine şefkatkârane, şuurdarane vaziyet gösteren muavenetçiler, elbette gayet Rahîm ve Hakîm bir Rabb-i Zülcelal'in kuvvetiyle, rahmetiyle, emriyle yardıma koşturuluyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte kâinatta cari olan teavün-ü umumî, seyyarattan tâ zîhayatın a'zâ ve cihazat ve zerrat-ı bedeniyesine kadar kemal-i intizamla  … ı isbat ve teşkil ederler. Madem Risale-i Nur bu büyük şehadeti isbat ve izah etmiş, biz burada bu kısacık işaretle iktifa ederiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte dünya seyyahının kâinattan aldığı ders-i imanîye kısa bir işaret olarak, Birinci Makam'ın onsekizinci mertebesinde böyle:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, dünyaya gelen ve dünyanın yaratanını arayan ve onsekiz aded mertebelerden çıkan ve arş-ı hakikate yetişen bir mi'rac-ı iman …  ve tanımak gibi, ⟦c2⟧Hâlıkımızın esma-i hüsnasıyla ve sıfât-ı kudsiyesiyle onu kabiliyetimizin nisbetinde tanımaya çalışabiliriz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu maksadın hadsiz yollarından iki yolu ve o iki yolun hadsiz mertebelerinden iki mertebeyi ve o iki mertebenin pek çok hakikatlarından ve pek çok uzun tafsilâtından yalnız iki hakikatı icmal ve ihtisar ile bu risalede beyan edeceğiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bilmüşahede gözümüzle görünen ve muhit ve daimî ve muntazam ve dehşetli ve semavî ve arzî olan bütün mevcudatı çeviren ve tebdil v … si ve o her cihetle rahmet-feşan tezahür-ü rububiyet hakikatının içinde, tebarüz-ü uluhiyet hakikatı bizzarure bilinmiş olmasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu hâkimane ve hakîmane faaliyet-i daimeden ve perdesinin arkasında bir Fâil-i Kadîr ve Alîm'in ef'ali, görünür gibi hissedil … ilsiz bir ⟦c4⟧fiil ve müsemmasız bir isim mümkün olmadığı gibi; mevsufsuz bir sıfat, san'atkârsız bir san'at dahi mümkün değildir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu hakikat ve kaideye binaen, bu kâinat bütün mevcudatıyla beraber kaderin kalemiyle yazılmış, kudretin çekiciyle yapılmış ma … k ve muvafık kudsî cemallerine ve kemallerine ve hepsi birden Zât-ı Akdes'in kudsî cemaline ve kemaline bedahetle şehadet ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte faaliyet hakikatı içinde tezahür eden rububiyet hakikatı; ilim ve hikmetle halk ve icad ve sun' ve ibda', nizam ve mizan ile  … olan Hayat, İlim, Kudret, İrade, Sem', Basar ve Kelâm sıfatlarının celalli ve cemalli tecellileriyle kendini tanıttırır, bildirir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet nasılki kelâm sıfatı, vahiyler ve ilhamlar ile Zât-ı Akdes'i tanıttırır, öyle de; kudret sıfatı dahi, mücessem kelimeleri hük … ıyasla görmek ve işitmek, ihtiyar etmek ve konuşmak sıfatları dahi; herbiri birer kâinat kadar Zât-ı Akdes'i bildirir, tanıttırır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem o sıfatlar, Zât-ı Zülcelal'in vücuduna delalet ettikleri gibi, hayatın vücuduna ve tahakkukuna ve o zâtın hayatdar ve diri old …  görmek dirilere mahsus, irade ⟦c2⟧hayat ile olabilir, ihtiyarî iktidar zîhayatlarda bulunur, tekellüm ise bilen dirilerin işidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu noktalardan anlaşılır ki; hayat sıfatının yedi defa kâinat kadar delilleri ve kendi vücudunu ve mevsufun vücudunu bildiren … nci hakikatı kuvvetli bürhanlar ile isbat ve bir derece izah ettiğinden, bu denizden bu mezkûr katre ile şimdilik iktifa ediyoruz.
+# benzer birim: 10099
+@@26057
+İkinci Hakikat: Sıfat-ı kelâmdan gelen tekellüm-ü İlahîdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: لَوْ كَانَ الْبَحْرُ مِدَادًا لِكَلِمَاتِ رَبّ۪ى [Meali: "Rabbimin sözlerini yazmak için bütün denizler mürekkep olsa, Rabbim … İşte bu yolcunun, bu makam-ı kudsîden aldığı dersin kısa bir mealine bir işaret olarak, Birinci Makam'ın ondokuzuncu mertebesinde:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İhtar
+# (bağlam, çevrilmez — başka yerde çevrildi): Geçen İkinci Makam'ın Birinci Bâb'ındaki ondokuz aded mertebelerin şehadet eden hakikatlarının herbirisi, tahakkuklarıyla ve vücud … yet etmiştim. Fakat bazı hallerin mümanaatıyla, ihtisara ve icmale mecburum. Hakkıyla beyan etmeyi Risale-i Nur'a havale ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Geçen İkinci Makam'ın Birinci Bâb'ındaki ondokuz aded mertebelerin şehadet eden hakikatlarının herbirisi, tahakkuklarıyla ve vücud … yet etmiştim. Fakat bazı hallerin mümanaatıyla, ihtisara ve icmale mecburum. Hakkıyla beyan etmeyi Risale-i Nur'a havale ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Bâb
+# (bağlam, çevrilmez — başka yerde çevrildi): (Berahin-i Tevhidiyeye Dairdir.)
+# (bağlam, çevrilmez — başka yerde çevrildi): Dünyaya iman için gönderilen ve bütün kâinatta fikren seyahat eden ve herşeyden Hâlıkını soran ve her yerde Rabbini arayan ve hakk … safiri, kendi aklına dedi ki: Gel, Vâcib-ül Vücud Hâlıkımızın vahdet bürhanlarını temaşa için yine beraber bir seyahata gideceğiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beraber gittiler. Birinci menzilde gördüler ki: Kâinatı istila eden dört hakikat-ı kudsiye, vahdeti bedahet derecesinde istilzam edip isterler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Hakikat:
+@@26058
+"Uluhiyet-i mutlaka"dır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet nev'-i beşerin her taifesi birer nevi ibadet ile fıtrî gibi meşgul olması ve sair zîhayatın, belki cemadatın dahi fıtrî hizme … ir cihetle müsaade etmez. Kur'an'ın çok tekrar ile ve şiddetle şirki red ve müşrikleri Cehennem ile tehdid etmesi, bu cihettendir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Hakikat:
+@@26059
+"Rububiyet-i mutlaka"dır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bütün kâinatta hususan zîhayatlarda ve bilhâssa terbiye ve iaşelerinde her tarafta ⟦c1⟧aynı tarzda ve umulmadık bir surette b … satı ve tesbihatı ve âyâtı ve kelimatı, belki hurufatı ve hey'atıyla mütemadiyen tevhide irşadatı bu büyük sırdan ileri gelmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Hakikat:
+@@26061
+"Kemalât"tır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bu kâinatın bütün ulvî hikmetleri, hârika güzellikleri, âdilane kanunları, hakîmane gayeleri, hakikat-ı kemalâtın vücuduna be … ı ve cemalli bir surette idare eden Hâlıkın kemalâtına ve o Hâlıkın âyine-i zîşuuru olan insanın kemalâtına şehadeti pek zahirdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem kemalât hakikatı vardır. Ve madem kâinatı kemalât içinde icad eden Hâlıkın kemalâtı muhakkaktır. Ve madem kâinatın en mühim  … tevhide dair "Birinci Makam"ında kuvvetli ve kat'î deliller ile isbat ve izah edildiğinden, ona havale edip burada kısa kesiyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Hakikat:
+@@26062
+"Hâkimiyet"tir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bu kâinata geniş bir dikkat ile bakan; kâinatı gayet haşmetli ve gayet faaliyetli bir memleket, belki idaresi gayet hikmetli ve hâkimiyeti gayet kuvvetli bir şehir hükmünde görür, her şeyi ve her nev'i birer vazife ile müsahharane meşgul bulur.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ لِلّٰهِ جُنُودُ السَّمٰوَاتِ وَالْاَرْضِ [Meali: "Göklerin ve yerin orduları Allahındır." Fetih Sûresi, 48:7.]⟧ / âyetinin … mlerin, şâhane kanunların cereyanları, bedahetle bir hâkimiyet-i mutlakanın ve bir âmiriyet-i külliyenin vücuduna delalet ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem bir hâkimiyet-i mutlaka hakikatı vardır, elbette şirkin hakikatı olamaz. Çünki / ⟦A1: لَوْ كَانَ ف۪يهِمَا اٰلِهَةٌ اِلَّا ال … rine kadar ve hüceyrat-ı bedeniyeden tâ seyyaratın burçlarına kadar öyle bir intizam var ki; zerre kadar şirkin müdahalesi olamaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem hâkimiyet bir makam-ı izzettir; rakib kabul etmek, o hâkimiyetin izzetini kırar. Evet aczi için çok yardımcılara muhtaç olan i …  ilahe illallahu vahdehu lâ şerike leh" dedi. Ve bu menzilden aldığı derse bir kısa işaret olarak Birinci Makam'ın ikinci bâbında:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra o sükûnetsiz misafir kendi kalbine dedi: Ehl-i imanın, hususan ehl-i tarîkatın her vakit tekrarla "Lâ ilahe illâ Hû" demeler … i ilm-i Mantık'ta tasavvura mukabil ve marifet-i tasavvuriyeden çok kıymetdar ve bürhanın neticesi olan ve ilim denilen tasdiktir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve tevhid-i hakikî öyle bir hüküm ve tasdik ve iz'an ve kabuldür ki; her bir şeyle ⟦c1⟧Rabbini bulabilir ve her şeyde Hâlıkına gid … e icad ve ibda' âlemine girdi, gördü ki: Kâinatı istila etmiş beş hakikat-ı muhita hükmediyorlar, bedahetle tevhidi isbat ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kibriya ve azamet hakikatıdır. Bu hakikat, İkinci Şua'ın İkinci Makam'ında ve Risale-i Nur'un müteaddid yerlerinde bürhanlarla iza … ayet veren bir şirke meydan vermesi ve müsaade etmesi, hiçbir vecihle mümkün değildir. Fıtratını bozmayan hiçbir akıl kabul etmez.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte şirk, kibriyaya dokunması ve celalin izzetine dokundurması ve azemetine ilişmesi cihetiyle öyle bir cinayettir ki; hiç kabil- … endisine ortak koşulmasını affetmez. Bundan başka günahları (dilediği kimse için) bağışlar." Nisâ Sûresi, 4:48.]⟧ / ferman ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kâinatta tasarrufları görünen ef'al-i Rabbaniyenin ıtlak ve ihata ve nihayetsiz bir surette zuhurlarıdır. Ve o fiilleri takyid ve  … e karışamazlar, belki Fâil-i Zülcelal'in emriyle ve iradesiyle ve kuvvetiyle zahirî bir perde-i kudret olarak istimal olunuyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hadsiz misallerinden üç misali, Sure-i NAHL'in bir sahifesinde birbirine muttasıl üç âyetin işaret ettikleri üç fiilin hadsiz nüktelerinden üç nüktesini beyan ederiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet balarısı fıtratça ve vazifece öyle bir mu'cize-i kudrettir ki; koca Sure-i Nahl, onun ismiyle tesmiye edilmiş. Çünki o küçücü … dsiz arılarda, aynı hikmetle, aynı dikkatle, aynı mizanda, aynı anda, aynı tarzda zuhuru ve ihatası, bedahetle vahdeti isbat eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci âyet:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ اِنَّ لَكُمْ فِى الْاَنَْعَامِ لَعِبْرَةً نُسْق۪يكُمْ مِمَّا ف۪ى بُطُونِه۪ مِنْ بَيْنِ فَرْثٍ وَ دَمٍ لَبَنًا خَالِصًا سَٓ … aynı anda, aynı tarzda, aynı hikmet ve aynı dikkat ile tecellisi ve tasarrufu ve yapması ve ihatası, bedahetle vahdeti isbat eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü âyet:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu âyet, nazar-ı dikkati hurma ve üzüme celbedip der ki: "Aklı bulunanlara, bu iki meyvede tevhid için büyük bir âyet, bir delil v … i; bu işi yapan bütün kâinatın Hâlıkıdır ve nihayetsiz bir kudreti ve hadsiz bir hikmeti iktiza eden şu fiil, ancak onun fiilidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet bu çok hassas mizana ve çok meharetli ⟦c1⟧san'ata ve çok hikmetli intizama, kör ve serseri ve intizamsız ve şuursuz ve hedefs … bler karışamazlar, ellerini uzatamazlar. Yalnız, mef'uliyette ve kabulde ve perdedarlıkta, emr-i Rabbanî ile istihdam olunuyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu üç âyetin işaret ettikleri üç hakikatın tevhide delalet eden üç nüktesi gibi, hadsiz ef'al-i Rabbaniyenin hadsiz cilveleri ve tasarrufları, ittifakla bir tek vâhid-i ehad, bir Zât-ı Zülcelal'in vahdetine şehadet ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Mevcudatın ve bilhâssa nebatat ve hayvanatın, sür'at-i mutlaka içinde kesret-i mutlaka ve intizam-ı mutlak ile ve sühulet-i mutlak … et ve ittikan ve intizam ile ve mebzuliyet-i mutlaka ve ihtilat-ı mutlak içinde gayet kıymetdarlık ve tam imtiyaz ile icadlarıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet gayet çokluk ile gayet çabukluk, hem gayet san'atkârane ve mahirane ve dikkat ve intizam ile gayet kolay ve rahatça, hem gaye … tırnak gibi bir çekirdek kadar kolay ve rahatça ve sühuletli olmak gerektir. Tâ ki, gözümüzün önünde yapılan bu işleri yapabilsin.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu mertebe-i tevhidin ve bu üçüncü hakikatın ve kelime-i tevhidin bu ehemmiyetli sırrını, yani en büyük bir küll, en küçük bi … llahü Ekber" mertebelerinden kudret-i İlahiyenin isbatında, kat'î bürhanlarla -iki kerre iki dört eder derecesinde- isbat edilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Onun için, izahı onlara havale etmekle beraber, bir fihriste hükmünde bu sırrı açan esasları ve delilleri icmalen beyan ve onüç ba …  ve ikinci sırları yazdım. Fakat maatteessüf hem maddî, hem manevî iki kuvvetli mani', beni şimdilik mütebâkisinden vazgeçirdiler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Sır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir şey zâtî olsa, onun zıddı o zâta ârız olamaz. Çünki (içtima-üz ⟦c1⟧zıddeyn) olur, o da muhaldir. İşte bu sırra binaen, madem k …  ağacı bir bahar kadar mu'cizatlı ve bir baharı bir haşir gibi cem'iyetli ve hârikalı halkeder ⟦c3⟧ve gözümüzün önünde halkediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur'da kat'î ve kuvvetli çok bürhanlar ile isbat edilmiş ki: Eğer vahdet ve tevhid olmazsa, bir çiçek, bir ağaç kadar, be …  meydana çıkıyorlar ve vazife başına geçiyorlar ve tesbihatlarını yapıp, bitirip, tohumlarını yerlerinde tevkil ederek gidiyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Sır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Nasılki nuraniyet ve şeffafiyet ve itaat sırrıyla ve kudret-i zâtiyenin bir cilvesiyle bir tek güneş, bir tek âyineye ziyalı aks v … tinin geniş faaliyetinden ziyalı ve hararetli olan ayn-ı aksini emr-i İlahî ile kolayca verebilir. Az ve çok birdir, farkı yoktur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bir tek kelime söylense, nihayetsiz hallakıyetin nihayetsiz vüs'atinden, o bir tek kelime bir tek adamın kulağına zahmetsiz gi … k yerde sühuletle bulunduğu gibi, binler yerlerde de, kudret-i İlahiye ile sühuletle bulunur, bakar, girer.. az, çok farkı yoktur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aynen öyle de: Kudret-i zâtiye-i ezeliye, en latif, en has bir nur ve bütün nurların nuru olduğundan ve eşyanın mahiyetleri ve hak …  eder ve yanlarında bulunur. Bir iş bir işe mani olmaz. Büyük ve küçük, çok ve az, cüz'î ve küllî birdir. Hiçbiri ona ağır gelmez.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem nasılki Onuncu ve Yirmidokuzuncu Sözlerde denildiği gibi; intizam ve müvazene ve hükme itaat ve emirleri imtisal sırlarıyla, y … eviz, bir kanun-u hikmetle öteki büyük mizanın bir gözünü dağ ile beraber dağın başına ve öbür dağı, derelerin dibine indirebilir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aynen öyle de: Kayıdsız, nihayetsiz, nuranî, zâtî, sermedî olan kudret-i Rabbaniyede ve beraberinde bütün intizamatın ve nizamları … ." Yâsin Sûresi, 36:53.]⟧ / fermanıyla yani: "Bütün ins ve cinn, bir tek sayha ve emr ile yanımızda meydan-ı haşre hazır olurlar."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem / ⟦A1: وَمَٓا اَمْرُ السَّاعَةِ اِلَّا كَلَمْحِ الْبَصَرِ اَوْ هُوَ اَقْرَبُ [Meali: "Birşeyin olmasını murad ettiği zaman, On … .]⟧ / ferman etmesiyle, yani: "Kıyamet ve haşrin işi ve yapılması gözünü kapayıp, hemen açmak kadardır; belki daha yakındır." der.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem / ⟦A1: مَا خَلْقُكُمْ وَلَا بَعْثُكُمْ اِلَّا كَنَفْسٍ وَاحِدَةٍ [Meali: "Sizin yaratılmanız da, diriltilmeniz de, tek bir kiş … getirir. Bir iş bir işe mani olmaz. Üçüncü ve dördüncüden tâ onüçüncü sırra kadar, arzuma muhalif olarak başka vakte talik edildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Mevcudatın vücudları ve zuhurları, beraberlik ve birbiri içinde birlik ve birbirine benzemeklik ve birbirinin misal-i musaggarı ve … isbat etmek ve kâinatın rububiyet cihetinde, tecezzi ve inkısam kabul etmez bir küll ve küllî hükmünde bulunduğunu izhar etmektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet meselâ her baharda nebatattan ve hayvanattan dört yüzbin nev'in hadsiz efradlarını, beraber ve birbiri içinde, bir anda ve ⟦c … lah"tır. Yani, o çok kıymetdar nimetlerin makbul fiyatları, başta "Bismillahirrahmanirrahîm" ve âhirinde "Elhamdülillah" demektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet meselâ her baharda nebatattan ve hayvanattan dört yüzbin nev'in hadsiz efradlarını, beraber ve birbiri içinde, bir anda ve ⟦c … lah"tır. Yani, o çok kıymetdar nimetlerin makbul fiyatları, başta "Bismillahirrahmanirrahîm" ve âhirinde "Elhamdülillah" demektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu "Dördüncü Hakikat" dahi Risale-i Nur'da izah ve isbat edildiğinden, bu kısacık işaretle iktifa ediyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizim seyyahın ikinci menzilde gördüğü
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kâinatın mecmuunda ve erkânında ve eczasında ve her mevcudunda bir intizam-ı ekmelin bulunması ve o memleket-i vasianın tedvir ve  … zıddı olamaz, aczi ve kusuru yoktur. Evet intizam tam bir vahdettir, bir tek nazzamı ister. Münakaşaya medar olan şirki kaldırmaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem bu kâinatın heyet-i mecmuasından, arzın yevmî ve senevî deveranından tâ insanın sîmasına ve başının duygular manzumesine ve  … bir şey, kasd ve icad suretiyle elini hiçbir şeye uzatamaz ve karışamazlar. Belki yalnız kabul ederler, mazhar ve münfail olurlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve madem tanzim etmek ve bilhâssa gayeleri takib etmek ve maslahatları gözeterek bir intizam vermek, yalnız ilim ve hikmetle olur  … er şey onun kudretiyle vücuda gelir, onun iradesiyle birer vaziyet-i mahsusa alır ve onun ihtiyarıyla bir suret-i muntazama giyer.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem madem bu misafirhane-i dünyanın sobalı lâmbası birdir ve ruznameli kandili birdir ve rahmetli süngeri birdir ve ateşli aşçısı  … yet kerim ve misafirperverdir ki; bu yüksek ve büyük memurlarını, zîhayat yolcularına hizmetkâr edip istirahatlarına çalıştırıyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem madem dünyanın her tarafında tasarruf eden ve nakışları ve cilveleri görünen "Hakîm, Rahîm, Musavvir, Müdebbir, Muhyî, Mürebbi … simlerin müsemması ve her yerde aynı tarzda görünen şümullü fiillerin fâili birdir; tektir, vâhiddir, ehaddir. Âmennâ ve saddaknâ!
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem madem masnuatın maddeleri ve mayeleri olan unsurlar zemini ihata ederler. Ve mahlukattan, vahdeti gösteren çeşit çeşit sikkele … unsurları, gayet itaatli bir hizmetçi ve o zeminin her tarafına dağılan nevileri gayet intizamlı bir nefer hükmünde istihdam eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu hakikat dahi Risalet-ün Nur'da isbat ve izah edildiğinden, burada bu kısa işaretle iktifa ediyoruz. Bizim yolcu, bu beş hakikatten aldığı feyz-i imanî ve zevk-i tevhidî neş'esiyle müşahedatını hülâsa ve hissiyatını tercüme ederek, kalbine diyor:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bak kitab-ı kâinatın safha-i rengînine!
+# (bağlam, çevrilmez — başka yerde çevrildi): Hâme-i zerrîn-i kudret, gör ne tasvir eylemiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Kalmamış bir nokta-yı muzlim çeşm-i dil erbabına,
+# (bağlam, çevrilmez — başka yerde çevrildi): Sanki âyâtın Huda, nur ile tahrir eylemiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bil ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kitab-ı âlemin evrakıdır eb'ad-ı nâmahdud,
+# (bağlam, çevrilmez — başka yerde çevrildi): Sütur-u hâdisat-ı dehrdir âsâr-ı nâma'dud.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yazılmış destgâh-ı levh-i mahfuz-u hakikatta
+# (bağlam, çevrilmez — başka yerde çevrildi): Mücessem lafz-ı manidardır, âlemde her mevcud.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem dinle:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: نَعَمْ وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ [Meali: Evet, "Herbir şeyde, Onun bir olduğuna delâlet e …  alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm,1:24.]⟧ / diyerek, kalbiyle beraber nefsi dahi tasdik ederek "Evet, evet" dediler.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte dünya misafiri ve kâinat seyyahının ikinci menzilde müşahede ettiği beş hakikat-ı tevhidiyeye kısa bir işaret olarak, Birinci Makam'ın ikinci bâbında, ikinci menzile ait böyle denilmiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra, o seyyah-ı âlem asırlarda gezerken, müceddid-i elf-i sâni, İmam-ı Rabbanî Ahmed-i Farukî'nin medresesine rast geldi, girdi; Onu dinledi. O İmam, ders verirken diyordu:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Bütün tarîkatların en mühim neticesi, hakaik-i imaniyenin inkişafıdır." ve "Bir tek mes'ele-i imaniyenin vuzuh ile inkişafı, bin  … ek, bütün hakaik-i imaniye ve İslâmiyeyi delail-i akliye ile kemal-i vuzuh ile isbat edecek." Ben istiyorum ki, ben o olsam, belki
+# (bağlam, çevrilmez — başka yerde çevrildi): {(Haşiye): Zaman isbat etti ki: O adam, adam değil, Risale-i Nur'dur. Belki ehl-i keşif, Risale-i Nur'u ehemmiyetsiz olan tercüman … ait bulunması ve Nakşî tarîkatında hafî zikrin ehemmiyeti ise, bu çok kıymetdar tefekkürün bir nevi olmasıdır." diye talim ederdi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Seyyah tamamıyla işitti. Döndü nefsine dedi ki: Madem bu kahraman imam böyle diyor ve madem bir zerre kuvvet-i imaniyenin ziyadele …  esası olan erkân-ı imaniyeyi sarsmak istiyorlar. Elbette herşeyden evvel imanımızı taklidden tahkike çevirip kuvvetlendirmeliyiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Seyyah tamamıyla işitti. Döndü nefsine dedi ki: Madem bu kahraman imam böyle diyor ve madem bir zerre kuvvet-i imaniyenin ziyadele …  esası olan erkân-ı imaniyeyi sarsmak istiyorlar. Elbette herşeyden evvel imanımızı taklidden tahkike çevirip kuvvetlendirmeliyiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Öyle ise, haydi ileri! Gel, bulduğumuz birer dağ kuvvetindeki bu yirmidokuz mertebe-i imaniyeyi namazın mübarek tesbihatının ⟦c1⟧m … enzil göründü. Girdi, gördü ki: Dört hakikat-ı muazzama ve muhita o menzili ışıklandırıyorlar ve güneş gibi tevhidi gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Hakikat⟦c1⟧:"Fettahiyet" hakikatıdır. Yani: Fettah isminin tecellisiyle basit bir maddeden ayrı ayrı, çeşit çeşit, hadsiz  … dörtyüz bin enva'-ı zîhayata dahi, ⟦c1⟧her birisine gayet san'atlı ve hikmetli bir suret-i mevzune ve müzeyyene ve mümtaze vermiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: يَخْلُقُكُمْ ف۪ى بُطُونِ اُمَّهَاتِكُمْ خَلْقًا مِنْ بَعْدِ خَلْقٍ ف۪ى ظُلُمَاتٍ ثَلَاثٍ ذٰلِكُمُ اللّٰهُ رَبُّكُمْ لَهُ الْم … mı'nın Birinci Bâbında altıncı ve yedinci mertebelerinde isbat ve beyan edilmesinden onlara havale edip, burada bu kadar deriz ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Fenn-i nebatat ve fenn-i hayvanatın şehadetiyle ve tedkikat-ı amîkasıyla, bu feth-i suverde öyle bir ihata ve şümul ve san'at var  … recede bir hikmet, bir dikkat, bir ihata ister. Ve böyle bir kudret ise, ancak bütün kâinatı idare eden bir tek zâtta bulunabilir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet meselâ mezkûr âyetlerin ferman ettikleri gibi; üç karanlık içinde bütün vâlidelerin erhâmında insanların suretlerini ayrı ayr … det eden ondokuz hakikat nasılki vücudlarıyla Hâlık'ın vücuduna delalet ederler; öyle de, ihatalarıyla da vahdete şehadet ederler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizim yolcunun üçüncü menzilde gördüğü
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Hakikat: ⟦c1⟧"Rahmaniyet" hakikatıdır. Yani: Gözümüzle görüyoruz, birisi ⟦c1⟧var ki, bize zemin yüzünü rahmetin binlerle he … den, o nimetlerden istifade etmemiz için bize de yüzlerle ve binlerle iştihalar, ihtiyaçlar, duygular, hissiyatlar, hisler vermiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet âyet-i hasbiyeye dair olan Dördüncü Şua'da izah ve isbat edildiği gibi, bize öyle bir mide vermiş ki, hadsiz taamlardan lezze … anahtarlar insanın ellerine verilmiş ve bütün onlardan istifade ettirecek olan ihtiyaçlar, hissiyatlar insanın fıtratına verilmiş.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte böyle dünyayı ve âhireti ve herşeyi kaplamış bir rahmet, elbette o rahmet, vâhidiyet içinde bir ehadiyetin cilvesidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yani nasılki güneşin ziyası, mukabilindeki umum eşyayı ihata etmesi ile vâhidiyete bir misal olduğu gibi, parlak ve şeffaf her bir … yet-i hayatiye vermesi dahi o Rahman'ın ehadiyetini ve herşeyin yanında hazır ve herşeyin herşeyini yapan (O) olduğunu isbat eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet nasılki o Rahman, o rahmetin vâhidiyetiyle ve ihatasıyla, kâinatın mecmuunda ve zeminin yüzünde celalinin haşmetini ⟦c1⟧göste … tte aynı hanesi gibi verdirmesiyle dahi, cemalinin hususî şefkatini ilân eder ve insanda enva'-ı ihsanatının temerküzünü bildirir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem nasılki bir kavunun (meselâ) her bir çekirdeğinde, o kavun temerküz ediyor. Ve o çekirdeği yapan zât elbette odur ki; o kavunu …  çekirdek hükmünde olduğundan; elbette en küçük bir zîhayatın hâlıkı ve rabbi, bütün zeminin ve kâinatın hâlıkı olmak lâzım gelir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+# (bağlam, çevrilmez — başka yerde çevrildi): Nasılki ihatalı olan fettahiyet hakikatıyla bütün mevcudatın muntazam ⟦c1⟧suretlerini basit maddeden yapmak ve açmak, vahdeti beda … etin nükteleri ve cilveleri izah ve isbat edildiğinden, burada bu katre ile o bahre işaret edip o pek uzun kıssayı kısa kesiyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Seyyahımızın üçüncü menzilde müşahede ettiği
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Hakikat:
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Hakikat: ⟦c1⟧"Müdebbiriyet ve idare hakikatı"dır. Yani, gayet dehşetli ve sür'atli ecram-ı semaviyeyi ve gayet istilacı ve  … mek ve tedbirlerini görmek ve bu koca âlemi bir mükemmel memleket, bir muhteşem şehir, bir müzeyyen saray gibi yapmak hakikatıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu cebbarane ve rahmanane idarenin büyük dairelerini bırakıp, yalnız baharda zemin yüzünde cereyan eden o idarenin bir tek sa … ur Onuncu Söz gibi mühim risalelerinde ⟦c1⟧izah ve isbat etmesine binaen, kısa bir suretini bir temsil ile göstereceğiz; şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ ve farazâ; hârika ve cihangir bir zât, dörtyüz bin ayrı ayrı milletlerden, taifelerden bir ordu teşkil etse, her milletin v … eye, o hârika kumandanın fevkalâde kudretinden başka hiçbir sebeb elini uzatamaz. ⟦c1⟧Eğer uzatsa, müvazeneyi bozar ve karıştırır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ ve farazâ; hârika ve cihangir bir zât, dörtyüz bin ayrı ayrı milletlerden, taifelerden bir ordu teşkil etse, her milletin v … eye, o hârika kumandanın fevkalâde kudretinden başka hiçbir sebeb elini uzatamaz. ⟦c1⟧Eğer uzatsa, müvazeneyi bozar ve karıştırır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Aynen öyle de, gözümüzle görüyoruz ki; bir dest-i gaybî her baharda dörtyüz bin muhtelif nevilerden mürekkeb bir muhteşem orduyu i … iz iktidarını ve hadsiz rahmetini isbat ederek, bu tevhid fermanını zemin yüzünde, her bahar sahifesinde, kalem-i kader ile yazar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bizim seyyah, yalnız bir baharda bu fermanın bir tek sahifesini okuduktan sonra, nefsine dedi ki: Böyle her baharda haşr-i ekberde … inkâr hükmünde olan inkâr-ı haşr hatasını irtikâb edenlere Cehennem azabı ayn-ı adalettir diye hükmetti, nefsi dahi "Âmennâ" dedi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dünya yolcusunun üçüncü menzilde müşahede ettiği
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Hakikat / olan Otuzüçüncü Mertebe: ⟦c1⟧"Rahîmiyet ve rezzakıyet hakikatı"dır. Yani umum zemin yüzünde ve içinde ve havası … ine mukannen bir surette hiçbirini unutmayarak ve şaşırmayarak gözümüz önünde -bir dest-i gaybî tarafından- verilmesi hakikatıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet / ⟦A1: اِنَّ اللّٰهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَت۪ينُ [Meali: "Şüphesiz ki rızık veren, mutlak kudret ve kuvvet sah … siz şevahid-i ⟦c3⟧kevniye, bil'ittifak herbir zîhayatın bir tek Rezzak-ı Zülcelal'in rahîmiyeti ile beslendiklerini gösteriyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet, bir nevi rızk isteyen ağaçlar iktidarsız ve ihtiyarsız olduklarından, onlar yerlerinde mütevekkilane dururken rızıkları onla … etle isbat eder ki; helâl rızk, iktidar ve ihtiyar ile mütenasiben değildir.. belki, tevekkül veren za'f ve acze nisbeten geliyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ekseriyetçe sebeb-i hüsran olan hırsı tahrik eden iktidar ve ihtiyar ve zekâvet, bir kısım büyük ediblerde o edibleri bir nevi dil … a'yini kabul eden bir merhamet tarafından ⟦c1⟧verilir ve ihtiyacına acıyan bir şefkat canibinden ihsan edilir. Fakat, rızk ikidir:
+# (bağlam, çevrilmez — başka yerde çevrildi): Biri:
+# (bağlam, çevrilmez — başka yerde çevrildi): Yaşamak için hakikî ve fıtrî rızıktır ki; taahhüd-ü Rabbanî altındadır. Hattâ o kadar muntazamdır ki; bedende yağ ve ⟦c1⟧saire sur … en açlıktan vefat edenler rızıksızlıktan değil, belki sû'-i itiyaddan ve terk-i âdetten neş'et eden bir hastalıktan vefat ederler.
+@@26068
+İkinci kısım rızk:
+# (bağlam, çevrilmez — başka yerde çevrildi): İtiyad, israf ve sû'-i istimalât ile tiryaki olup zaruret hükmüne geçen mecazî ve sun'î rızıktır. Bu kısım ise; taahhüd-ü Rabbanî altında değil, belki ihsana tâbi'dir. Kâh verir, kâh vermez.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu ikinci rızıkta, bahtiyar odur ki; medar-ı saadet ve lezzet olan iktisad ve kanaatla sa'y-i helâli, bir nevi ibadet ve rızk için bir fiilî dua bilerek müteşekkirane ve minnetdarane o ihsanı kabul edip hayatını saadetkârane geçirir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve bedbaht odur ki; medar-ı şekavet ve hasaret ve elem olan israf ve hırs ile sa'y-i helâli bırakarak, her kapıya başvurup, tenbelkârane ve zalimane ve müştekiyane hayatını geçirir, belki öldürür.
+# (bağlam, çevrilmez — başka yerde çevrildi): Nasılki mide bir rızık ister; öyle de, kalb ⟦c1⟧ve ruh ve akıl ve göz ve kulak ve ağız gibi insanın latifeleri ve duyguları dahi R … nahtarı olduğu misillü, ötekiler dahi (herbiri) birer âlemin anahtarı olur; iman ile istifade eder. ⟦c2⟧Yine sadedimize dönüyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu kâinatı yaratan Zât-ı Kadîr-i Hakîm, nasılki kâinattan hayatı bir hülâsa-i câmia olarak halkedip, umum maksadlarını ve isimleri … eti olan daimî ve küllî bir teşekkür ve minnetdarlık ve perestişlik ⟦c1⟧ile rububiyetine ve sevdirmesine karşı mukabele ettiriyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Meselâ: Çok geniş olan memleket-i Rabbaniyenin her tarafını, hususan melaike ve ruhanîler ile semavatı ve ervah ile âlem-i gaybı ş … nı onlara koşturduğu gibi, hayvanların da mukannen olan tayinatlarını onlara zahmetsiz bir surette fıtrî hacetlerini koşturacaktı.
+# (bağlam, çevrilmez — başka yerde çevrildi): İsm-i Rahîm ve Rezzak'ın cemallerini ve vahdaniyete şehadetlerini tam görmek için zemin yüzünü birden ihata edip müşahede edecek b … nun tezgâhı olan mevsiminin ve onun terbiyegâhı olan bahar ve yazın Mâlik-i Zülcelal'i ve Hâlık-ı Zülcemal'i olacak, başka olamaz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Demek herbir meyve öyle bir mühr-ü vahdettir ki; onun ağacı olan arzın ve onun bahçesi olan kâinat kitabının kâtibini ve sâni'ini  …  beyan ve isbat ettiğinden, ona havale ile bu pek büyük hazineden halimin müsaadesizliği cihetiyle bu kısa işaretle iktifa edildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bizim seyyah diyor ki: Elhamdülillah her yerde aradığım ve her şeyden sorduğum hâlıkımın ve mâlikimin vücub-u vücuduna ve vah …  imanımızı taklidden tahkike ve tahkikten ilmelyakîne ⟦c1⟧ve ilmelyakînden aynelyakîne ve aynelyakînden hakkalyakîne iblağ ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu pür-merak seyyahın, bu üçüncü menzilde müşahede ettiği dört muazzam hakikatlardan aldığı envâr-ı imaniyeye gayet kısa bir işaret olarak Birinci Makam'ın ikinci bâbında üçüncü menzilin hakikatlarına dair şöyle denilmiş:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): İhtar
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu risalenin mahall-i zuhuru olan şu memleket muhitinde Risalet-ün Nur'un sair risaleleri bulunmadığından ve ihtiyarsız olarak bur … eri zikredilmiş ve buralardaki şakirdlere nisbeten herbiri birer küçük Risalet-ün Nur hükmüne geçmek hikmetiyle böyle yazdırılmış.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu müsveddenin birinci tebyizi bir mübarek zât tarafından oldu. O zâtın tevafuktan haberi yokken yazdığı nüshada, kayda lâyık şöyl … tının dört mertebesinden üç mertebesine tevafuku dahi, bu risalenin, âyâtın bir lem'ası olduğuna bir işarettir diye telakki ettik.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Bugünlerde, manevî bir muhaverede bir sual ve cevabı dinledim. Size, bir hülâsasını beyan edeyim:
+# (bağlam, çevrilmez — başka yerde çevrildi): Biri dedi: ⟦c1⟧Risale-i Nur'un iman ve tevhid için büyük tahşidatları ve küllî teçhizatları gittikçe çoğalıyor. Ve en muannid bir dinsizi susturmak için yüzde birisi kâfi iken, neden bu derece hararetle daha yeni tahşidat yapıyor?
+# (bağlam, çevrilmez — başka yerde çevrildi): Ona cevaben dediler: "Risale-i Nur, yalnız bir cüz'î tahribatı ve bir küçük haneyi tamir etmiyor. Belki küllî bir tahribatı ve İsl … terakkiyat ve inkişafata medardır." diye uzun bir mükâleme cereyan etti. Ben de tamamen işittim, hadsiz şükrettim. Kısa kesiyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): TAKRİZ
+@@26069
+Eseridir bu eser, bir ateşpare-i zekânın
+@@26070
+İşte bu dehâdır, beklediği bütün a'sarın
+@@26071
+Feyyaz nurlarıdır hep bu Nurlar, insanlık âleminin
+@@26072
+Şübhe yok Hakk'ın tecellisidir parlayan içlerinde bu hakikatların.
+@@26073
+Yâ Üstadenâ! Feyzine hayran, nuruna hayran, baştan başa bütün insan
+@@26074
+Âsârınla Hakk'ı bulan ezkiya da diyor: Yok kusur bulmağa imkân
+@@26075
+Lütf-u Hak'la buluyorlar bu Nurları okuyanlar yepyeni bir nurlu âlem
+@@26076
+Şübhesiz Allah'dır ancak nurdan dalgalar kalblerde yaratan
+# (bağlam, çevrilmez — başka yerde çevrildi): Talebeniz
+# (bağlam, çevrilmez — başka yerde çevrildi): Hüsrev
+@@26077
+Ağabeyimizin bu geçen sahifedeki takrizini ruh-u canımızla tasdiken deriz ki:
+@@26078
+Teşekkükün tevesvüsün gelmesine mani' bu
+@@26079
+Tefennünün tefelsüfün hayretine mazhar bu
+@@26080
+Kalmamış bir nokta muzlim çeşm-i akıl ashabına
+@@26081
+Tefeyyüzün terakkinin zuhuruna medar bu
+@@26082
+Tarîkatın hakikatın takdirine mazhar bu
+# benzer birim: 26080
+@@26083
+Kalmamış bir nokta muzlim çeşm-i dil erbabına
+# (bağlam, çevrilmez — başka yerde çevrildi): Nur Talebelerinden
+@@26084
+Tahirî Zübeyr Ceylan Bayram Abdülmuhsin
+@@26085
+SUAL - CEVAB
+# (bağlam, çevrilmez — başka yerde çevrildi): Gayet mühim bir suale verilen çok ehemmiyetli bir cevabı burada yazmağa münasebet geldi. Çünki kırk sene evvel Eski Said, o dersin …  vuku' ile Risale-i Nur'un hârika derslerini ve tesiratını görmüş gibi bahsediyor. Onun için o sual ve cevabı yazacağız. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Çoklar tarafından hem bana, hem bazı Nur kardeşlerime sual etmişler ve ediyorlar ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Neden bu kadar muarızlara karşı ve muannid feylesoflara ve ehl-i dalalete mukabil Risale-i Nur mağlub olmuyor? Milyonlar kıymetda …  hariçte kemal-i iştiyak ile kendini okutturması hikmeti nedir? Sebebi nedir?" diye bu mealde çok suallere karşı elcevab deriz ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an-ı Hakîm'in sırr-ı i'cazıyla hakikî bir tefsiri olan Risale-i Nur; bu dünyada bir manevî cehennemi, dalalette gösterdiği gib … yor. Sefahet ehlini ve dalalete düşenlerini -o cihetle- aklı başında olanlarını kurtarıyor. Çünki bu zamanda iki dehşetli hal var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Akibeti görmeyen, bir dirhem hazır lezzeti, ileride bir batman lezzetlere tercih eden hissiyat-ı insaniye, akıl ve fikre galebe et … en kurtarmanın çare-i yegânesi, dünyada dahi cehennem azabını ve elemlerini göstermekle olur ki; Risale-i Nur o meslekten gidiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yoksa bu zamandaki küfr-ü mutlakın ve fenden gelen dalaletin ve sefahetten gelen tiryakiliğin inadı karşısında Cenab-ı Hakk'ı tanı … , "Cenab-ı Hak Gafur-ur Rahîm'dir, hem Cehennem pek uzaktır." der, sefahetine devam edebilir. Kalbi, ruhu hissiyatına mağlub olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte Risale-i Nur'daki ekser müvazeneler küfür ve dalaletin dünyadaki elîm ve ürkütücü neticelerini göstermekle, en muannid ve nef … rest insanları dahi o menhus, gayr-ı meşru lezzetlerden ve sefahetlerden bir nefret verip, aklı başında olanları tövbeye sevkeder.
+# (bağlam, çevrilmez — başka yerde çevrildi): O müvazenelerden Altıncı, Yedinci, Sekizinci Sözlerdeki küçük müvazeneler ve Otuzikinci Söz'ün Üçüncü Mevkıfı'ndaki uzun müvazene; en sefih ve dalalette giden adamı da ürkütüyor, dersini kabul ettiriyor.
+# benzer birim: 12102 12103
+@@26093
+Meselâ: Âyet-i Nur'daki seyahat-ı hayaliye ile hakikat olarak gördüğü vaziyetleri gayet kısaca işaret edeceğiz. Tafsilâtını isteyen Sikke-i Gaybiye'nin âhirindeki 256'dan 259'uncu sahifeye kadar baksın. Ezcümle:
+# (bağlam, çevrilmez — başka yerde çevrildi): O seyahat-ı hayaliyede, rızka muhtaç hayvanat âlemini gördüğüm vakit, maddî felsefe ile baktım. Hadsiz ihtiyacat ve şiddetli açlık … za'f ve aczleri, o zîhayat âlemini bana çok acıklı ve elîm gösterdi. Ehl-i dalalet ve gafletin gözüyle baktığımdan feryad eyledim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ezcümle: ⟦c1⟧O seyahat-ı hayaliyede, rızka muhtaç hayvanat âlemini gördüğüm vakit, maddî felsefe ile baktım. Hadsiz ihtiyacat ve ş … h" dedim. Ve aynelyakîn gördüm ki; imanda manevî bir Cennet ve dalalette manevî bir Cehennem bu dünyada da vardır, yakînen bildim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ezcümle: ⟦c1⟧O seyahat-ı hayaliyede, rızka muhtaç hayvanat âlemini gördüğüm vakit, maddî felsefe ile baktım. Hadsiz ihtiyacat ve ş … h" dedim. Ve aynelyakîn gördüm ki; imanda manevî bir Cennet ve dalalette manevî bir Cehennem bu dünyada da vardır, yakînen bildim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra hayvanat âlemi içinde, yavruların za'f ve acz ve ihtiyaç içinde çırpındıkları hazîn ve elîm ve herkesi rikkat ve acımağa get … çevirip ışıklandırdı ki; şekva ve acımak ve hüzünden gelen göz yaşlarımı, sevinç ve şükrün lezzetlerinden gelen damlalara çevirdi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra sinema perdesi gibi insan âlemi bana göründü. Ehl-i dalaletin dûrbîni ile baktım. O âlemi o kadar karanlıklı, dehşetli gördü … at-ı ebediye kapısı suretinde görülen- kabre ve mezaristana bakıyorlar. Birer birer ve taife taife o zulümat kuyusuna atılıyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bu insan âlemini bu zulümat içinde gördüğüm anda, kalb ve ruh ve aklımla, bütün letaif-i insaniyem, belki bütün zerrat-ı vücu …  ile ağlamağa hazır iken, birden Kur'an'dan gelen Nur ve kuvvet-i iman o dalalet gözlüğünü kırdı, kafama bir göz verdi. Gördüm ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Cenab-ı Hakk'ın Âdil ismi Hakîm burcunda, Rahman ismi Kerim burcunda, Rahîm ismi Gafur burcunda -yani manasında-, Bâis ismi Vâris  … h" dedim. Ve aynelyakîn gördüm ki; imanda manevî bir cennet ve dalalette manevî bir cehennem bu dünyada da vardır, yakînen bildim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra küre-i arzın âlemi göründü. O seyahat-ı hayaliyemde dine itaat etmeyen felsefenin karanlıklı kavanin-i ilmiyeleri, hayalime  … -i insan vaziyeti bana vahşetli bir karanlık içinde göründü. Başım döndü, gözüm karardı. Felsefenin gözlüğünü yere vurdum, kırdım.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birden hikmet-i Kur'aniye ile ışıklanmış bir göz ile baktım, gördüm ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sonra küre-i arzın âlemi göründü. O seyahat-ı hayaliyemde dine itaat etmeyen felsefenin, karanlıklı kavanin-i ilmiyeleri, hayalime … in bir gemi, bir tayyare, bir şimendifer hükmünde gördüm. Küre-i Arz'ın zerratı adedince "Elhamdülillahi alâ nimet-il iman" dedim.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte buna kıyasen Risale-i Nur'da pekçok müvazenelerle ehl-i sefahet ve dalalet, dünyada dahi bir manevî cehennem içinde azab çekt … ın tecelliyatıyla ve cilveleriyle, ⟦c1⟧manevî cennet lezzetleri tadabilirler. Belki derece-i imanlarına göre istifade edebilirler.
+# (bağlam, çevrilmez — başka yerde çevrildi): Fakat bu fırtınalı zamanın hissi ibtal eden ve beşerin nazarını âfâka dağıtan ve boğan cereyanlar, ibtal-i his nev'inden bir serse … i; ehl-i dalalet manevî azabını muvakkaten tam hissedemiyor. Ehl-i hidayete dahi gaflet basıyor, hakikî lezzetini takdir edemiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu asırda ikinci dehşetli hal:
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda küfr-ü mutlak ve fenden gelen dalaletler ve küfr-ü inadîden gelen temerrüd, bu zamana nisbeten pek azdı. Onun için es … r. Eskide, fen ve ilim ile dalalete girip inad ve temerrüd ile hakaik-i imana karşı çıkana nisbeten şimdi yüz derece ziyade olmuş.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda küfr-ü mutlak ve fenden gelen dalaletler ve küfr-ü inadîden gelen temerrüd, bu zamana nisbeten pek az idi. Onun için  …  küfr-ü mutlakı ve mütemerrid dalaletin inadını kıracak, ⟦c7⟧parçalayacak Risale-i ⟦c8⟧Nur'da tecelli eden hakikat-ı Kur'aniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda küfr-ü mutlak ve fenden gelen dalaletler ve küfr-ü inadîden gelen temerrüd, bu zamana nisbeten pek az idi. Onun için  …  küfr-ü mutlakı ve mütemerrid dalaletin inadını kıracak, ⟦c7⟧parçalayacak Risale-i ⟦c8⟧Nur'da tecelli eden hakikat-ı Kur'aniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet Risale-i Nur'da iman ve küfür müvazeneleri ve hidayet ve dalalet mukayeseleri, bu mezkûr hakikatı bilmüşahede isbat ediyor. M …  zamanda küfr-ü mutlakı ve mütemerrid dalaletin inadını kıracak, parçalayacak Risale-i Nur'da tecelli eden hakikat-ı Kur'aniyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İnşâallah nasıl Tılsımlar Mecmuası'nda, dinin mühim tılsımlarını ve hilkat-i âlemin muammalarını keşfeden parçalar, o mecmuada top … bir tohumu olduğunu gösteren Nur'un o gibi parçaları, kısacık bir tarzda bir mecmuacık olarak yazılacak ve inşâallah neşredilecek.
+@@26106
+(İmanda dünyada dahi Cennet çekirdeği bulunduğuna bir delil olan, Yirmiüçüncü Söz'ün Birinci Mebhasının bu gelen dört noktasıdır.)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Mebhas
+# (bağlam, çevrilmez — başka yerde çevrildi): İmanın binler mehasininden yalnız beşini "Beş Nokta" ⟦c1⟧içinde beyan ederiz.
+@@26107
+{(*): Bu Söz iki mebhastır. Burada yalnız Yirmiüçüncü Söz'ün Birinci Mebhası'nın dört noktası makam münasebetiyle yazıldı.}
+içinde beyan ederiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): İnsan, nur-u iman ile a'lâ-yı illiyyîne çıkar; Cennet'e lâyık bir kıymet alır. Ve zulmet-i küfür ile, esfel-i safilîne düşer; Cehe … nız madde itibariyle olur. Madde ise, hem fâniye, hem zâile, hem muvakkat bir hayat-ı hayvanî olduğundan, kıymeti hiç hükmündedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu sırrı bir temsil ile beyan edeceğiz. Meselâ: İnsanların san'atları içinde nasılki maddenin kıymeti ile san'atın kıymeti ayrı ay … atla teşhir edilse, bir milyon fiatla satılır. Eğer kaba demirciler çarşısına gidilse, beş kuruşluk bir demir bahasına alınabilir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte insan, Cenab-ı Hakk'ın böyle antika bir san'atıdır ve en nazik ve nazenin bir ⟦c1⟧mu'cize-i kudretidir ki; insanı, bütün esmasının cilvesine mazhar ve nakışlarına medar ve kâinata bir misal-i musaggar suretinde yaratmıştır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer nur-u iman, içine girse, üstündeki bütün manidar nakışlar, o ışıkla okunur. O mü'min, şuur ile okur ve o intisabla okutur. Ya … e şu ehemmiyetsiz olan insan, şu itibarla bütün mahlukat üstünde bir muhatab-ı İlahî ve Cennet'e lâyık bir misafir-i Rabbanî olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer kat'-ı intisabdan ibaret olan küfür, insanın içine girse; o vakit bütün o manidar nukuş-u esma-i İlahiye karanlığa düşer, oku … ız cüz'î bir hayat geçirmektir. Sonra tefessüh eder gider. İşte küfür, böyle mahiyet-i insaniyeyi yıkar, elmastan kömüre kalbeder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer kat'-ı intisabdan ibaret olan küfür, insanın içine girse; o vakit bütün o manidar nukuş-u esma-i İlahiye karanlığa düşer, oku … ız cüz'î bir hayat geçirmektir. Sonra tefessüh eder gider. İşte küfür, böyle mahiyet-i insaniyeyi yıkar, elmastan kömüre kalbeder.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): İman nasılki bir nurdur, insanı ışıklandırıyor, üstünde yazılan bütün mektubat-ı Samedaniyeyi okutturuyor. Öyle de, kâinatı dahi ı … una kavuşturur." Bakara Sûresi, 2:257.]⟧ / âyet-i kerimesinin ⟦c1⟧bir sırrına dair gördüğüm bir temsil ile beyan ederiz. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bir vakıa-i hayaliyede gördüm ki: İki yüksek dağ var birbirine mukabil. Üstünde dehşetli bir köprü kurulmuş. Köprünün altında ⟦c1⟧ … nkâr karanlıklarından kurtarıp hidayet nuruna kavuşturur." Bakara Sûresi, 2:257.]⟧ / âyet-i kerimesini okudum, o vakıadan ayıldım.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte o iki dağ; mebde-i hayat, âhir-i hayat.. yani âlem-i arz ve âlem-i berzahtır. ⟦c1⟧O köprü ise, hayat yoludur. O sağ taraf ise … den ve vahy-i semavîyi dinlemeyen enaniyet-i insaniyedir. O canavarlar zannolunan şeyler ise âlemin hâdisatı ve acib mahlukatıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte o iki dağ; mebde-i hayat, âhir-i hayat.. yani âlem-i arz ve âlem-i berzahtır. ⟦c1⟧O köprü ise, hayat yoludur. O sağ taraf ise … rir. Hem herbirisi, bir Hakîm-i Rahîm'in birer memur-u müsahharı olan hâdisat ve mevcudatı, muzır birer canavar hükmünde bildirir.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَالَّذ۪ينَ كَفَرُٓوا اَوْلِيَٓاؤُهُمُ الطَّاغُوتُ يُخْرِجُونَهُمْ مِنَ النُّورِ اِلَى الظُّلُمَاتِ [Meali: "İnkâr edenlerin  … âğutlarıdır; onları iman nurundan mahrum bırakıp inkâr karanlıklarına sürüklerler." Bakara Sûresi, 2:257.]⟧ / hükmüne mazhar eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eğer hidayet-i İlahiye yetişse, iman kalbine girse, nefsin firavuniyeti kırılsa, Kitabullah'ı dinlese, o vakıada ikinci halime ben … ukaddemesi ve kabri, saadet-i ebediyenin kapısı ⟦c3⟧görüyor. Daha sair cihetleri ⟦c4⟧sen kıyas eyle. Hakikatı temsile tatbik et...
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): İman hem nurdur, hem kuvvettir. Evet hakikî imanı elde eden adam, kâinata meydan okuyabilir ⟦c1⟧ve imanın kuvvetine göre hâdisatın … telakki ederek; müsebbebatı yalnız Cenab-ı Hak'tan istemek ⟦c5⟧ve neticeleri ondan ⟦c6⟧bilmek ve ona minnetdar olmaktan ibarettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Tevekkül eden ve etmeyenin misalleri, şu hikâyeye benzer:
+# (bağlam, çevrilmez — başka yerde çevrildi): Vaktiyle iki adam hem bellerine, hem başlarına ağır yükler yüklenip, büyük bir sefineye bir bilet alıp girdiler. Birisi girer girm … ına geldi. Yükünü yere koydu, üstünde oturdu. "Oh!.. Allah senden razı olsun. Zahmetten, hapisten, maskaralıktan kurtuldum." dedi.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ey tevekkülsüz insan! Sen de bu adam gibi aklını başına al, tevekkül et. Tâ bütün kâinatın dilenciliğinden ve her hâdisenin karşısında titremekten ve hodfüruşluktan ve maskaralıktan ve şekavet-i uhreviyeden ve tazyikat-ı dünyeviye hapsinden kurtulasın.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Nokta:
+# (bağlam, çevrilmez — başka yerde çevrildi): İman, insanı insan eder. Belki insanı sultan eder. ⟦c1⟧Öyle ise, insanın vazife-i asliyesi, iman ve duadır. Küfür, insanı gayet âciz bir canavar hayvan eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu mes'elenin binler delillerinden yalnız hayvan ve insanın dünyaya gelmelerindeki farkları, o mes'eleye vâzıh bir delildir ve bir … i göstermekle meded istemek, dua etmek değildir. Belki vazifesi; istidadına göre taammüldür, amel etmektir, ubudiyet-i fiiliyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İnsan ise dünyaya gelişinde herşeyi öğrenmeye muhtaç ve hayat kanunlarına cahil, ⟦c1⟧hattâ yirmi senede tamamen şerait-i hayatı öğ … n-ı acz ve fakr ile yalvarmaktır ve istemek ve dua etmektir. Yani aczin ve fakrın cenahlarıyla makam-ı a'lâ-yı ubudiyete uçmaktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Demek insan bu âleme ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir. Mahiyet ve istidad itibariyle herşey ilme bağlıdır. Ve bütün ulûm-u hakikiyenin esası ve madeni ve nuru ve ruhu; marifetullahtır ve onun üss-ül esası da iman-ı billahtır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem insan, nihayetsiz acziyle nihayetsiz beliyyata maruz ve hadsiz a'danın hücumuna mübtela ve nihayetsiz fakrıyla beraber nihayet … tiriyorum deyip küfran-ı nimete sapmak, insaniyetin fıtrat-ı asliyesine zıd olduğu gibi, şiddetli bir azaba kendini müstehak eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): (Otuzikinci Söz'den)
+# (bağlam, çevrilmez — başka yerde çevrildi): İKİNCİ NOKTANIN İKİNCİ MEBHASI
+# (bağlam, çevrilmez — başka yerde çevrildi): Ehl-i dalaletin vekili, tutunacak ve dalaletini ona bina edecek hiçbir şey bulamadığı ve mülzem kaldığı zaman şöyle diyor ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Ben, saadet-i dünyayı ve lezzet-i hayatı ve terakkiyat-ı medeniyeti ve kemal-i san'atı; kendimce, âhireti düşünmemekte ve Allah'ı …  dünyada ve hürriyette ve kendine güvenmekte gördüğüm için, insanın ekserîsini bu yola şeytanın himmetiyle sevkettim ve ediyorum."
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): Biz dahi Kur'an namına diyoruz ki: Ey bîçare insan! Aklını başına al! Ehl-i dalaletin vekilini dinleme! Eğer onu dinlersen hasaretin o kadar büyük olur ki, tasavvurundan ruh, akıl ve kalb ürperir. Senin önünde iki yol var:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birisi:
+# (bağlam, çevrilmez — başka yerde çevrildi): Ehl-i dalaletin vekilinin gösterdiği şekavetli yoldur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Diğeri:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an-ı Hakîm'in tarif ettiği saadetli yoldur. ⟦c1⟧İşte o iki yolun pekçok müvazenelerini, çok Sözlerde, hususan Küçük Sözlerde gördün ve anladın. Şimdi makam münasebetiyle binde bir müvazenelerini yine gör, anla. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Kur'an-ı Hakîm'in tarif ettiği saadetli yoldur. ⟦c1⟧İşte o iki yolun pekçok müvazenelerini, çok Sözlerde, hususan Küçük Sözlerde gördün ve anladın. Şimdi makam münasebetiyle binde bir müvazenelerini yine gör, anla. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Şirk ve dalaletin ve fısk ve sefahetin yolu, insanı nihayet derecede sukut ettiriyor. Hadsiz elemler içinde nihayetsiz ağır bir yü … ⟦c3⟧yüklenemediği halde, ⟦c4⟧koca dünya yükünü bîçare beline ve kafasına yüklenir. Daha cehenneme gitmeden cehennem azabını çeker.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet şu elîm elemi ve dehşetli manevî azabı hissetmemek için, ehl-i dalalet ibtal-i his nev'inden gaflet sarhoşluğuyla muvakkaten  … elzelesi, taunu, tufanı, ⟦c2⟧kaht u galâsı, fena ve zevali, ona gayet müz'iç ve karanlıklı birer musibet suretinde onu tazib eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem şu haldeki insan, merhamet ve şefkate lâyık değildir. Çünki kendi kendine bu dehşetli vaziyeti veriyor. Sekizinci Söz'de kuyuy … vur eder, yırtarak ayak altına atar ve hâkeza... Böyle bir şahıs, nasıl ⟦c1⟧merhamete müstehak değildir, belki tokata müstehaktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Öyle de: Sû'-i ihtiyarından neş'et eden küfür sarhoşluğuyla ve dalalet divaneliğiyle Sâni'-i Hakîm'in şu misafirhane-i dünyasını,  …  ettiğinden, merhamete ve şefkate lâyık olmadığı gibi, şiddetli bir azaba da müstehaktır. Hiçbir cihette merhamete lâyık değildir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ey bedbaht ehl-i dalalet ve sefahet! ⟦c1⟧Şu dehşetli sukuta karşı ve ezici me'yusiyete ⟦c2⟧mukabil; hangi tekemmülünüz, hangi … z. Böyle bir yolcu, öyle birisine dayanır ki, bütün bu daire-i azîme ve bu geniş hududlar, onun taht-ı emrinde ve tasarrufundadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ey bedbaht ehl-i dalalet ve sefahet! ⟦c1⟧Şu dehşetli sukuta karşı ve ezici me'yusiyete ⟦c2⟧mukabil; hangi tekemmülünüz, hangi … z. Böyle bir yolcu, öyle birisine dayanır ki, bütün bu daire-i azîme ve bu geniş hududlar, onun taht-ı emrinde ve tasarrufundadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem dahi, ey bedbaht ehl-i dalalet ve gaflet! "Gayr-ı meşru bir muhabbetin neticesi, merhametsiz azab çekmektir." kaidesi sırrınca … sizi sevmiyor. Sevse de size bir fayda vermiyor. Daima hadsiz firaklardan ve ümidsiz dönmemek üzere zevallerden azab çekiyorsunuz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ehl-i dalaletin saadet-i hayatiye ve tekemmülât-ı insaniye ve ⟦c1⟧mehasin-i medeniyet ve lezzet-i hürriyet dedikleri şeylerin içyüzleri ve mahiyetleri budur. Sefahet ve ⟦c2⟧sarhoşluk bir perdedir, muvakkaten hissettirmez. "Tuh onların aklına!" de...
+# (bağlam, çevrilmez — başka yerde çevrildi): Amma Kur'anın cadde-i nuraniyesi ise: Bütün ehl-i dalaletin çektiği yaraları, hakaik-i imaniye ile tedavi eder. Bütün evvelki yoldaki zulümatı dağıtır. Bütün dalalet ve helâket kapılarını kapatır. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): İnsanın za'f u aczini ve fakr u ihtiyacını, bir Kadîr-i Rahîm'e tevekkül ile tedavi eder. Hayat ve vücudun yükünü, Onun kudretine, … atır, güzel bir bahçeye kapı açar. Yani kabir ejderha ağzı olmadığını, belki bağistan-ı rahmete açılan bir kapı olduğunu gösterir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem mü'mine der: "İhtiyarın cüz'î ise; kendi mâlikinin irade-i külliyesine işini bırak. İktidarın küçük ise, Kadîr-i Mutlak'ın kud … n varsa, onları düşünüp muztarib olma. Onlar bu dünyaya sığışmaz. ⟦c3⟧Onların yerleri başka diyardır ve onları veren de başkadır."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem mü'mine der: "İhtiyarın cüz'î ise; kendi mâlikinin irade-i külliyesine işini bırak. İktidarın küçük ise, Kadîr-i Mutlak'ın kud … n varsa, onları düşünüp muztarib olma. Onlar bu dünyaya sığışmaz. ⟦c3⟧Onların yerleri başka diyardır ve onları veren de başkadır."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem der: "Ey insan! Sen kendine mâlik değilsin. Sen, kudreti nihayetsiz ⟦c1⟧bir Kadîr, rahmeti hadsiz bir Rahîm-i Zât-ı Zülcelal'i … îm-i Hakîm'in elindedirler. O Hakîm'dir, ⟦c5⟧abes iş yapmaz. Rahîm'dir, rahîmiyeti çoktur. Yaptığı her işinde bir nevi lütuf var."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem der: "Şu âlem çendan fânidir, fakat ebedî bir âlemin levazımatını yetiştiriyor. Çendan zâildir, geçicidir; fakat bâki meyveler …  Çünki o dairedeki bir lezzetin bazan bin elemi var. Hem hakikî ve daimî lezzet olan iltifatat-ı Rahmaniyeyi kaybetmeğe sebebdir."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem dalaletin yolunda sâbıkan beyan edildiği gibi esfel-i safilîne insanı öyle bir sukut ettiriyor ki; hiçbir medeniyet, hiçbir fe … karmasını isbat ediyor ve o derin kuyuyu terakkiyat-ı maneviyenin basamaklarıyla ve tekemmülât-ı ruhiyenin cihazatıyla dolduruyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem beşerin uzun ve fırtınalı ve dağdağalı olan ebed tarafındaki yolculuğunu gayet derecede teshil eder ve kolaylaştırır. Bin, belki ellibin senelik mesafeyi bir günde kestirecek vesaiti gösterir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem Sultan-ı Ezel ve Ebed olan Zât-ı Zülcelal'i tanıttırmakla, insanı ona bir memur abd ve bir vazifedar misafir vaziyetini verir. … ından berk ve burak sür'atinde geçer. Tâ saadet-i ebediyeyi bulur. Ve şu hakikatı kat'î isbat eder ve asfiya ve evliyaya gösterir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem de Kur'anın hakikatı der ki: "Ey mü'min! Sendeki nihayetsiz muhabbet kabiliyetini, çirkin ve noksan ve şerûr ve sana muzır ola … e mehasin ve kemalât, onun cemaline ve kemaline işaret eden ve delalet eden ve emare olan bir zâtı, mahbub ve mabud ittihaz et..."
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem der: "Ey insan! Onun esma ve sıfâtına ait istidad-ı muhabbetini, sair bekasız mevcudata verme; faidesiz mahlukata dağıtma. Çün … yalnız Rahman ismine bak ki: Cennet bir cilvesi ve saadet-i ebediye bir lem'ası ve dünyadaki bütün rızk ve nimet, bir katresidir."
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte şu müvazene, ehl-i dalaletle ehl-i imanın hayat ve vazife cihetindeki mahiyetlerine işaret eden / ⟦c1⟧⟦A1: لَقَدْ خَلَقْنَا ا …  havale ederiz. ⟦c6⟧İkinci âyet ise, yalnız bir küçük işaretle göstereceğiz ki, ne kadar ulvî bir hakikatı ifade ediyor. Şöyle ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu âyet, mefhum-u muvafık ile şöyle ferman ediyor: "Ehl-i dalaletin ölmesiyle, semavat ve zemin, onların üstünde ağlamıyorlar." Ve … ine oldukları esmaya muhabbet ediyor. İşte bu sır içindir ki, semavat ve zemin, ağlar gibi ehl-i imanın zevaline mahzun oluyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): TAKRİZ
+@@26109
+(Âyet-ül Kübra nüshalarının, bulundukları dükkânı, Emirdağı'ndaki dehşetli bir yangından kurtarmaları münasebetiyle, merhum Muallim Hasan Feyzi'nin yazdığı mektubdan bir parça.)
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@26110
+Risale-i Nur, her ateşi ve her yangını söndürür. İnsanlardaki israf ateşini, "İktisad Risalesi"nin nuru ile; ve ateşler ve alevler içinde kıvranan zavallı hastaların hastalık ateşini, "Hastalar Risalesi"nin nurlarından akan, "Yirmibeş Devalı" çeşmesinden fışkıran âb-ı hayat ve şifa suyu ile; kalbi ve kafayı ve bütün a'zâ ve a'sabı saran ve sarsan vehim ve hayal, vesvese ve tasa, korku ve merak yangınının dehşetli ateşini "Vesvese Risalesi"nin nuru ve feyzi ile; riya ve sum'a, kibir ve gurur hastalıklarının hummalı ateşini "İhlas Risalesi"nin imdad ve inayetiyle; benlik ve varlık ve zorbalık ve küstahlık kal'asının hedmi ise, "Ene" adlı "Otuzuncu Söz" ve "Altıncı Söz"ün irşadı ile kabil olur.
+@@26111
+Tabiatın madde ve zerreler çukurundan çıkamayan kör ve sersem ve serseri kimseleri de ancak, Risale-i Nur'un "Tabiat", "Zerre ve Maddeler" adlı risalelerinin güçlü ve kuvvetli, uzun ve mevzun, nurlu ve şuurlu elleri çıkarabilir.
+@@26112
+İhtiyarların ölüm korkusunun ateşini, evham ve acılarını gidermeye ise, bu namdaki risalenin teselli ve imdadı, macun ve tiryakı, feyiz ve nuru kâfi geldiği gibi; berzah ve berzahın elemnâk ve sûznâk ateş ve azabına karşı da, "İ'caz-ı Kur'an" ve "Mu'cizat-ı Ahmediye" ve "İman-ı Âhiret" adlı âb-ı hayat dolu risaleler birer havz-ı kebirdirler.
+@@26113
+Yeryüzündeki bütün şirkin ateşini "Âyet-ül-Kübra = Asâ-yı Musa" adlı mübarek eserin nur-u azîmi, söndürmeye kâfi geldiği gibi, bu gün dünya ufuklarını saran ve şimdi de "İslâm Dünyası"nı tehdide başlayan o kara dumanlı kızıl aleve karşı, bu Nur'un şişip kabarmakta olduğunu görüyor ve o müthiş kızılların fitnesini ve yangınını söndüreceğine candan inanıyoruz.
+@@26114
+Hasılı:
+@@26115
+Risale-i Nur'un mütalaası ve feyz-i manevî-i daimîsi, nefs-i emmarenin ⟦c1⟧ateşini söndürmeye, azgın ve azılı sıfatları öldürmeye, yırtıcı, paralayıcı zahir ve bâtın askerleri tepelemeye yetişir. Zâten Risale-i Nur, bu fitne ve fesat ve bu yangınları söndürmeye me'murdur. Ve bunun için doğmuş ve gelmiştir diyoruz.
+@@26116
+Erenler, evliyalar, şehidler ve fâtihler yatağı olan bu mübarek vatanda yetişen bu mübarek ve meymenetli, şecî' ve asil milletin
+⟦A1: فَسَوْفَ يَاْتِ اللّٰهُ بِقَوْمٍ [Meali: "Allah onların yerine öyle bir topluluk getirir ki, Allah onları sever, onlar da Allah'ı severler." Mâide Sûresi, 5:54.]⟧
+işaretiyle -indallah- ne kadar mergub ve mahbub ve cengâver olduklarına yine bel bağlıyoruz.
+@@26117
+Risale-i Nur'a sahib olanlarda hırs ve hiddet zevale yüz tutar, zulmet ve şehvet erir. Cehalet ve şekavet ateşi söner. Tabiat uykusu azalır. Gaflet uykusu kalkar. Kara ve çirkin, bozuk ve uyuşuk kanlar düzelir. Nefes ve kalb işler. Kan boruları birer mecra-i Nur olur. Hubb-u dünya ve meyl-i mâsiva kalmaz. "Ene" ve "Ente" gider. Yetmiş bin diye söylenen perdeler kalkmağa ve "Varlık Dağı" delinmeğe başlar.
+@@26118
+⟦A1: اِرْجِع۪ى اِلٰى رَبِّكِ [Meali: "Rabbine dön!" Fecr Sûresi, 89:28.]⟧
+den sesler gelir. Vuslat yolu ⟦c1⟧açılır. Misk ü anber saçılır.
+@@26119
+⟦A1: فَادْخُل۪ى ف۪ى عِبَاد۪ى [Meali: "(İyi) kullarımın arasına gir." Fecr Sûresi, 89:29.]⟧
+ile memur,
+⟦A2: وَ ادْخُل۪ى جَنَّت۪ى [Meali: "Cennetime gir." Fecr Sûresi, 89:30.]⟧
+nişanı ile me'cur olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@26120
+Hulâsadır Risalet-ün Nur : Kendisinin bir levha-i "Yâ Hâfız", bir sahife-i Mâşaallah, bir nüsha-i Bârekâllah, bir kalade-i Ümm-ü Sübyan, yangına bir tulumba-i Nur, dertliye bir reçete-i hikmet, bakana bir âyine-i ibret, müslümanlara bir mühr-ü nübüvvet, mücrime bir vesika-i necat, yolsuza bir râh-ı hidayet, bîkeslere bir sigorta-i sıyanet, antikacıya bir kenz-i sermediyet, evsize bir kâşane-i ebediyet, münkire bir sille-i nedamet, kâfire bir sehba-i adalet, ârife bir sohbet-i kudsiyet, âşıka bir saray-ı vuslat...
+@@26121
+Denizli ve havalisindeki bütün Nur şakirdleri namına
+@@26122
+HASAN FEYZİ
+@@26123
+(Rahmetullahi aleyhi ebeden daimen)
+@@26124
+(Ceylan'ın müdafaasıdır)
+# (bağlam, çevrilmez — başka yerde çevrildi): Afyon Ağır Ceza Mahkemesine
+# (bağlam, çevrilmez — başka yerde çevrildi): Makam-ı iddianın habbeyi kubbe yaparak, iftiharla kabul ettiğim Üstadıma ve Risale-i Nur'a hizmetimle beni büyük bir diplomat ve e … e millete birer uzv-u nâfi' olmağa muhtaç olan din kardeşlerimin imanlarını kurtarmak yolundaki kopmaz ve kopmayacak bir alâkadır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Kendisinin yakınlarındanım. Dört sene kadar arasıra hizmetini müftehirane yapmışım. Bu müddet zarfında kendisinin serâpâ faziletin … n kemalinde olduğuna yüzbinleri aşan Nur nüshaları ve onları okumakla imanlarını kurtaran yüzbinler hâlis Nur şakirdleri şahiddir.
+# (bağlam, çevrilmez — başka yerde çevrildi): O mübarek Üstadım, kendisini bizim gibi Nur talebesi olarak görür ve öyle iddia eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Bunu elinizde bulunan birçok mektublarında, hususan Asâ-yı Musa Mecmuasının içindeki İhlas Risalesi'nde kolaylıkla görmek mümkündü … at'iyye peyda edersiniz. İşte böyle bir esere ve o eseri te'lif eden muhterem Üstada daha evvelden şakird olamadığıma müteessifim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Muhterem Heyet-i Hâkime!
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte hadsiz menfaatlerini kendimde tecrübe ettiğim Risale-i Nur'dan, benim gibi vatan evlâdlarının istifadeleri için, resmî bir iz … esi lâzım ve teşvike pek muhtaç iken; böyle ağır muamele görmekliğimiz hakikat-ı adalete ne kadar muhaliftir, sizlerden soruyoruz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Ve mahkeme-i âdilenizden, ruhumuzun gıdası ve sebeb-i necatımız ve ebedî saadetimizin anahtarı olan Nur Risalelerinin serbestiyeti … yetler nazarınızda bir cürüm ⟦c1⟧teşkil ediyorsa, vereceğiniz en ağır cezanızı kemal-i rıza-yı kalb ile kabul edeceğimi arzederim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Afyon Cezaevinde Mevkuf
+# (bağlam, çevrilmez — başka yerde çevrildi): Emirdağ'lı
+# (bağlam, çevrilmez — başka yerde çevrildi): Ceylan Çalışkan
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+

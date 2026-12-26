@@ -1,0 +1,602 @@
+# PARÇA 51_karma_001 — birkaç küçük kitaptan özgün birimler
+# --- ÇEVRİLECEK BİRİMLER ---
+# ===== kitap: elhuccet
+@@26575
+ELHÜCCETÜZZEHRA
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Said Nursî
+# (bağlam, çevrilmez): Birinci Makam
+@@26576
+(Üç Kısımdır)
+# (bağlam, çevrilmez): [Yirminci Mektub'un hülâsat-ül hülâsası, Üçüncü Medrese-i Yusufiye'de verilen dersin Birinci Kısmı'dır.]
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# benzer birim: 11921
+@@26584
+[Üçüncü Medrese-i Yusufiye'nin tek bir dersinin Üçüncü Kısmıdır]
+# (bağlam, çevrilmez): Mukaddeme
+# (bağlam, çevrilmez): Hem istikbal, yani vefatından sonra onun haber verdiği hâdiseler pekçoktur ve çok nevileri var. Birisi, Âl-i Beytine ve ashabına v … ye ile zaman-ı istikbal dahi kuvvetli ve küllî bir surette risalet-i Muhammediyeye (A.S.M.) ve sadıkıyetine şehadet eder demektir.
+# (bağlam, çevrilmez): Dokuzuncu, Onuncu, Onbirinci, Onikinci Şehadetlere işaret eden:
+@@26594
+⟦A1: ~وَ بِشَهَادَةِ اْلاٰلِ بِقُوَّةِ يَق۪ينِيَّاتِهِمْ ف۪ى تَصْد۪يقِهِ بِدَرَجَةِ حَقِّ الْيَق۪ينِ وَ الْاَصْحَابِ بِكَمَالِ ا۪يمَانِهِمْ ف۪ى تَصْد۪يقِهِ بِدَرَجَةِ عَيْنِ الْيَق۪ينِ وَ الْاَصْفِيَٓاءِ بِقُوَّةِ تَحْق۪يقَاتِهِمْ ف۪ى تَصْد۪يقِهِ بِدَرَجَةِ عِلْمِ الْيَق۪ينِ وَ الْاَقْطَابِ بِتَطَابُقِهِمْ عَلٰى رِسَالَتِهِ بِالْكَشْفِ وَ الْمُشَاهَدَاتِ بِالْيَق۪ينِ|⟧Kuvvetli yakînleriyle ve onu hakkalyakîn derecesinde tasdikleriyle Ehl-i Beytinin, kemâl-i imanları ve aynelyakîn derecesinde onu tasdikleriyle Ashabının, kuvvetli tahkikatları ve ilmelyakîn derecesinde onu tasdikleriyle asfiyanın, kat'î keşfiyat ve müşahedatlarıyla onun risaletinde ittifak eden aktâbın şehadetiyle…@
+# (bağlam, çevrilmez): Yani: Muhammed'in (A.S.M.) sadıkıyetine ve hakkaniyetine küllî şehadetlerden,
+# (bağlam, çevrilmez): Dört küllî ve çok geniş ve kat'î hüccetlerden ibarettir:
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# benzer birim: 11952
+@@26595
+Bu fıkranın kısaca bir meali burada beyan edilecek ve izahatı ve senedleri Zülfikar'ın Mu'cizat-ı Ahmediye (A.S.M.) kısmının âhirinde mükemmel var.
+# (bağlam, çevrilmez): Yani: Geçmiş zamanlarda nev'-i beşerin meşahir ve namdarlarından başta enbiya olarak ârifler, kâhinler, hâtifler müttefikan Muhamm … aberleri tamamen neşr ile- bu ârifler, risalet-i Ahmediyeye (A.S.M.) kuvvetli ve küllî bir şehâdetle sâdıkıyetine imza basıyorlar.
+# (bağlam, çevrilmez): Ondördüncü Şehadet:
+# (bağlam, çevrilmez): Kâinatın kuvvetli şehadetine işaret eden bu Arabî fıkra:
+@@26597
+⟦A1: ~وَ بِشَهَادَةِ الْكَٓائِنَاتِ بِغَايَاتِهَا وَ بِالْمَقَاصِدِ اْلاِلٰهِيَّةِ ف۪يهَا عَلَى الرِّسَالَةِ الْمُحَمَّدِيَّةِ الْجَامِعَةِ بِسَبَبِ تَوَقُّفِ حُصُولِ غَايَاتِ الْكَٓائِنَاتِ وَ الْمَقَاصِدِ اْلاِلٰهِيَّةِ مِنْهَا وَ تَقَرُّرِ قِيْمَتِهَا وَ وَظَٓائِفِهَا وَ تَبَارُزِ حُسْنِهَا وَ كَمَالِهَا وَ تَحَقُّقِ حِكَمِ حَقَٓائِقِهَا عَلَى الرِّسَالَةِ اْلاِنْسَانِيَّةِ لَاسِيَّمَا عَلَى الرِّسَالَةِ الْمُحَمَّدِيَّةِ اِذْ هِىَ الْمُظْهِرَةُ وَ الْمَدَارُ الْاَتَمُّ لَهَا وَ لَوْلَاهَا لَصَارَتْ هٰذِهِ الْكَٓائِنَاتُ الْمُكَمَّلَةُ وَ الْكِتَابُ الْكَب۪يرُ ذُو الْمَعَانِى السَّرْمَدِيَّةِ هَبَٓاءً مَنْثُورًا مُتَطَايِرَةَ الْمَعَان۪ى مُتَسَاقِطَةَ الْكَمَالَاتِ وَ هُوَ مُحَالٌ مِنْ وُجُوهٍ وَ جِهَاتٍ|⟧Kâinatın, gayeleri ve onda tezahür eden makàsıd-ı İlâhiye ile onun hakkaniyetine şehadetiyle. Çünkü kâinatın yaratılışındaki gayeler ve makàsıd-ı İlâhiye, kıymetini bulup vazifelerini yerine getirmesi, hüsün ve kemâlinin ortaya çıkması ve hakikatlerindeki hikmetlerin tahakkuk etmesi, insanlar içinde peygamberlerin gönderilmesine, bilhassa risalet-i Muhammediyeye mütevakkıftır.@
+# (bağlam, çevrilmez): Âyet-ül Kübra, bu Arabî fıkranın mealine dair demiş: Bu kâinat, nasılki kendini icad ve idare ve tertib eden ve tasvir ve takdir v …  bu kâinat hâlıkının en yüksek ve sadık bir memuru olduğuna kuvvetli ve küllî şehadet edip "Eşhedü enne Muhammederresulullah" der.
+# ===== kitap: e_nezerre
+@@26611
+ENE VE ZERRE RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Mâlik-ül Mülk-ü Zülcelal; şu dünyayı, bahusus rûy-i zemin tarlasını bir mülk suretinde yaratmıştır. Yani neşvünemaya, taze taze ma … dirir. Nihayetsiz hazine-i rahmetinin hedayasını, nihayetsiz kudretinin mu'cizatının nümunelerini harekât-ı zerrat ile izhar eder.
+# (bağlam, çevrilmez): Üçüncüsü:
+@@26613
+Nihayetsiz tecelliyat-ı esma-i
+# (bağlam, çevrilmez): Nihayetsiz tecelliyat-ı esma-i ⟦c1⟧İlahiyenin nakışlarını göstermekle, o esmanın cilvelerini ifade için mahdud bir zeminde hadsiz  … tı tazelenmekte olan şuunat-ı esma-i İlahiyenin maânîlerini ifade için, şu bahardakiler ayrı teşahhusatla onların yerine geldiler.
+# ===== kitap: haknurlari
+@@26749
+HAKİKAT NURLARI
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): İnsanın fıtratında bekaya karşı gayet şedid bir aşk var. Hattâ her sevdiği şeyde kuvve-i vâhime cihetiyle bir nevi beka tevehhüm e … in? Hâşâ, yüzbin defa hâşâ. Kabul etmemek mümkün değildir. Hem hikmet ve adaletine ve rahmet ve kudretine hiçbir cihetle yakışmaz.
+# (bağlam, çevrilmez): Madem insan bekaya âşıktır, elbette bütün kemalâtı, lezzetleri, bekaya tâbi'dir. Ve madem beka, Bâki-i Zülcelal'e mahsustur ve mad … yor. İnsanın hadsiz manevî ⟦c4⟧yaralarını tedavi etmekle beraber, fıtratındaki gayet şiddetli arzu-yu bekayı onunla tatmin ediyor.
+@@26750
+İşte o ikinci
+# (bağlam, çevrilmez): Madem insan bekaya âşıktır, elbette bütün kemalâtı, lezzetleri, bekaya tâbi'dir. Ve madem beka, Bâki-i Zülcelal'e mahsustur ve mad … yor. İnsanın hadsiz manevî ⟦c4⟧yaralarını tedavi etmekle beraber, fıtratındaki gayet şiddetli arzu-yu bekayı onunla tatmin ediyor.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Dördüncü Lem'a
+@@26752
+(Birinci Makam'ın üç nüktesi)
+# (bağlam, çevrilmez): "Minhac-üs Sünne" bu risaleye lâyık görülmüştür.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Yani: Her hayır, onun elindedir. Her yaptığınız hayrat, onun defterine geçer. Her işlediğiniz a'mal-i sâliha, yanında kaydedilir. İşte şu kelime, cinn ü inse nida edip müjde veriyor. ⟦c1⟧Diyor ki:
+@@26754
+Diyor ki:
+# (bağlam, çevrilmez): Ey bîçareler! Mezaristana göçtüğünüz zaman, "Eyvah! Malımız harab olup, sa'yimiz heba ⟦c1⟧oldu; ⟦c2⟧şu güzel ve geniş dünyadan gid … izi ve vazifenizi bitirdiniz. Zahmetiniz bitti, rahata ve rahmete gidiyorsunuz. Hizmet, meşakkat bitti; ücret almağa gidiyorsunuz.
+# (bağlam, çevrilmez): Ey insan! Bilir misin nereye gidiyorsun ve nereye sevk olunuyorsun? Otuzikinci Söz'ün âhirinde denildiği gibi: Dünyanın bin sene m … runa gidiyorsunuz ve ziyafetgâh-ı ebedîsi olan Cennet'e çağrılıyorsunuz. Öyle ise kabir kapısına ağlayarak değil, gülerek giriniz.
+# (bağlam, çevrilmez): Hem şu kelime şöyle müjde veriyor, diyor ki: ⟦c1⟧Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesre …  payitahtına dönüyorsunuz. Kesrette boğulmaya değil, vahdet dairesinde teneffüs edeceksiniz. Firaka değil, visale müteveccihsiniz.
+@@26755
+(Tasdik-i Gaybî Mecmuasından bir mektub)
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Size dört mes'eleyi beyan etmek kalbime ihtar edildi:
+# (bağlam, çevrilmez): Birincisi:
+# benzer birim: 23575
+@@26756
+Hem lisan-ı kal, hem lisan-ı hal ile ve başka tezahüratlarla sorulan bir suale cevabdır.
+# (bağlam, çevrilmez): Deniliyor ki: Madem Risale-i Nur hem kerametlidir, hem tarîkatlardan ziyade iman hakikatlarının inkişafında terakki veriyor ve sad …  keşfiyatlara ve maddî kerametlere mazhariyetleri görülmüyor; hem onun talebeleri de öyle şeyler aramıyorlar. Bunun hikmeti nedir?
+# (bağlam, çevrilmez): Said Nursî
+# (bağlam, çevrilmez): Telvihat-ı Tis'a
+@@26762
+(Yirmidokuzuncu Mektub'dan Dokuzuncu Kısım)
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Sekizinci Varta:
+# (bağlam, çevrilmez): Hodgâm, aceleci bir kısım ehl-i sülûk; âhirette alınacak ve koparılacak velayet meyvelerini, dünyada yemesini ister ve sülûkunda o … meli. Eğer istenilmeyerek yedirilse şükredilmeli; mükâfat için değil, belki teşvik için bir ihsan-ı İlahî olarak telakki edilmeli.
+@@26765
+Halbuki
+# (bağlam, çevrilmez): Hodgâm, aceleci bir kısım ehl-i sülûk; âhirette alınacak ve koparılacak velayet meyvelerini, dünyada yemesini ister ve sülûkunda o … meli. Eğer istenilmeyerek yedirilse şükredilmeli; mükâfat için değil, belki teşvik için bir ihsan-ı İlahî olarak telakki edilmeli.
+# (bağlam, çevrilmez): Evet şu tarîk daha kısadır. Çünki dört hatvedir. Acz, elini nefisten çekse, doğrudan doğruya Kadîr-i Zülcelal'e verir. Halbuki en  … a-yı harfî nazarıyla onlara bakıp, mutlak gafletten kurtulup huzur-u daimîye girmektir; herşeyde Cenab-ı Hakk'a bir yol bulmaktır.
+# (bağlam, çevrilmez): Evet şu tarîk daha kısadır. Çünki dört hatvedir. Acz, elini nefisten çekse, doğrudan doğruya Kadîr-i Zülcelal'e verir. Halbuki en  … a-yı harfî nazarıyla onlara bakıp, mutlak gafletten kurtulup huzur-u daimîye girmektir; herşeyde Cenab-ı Hakk'a bir yol bulmaktır.
+# benzer birim: 2331
+@@26766
+Elhasıl: Mevcudatı mevcudat hesabına hizmetten azlederek, mana-yı ismiyle bakmamaktır.
+# (bağlam, çevrilmez): Onbeşinci Mektub
+@@26767
+(Birinci Suali)
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Said Nursî
+@@26772
+(Yirmialtıncı Mektub'un Dördüncü Mebhas'ından)
+# (bağlam, çevrilmez): İkinci Mes'ele
+# (bağlam, çevrilmez): Bazı Sözlerde ülema-i İlm-i Kelâm'ın mesleğiyle, Kur'andan alınan minhac-ı hakikînin farkları hakkında şöyle bir temsil söylemişiz … et vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.]⟧ / düsturunu, her şey'e okutturuyor.
+# (bağlam, çevrilmez): Bazı Sözlerde ülema-i İlm-i Kelâm'ın mesleğiyle, Kur'andan alınan minhac-ı hakikînin farkları hakkında şöyle bir temsil söylemişiz … et vardır." İbnü-Mutezin bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.]⟧ / düsturunu, her şey'e okutturuyor.
+@@26773
+⟦A1: وَ ف۪ى كُلِّ شَيْءٍ لَهُ اٰيَةٌ تَدُلُّ عَلٰى اَنَّهُ وَاحِدٌ [Meali: "Her bir şeyde, Onun bir olduğuna delâlet eden bir âyet vardır." İbnü'l-Mu'tez'in bir şiirinden alınmıştır. İbn-i Kesîr, Tefsîrü'l-Kur'ani'l-Azîm, 1:24.]⟧
+düsturunu, her şey'e okutturuyor.
+# (bağlam, çevrilmez): Hem iman yalnız ilim ile değil, imanda çok letaifin hisseleri var. Nasılki bir yemek mideye girse, o yemek muhtelif a'saba, muhtel … isse alır, masseder. Eğer onların hissesi olmazsa, noksandır. İşte Muhyiddin-i Arabî, Fahreddin-i Râzî'ye bu noktayı ihtar ediyor.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# benzer birim: 6397
+@@26775
+&Yirmisekizinci Mektub'dan Üçüncü Mes'ele olan Üçüncü Risale
+# (bağlam, çevrilmez): [Şu mes'ele umum ihvanımın ekseri lisan-ı hal ile ve bir kısmının lisan-ı kal ile ettikleri umumî bir sualin, has ve hususî ve mahremce bir cevabıdır.]
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@26779
+Sahabeler Risalesinin âhirindeki ehemmiyetli dört sual - cevab
+# (bağlam, çevrilmez): Sual:
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@26781
+BİR DÜSTUR
+@@26782
+Risale-i Nur talebeleri, Risale-i Nur'un dairesi haricinde nur aramamalı ve aramaz. Eğer arasa, Risale-i Nur'un penceresinden ışık veren manevî güneşe bedel, bir lâmbayı bulur, belki güneşi kaybeder.
+@@26783
+Hem Risale-i Nur'un dairesindeki hâlis ve pek kuvvetli, çok ruhları her ferdine kazandıran ve sahabenin sırr-ı veraset-i Nübüvvetle meşreb-i uhuvvetkâranesini gösteren meşreb-i hıllet ve meslek-i uhuvvet ise; hariç dairelerde ve o peder ve o mürşid üç cihetle zarar vermek suretiyle- bir pederi aramaya ihtiyaç bırakmaz. Bir tek peder yerine pek çok ağabeyi buldurur. Elbette büyük kardeşlerin müteaddid şefkatleri, bir pederin şefkatini hiçe indirir. Daireye girmeden evvel bulduğu mürşidi, her ferd dairede dahi muhafaza edebilir. Fakat mürşidi olmayan, daireye girdikten sonra ancak daire içinde mürşid arayabilir.
+@@26784
+Hem Risale-i Nur'un velayet-i kübradan olan sırr-ı veraset-i Nübüvvet feyzini veren ⟦c1⟧ders-i hakaik dairesindeki ilm-i hakikat dahi, daire haricindeki tarîkatlara ihtiyaç bırakmaz. Meğer tarîkatı yanlış anlayıp güzel rü'yalar, hayaller, nurlara ve zevklere mübtela ve âhiret faziletinden ayrı olan dünyevî ve hevesî zevkleri arzulayan ve merciiyet makamını isteyen nefisperestler ola.
+@@26785
+Bu dünya dâr-ül hizmettir. Külfet ve meşakkatle ücret ölçülür. Dâr-ül mükâfat değil. Onun içindir ki, ehl-i hakikat keşf ü kerametteki ezvak ve envâra ehemmiyet vermiyorlar. Bazan kaçıyorlar, setrini istiyorlar.
+@@26786
+Risale-i Nur dairesi geniştir, şakirdleri pek çoktur. Harice kaçanları aramaz, ehemmiyet vermez; belki daha içine almaz. Her insanda bir kalb var. Bir kalb hem dairede, hem hariçte olamaz.
+@@26787
+Hem hariçteki irşada hevesli zatlar, Risale-i Nur şakirdleriyle meşgul olmamalı. Çünki üç cihetle zarar görmeleri muhtemeldir. Takva dairesindeki talebeler irşada muhtaç olmadıkları gibi, hariçte kesretli namazsız var; onları bırakıp bunlarla meşgul olmak, irşad değildir. Eğer bu şakirdleri severse, evvelâ daire içine girsin; o şakirdlere peder değil, belki kardeş olsun, fazileti ziyade ise ağabeyleri olsun.
+@@26788
+Hem bu hâdisede göründüğü gibi, Risale-i Nur'a intisabın çok ehemmiyeti var ve çok pahalı düştü. Ve buna bu fiatı veren ve o yolda bütün âlem-i İslâm namına dinsizliğe karşı mücahid vaziyetini alan aklı başında bir adam, o elmas gibi mesleğini terkedip başka mesleklere girmez.
+@@26789
+(Tasdik-i Gaybî Mecmuasındaki bir mektubun bir parçasıdır)
+# (bağlam, çevrilmez): Mübareklerin pehlivanı hem Abdurrahman, ⟦c1⟧hem Lütfü, hem Büyük Hâfız Ali manalarını taşıyan büyük ruhlu Küçük Ali kardeşimiz bir … etli tahşidatı ne içindir? Bir ümmi mü'minin imanı büyük bir velinin imanı gibidir, diye eski hocalar bize ders vermişler?" diyor.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Said Nursî
+@@26795
+Kardeşlerim! Kalbime ihtar edildi ki: Nasılki Mesnevî-i Şerif, şems-i Kur'andan tezahür eden yedi hakikattan bir hakikatının âyinesi olmuş, kudsî bir şeref almış; Mevlevîlerden başka daha çok ehl-i kalbin lâyemut bir mürşidi olmuş. Öyle de, Risale-i Nur şems-i Kur'aniyenin ziyasındaki elvan-ı seb'ayı ve o güneşteki renk renk, çeşit çeşit yedi nuru birden âyinesinde temessül ettirdiğinden, inşâallah yedi cihetle şerif ve kudsî ve yedi Mesnevî kadar ehl-i hakikata bâki bir rehber ve mürşid olacak.
+# benzer birim: 22122
+@@26796
+Bir suale cevab olarak yazdığım bir fıkrayı, size de faidesi olur ihtimaliyle beyan ediyorum. Şöyle ki:
+# (bağlam, çevrilmez): Evliya divanlarını ve ülemanın kitablarını çok mütalaa eden bir kısım zâtlar tarafından soruldu: "Risale-i Nur'un verdiği zevk ve şevk ve iman ve iz'an onlardan çok kuvvetli olmasının sebebi nedir?"
+# (bağlam, çevrilmez): Hem Risale-in Nur, en evvel tercümanının nefsini iknaa çalışır, sonra başkalara bakar. Elbette nefs-i emmaresini tam ikna' eden ve …  hâlistir ki; bu zamanda cemaat şekline girmiş dehşetli bir şahs-ı manevî-i dalalet karşısında tek başıyla galibane mukabele eder.
+# (bağlam, çevrilmez): Hem Risalet-ün Nur, sair ülemanın eserleri gibi, yalnız aklın ayağı ve nazarıyla ders vermiyor ve evliya misillü yalnız kalbin keş … 'lâya uçar; taarruz eden felsefenin değil ayağı, belki gözü yetişemediği yerlere çıkar; hakaik-i imaniyeyi kör gözüne de gösterir.
+@@26800
+(Bedîüzzaman'ın iaşesi ve geçimi hakkında ehl-i dünyanın suali)
+# (bağlam, çevrilmez): Sual:
+# ===== kitap: hasir
+@@27019
+HAŞİR RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): BİRİNCİ İŞARET:
+# (bağlam, çevrilmez): Hikâyedeki sersem adamın o emin arkadaşıyla, üç hakikatları var.
+@@27021
+Birincisi: Nefs-i emmarem ile kalbimdir.
+# (bağlam, çevrilmez): İkincisi: Felsefe şakirdleriyle, Kur'an-ı Hakîm tilmizleridir.
+# ===== kitap: hastalar
+@@27028
+HASTALAR RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Bedîüzzaman Said Nursî
+# (bağlam, çevrilmez): Yirmibeşinci Lem'a
+@@27029
+(Yirmibeş devadır)
+# (bağlam, çevrilmez): (Hastalara bir merhem, bir teselli, manevî bir reçete, bir iyadet-ül mariz ve geçmiş olsun makamında yazılmıştır.)
+# (bağlam, çevrilmez): Ey sabırsız hasta! Sabret, belki şükret. Senin bu hastalığın, ömür dakikalarını birer ⟦c1⟧saat ibadet hükmüne getirebilir. Çünki i … e sabittir. Senin bir dakika ömrünü, bin dakika hükmüne getirip, sana uzun ömrü kazandıran hastalıktan teşekki değil, teşekkür et.
+# (bağlam, çevrilmez): ÜÇÜNCÜ DEVA:
+@@27030
+Ey tahammülsüz hasta!
+# (bağlam, çevrilmez): Ey tahammülsüz hasta! ⟦c1⟧İnsan bu dünyaya keyf sürmek ve lezzet almak için gelmediğine, mütemadiyen gelenlerin gitmesi ve gençler … az edici bir mürşiddir. Ondan şekva değil, belki bu cihette ona teşekkür ⟦c5⟧etmek; eğer fazla ağır gelse, sabır istemek gerektir.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Kardeşim, çocuğun vefatı beni müteessir etti. ⟦c1⟧Fakat / ⟦c2⟧⟦A1: اَلْحُكْمُ لِلّٰهِ [Meali: "Hüküm Allahındır." Mümin Sûresi, 40 … e ve sizin gibi müttaki mü'minlere büyük bir müjde ve hakikî bir teselli gösterecek "Beş Nokta"yı beyan ederiz: ⟦c4⟧Birinci Nokta:
+@@27038
+Fakat
+# (bağlam, çevrilmez): Kardeşim, çocuğun vefatı beni müteessir etti. ⟦c1⟧Fakat / ⟦c2⟧⟦A1: اَلْحُكْمُ لِلّٰهِ [Meali: "Hüküm Allahındır." Mümin Sûresi, 40 … e ve sizin gibi müttaki mü'minlere büyük bir müjde ve hakikî bir teselli gösterecek "Beş Nokta"yı beyan ederiz: ⟦c4⟧Birinci Nokta:
+# ===== kitap: ictihad
+@@27652
+İÇTİHAD RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: مُحَمَّدٌ رَسُولُ اللّٰهِ وَالَّذ۪ينَ مَعَهُٓ اَشِدَّٓاءُ عَلَى الْكُفَّارِ رُحَمَٓاءُ بَيْنَهُمْ [Meali: "Şüphesiz ki, Allah … ber olanlar da, kâfirlere karşı şiddetli, kendi aralarında ise pek merhametlidirler." Fetih Sûresi, 48:29.]⟧ / ilâ âhir-il âyet...
+@@27654
+Sual ediyorsunuz:
+# (bağlam, çevrilmez): Sual ediyorsunuz: ⟦c1⟧Bazı rivayetlerde vardır ki; "Bid'aların revacı hengâmında ehl-i iman ve takvadan bir kısım suleha, sahabe derecesinde ⟦c2⟧veya daha ziyade efdal olabilir" diye rivayetler vardır. Bu rivayetler sahih midir? Sahih ise, hakikatları nedir?
+# (bağlam, çevrilmez): Amma nazariyat-ı diniyenin mahfazaları olan elfazlar ise, değiştirilmeye lüzum kalmaz. Çünki nasihat ile ve sair tedris ve talim ve va'z ile o ihtiyaç mündefi' olur.
+# (bağlam, çevrilmez): Elhasıl: Lisan-ı nahvî olan lisan-ı Arabînin câmiiyeti ve elfaz-ı Kur'aniyenin i'cazı öyle bir tarzdadır ⟦c1⟧ki, kabil-i tercüme d … ise, gayet muhtasar ve nâkıs bir mealdir. Böyle meal nerede; hayatdar, çok cihetlerle teşa'ub etmiş âyâtın hakikî manaları nerede?
+@@27658
+Yirmidokuzuncu Mektub'un Birinci Kısmı
+@@27659
+Dokuz Nükte'dir.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Birincisi:
+# (bağlam, çevrilmez): Birincisi: ⟦c1⟧Ehl-i hak ve ehl-i tedkiktir. Derler ki: "Kur'an, bitmez ve tükenmez bir hazinedir. Her asır nusus ve muhkematını t … rî bütün maânî-i Kur'anı muan'an sened ile müteselsilen menba'-ı Risalete îsal etmiş ve o tarzda, mühim ve büyük tefsirini yazmış.
+@@27661
+İkinci Taife:
+# (bağlam, çevrilmez): İkinci Taife: ⟦c1⟧Ya akılsız bir dosttur, kaş yapayım derken göz çıkarıyor veya şeytan akıllı bir düşmandır ki, ahkâm-ı İslâmiye v … ri içinde yol bulmak istiyor. Böyleler, hâşâ hakaik-i imaniye ve Kur'aniyeye şübhe îras etmek için bu nevi sözleri işaa ediyorlar.
+# (bağlam, çevrilmez): Elcevab:
+# (bağlam, çevrilmez): İmam-ı A'zam'ın bu fetvasına karşı, ⟦c1⟧başta a'zamî imamların en mühimleri ve sair oniki eimme-i müçtehidîn, o fetvanın aksine fe … dde-i kübrada gidebilir. Başka hususî ve dar caddeye sevkedenler, idlâl ediyorlar. İmam-ı A'zam'ın fetvası, beş cihette hususîdir:
+# benzer birim: 6851
+@@27663
+Birincisi: Merkez-i İslâmiyetten uzak diyar-ı âherde bulunanlara aittir.
+@@27664
+İkincisi: İhtiyac-ı hakikîye binaendir.
+# (bağlam, çevrilmez): Üçüncüsü: Bir rivayette, lisan-ı ehl-i Cennet'ten sayılan Farisî lisanıyla tercümeye mahsustur.
+# (bağlam, çevrilmez): İkinci kısım milliyetçilere deriz ki: Ey sarhoş hamiyet-füruşlar! Bir asır evvel milliyet asrı olabilirdi. Şu asır unsuriyet asrı  … ⟦c1⟧ibka edemez. Evet muvakkat aşılamakta bir zevk ve bir muvakkat kuvvet görünüyor, fakat pek muvakkat ⟦c2⟧ve akibeti hatarlıdır.
+# (bağlam, çevrilmez): Hem Türk unsurunda ebedî kabil-i iltiyam olmamak suretinde bir inşikak çıkacak. O vakit milletin kuvveti, bir şık, bir şıkkın kuvv …  birbirine karşı bir mizanın iki gözünde bulunsa; bir batman kuvvet, o iki kuvvet ile oynayabilir; yukarı kaldırır, aşağı indirir.
+@@27668
+Yedinci İşaret yani Üçüncü Sual:
+# (bağlam, çevrilmez): Yedinci İşaret / yani Üçüncü Sual: ⟦c1⟧Diyorlar ki: "Senin eski zamandaki müdafaatın ve İslâmiyet hakkındaki mücahedatın, ⟦c2⟧şimd … kirîn tarzında gitmiyorsun. Neden Eski Said vaziyetini değiştirdin? Neden manevî mücahidîn-i İslâmiye tarzında hareket etmiyorsun?
+# ===== kitap: ihlas
+@@27669
+İHLAS RİSALELERİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Ben çok hastayım. Ne yazmaya, ne söylemeye tâkatim kalmadı. Belki de bunlar son sözlerim olur. Medreset-üz Zehra'nın Risale-i Nur Talebeleri bu vasiyetimi unutmasınlar.
+# (bağlam, çevrilmez): Said Nursî
+@@27674
+S- Zindan-ı atalete düştüğümüzün sebebi nedir?
+@@27675
+C- Hayat bir faaliyet ve harekettir. Şevk ise matiyyesidir. İşte himmetiniz şevke binip mübareze-i hayat meydanına çıktığı vakit, en evvel düşman-ı şedid olan yeis rast gelir. Kuvve-i maneviyesini kırar. Siz o düşmana karşı
+⟦A1: لَا تَقْنَطُوا [Meali: “Ümidinizi kesmeyin.” Zümer Sûresi, 39:53.]⟧
+kılıncını istimal ediniz.
+@@27676
+Sonra müzahametsiz olan hakkın hizmetinin yerini zabteden meyl-üt tefevvuk istibdadı hücuma başlar. Himmetin başına vurur, atından düşürttürür. Siz
+⟦A1: كُونُوا لِلّٰهِ [Meali: Allah için olunuz.]⟧
+hakikatını o düşmana gönderiniz.
+@@27677
+Sonra da ilel-i müteselsiledeki terettübü atlamakla müşevveş eden acûliyet çıkar, himmetin ayağını kaydırır. Siz,
+⟦A1: وَاصْبِرُوا وَ صَابِرُوا وَ رَابِطُوا [Meali: “İbadette, musibette ve günahtan kaçınmakta sabırlı olun; sabır yarışında düşmanlarınızı geride bırakın; her an cihada hazırlıklı bulunun ve murabıt olun.” Âl-i İmrân Sûresi, 3:200.]⟧
+yu siper ediniz.
+@@27678
+Sonra da, medenî-i bittab' olduğundan ebna-yı cinsinin hukukunu muhafazaya ⟦c1⟧ve hakkını ⟦c2⟧onlar içinde aramağa mükellef olan insanın âmâlini dağıtan fikr-i infiradî ve tasavvur-u şahsî karşı çıkar. Siz de,
+⟦A1: خَيْرُ النَّاسِ اَنْفَعُهُمْ لِلنَّاسِ [Meali: "İnsanların en hayırlısı onlara faydalı olandır." el-Aclûnî, Keşfü'l-Hafâ, 2:463; el- Münâvî, Feyzü'l-Kadîr, 3:481, no: 4044.]⟧
+olan mücahid-i âlîhimmeti mübarezesine çıkarınız.
+@@27679
+Sonra başkasının tekâsülünden görenek fırsat bulup, hücum edip belini kırar. Siz de
+⟦A1: عَلَى اللّٰهِ لَا غَيْرِه۪ فَلْيَتَوَكَّلِ الْمُتَوَكِّلُونَ [Meali: “Tevekkül etmek isteyenler, sadece Allah’a tevekkül etsinler (başkalarına değil).” İbrahim Sûresi, 14:12.]⟧
+olan hısn-ı hasîni himmete melce ediniz.
+@@27680
+Sonra da acz ve nefsin itimadsızlığından neş'et eden tefviz ve işi birbirine bırakmak olan düşman-ı gaddar geliyor. Himmetin elini tutup oturtturur. Siz de
+⟦A1: لَا يَضُرُّكُمْ مَنْ ضَلَّ اِذَا اهْتَدَيْتُمْ [Meali: "Başkasının dalaleti sizin hidayetinize zarar etmez." Mâide Sûresi, 5:105.]⟧
+olan hakikat-ı şâhika üzerine çıkarınız. Tâ o düşmanın eli o himmetin dâmenine yetişmesin.
+@@27681
+Sonra Allah'ın vazifesine müdahale etmek olan dinsiz düşman gelir; himmetin yüzünü tokatlar, ⟦c1⟧gözünü kör eder. Siz de
+⟦A1: اِسْتَقِمْ كَمَٓا اُمِرْتَ ٭ وَلَا تَتَاَمَّرْ عَلٰى سَيِّدِكَ [Meali: “Emrolunduğun gibi dos doğru ol.” Şûrâ Sûresi, 42:15. * Efendine efendi olmaya çalışma.]⟧
+⟦c2⟧olan kâr-aşina ve vazifeşinas olan hakikatı gönderiniz. Tâ onun haddini bildirsin.
+@@27682
+Sonra umum meşakkatin anası ve umum rezaletin yuvası olan meyl-ür rahat geliyor. Himmeti kaydeder, zindan-ı sefalete atar. Siz de
+⟦A1: لَيْسَ لِْ۫لاِنْسَانِ اِلَّا مَا سَعٰى [Meali: “İnsan için ancak çalıştığının karşılığı vardır.” Necm Sûresi, 53:39.]⟧
+olan mücahid-i âlîcenabı o cellad-ı sehhara gönderiniz. Evet size meşakkatte büyük rahat var. Zira fıtratı müteheyyic olan insanın rahatı, yalnız sa'y ve cidaldedir.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# ===== kitap: imanhak
+@@27683
+İMAN HAKİKATLERİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Onüçüncü Lem'a
+@@27686
+Hikmet-ül İstiaze
+# (bağlam, çevrilmez): ⟦A1: اَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ [Meali: Kovulmuş şeytanın şerrinden Allaha sığınırım.]⟧ / sırrına dairdir.
+# (bağlam, çevrilmez): İşte bu onüç işaret, onüç anahtardır. Kur'an-ı Mu'ciz-ül Beyan'ın en âhirki suresi ve "
+# (bağlam, çevrilmez): ⟦A1: اَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ [Meali: Kovulmuş şeytanın şerrinden Allaha sığınırım.]⟧ / "in mufassalı ve madeni olan / ⟦c1⟧⟦A2: اَسْتَع۪يذُ بِاللّٰهِ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ⟧
+# benzer birim: 7972 7973
+@@27697
+⟦A1: ~اَسْتَع۪يذُ بِاللّٰهِ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ ٭ قُلْ اَعُوذُ بِرَبِّ النَّاسِ ٭ مَلِكِ النَّاسِ ٭ اِلٰهِ النَّاسِ ٭ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ٭ الَّذ۪ى يُوَسْوِسُ ف۪ى صُدُورِ النَّاسِ ٭ مِنَ الْجِنَّةِ وَ النَّاسِ ٭|@⟧
+suresinin hısn-ı hasîni ve kal'a-i metininin kapısını o onüç anahtar ile aç, gir, selâmeti bul!
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ONİKİNCİ NOTA:
+# (bağlam, çevrilmez): Ey bu Notaları dinleyen dostlarım! Biliniz ki; ben hilaf-ı âdet olarak, gizlemesi lâzım gelen Rabbime karşı kalbimin tazarru' ve n … nımın tövbe ve nedametleri kâfi gelmiyor. Sabit ve bir derece daim olan kitabın lisanı daha ziyade o işe yarar. ⟦c3⟧İşte onüç sene
+# benzer birim: 13384
+@@27717
+{(Haşiye): Şimdi kırk sene oldu.}
+evvel, dağdağalı bir fırtına-i ruhiye neticesinde, Eski Said'in gülmeleri, Yeni Said'in ağlamalarına inkılab edeceği hengâmda; gençliğin gaflet uykusundan ihtiyarlık sabahıyla uyandığım bir anda, şu münacat ve niyaz Arabî yazılmıştı. Bir kısmının Türkçe meali şudur ki:
+# (bağlam, çevrilmez): Ey Rabb-i Rahîm'im ve ey Hâlık-ı Kerim'im! Benim sû'-i ihtiyarımla ömrüm ve gençliğim zayi' olup gitti. Ve o ömür ve gençliğin mey … areyi taşıyanlara şu dünya çok gaddardır, mekkârdır. Bir lezzet verse, bin elem takar çektirir. Bir üzüm yedirse, yüz tokat vurur.
+# (bağlam, çevrilmez): Yolumuz, bu Nur'un bu nurlu yolu
+# (bağlam, çevrilmez): Olduk hepimiz o Nur'un bir kulu
+@@27732
+Nur yolunda yürüyene hem ne mutlu
+# (bağlam, çevrilmez): Ey nümune-i rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Bülbül öter bahçesinde bağında
+# (bağlam, çevrilmez): Tozu olsak onun pâk ayağında
+@@27733
+Ey rahmet-i âlem cilvesi Risale-i Nur
+# (bağlam, çevrilmez): Derdlere dermansın, mahbub-u cansın
+# (bağlam, çevrilmez): Aslı evvelisin balın, şekerin
+# (bağlam, çevrilmez): Deryasısın cümle ilmin, hünerin
+@@27734
+Gelmedi cihana böyle eser-i benzerin
+@@27735
+Ey mir'at-ı rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Sen, aylardan, güneşlerden üstünsün
+# (bağlam, çevrilmez): Nihayetsiz, sonu gelmez bütünsün
+# (bağlam, çevrilmez): Nur cemalin bütün bütün görünsün
+@@27736
+Ey mazhar-ı rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Boyun büküp acı acı melerdik
+# (bağlam, çevrilmez): Gözyaşını kanlar ile silerdik
+# (bağlam, çevrilmez): Görsek diye seni Hak'tan dilerdik
+# benzer birim: 16526
+@@27737
+Ey bir temsil-i rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Çünki sensin bu asırda Rahmetenlilâlemîn'in cilvesi
+# (bağlam, çevrilmez): Derd elinden hem her gün zâr u zârız
+# (bağlam, çevrilmez): Afvet bizi madem sana hep yârız
+@@27738
+Ey nur-u rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Meylimiz yok yalancı bir dünyaya
+# (bağlam, çevrilmez): Kapılmayız öyle kuru hülyaya
+# (bağlam, çevrilmez): Ey bir hakikat-ı rahmet-i âlem Risale-i Nur
+@@27739
+Yok bizde cem'iyet kurmak hülyası
+@@27740
+Yok başka bir yola gitmek sevdası
+# (bağlam, çevrilmez): Olduk ancak Nur'un derdli şeydası
+# (bağlam, çevrilmez): Attık gönüllerden öyle teşvişi
+# (bağlam, çevrilmez): Kâfi bu parlayan nurun güneşi
+@@27741
+Ey ma'kes-i rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Geçmişiz hep medihlerden senadan
+# (bağlam, çevrilmez): Çevirmişiz tatlılığa azabı
+# (bağlam, çevrilmez): Bir mahbubun biz de olduk türabı
+@@27742
+Ey bize rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Âşıkların arşa çıkan feryadı
+# (bağlam, çevrilmez): Ey bu zamanda rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Her yangını senin nurun söndürür
+# benzer birim: 16572
+@@27743
+Herbir yeri bir gülşene senin nurun döndürür
+# benzer birim: 16573
+@@27744
+Deccal'ı da bir gün gelir elbet öldürür
+# (bağlam, çevrilmez): Ey nur-u rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Ey misal-i rahmet-i âlem Risale-i Nur
+# (bağlam, çevrilmez): Eyleyeler nurun ile hep savlet
+@@27745
+Zaferlerle şanlar bulsun bu millet
+# (bağlam, çevrilmez): Şarka, garba ziya salsın bu devlet
+# ===== kitap: ksozler
+@@28169
+KÜÇÜK SÖZLER
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): ⟦A1: مُقَلِّبُ الَّيْلِ وَ النَّهَارِ [Meali: Allah, gece ile gündüzü birbirine çeviriyor.]⟧ / olan Kadîr-i Zülcelal'in ⟦c1⟧o beya … e kadar aziz ve leziz, ne kadar makul ve münasib bir vazife, bir hizmet, bir ubudiyet, bir ciddî hakikat olduğunu elbette anladın.
+# (bağlam, çevrilmez): ⟦A1: مُقَلِّبُ الَّيْلِ وَ النَّهَارِ [Meali: Allah, gece ile gündüzü birbirine çeviriyor.]⟧ / olan Kadîr-i Zülcelal'in ⟦c1⟧o beya … e kadar aziz ve leziz, ne kadar makul ve münasib bir vazife, bir hizmet, bir ubudiyet, bir ciddî hakikat olduğunu elbette anladın.
+@@28170
+Hem emr-i
+# (bağlam, çevrilmez): ⟦A1: مُقَلِّبُ الَّيْلِ وَ النَّهَارِ [Meali: Allah, gece ile gündüzü birbirine çeviriyor.]⟧ / olan Kadîr-i Zülcelal'in ⟦c1⟧o beya … e kadar aziz ve leziz, ne kadar makul ve münasib bir vazife, bir hizmet, bir ubudiyet, bir ciddî hakikat olduğunu elbette anladın.
+# (bağlam, çevrilmez): İhtar:
+# (bağlam, çevrilmez): İbadetin ruhu, ihlastır. İhlas ise, yapılan ibadetin yalnız emredildiği için yapılmasıdır. Eğer başka bir hikmet ve bir faide ibadete illet gösterilse, o ibadet bâtıldır. Faideler, hikmetler yalnız müreccih olabilirler, illet olamazlar.
+@@28174
+(İşarat-ül İ'caz'dan)
+# ===== kitap: meyve
+@@28346
+&MEYVE RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Denizli hapsinden tahliyemizden sonra meşhur Şehir Oteli'nin yüksek katında oturmuştum. Karşımda güzel bahçelerde kesretli kavak a … ız o vakitte, o vaziyete temas eden imdad ve tesellisi için Zât-ı Muhammediyeye (A.S.M.) karşı ebediyen minnetdar oldum. Şöyle ki:
+# (bağlam, çevrilmez): Ol nazar-ı gaflet, o mübarek nazeninleri; vazifesiz, neticesiz, bir mevsimde görünüp, hareketleri neş'eden değil belki güya ademde … adedince hikmetleri, manaları ve Risale-i Nur'da isbat edildiği gibi, üç kısma ayrılan neticeleri ve vazifeleri var diye gösterdi:
+@@28351
+Birinci kısım neticeleri,
+# (bağlam, çevrilmez): Birinci kısım neticeleri, ⟦c1⟧Sâni'-i Zülcelal'in esmasına bakar. Meselâ: Nasılki bir usta hârika bir makineyi yapsa; onu takdir e … yle, lisan-ı haliyle ustasını tebrik eder, ⟦c3⟧alkışlar. Her zîhayat ve herşey böyle bir makinedir, ustasını tebriklerle alkışlar.
+# (bağlam, çevrilmez): -eğer beraber olsa- bin oniki (1012); -eğer beraber olmazsa- dokuzyüz kırkbeş (945) (bir ⟦c1⟧şedde sayılmaz); / ⟦A1: يُخْرِجُهُمْ  … ennem ateşinin ehlidir, orada ebediyen kalacaklardır." Bakara Sûresi, 2:257.]⟧ / bin ikiyüz doksanbeş (1295) -şedde sayılır- eder.
+# (bağlam, çevrilmez): Risalet-ün Nur'un hem iki kerre ismine, hem suret-i mücahedesine, hem tahakkukuna ve te'lif ve tekemmül zamanına tam tamına tevafu … dir ki, hiç tevafuk emaresi olmasa da yine bu âyetler her asra baktığı gibi mana-yı işarî ile bizimle de konuşuyor kanaatım geldi.
+@@28353
+Evet evvelâ: Başta
+# (bağlam, çevrilmez): ⟦A1: لَٓا اِكْرَاهَ فِى الدّ۪ينِ قَدْ تَبَيَّنَ الرُّشْدُ [Meali: "Dinde zorlama yoktur; doğruluk sapıklıktan, îman küfürden iyice … de kuvvetli bürhanları izhar edip tebyin ve tebeyyün eden bir nur Kur'an'dan çıkacak diye haber verip, bir lem'a-i i'caz gösterir.
+# ===== kitap: mirackamer
+@@28418
+Mİ'RAC VE ŞAKK-I KAMER RİSALELERİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): İşte çendan o bir abddir ve o seyahat, bir mi'rac-ı cüz'îdir. Fakat bu abdin, bütün kâinata taalluk eden bir emanet beraberindedir … sif eder. Tâ o emanet, o nur, o anahtarın cihanşümul ve muhit ve umum kâinata âmm ve bütün mahlukata şamil hikmetlerini göstersin.
+# (bağlam, çevrilmez): Bu sırr-ı azîmin "Dört Esas"ı var.
+@@28421
+Birincisi: Mi'racın sırr-ı lüzumu nedir?
+@@28422
+İkincisi: Hakikat-ı Mi'rac nedir?
+@@28423
+Üçüncüsü: Hikmet-i Mi'rac nedir?
+# benzer birim: 2706
+@@28424
+Dördüncüsü: Mi'racın semerat ve faidesi nedir?
+# (bağlam, çevrilmez): BİRİNCİ ESAS
+# ===== kitap: mirkatsunne
+@@28446
+MİRKATÜSSÜNNET VE TİRYAK-U MARAZ-IL BİD'A RİSALESİ
+@@28447
+Allah ve Resulullah'a dair bazı risale ve kısımlar
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Herşeyin ifrat ve tefriti iyi değildir. İstikamet ise hadd-i vasattır ki, Ehl-i Sünnet Ve Cemaat onu ihtiyar etmiş. Fakat maattees … nnetin inadına sünneti terkediyorlar. Her ne ise bu mes'elede fazla söyledik. Çünki ülemanın beyninde ziyade medar-ı bahsolmuştur.
+# (bağlam, çevrilmez): Ey ehl-i hak olan Ehl-i Sünnet ve Cemaat! Ve ey Âl-i Beytin muhabbetini meslek ittihaz eden Alevîler! Çabuk bu manasız ve hakikats … i ve ittihadı emreden yüzer esaslı rabıta-i kudsiye mabeyninizde varken, iftirakı iktiza eden cüz'î mes'eleleri bırakmak elzemdir.
+@@28449
+Onyedinci Söz'ün İkinci Makamı'ndaki münacat
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: لَٓا اُحِبُّ اْلاٰفِل۪ينَ [Meali: "Gece bastırınca İbrahim bir yıldız gördü, ‘Rabbim budur! dedi. Yıldız sönünce de, ‘Ben öyl … Sûresi, 6:76.]⟧ / in açtığı yaraya merhem sürüyor ve alâkayı kestiği mecazî mahbublara bedel, bir Mahbub-u Lâyezalî'yi gösteriyor.
+# (bağlam, çevrilmez): Onbirinci Lem'a
+@@28450
+Mirkat-üs Sünnet ve Tiryak-ı Maraz-ıl Bid'a
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allah'ın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Hem Sehl İbn-i Amr daha imana gelmeden esir olmuş. Hazret-i Ömer, Resul-i Ekrem Aleyhissalâtü Vesselâm'a demiş ki: "İzin ver, ben  … m. Çünki o fesahatıyla küffar-ı Kureyş'i harbimize teşvik ediyordu." ⟦c1⟧Resul-i Ekrem Aleyhissalâtü Vesselâm ferman etmiş ⟦c2⟧ki:
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28451
+Yani
+⟦A1: اَلْيَوْمَ اَكْمَلْتُ لَكُمْ د۪ينَكُمْ [Meali: "Bugün sizin dininizi kemâle erdirdim." Mâide Sûresi, 5:3.]⟧
+sırrı ile:
+# (bağlam, çevrilmez): Yani / ⟦A1: اَلْيَوْمَ اَكْمَلْتُ لَكُمْ د۪ينَكُمْ [Meali: "Bugün sizin dininizi kemâle erdirdim." Mâide Sûresi, 5:3.]⟧ / sırrı il … eni icadlarla o düsturları beğenmemek veyahut hâşâ ve kellâ, nâkıs görmek hissini veren bid'aları icad etmek, dalalettir, ateştir.
+# (bağlam, çevrilmez): İşte Sünnet-i Seniyedeki âdâb, bu ulvî âdâbın işaretidir ve düsturlarıdır ve nümuneleridir.
+# (bağlam, çevrilmez): SEKİZİNCİ NÜKTE:
+@@28452
+⟦A1: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ [Meali: "Eğer senden yüz çevirecek olurlarsa de ki: Allah bana yeter." Tevbe Sûresi, 9:129.]⟧
+dan evvelki olan
+# (bağlam, çevrilmez): ⟦A1: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ [Meali: "Eğer senden yüz çevirecek olurlarsa de ki: Allah bana yeter." Tevbe Sûresi … l sana kâfidir. Hakikî muti' taifeleri, senin etrafına toplattırır, seni onlara dinlettirir, senin ahkâmını onlara kabul ettirir!"
+# (bağlam, çevrilmez): Birinci Hatveye:
+# (bağlam, çevrilmez): ⟦A1: وَلَا تَكُونُوا كَالَّذ۪ينَ نَسُوا اللّٰهَ فَاَنْسٰيهُمْ اَنْفُسَهُمْ [Meali: "Allahı unutanlar gibi olmayın ki, Allah da onlara kendi nefislerini unutturmuştur." Haşir Sûresi, 59:19.]⟧ / âyeti işaret ediyor.
+@@28459
+İkinci Hatveye:
+# (bağlam, çevrilmez): ⟦A1: وَلَا تَكُونُوا كَالَّذ۪ينَ نَسُوا اللّٰهَ فَاَنْسٰيهُمْ اَنْفُسَهُمْ [Meali: "Allahı unutanlar gibi olmayın ki, Allah da onlara kendi nefislerini unutturmuştur." Haşir Sûresi, 59:19.]⟧ / âyeti işaret ediyor.
+# (bağlam, çevrilmez): Dünyanın akibeti ne olursa olsun, lezaizi terketmek evlâdır. Çünki akibetin ya saadettir, saadet ise şu fâni lezaizin terkiyle olu … î ve mukayyed ademlerden adem-i mutlakın ⟦c1⟧elîm elemleri her dakikada hissediliyor. Bu gibi lezzetler, o elemlere galebe edemez.
+# (bağlam, çevrilmez): Ondokuzuncu Söz
+@@28465
+(Risalet-i Ahmediye'ye dairdir)
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): İkincisi veyahut Nur Çeşmesi'nin âhirine ilâve edilenlerle kırkbeşincisi olan Bernard Shaw demiş: "Din-i Muhammedî'nin (A.S.M.) en … d ediyorum ki: Beşere vâcibdir ki desin: "Muhammed (A.S.M.) insaniyetin halaskârıdır. Ve halaskârlık namı, ona verilmek lâzımdır."
+# (bağlam, çevrilmez): Hem diyor: "Ben itikad ediyorum ki: Muhammed'in misli, yani sîretinde, tarzında bir adam şimdiki yeni âleme reis olsa, hükmetse; b … n husulüne sebeb olacak. Evet, bu yeni âlemin müsalemet ve saadet-i hayatiyeye ne kadar şedid ihtiyacı var olduğunu herkes anlar!"
+@@28475
+(Ondokuzuncu Mektub'dan)
+# (bağlam, çevrilmez): ONDOKUZUNCU NÜKTELİ İŞARET:
+# (bağlam, çevrilmez): İşte Asr-ı Saadette aklıyla beraber seyahat eden dünya misafiri ve hayat yolcusunun, o medrese-i nuraniyeden aldığı derse kısa bir ⟦c1⟧işaret olarak, Birinci Makamın Onaltıncı Mertebesinde böyle:
+# (bağlam, çevrilmez): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+@@28486
+Nübüvvet hakkında bir parçadır
+# (bağlam, çevrilmez): Hülâsa: Hazret-i Muhammed Aleyhissalâtü Vesselâm kendi kendine güneş gibi bir bürhandır. Ve keza o zâtın (A.S.M.) dört yaşından kı … r herkesçe malûm olan sıdk u emaneti idi. Demek o zâtın (A.S.M.) sıdk u emaneti, dava-yı nübüvvetine en büyük bir bürhan olmuştur.
+# (bağlam, çevrilmez): Kâinat bir şeceredir. Anasır onun dallarıdır. Nebatat yapraklarıdır. Hayvanat onun çiçekleridir. İnsanlar onun semereleridir. Bu s …  nurlu, ahsen, ekrem, eşref, eltaf Seyyid-ül Enbiya Ve-l Mürselîn, İmam-ül Müttakin, Habib-i Rabb-ül Âlemîn Hazret-i Muhammed'dir.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28492
+(Yirmiüçüncü Mektub'dan)
+# (bağlam, çevrilmez): Mü'minin mü'mine en iyi duası nasıl olmalıdır?
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28494
+(Ondördüncü Lem'anın İkinci Makamı'ndan)
+@@28495
+ALTINCI SIR
+# (bağlam, çevrilmez): Ey hadsiz acz ve nihayetsiz fakr içinde yuvarlanan bîçare insan! Rahmet ne kadar kıymetdar bir vesile ve ne kadar makbul bir şefaa … -ı Akdes'e ve o Şems-i Ezel ve Ebed'e biz çendan nihayetsiz uzağız, yanaşamayız. Fakat onun ziya-i rahmeti, onu bize yakın ediyor.
+# (bağlam, çevrilmez): Elhasıl:
+# (bağlam, çevrilmez): Hazine-i rahmetin en kıymetdar pırlantası ve kapıcısı Zât-ı Ahmediye Aleyhissalâtü Vesselâm olduğu gibi, en birinci anahtarı dahi "Bismillahirrahmanirrahîm"dir. Ve en kolay bir anahtarı da salavattır.
+@@28497
+(Yirmiüçüncü Söz'den)
+@@28498
+Beşinci Nokta
+# (bağlam, çevrilmez): İman duayı bir vesile-i kat'iyye olarak iktiza ettiği ve fıtrat-ı insaniye, ⟦c1⟧onu şiddetle istediği gibi; Cenab-ı Hak dahi "Duan …  ediyor. Hem / ⟦A2: اُدْعُون۪ٓى اَسْتَجِبْ لَكُمْ [Meali: "Bana duâ edin, size cevap vereyim." Mümin Sûresi, 40:60.]⟧ / emrediyor.
+# ===== kitap: munacat
+# (bağlam, çevrilmez): Kur'andan ve münacat-ı Nebeviye olan Cevşen-ül Kebir'den aldığım bu dersimi, bir ibadet-i tefekküriye olarak, Rabb-ı Rahîm'imin de … na arzetmekte kusur etmişsem, kusurumun afvı için, Kur'anı ve Cevşen-ül Kebir'i şefaatçı ederek rahmetinden afvımı niyaz ediyorum.
+# (bağlam, çevrilmez): Said Nursî
+@@28512
+Onyedinci Lem'adan
+# (bağlam, çevrilmez): ONİKİNCİ NOTA
+# ===== kitap: nuralemi
+@@28996
+NUR ÂLEMİNİN BİR ANAHTARI
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Sonra, herkesin hususî dünyasındaki hava unsuru dahi bir hüve kadar herbir avuç havadaki herbir zerre, mazhar oldukları santrallık … larına o küllî mana ile Resul-i Ekrem Aleyhissalâtü Vesselâm Cenab-ı Hakk'a, / ⟦A2: اَلصَّلَوَاتُ لِلّٰهِ⟧ / diye takdim etmiştir.
+# (bağlam, çevrilmez): Yani: "Bütün dualar ve ihtiyaçtan gelen ricalar ve nimetten çıkan şükürler ve ibadetler ve namazlar, Hâlık-ı Külli Şey'e mahsustur … i, Sâni'-i Hakîm'i bütün sıfâtıyla gösterip şehadet eder. Âdeta küçük bir mikyasta âlemin büyük şehadeti kadar şehadetleri vardır.
+# benzer birim: 24880
+@@28998
+Demek zerrat-ı havaiye adedince salavatları ⟦c1⟧ifade eden, Mi'rac-ı Ahmedî'de (Aleyhissalâtü Vesselâm)
+# (bağlam, çevrilmez): ⟦A1: مَنْ نَه گُنْجَمْ دَرْ سَمٰوَات و زَم۪ينْ ٭ اَزْ عَجَبْ گُنْجَمْ بَقَلْبِ مُؤْمِن۪ينْ [Meali: Hadis-i kudsînin metni şöyledir … m, fakat mümin kulumun kalbine sığarım." El-Aclûnî, Keşfül-Hafâ 2:165; İmam-ı Gazâlî, İhyâ-u Ulûmiddîn, 3:14.]⟧ / ⟦c1⟧denilmiştir.
+# (bağlam, çevrilmez): Kardeşiniz
+# (bağlam, çevrilmez): Said Nursî
+@@29005
+Ondördüncü Söz'ün zeylinden kısacık bir ilâve ve ektir
+# (bağlam, çevrilmez): Altıncı Sualin Tetimmesi ve Haşiyesi:
+# (bağlam, çevrilmez): Ehl-i dalalet ve ilhad, mesleklerini muhafaza ve ehl-i imanın intibahlarına mukabele ve mümanaat etmek için, o derece garib bir te … te de hikmeti bulunan ⟦c2⟧bir hakikata fennî bir nam takar. Güya o nam ile mahiyeti anlaşıldı, âdileşti, hikmetsiz, manasız kaldı.
+# (bağlam, çevrilmez): İşte gel! Belâhet ve hamakatın nihayetsiz derecelerine bak ki: Yüz sahife ile tarif edilse ve hikmetleri beyan edilse ancak tamamı … olarak bundan olmuş." O ustanın hârika san'atlarını, hünerlerini hiçe indirse, ne derece bir hamakattır. Aynen öyle de... (Sükût!)
+@@29008
+(Sükûtun sebebi şimdi söylenemez.)
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Evet Cenab-ı Hak bu kâinatı, insana lâzım ve lâyık her şeyi içinde halketmiş bir misafirhanedir. Ziyafetler nev'inde bazı zaman ve … ıştır. İbn-i Kesîr, Tefsîrül-Kuranil-Azîm, 1:24.]⟧ / düsturuyla, mahlukata mana-yı harfiyle bakmak elzemdir ki insan, insan olsun.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@29013
+(Bu mektub, sâbık mektublar gibi; Medresetüzzehra erkânlarına aynı zamanda verdiği derslerinden olmak münasebetiyle, arkasına ilhak edildi.)
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# ===== kitap: otuzuc
+@@29645
+OTUZÜÇ PENCERE
+# (bağlam, çevrilmez): Müellifi
+# ===== kitap: rahmetsefkat
+@@29659
+RAHMET VE ŞEFKAT İLAÇLARI
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Said Nursî
+@@29664
+Yirminci Mektub'un Birinci Makamı
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Hem şu kelime şöyle müjde veriyor, diyor ki: ⟦c1⟧Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesre …  payitahtına dönüyorsunuz. Kesrette boğulmaya değil, vahdet dairesinde teneffüs edeceksiniz. Firaka değil, visale müteveccihsiniz.
+# (bağlam, çevrilmez): Hem şu kelime şöyle müjde veriyor, diyor ki: ⟦c1⟧Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesre …  payitahtına dönüyorsunuz. Kesrette boğulmaya değil, vahdet dairesinde teneffüs edeceksiniz. Firaka değil, visale müteveccihsiniz.
+@@29665
+Yirmidokuzuncu Mektub'un İkinci Risalesi
+# (bağlam, çevrilmez): Ramazan-ı Şerife dairdir
+# benzer birim: 6687
+@@29666
+[Bu risale, şeair-i İslâmiye içinde en parlak ve muhteşem olan Ramazan-ı Şerif'e dair bir kısım hikmetleri zikredecektir.
+# (bağlam, çevrilmez): Bu İkinci Kısım, ⟦c1⟧Ramazan-ı Şerifin pek çok hikmetlerinden dokuz hikmeti beyan eden "Dokuz Nükte"dir.]
+# (bağlam, çevrilmez): ONBİRİNCİ NOTA:
+# (bağlam, çevrilmez): Bil ki: Kur'an-ı Mu'ciz-ül Beyan'ın ifadesinde çok şefkat ve merhamet var. Çünki muhatabların ekserîsi, cumhur-u avamdır. Onların  …  الْمُلْكِ [Meali: "De ki: Ey mülkün hakiki sahibi olan Allahım..." Âl-i İmrân Sûresi, 3:26.]⟧ / âyetleri gibi fermanları dinle!..
+@@29672
+⟦A1: قُلِ اللّٰهُمَّ مَالِكَ الْمُلْكِ [Meali: "De ki: Ey mülkün hakiki sahibi olan Allahım..." Âl-i İmrân Sûresi, 3:26.]⟧
+âyetleri gibi fermanları dinle!..
+# (bağlam, çevrilmez): ONİKİNCİ NOTA:
+# (bağlam, çevrilmez): Said Nursî
+# (bağlam, çevrilmez): FİHRİST
+@@29676
+Yirmibeşinci Lem'a (Hastalar Risalesi) 5
+@@29677
+Onyedinci Mektub (Yirmibeşinci Lem'anın Zeyli) 38
+@@29678
+Yirminci Mektub'un Birinci Makamı 45
+@@29679
+Yirmidokuzuncu Mektub'un İkinci Kısmı (Ramazan Risalesi) 59
+@@29680
+Onyedinci Lem'a (Zühre'den gelmiş Notalar) 73
+@@29681
+Yirmiikinci Mektub'un Birinci Mebhası (Uhuvvet Risalesi) 129
+@@29682
+Nur Âleminin Bir Anahtarı'ndan 146
+# ===== kitap: ramazan
+@@29683
+RAMAZAN İKTİSAD ŞÜKÜR RİSALELERİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Bedîüzzaman Said Nursî
+@@29684
+Ramazan Risalesi
+# (bağlam, çevrilmez): Bu İkinci Kısım, ⟦c1⟧Ramazan-ı Şerifin pek çok hikmetlerinden dokuz hikmeti beyan eden "Dokuz Nükte"dir.]
+# (bağlam, çevrilmez): Şimdiden biz tedbir ettik ki: İki Kur'an'ı, Risale-i Nur'un buradaki has talebeleri Ramazan-ı Şerif'te, herbiri her günde bir cüz' … r ve o dairede bulunuyor niyetiyle, tasavvur ile okunmak, o kudsî hatmeyi yapmak, Cenab-ı Hakk'ın rahmetinden tevfik niyaz ederiz.
+# (bağlam, çevrilmez): Said Nursî
+@@29690
+(Haşiye): Vilayet, kaza, nahiye ve köylerde Risale-i Nur'un yeni ve eski has talebelerinden herbiri, Ramazan'ın her gününde, Kur'an-ı Kerim'in birer cüz'ünü okuyorlar. Böylece o memleketlerde, Üstadları Bedîüzzaman Hazretlerinin bu çok sevablı ve nurlu tavsiyesine ittiba ederek, Ramazan'ın her gününde bir hatme-i Kur'aniye yapmak nimet-i uzmasına nail oluyorlar.
+# (bağlam, çevrilmez): İktisad Risalesi
+# (bağlam, çevrilmez): Evet zaman iki sene sonra bu keramet-i iktisadiyeyi, İkinci Harb-i Umumîde her ⟦c1⟧taraftaki açlık ve tahribat ve israfatla ve nev'-i beşer ve herkes iktisada mecbur olmasıyla isbat etti.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@29693
+(Yirmiikinci Mektub'dan)
+# (bağlam, çevrilmez): İkinci Mebhas
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@29694
+Elhüccetüzzehra'nın İkinci Makamı'ndan
+# (bağlam, çevrilmez): Yedinci, Sekizinci Delil:
+# (bağlam, çevrilmez): ⟦A1: وَاْلاٰجَالُ الْمُعَيَّنَةُ وَالْاَرْزَاقُ الْمُقَنَّنَةُ⟧ / dir. Yani: Ehemmiyetli bir hikmet için, zahir nazarda mübhem ve  … zak-ı Alîm-i Rahîm'in şefkatli düsturuyla olduğunu gayet kat'î gösteriyor. Bu iki cüz'î misale bütün zîhayat, zîruh kıyas edilsin.
+# (bağlam, çevrilmez): Demek hakikatta hem ecel muayyen ve mukadderdir, hem rızık herkese göre bir taayyün içinde mukadderat defterinde kaydedilmiştir. F … sa idi, mahiyeti bütün bütün değişecekti. Şâkirane, minnetdarane ricalar, dualar, belki mütezellilane ubudiyet kapıları kapanırdı.
+@@29695
+(Âyet-ül Kübra'dan)
+@@29696
+Dördüncü Hakikat olan Otuzüçüncü Mertebe:
+# (bağlam, çevrilmez): Dördüncü Hakikat / olan Otuzüçüncü Mertebe: ⟦c1⟧"Rahîmiyet ve rezzakıyet hakikatı"dır. Yani umum zemin yüzünde ve içinde ve havası … ine mukannen bir surette hiçbirini unutmayarak ve şaşırmayarak gözümüz önünde -bir dest-i gaybî tarafından- verilmesi hakikatıdır.
+# (bağlam, çevrilmez): Ey israflı, iktisadsız.. ey zulümlü, adaletsiz.. ey kirli, nezafetsiz bedbaht insan! Bütün kâinatın ve bütün mevcudatın düstur-u h … rine mazhar oluyorsun. Neye dayanıyorsun ki; umum mevcudatı zulmünle, mizansızlığınla, israfınla, nezafetsizliğinle kızdırıyorsun?
+# (bağlam, çevrilmez): Evet İsm-i Hakîm'in cilve-i a'zamından olan hikmet-i âmme-i kâinat, iktisad ve israfsızlık üzerinde hareket ediyor; iktisadı emred … ı temizliyor, güzelleştiriyor. Beşerin bulaşık eli karışmamak şartıyla, hiçbir şeyde hakikî nezafetsizlik ve çirkinlik görünmüyor.
+@@29698
+(Üstadımız Bedîüzzaman Said Nursî Hazretlerinin iktisad, kanaat, israf mevzuunda, bir mektubda beyan eylediği bir hakikattır.)
+# (bağlam, çevrilmez): Sen eskiden şarktaki bedevi aşairde seyahat ettiğin vakit, onları medeniyet ve terakkiyata çok teşvik ediyordun. Neden, kırk seneye yakındır, medeniyet-i hazıradan "mimsiz" diyerek hayat-ı içtimaiyeden çekildin, inzivaya sokuldun?
+# ===== kitap: tabiat
+@@30135
+TABİAT RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): Mukaddime
+# (bağlam, çevrilmez): Ey insan! Bil ki, insanların ağzından çıkan ve dinsizliği işmam eden dehşetli kelimeler var. Ehl-i iman, bilmeyerek istimal ediyorlar. Mühimlerinden üç tanesini beyan edeceğiz:
+# benzer birim: 8415
+@@30136
+Birincisi: "Evcedethü-l esbab" Yani, "Esbab bu şey'i icad ediyor."
+# (bağlam, çevrilmez): İkincisi: "Teşekkele binefsihi" Yani, "Kendi kendine teşekkül ediyor, oluyor, bitiyor."
+# ===== kitap: uhuvvet
+@@30140
+UHUVVET RİSALESİ
+# (bağlam, çevrilmez): Müellifi
+# (bağlam, çevrilmez): BEŞİNCİ VECİH:
+# (bağlam, çevrilmez): Hayat-ı içtimaiyece, inad ve tarafgirlik, gayet muzır olduğunu beyan eder.
+@@30141
+Eğer denilse: Hadîste
+# (bağlam, çevrilmez): ⟦A1: اِخْتِلَافُ اُمَّت۪ى رَحْمَةٌ [Meali: "Ümmetimin ihtilâfı rahmettir." el-Aclûnî, Keşfül-Hafâ, 1:64; el-Münâvî, Feyzül-Kadîr,  … sa, mazlum bir tarafa iltica eder, kendisini kurtarır. Hem tesadüm-ü efkârdan ve tehalüf-ü ukûlden hakikat tamamıyla tezahür eder.
+@@30142
+Elcevab: Birinci suale deriz ki:
+# (bağlam, çevrilmez): Birinci suale deriz ki: ⟦c1⟧Hadîsteki ihtilaf ise, müsbet ihtilaftır. Yani: Herbiri kendi mesleğinin tamir ve revacına sa'yeder. B … adavetkârane birbirinin tahribine çalışmaktır; hadîsin nazarında merduddur. Çünki birbiriyle boğuşanlar, müsbet hareket edemezler.
+# (bağlam, çevrilmez): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez): Said Nursî
+@@30146
+Bu parça çok kıymetlidir
+# (bağlam, çevrilmez): Birinci Nükte:
+# (bağlam, çevrilmez): Bizler imkân dairesinde bütün kuvvetimizle Lem'a-i İhlas'ın düsturlarını ve hakikî ihlasın sırrını mabeynimizde ve birbirimize kar … deleştirmeğe çalışır. Yoksa habbe kubbe olup tamir edilmeyecek bir zarar verebilir. Sizin ferasetinize havale edip kısa kesiyorum.
+# (bağlam, çevrilmez): Said Nursî
+@@30150
+Kardeşlerimden rica ederim ki:
+# (bağlam, çevrilmez): Sıkıntı veya ruh darlığından veya titizlikten veya nefis ve şeytanın desiselerine kapılmaktan veya şuursuzluktan, arkadaşlardan su … leri kendime alıyorum. Damarınıza dokunmasın. Bin haysiyetim olsa, kardeşlerimin mabeynindeki muhabbete ve samimiyete feda ederim.
+# ===== kitap: yirmiuc
+# (bağlam, çevrilmez): İşte ey gafil insan! Bak Cenab-ı Hakk'ın fazlına ve keremine! Seyyieyi bir iken bin yazmak, haseneyi bir yazmak ⟦c1⟧veya hiç yazma … yazar. Hem şu nükteden anla ki; o müdhiş Cehennem'e girmek ceza-yı ameldir, ayn-ı adildir. Fakat Cennet'e girmek, mahz-ı fazıldır.
+# (bağlam, çevrilmez): İkinci Nükte:
+@@30151
+İnsanda iki vecih var.
+# (bağlam, çevrilmez): İnsanda iki vecih var. ⟦c1⟧Birisi, enaniyet cihetinde şu hayat-ı dünyeviyeye nâzırdır. ⟦c2⟧Diğeri ubudiyet cihetinde hayat-ı ebedi … cisimdir. O haliyle beraber kâinatın tabakatında serilmiş hadsiz enva'ın hesabsız efradından nazik zaîf bir ferd olarak bulunuyor.
+# (bağlam, çevrilmez): Hem şu kelime şöyle müjde veriyor, diyor ki: ⟦c1⟧Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesre …  payitahtına dönüyorsunuz. Kesrette boğulmaya değil, vahdet dairesinde teneffüs edeceksiniz. Firaka değil, visale müteveccihsiniz.
+# (bağlam, çevrilmez): Hem şu kelime şöyle müjde veriyor, diyor ki: ⟦c1⟧Ey insan! Fenaya, ademe, hiçliğe, zulümata, nisyana, çürümeye, dağılmaya ve kesre …  payitahtına dönüyorsunuz. Kesrette boğulmaya değil, vahdet dairesinde teneffüs edeceksiniz. Firaka değil, visale müteveccihsiniz.
+@@30152
+Üniversite Nur Talebelerinin Risale-i Nur hakkında verdikleri konferanstan bir parça
+# (bağlam, çevrilmez): İman ve İslâmiyet âb-ı hayatına susamış kıymetli kardeşlerim!

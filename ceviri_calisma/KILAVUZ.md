@@ -105,7 +105,7 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 | Muhakemat | Al-Muhakamat |
 | Âyet-ül Kübra | Al-Ayat al-Kubra |
 | Haşir Risalesi, Haşre dair Onuncu Söz | Risalah Kebangkitan |
-| Mu'cizat-ı Ahmediye | Mukjizat Ahmadiyah |
+| Mu'cizat-ı Ahmediye | Mukjizat Ahmad ("Ahmadiyah" ve "Muhammadiyah" ASLA yazılmaz: Endonezya'da fırka/teşkilat adıdır; hakikat-ı Muhammediye = hakikat Muhammad) |
 | Mu'cizat-ı Kur'aniye | Mukjizat Al-Qur'an |
 | Gençlik Rehberi / Hanımlar Rehberi / Hizmet Rehberi | Panduan Pemuda / Panduan Kaum Wanita / Panduan Khidmah |
 | Hastalar / İhtiyarlar Risalesi | Risalah Orang Sakit / Risalah Lansia |
@@ -122,6 +122,8 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 | Otuzüç Pencere / Küçük Sözler / Latif Nükteler | Tiga Puluh Tiga Jendela / Kalimat-Kalimat Kecil / Nuktah-Nuktah Indah |
 | Mirkat-üs Sünnet / Miftah-ul İman / Zühret-ün Nur | Tangga Sunnah / Miftahul Iman / Zuhratun Nur |
 | İçtihad Risalesi / Ene ve Zerre / Münacat / Mirac | Risalah Ijtihad / Ana dan Zarah / Munajat / Mikraj |
+| Bediüzzaman Cevap Veriyor / Hakikat Nurları / İman Hakikatleri / Konferans | Badiuzzaman Menjawab / Cahaya-Cahaya Hakikat / Hakikat-Hakikat Iman / Ceramah (konferans = ceramah; "konferensi" DEĞİL) |
+| Mirac ve Şakk-ı Kamer / Rahmet ve Şefkat İlaçları / Ramazan İktisad Şükür / Yirmi Üçüncü Söz | Mikraj dan Terbelahnya Bulan / Obat-Obat Rahmat dan Kasih Sayang / Ramadan, Hemat, Syukur / Kalimat Kedua Puluh Tiga |
 | Mu'cizatlı Kur'an | Al-Qur'an yang bermukjizat |
 | Cevşen-ül Kebir / Celcelutiye / Hizb-ül Kur'an / Hizb-ün Nurî | Al-Jausyan al-Kabir / Al-Jaljalutiyah / Hizbul Qur'an / Hizbun Nuri |
 | Fütuh-ul Gayb / Fütuhat-ı Mekkiye / Nehc-ül Belâga | Futuhul Ghaib / Al-Futuhat al-Makkiyah / Nahjul Balaghah |
@@ -226,6 +228,11 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 | felsefe / hikmet-i felsefe / fen, fünun / medeniyet / terakki / tedenni | filsafat / hikmah filsafat / ilmu pengetahuan (sains) / peradaban / kemajuan / kemunduran |
 | Maddiyyun, Tabiiyyun / Mu'tezile / Cebriye / Rafızî, Şîa / Vehhabî | kaum materialis, naturalis / Muktazilah / Jabariyah / Rafidhah, Syiah / Wahabi |
 | müçtehid / içtihad / mezheb / fetva / müfessir / muhaddis / mütekellimîn / usûl-üd din | mujtahid / ijtihad / mazhab / fatwa / mufasir / ahli hadis / ulama kalam / ushuluddin |
+| Mahkeme-i Kübra / âlem-i ekber / âlem-i asgar / fenn-i hikmet, hikmet (fen manasında) | Pengadilan Agung / alam besar / alam kecil / ilmu filsafat, filsafat ("ilmu hikmah" DEĞİL: gizli ilim sanılır) |
+| şecere-i Tûbâ / kendini satmak (övünmek) / hiss-i kabl-el vuku / hararet-i gariziye / velayet-i kübra | Pohon Thuba / menonjolkan diri / firasat prakejadian / panas alami tubuh / kewalian agung |
+| garaz, garazkâr / dava (iddia manasında) / Hürriyet (1908 devri) | niat jahat, berniat jahat / pernyataan (pengakuan) / masa Kebebasan |
+| himmet / meşreb / meslek / sefahet / mecmua / kâhin / deha, dâhî / terakkiyat | tekad luhur / corak rohani / jalan (haluan) / foya-foya (hidup berfoya-foya) / kumpulan / peramal / kegeniusan, genius / kemajuan |
+| küllî ve cüz'î tesbih, "aşk" (muhabbetten ayrı anıldığında) | tasbih universal dan parsial / kerinduan cinta (isyq) |
 | ifrat / tefrit / vasat, hadd-i vasat | sikap berlebihan / sikap serba kurang / pertengahan |
 | tarîkat / hakikat / şeriat / Vahdet-ül Vücud / Vahdet-üş Şuhud / seyr ü sülûk / kutub / mürşid | tarekat / hakikat / syariat / wahdatul wujud / wahdatusy syuhud / suluk / quthub / mursyid |
 | Nur talebeleri, Nur şakirdleri, Nurcular / has talebe / kardeş / hizmet / hizmet-i imaniye ve Kur'aniye | murid-murid Nur / murid khusus / saudara / khidmah / khidmah iman dan Al-Qur'an |

@@ -1,0 +1,12 @@
+# PARÇA 15_muhakemat_u01 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "1" → "" ; "ittibai kurandir" → "veyahut"
+@@25451
+Mariz bir asrın, hasta bir unsurun, alîl bir uzvun reçetesi
+veyahut
+# FARK (önceki metin → bu metin): "ve gayettir" → "tir" ; "delili nesc" → "delile ima" ; "ittikani sanat ve" → "" ; "zira ittikan ihtiyarsiz olmaz evet nizamin sahidleri olan butun fununu ekvan mevcudatin silsilelerindeki halkalardan asilmis mesalih ve semerati ve inkilabati ahvalin katmer ve dugumleri icinde saklanmis hikem ve fevaidi gostermekle saniin kasd ve hikmetine kati sehadet ediyorlar ezcumle" → ""
+@@25830
+"Delil-i inayet"tir ki; menafi'-i eşyayı ta'dad eden bütün âyât-ı Kur'aniye bu delile îma ve şu bürhanı tanzim ediyorlar. Bu delilin zübdesi, kâinatın nizam-ı ekmelinde riayet-i mesalih ve hikemdir. Bu ise: Sâni'in kasd ve hikmetini isbat ve tesadüf vehmini ortadan nefyediyor.
+# FARK (önceki metin → bu metin): "" → "nahu bismillahirrahmanirrahim" ; "evet bundan dokuzon sene evvel o iki ayetten birinci ayet olan" → ""
+@@26029
+"Latif bir inayet-i Rabbaniyedir ki: Bundan otuz sene evvel Eski Said yazdığı tefsir mukaddemesi "Muhakemat" namındaki eserin âhirinde, "İkinci Maksad: Kur'an'da haşre işaret eden iki âyet tefsir ve beyan edilecek. Nahu Bismillahirrahmanirrahîm" deyip durmuş. Daha yazamamış. Hâlık-ı Rahîmime delail ve emarat-ı haşriye adedince şükür ve hamd olsun ki, otuz sene sonra tevfik ihsan eyledi."

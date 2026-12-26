@@ -5,7 +5,7 @@ AR=re.compile('[\u0621-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]+')
 def oku(f,kaynak=False):
     d={};k=None;sira=[]
     for l in open(f,encoding='utf-8').read().split('\n'):
-        m=re.match(r'^@@(M?\d+)\s*$',l)
+        m=re.match(r'^@@([MF]?\d+)\s*$',l)
         if m: k=m.group(1); d[k]=[]; sira.append(k); continue
         if l.startswith('# ') and (kaynak or k is None or l.startswith('# ---') or l.startswith('# PARÇA')):
             if kaynak: k=None if l.startswith('# ---') else k

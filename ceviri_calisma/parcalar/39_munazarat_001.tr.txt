@@ -1,0 +1,202 @@
+# PARÇA 39_munazarat_001 — kitap: munazarat
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@28514
+MÜNAZARAT
+# (bağlam, çevrilmez — başka yerde çevrildi): Müellifi
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedîüzzaman Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Azametli bahtsız bir kıt'anın, şanlı tali'siz bir devletin, değerli sahibsiz bir kavmin reçetesi / veyahut
+@@28516
+Bedîüzzaman'ın Münazaratı
+# (bağlam, çevrilmez — başka yerde çevrildi): TAKDİM
+@@28517
+Bu Münazarat Risalesi, Hz. Üstad Bedîüzzaman'ın Devr-i Meşrutiyet'te Şark'ta aşiretler arasında seyahat ederken te'lif ettiği bir eserdir.
+@@28518
+İlk önce H. 1329'da İstanbul'da Matbaa-i Ebuzziya'da tab' edilmiştir. M. 1950 ve müteakib senelerde Isparta'da teksir ile neşredilen Mektubat Mecmuasının ikinci cildinde Hutbe-i Şamiye ile birlikte Hz. Üstadımızın tensibiyle neşredilmiştir. Fakat Üstadımız ilk matbu' nüshayı kendi dest-i hattıyla tashih etmiş ve 42. sahifesinde "Dine zarar olmasın, ne olursa olsun" sualinin başına kendi mübarek dest-i hattıyla "Buradan başlansın" diye işaretlemiştir. İşte buna binaen teksir Mektubat'ta Münazarat Risalesi "Buradan başlansın" dan ⟦c1⟧dan itibaren yazılmış ve öyle de neşredilmiştir. Hz. Üstadımız bazı haşiyeler ilâve etmiş ve tashihatta bulunmuştur.
+@@28519
+Mektubat'ta bulunan bu Münazarat'tan başka bir de yine Hüsrev Ağabey'in hattıyla müstakil olarak 1951'de Hz. Üstadımız Emirdağı'nda iken, Eskişehir'de teksir edilip neşredilen "Hutbe-i Şamiye'nin bir zeyli ile Eski Said'in kırkbeş sene evvel aşairin suallerine verdiği cevablar" ismi ile bir Münazarat daha neşredilmiştir. Bilâhere yeni harfle neşredilen Münazarat'lar, Hz. Üstad zamanında neşredilen bu nüshalara göredir. Ancak mezkûr sebeblere binaen nüsha farkları meydana gelmiştir. Gerek Münazarat, gerek Divan-ı Harb-i Örfî ve sair bütün Nur Mecmua ve Risalelerinin neşrinde Hz. Üstadımızın tashihleri me'haz ve esas alınmıştır.
+@@28520
+Hz. Üstadımız, Kastamonu ve Emirdağ Lâhikalarında Münazarat ve Divan-ı Harb-i Örfî'den bahsettiğinde tashihat yapılması lüzumunu belirtmiş, bilâhere bizzât kendileri bu tashihatı yapmışlardır.
+@@28521
+Emirdağ Lâhikası el yazma nüshalarda bulunan Hz. Üstad'ın şu cümlesi: Hususan eski Divan-ı Harb-i Örfî'deki müdafaatı, Risale-i Nur'un mesleğine uymayan bazı cümleleri tayyedilsin" gibi Hz. Üstadımızın Münazarat ve Divan-ı Harb-i Örfî gibi eski âsârı hakkında böyle beyanları var. Hz. Üstadımız, bu eserlerini neşrederken defaatle tashihat yaptığına bizler şahidiz. Eski matbu' Münazarat'taki Hz. Üstadımızın kendi mübarek dest-i hattıyla yaptığı tashihler de meydandadır.
+@@28522
+Biz, Nur'ların neşriyle alâkadar bazı kardeşlerle beraber; evvelâ Hz. Üstadımızın matbu' nüshada yaptığı tashihler esas alınarak ve diğer nüshalar da Hz. Üstadımızın nazarından geçmesi ve kabul etmesi mülahazasıyla umumunu cem'ederek, şimdiye kadar neşredilen nüshalar da dikkate alınarak Münazarat Risalesi böylece neşredilmektedir.
+@@28523
+Hz. Üstadımızın Hizmetinde Bulunan Talebeleri
+@@28524
+Hal aldatıyor... Aldanmayınız.
+@@28525
+İstikbal hesabına konuşuyor... Öyle dinleyiniz.
+@@28526
+[Şarktaki aşiretlerin suallerine cevab olarak hazırlanıp 1329 (M. 1911) de neşredilen bu eser, bilâhere Müellif Bedîüzzaman Said Nursî tarafından tekrar gözden geçirilerek neşredilmiştir.]
+# benzer birim: 26344
+@@28527
+[Kırkbeş sene evvel, Eski Said'in aşairin suallerine verdiği cevabların bir kısmıdır.]
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# benzer birim: 17323
+@@28528
+S- Dine zarar olmasın, ne olursa olsun?
+# (bağlam, çevrilmez — başka yerde çevrildi): C- İslâmiyet güneş gibidir, üflemekle sönmez. Gündüz gibidir, göz yummakla gece olmaz. Gözünü kapayan, yalnız kendine gece yapar.  … ranesinin imtizacından hasıl olan amud-u nuranînin ve o seyf-i elmasın hamiyetine bırakılırsa mı daha iyidir, siz muhakeme ediniz.
+@@28530
+Evet şu amud-u nuranî,
+# benzer birim: 17325
+@@28531
+{*: Risale-i Nur'u hissetmiş ki, üç sahife ile cevab veriyor. Fakat siyaset perdesi başka renk vermiş.}
+dinin himayetini, ⟦c1⟧şehametinin başına, murakabenin gözüne, hamiyetinin omuzuna alacaktır. Görüyorsunuz ki, lemaat-ı müteferrika tele'lüe başlamış. Yavaş yavaş incizab ile imtizac edecektir. Fenn-i hikmette takarrur etmiştir ki: Hiss-i dinî, lâsiyyema (bâhusus) din-i hakk-ı fıtrînin sözü daha nafiz, hükmü daha âlî, tesiri daha şediddir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+@@28532
+Başkasına itimad etmeyen, nefsiyle teşebbüs eder. Size bir misal söyleyeceğim: Siz göçersiniz. Göçerin malı koyundur; o işi bilirsiniz. Şimdi her biriniz, bazı koyunları bir çobanın uhdesine vermişsiniz. Halbuki çoban tenbel ve muavini kayıdsız, köpekleri değersizdir. Tamamıyla ona itimad etseniz, rahatla evlerinizde yatsanız, bîçare koyunları müstebid kurtlar ve hırsızlar ve belalar içinde bıraksanız daha mı iyidir; yoksa onun adem-i kifayetini bilmekle nevm-i gafleti terkedip hanesinden her biri bir kahraman gibi koşsun, koyunların etrafında halka tutup bir çobana bedel bin muhafız olmakla hiçbir kurt ve hırsız cesaret etmesin daha mı iyidir? Acaba Mamhuran hırsızlarını tövbekâr ve sofi eden şu sır değil midir? Evet ruhları ağlamak istedi, biri bahane oldu ağladılar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet, evet.. neam, neam.. sivrisinek tantanasını kesse, bal arısı demdemesini bozsa; sizin şevkiniz hiç bozulmasın, hiç teessüf et … . Zira kâinatı nağamatıyla raksa getiren hakaikın esrarını ihtizaza veren musika-i İlahiye hiç durmuyor. Mütemadiyen güm güm eder.
+# (bağlam, çevrilmez — başka yerde çevrildi): Padişahların padişahı olan Sultan-ı Ezelî, Kur'an denilen musika-i İlahiyesi ile umum âlemi doldurarak kubbe-i âsumanda şiddetli s … dâya nisbeten sivrisinek gibi bir emîrin demdemelerini ve karasinekler gibi bir hükûmetin adamlarının vızvızlarını işitecek midir?
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+@@28535
+İnkılab-ı siyasî cihetiyle dininden ⟦c1⟧havf eden adamın dinde hissesi; beyt-ül ankebut gibi zayıf düşmüş cehalettir, onu korkutur.. takliddir, onu telaşa düşürttürür. Zira itimad-ı nefsin fıkdanı ve aczin vücudu cihetiyle, saadetini yalnız hükûmetin cebinden zannettiğinden; kalbini, aklını da hükûmetin kesesinden tahayyül eder, korkar.
+@@28536
+S- Bazı adam, dediğiniz gibi demiyor. Belki "Mehdi gelmek lâzımdır." der. Zira dünya şeyhuhet itibariyle müşevveşedir; İslâmiyet ağrazın teneffüsü ile mütezelziledir.
+@@28537
+C- Eğer Mehdi acele edip gelse; baş-göz üstüne, hemen gelmeli. Zira güzel bir zemin müheyya ve mümehhed oldu. Zannettiğiniz gibi çirkin değildir. Güzel çiçekler, baharda vücudpezir olur. Rahmet-i İlahî şanındandır ki; şu milletin sefaleti, nihayetpezir olsun. Bununla beraber kim dese "Zaman bütün berbad oldu", eskisine temayül gösterse; bilmediği halde İslâmiyetin muhalefetinden neş'et eden eski seyyiatı, bazı ecnebilerin zannı gibi İslâmiyete isnad etmektir.
+@@28538
+S- Efkârı teşviş eden, hürriyet ve meşrutiyeti takdir etmeyen kimlerdir?
+@@28539
+C- Cehalet ağanın, inad efendinin, garaz beyin, intikam paşanın, taklid hazretlerinin, mösyö gevezeliğin taht-ı riyasetlerinde, insan milletinden menba'-ı saadetimiz olan meşvereti inciten bir cem'iyettir.
+@@28540
+{*: Burada mason ve dönmelerin ve bolşevizmi isteyenlerin cem'iyetinden haber vermek içinde, bir çeyrek asır istibdad-ı mutlakla hükmeden bir hâkimiyeti gaybî ihbar eder.}
+@@28541
+Benî-beşerde ona intisab eden; bir dirhem zararını bin lira milletin menfaatına feda etmeyen.. hem de menfaatını ızrar-ı nâsta gören.. hem de müvazenesiz, muhakemesiz mana veren.. hem de meyl-i intikam ve garaz-ı şahsîsini feda etmediği halde, mağrurane millete ruhunu feda etmek davasında bulunan.. hem de beylik veya tavaif-i mülûk mukaddemesi olan muhtariyet veya istibdad-ı mutlak manasıyla bir cumhuriyet gibi gayr-ı makul fikirlerde bulunan.. hem de zulüm görmüş, kin bağlamış, hürriyet ve meşrutiyetin birinci ihsanı olan afv ve istirahat-ı umumiyeyi fikr-i intikamına yediremediğinden herkesin a'sabına dokundurmakla tâ heyecana gelip terbiye görmekle teşeffi isteyenlerdir.
+@@28542
+S- Neden bunların umumuna fena diyorsun? Halbuki hayırhahımız gibi görünüyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Hiçbir müfsid ben müfsidim demez. Daima suret-i haktan görünür. Yahut bâtılı hak görür. Evet kimse demez ayranım ekşidir. Fakat … er altun çıktı ise kalbde saklayınız. Bakır çıktı ise çok gıybeti üstüne ve bedduayı arkasına takınız, bana reddediniz gönderiniz.
+@@28544
+S- Neden hüsn-ü zannımıza sû'-i zan edersin? Eski padişahlar ve eski hükûmetler seni haktan çeviremedi. Jön Türkler sizi kendilerine râm ve müdaheneci edemediler. Zira seni hapis ettiler, asacaklardı; sen tezellül etmedin. Merdane çıktın. Hem sana ⟦c1⟧büyük maaş vereceklerdi; kabul etmedin. Demek sen onların tarafdarlığı için demiyorsun. Demek hak tarafdarısın...
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Evet hakkı tanıyan, hakkın hatırını hiçbir hatıra feda etmez. Zira, hakkın hatırı âlîdir. Hiçbir hatıra feda edilmemek gerektir. Fakat şu hüsn-ü zannınızı kabul etmem. Zira bir müfside, bir dessasa hüsn-ü zan edebilirsiniz. Delil ve akibete bakınız.
+@@28546
+S- Nasıl anlayacağız? Biz cahiliz, sizin gibi ehl-i ilmi taklid ederiz.
+@@28547
+C- Çendan cahilsiniz, fakat âkılsınız. Hanginizle zebib, yani üzümü paylaşsam, zekâvetiyle bana hile edebilir. Demek cehliniz özür değil... İşte müştebih ağaçları gösteren, semereleridir. Öyle ise, benim ve onların fikirlerimizin neticelerine bakınız. İşte birisinde istirahat ve itaattır. Ötekisinde ihtilaf ve zarar saklanmıştır. Size bir misal daha söyleyeceğim: Şu sahrada bir nar görünür. Ben derim nurdur; nar olsa da, eski nardan kalma zayıf, yukarı tabakasıdır. Geliniz etrafına halka tutup temaşa edelim. İstifaza edip tâ tabaka-i nariye yırtılsın, istifade eyleyelim. Eğer dediğim gibi nur ise, ⟦c1⟧zâten istifade edeceğiz. Eğer onların dedikleri gibi nar olsa, karıştırmadık ki bizi yaksın. Onlar diyorlar ki: "Ateş suzandır." Eğer, nur olursa kalb ve gözlerini kör eder. Eğer nar dedikleri nur-u saadet
+@@28548
+{*: Burada dahi Risale-i Nur'u hissetmiş fakat siyaset perdesiyle bakmış, hakikatın şekli değişmiş.}
+dünyanın hangi tarafına çıkmış ise, milyonlarla insanın tulum gibi kan suyu üzerine boşaltılmış ise söndürülmemiş. Hattâ bu iki senedir mülkümüzde iki-üç defa söndürülmesine teşebbüs edildi. Fakat söndürmek isteyenler, kendileri söndüler.
+@@28549
+{**: Said'i yirmibeş sene ezen bir parti, bu hükmü, zulmü sönmesiyle tasdik etti.}
+@@28550
+S- Sen dedin ateş değil, şimdi ateş nazarıyla bakıyorsun.
+@@28551
+C- Evet nur, fenalara nardır.
+@@28552
+S- O fırkadan ehl-i fazl kısmına ne diyeceğiz? Onlar iyi adamlardır.
+# benzer birim: 27247
+@@28553
+C- Çok iyiler var ki, iyilik zannıyla fenalık yapıyorlar.
+@@28554
+S- Nasıl iyilikten fenalık gelir?
+# benzer birim: 27246
+@@28555
+C- Muhali taleb etmek, kendine fenalık etmektir....
+@@28556
+Zerratı günahkârlardan mürekkeb bir hükûmet, tamamıyla masum olamaz. Demek nokta-i nazar, hükûmetin hasenatı seyyiatına tereccuhudur. Yoksa seyyiesiz hükûmet muhal-i âdidir. Ben öyle adamlara, anarşist nazarıyla bakıyorum. Zira onlardan birisi -Allah etmesin- bin sene yaşayacak olsa, âdeta mümkün hükûmetin hangi suretini görse, hülya ile yine razı olmayacak. Şu hülyanın neticesi olan meyl-üt tahrib ile o sureti bozmağa çalışacak.
+@@28557
+{*: Ki, komünist ve anarşist manasıyla Kemalizm ve inkılab softaları ve dönmeleri görmüş gibi haber veriyor.}
+@@28558
+Şu halde böylelerin fena zannettikleri Jön Türkler nazarlarında dahi, mel'un, anarşist ve iğtişaşcı fırkasından addolunurlar. Meslekleri ihtilal ve fesaddır.
+@@28559
+S- Belki onlar eski hali istiyorlar?
+@@28560
+C- Size kısa bir söz söyleyeceğim. Ezber edebilirsiniz. İşte eski hal muhal.. ya yeni hal veya izmihlal....
+@@28561
+Kendisi İslâm, millet-i hâkimesi İslâm, üss-ül esas-ı siyaseti de şu düsturdur: Bu devletin dini, Din-i İslâm'dır. Şu esası vikaye etmek ⟦c1⟧vazifemizdir. Çünki milletimizin maye-i hayatiyesidir.
+@@28562
+S- Demek hükûmet bundan sonra da İslâmiyet ve din için hizmet edecek midir?
+@@28563
+C- Hayhay! Bazı akılsız dinsizler müstesna olmak şartıyla, hükûmetin hedef-i maksadı -velev gizli ve uzak olsa bile- uhuvvet-i imaniye sırrıyla üçyüz milyonu bir vücud eden ve nuranî olan İslâmiyetin silsilesini takviye ve muhafaza etmektir. Zira nokta-i istinad ve nokta-i istimdad yalnız odur. Yağmurun kataratı, nurun lemaatı dağınık ve yayılmış kaldıkça çabuk kurur, çabuk söner. Fakat sönmemek ve mahvolmamak için, Cenab-ı Feyyaz-ı Mutlak bize
+⟦A1: لَا تَتَفَرَّقُوا [Meali: “Bölünmeyin, ayrılığa düşmeyin.” Şûrâ Sûresi, 42:13.]⟧
+ve
+⟦A2: لَا تَقْنَطُوا [Meali: “Ümidinizi kesmeyin.” Zümer Sûresi, 39:53.]⟧
+ile ezel canibinden nida ediyor. Evet şeş cihetten nağme-i
+⟦A3: لَا تَقْنَطُوا [Meali: “Ümidinizi kesmeyin.” Zümer Sûresi, 39:53.]⟧
+eyler huruş.
+@@28564
+Evet zaruret ve incizab ve temayül ve tecarüb ve tecavüb ve tevatür; o katarat ve lemaatı musafaha ettirerek, ortalarındaki mesafeyi tayyedip bir havz-ı âb-ı hayatı ve dünyayı ışıklandıracak bir elektrik-i nevvareyi teşkil edecektir. Zira kemalin cemali dindir.
+@@28565
+Hem din; saadetin ziyasıdır, hissin ulviyetidir, vicdanın selâmetidir.
+@@28566
+{1: Acele etme, yani şifre gibi işaratı var.}
+@@28567
+S- Şimdi hürriyet bahsini sual edeceğiz. Nedir şu hürriyet ki; o kadar tevilat onda birbiriyle çekişiyorlar? Ve hakkında acib garib rü'yalar görülür?
+@@28568
+C- Yirmi seneden beri onu, hattâ rü'yalarda takib eden ve o sevda ile her şeyi terkeden birisi size güzel cevab verebilir.
+# (bağlam, çevrilmez — başka yerde çevrildi): S- Hürriyeti bize çok fena tefsir etmişler. Hattâ âdeta hürriyette insan her ne sefahet ve rezalet işlerse, başkasına zarar vermemek şartıyla birşey denilmez diye bize anlatmışlar. Acaba böyle midir?
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Öyleler hürriyeti değil, belki sefahet ve rezaletlerini ilân ediyorlar ve çocuk bahanesi gibi hezeyan ediyorlar. Zira nazenin h … oksa sefahet ve rezaletteki hürriyet, hürriyet değildir. Belki hayvanlıktır, şeytanın istibdadıdır, nefs-i emmareye esir olmaktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hürriyet-i umumî, efradın zerrat-ı hürriyatının ⟦c1⟧muhassalıdır. Hürriyetin şe'ni odur ki: Ne nefsine, ne gayriye zararı dokunmasın.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28570
+{1: Acele etme, yani Mizan Ceridesinin sahibi Murad haklıdır. Tanin muharriri Hüseyin Cahid yanlış ve hata ediyor.}
+@@28571
+S- Bazı nas, senin gibi mana vermiyorlar. Hem de bazı Jön Türklerin a'mal ve etvarı pis tefsir ediliyor. Zira bazı ramazanı yer, rakı içer, namazı terkeder. Böyle, Allah'ın emrinde hıyanet eden, nasıl millete sadakat edecektir?
+@@28572
+C- Evet, neam.. hakkınız var. Fakat hamiyet ayrı, iş ayrıdır. Bence bir kalb ve vicdan, fezail-i İslâmiye ile mütezeyyin olmazsa, ondan hakikî hamiyet ve sadakat ve adalet beklenilmez. Fakat iş ve san'at başka olduğu için, fâsık bir adam güzel çobanlık edebilir. Ayyaş bir adam, ayyaş olmadığı vakitte iyi saat yapabilir. İşte şimdi salahat ve mehareti, tabir-i âherle fazileti ve hamiyeti, nur-u kalb ve nur-u fikri cem'edenler vezaife kifayet etmezler. Öyle ⟦c1⟧ise, ya meharettir veya salahattır. San'atta meharet ise müreccahtır. Hem de o sarhoş namazsızlar Jön Türk değiller, belki şeyn Türktürler. Yani fena ve çirkin Türktürler. Genç Türklerin râfızîleridirler. Her şeyin bir râfızîsi var. Hürriyetin râfızîsi de süfehadır.
+@@28573
+Ey Türkler ve Kürdler! İnsaf ediniz. Bir râfızî bir hadîse yanlış mana verse veya yanlış amel etse; acaba hadîsi inkâr etmek mi lâzımdır, yoksa o râfızîyi tahtie edip namus-u hadîsi muhafaza etmek mi lâzımdır? Belki hürriyet budur ki: Kanun-u adalet ve te'dibden başka, hiç kimse kimseye tahakküm etmesin. Herkesin hukuku mahfuz kalsın, herkes harekât-ı meşruasında şahane serbest olsun.
+@@28574
+⟦A1: لَا يَجْعَلْ بَعْضُكُمْ بَعْضًا اَرْبَابًا مِنْ دُونِ اللّٰهِ [Meali: “Allah’ı bırakıp da birbirinizi rab edinmeyin.” Âl-i İmrân Sûresi, 3:64.]⟧
+nehyinin sırrına mazhar olsun.
+# (bağlam, çevrilmez — başka yerde çevrildi): S-
+@@28575
+{1: Hayme-nişinler tarafından yani göçebe, siyah çadırlı bedevilerin sualidir.}
+@@28576
+Demek biz eskiden beri hürriyetimize mâlik idik. Hürriyetimiz tev'em olarak bizimle doğmuş. Öyle ise başkalar keyiflensin, bize ne?
+# benzer birim: 17331
+@@28577
+C- Evet zâten o sevda-yı hürriyettir ki, sizi tahammül-sûz meşakkatlere mütehammil kılmış. Ve medeniyetin müşa'şa' bu kadar mehasininden, sizin anka-i meşrebaneniz sizi müstağni etmiştir. Fakat ey göçerler! Sizde olanı yarı hürriyettir. Diğer yarısı da başkasının hürriyetini bozmamaktır. Hem de kut-u lâyemut ve vahşet ile âlûde olan hürriyet, sizin dağ komşularınız olan hayvanlarda da bulunuyor. Vakıa, şu bîçare vahşi hayvanların bir lezzeti ve tesellisi varsa, o da hürriyetleridir. Lâkin güneş gibi parlak, her ruhun maşukası ve cevher-i insaniyetin küfvü o hürriyettir ki: Saadet-saray-ı medeniyette oturmuş ve marifet ve fazilet ve İslâmiyet terbiyesiyle ve hulleleriyle mütezeyyine olan hürriyettir.
+@@28578
+S- Ne diyorsun? Şu sena ettiğin hürriyet hakkında denilmiştir:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28579
+C- O bîçare şâir, hürriyeti bolşevizm mesleği ve ibahe mezhebi zannetmiş. Hâşâ! Belki insana karşı hürriyet, Allah'a karşı ubudiyeti intac eder. Hem de çok adamlar görmüşüm, Sultan Abdülhamid'e Ahrardan ziyade ⟦c1⟧hücum ederdi ve derdi: "Hürriyeti ve kanun-u esasîyi otuz sene evvel kabul ettiği için fenadır." İşte yahu, Sultan Abdülhamid'in mecbur olduğu istibdadını hürriyet zanneden ve kanun-u esasînin müsemmasız isminden ürken adamın sözünde ne kıymet olur. Hem de, yirmi senelik İslâmiyet'in bir fedaisi de demiştir:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28580
+{*: Güzel tarif.}
+# (bağlam, çevrilmez — başka yerde çevrildi): S- Nasıl, hürriyet imanın hâssasıdır?
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Zira rabıta-i iman ile Sultan-ı Kâinat'a hizmetkâr olan adam, başkasına tezellül ile tenezzül etmeye ve başkasının tahakküm ve  … ahakküme dahi, o hizmetkâr ⟦c1⟧tenezzül etmez. Demek iman ne kadar mükemmel olursa, o derece hürriyet parlar. İşte Asr-ı Saadet...
+# (bağlam, çevrilmez — başka yerde çevrildi): S- Bir büyük adama ve bir veliye ve ⟦c1⟧bir şeyhe ve bir büyük âlime karşı nasıl hür olacağız? Onlar meziyetleri için bize tahakküm etmek haklarıdır. Biz onların faziletlerinin esiriyiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): C- Velayetin, şeyhliğin, büyüklüğün şe'ni tevazu ve mahviyettir. Tekebbür ve tahakküm değildir. Demek tekebbür eden, sabiyy-i müteşeyyihtir. Siz de büyük tanımayınız.
+@@28581
+S- Neden tekebbür küçüklük alâmetidir?
+@@28582
+C- Zira her bir insan için, içinde görünecek ve onunla nâsı temaşa edecek bir mertebe-i haysiyet ve şöhret vardır. İşte o mertebe eğer kamet-i istidadından daha yüksek ise; o, o seviyede görünmek için tekebbür ile ona uzanıp tetavül ve tekebbür edecektir. Şayet kıymet ve istihkakı daha bülend ise, tevazu ile tekavvüs edip ona eğilecektir.
+@@28583
+S- Pekâlâ, kabul ettik ki hürriyet iyidir, güzeldir. Fakat şu Rum ve Ermenilerin hürriyeti çirkin görünüyor, bizi düşündürür. Re'yin nedir?
+@@28584
+C- Evvelâ:
+@@28585
+Onların hürriyeti; onlara zulmetmemek ve rahat bırakmaktır. Bu ise, şer'îdir. Bundan fazlası; sizin fenalığınıza, divaneliğinize ⟦c1⟧karşı bir tecavüzleridir, cehaletinizden bir istifadeleridir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Sâniyen:
+@@28586
+Farzediniz ki, hürriyetleri bildiğiniz gibi size fena olsun. Lâkin, yine biz ehl-i İslâm zararlı değiliz. Çünki içimizdeki Ermeniler üç milyon olmadığı gibi, gayr-ı müslimler dahi on milyon yoktur. Halbuki bizim milletimiz ve ebedî kardeşlerimiz üçyüz milyondan ziyade iken, bunlar üç müdhiş kayd-ı istibdad ile mukayyed olup, ecnebilerin istibdad-ı manevîlerinin taht-ı esaretlerinde ezilirler. İşte hürriyetimizin bir şubesi olan gayr-ı müslimlerin hürriyeti, bizim umum milletimizin hürriyetinin rüşvetidir. Ve o müdhiş istibdad-ı manevînin dâfiidir. Ve o kayıdların anahtarıdır. Ve ecnebilerin, bizim dûşümüze çöktürdükleri müdhiş istibdad-ı manevînin râfi'idir. Evet Osmanlıların hürriyeti; koca Asya tali'inin keşşafıdır, İslâmiyetin bahtının miftahıdır, ittihad-ı İslâm surunun temelidir.
+@@28587
+{*: Kırk dört sene sonra söylemesi lâzım gelen sözleri, o zaman söylemiş.}
+@@28588
+S- Nedir o üç kayıd ki, istibdad-ı manevî onunla âlem-i İslâmiyeti kaydetmiştir?
+@@28589
+C- Meselâ: Rus hükûmetinin istibdadı, bir kayıddır. Rus milletinin tahakkümü de diğer bir kayıddır. Âdât-ı küfriye ve zalimanelerinin tagallübü de üçüncü bir kayıddır. İngiliz hükûmeti, gerçi zahiren müstebid değilse de, milleti mütehakkimedir. Âdâtı dahi mütegallibedir. İşte size Hindistan bir bürhan ve Mısır yarı bürhandır. Binaenaleyh milletimiz ya üç veya bir buçuk kayıd ile mukayyeddir. Buna mukabil, bizim gayr-ı müslimlerin ayaklarında yalnız bir yalancı kaydımız vardı. Ona bedelen çok nazlarını çektiğimiz gibi, onlar neslen ve serveten ziyadeleştiler; biz bir nevi hizmetkârlık olan memuriyet ve askerlik cihetiyle servet ve nesilce aşağıya düştük. Fikr-i milliyet, hürriyetin pederidir. Yine esir Ekrad ve Etrak idi. İşte o yalancı kaydı, üç veya on milyonun ayağında açıyoruz. Tâ ki, üç kayıd ile mukayyed üçyüz milyon İslâmın hürriyetine meydan açılsın.
+@@28590
+{*: Lillahilhamd, şimdi açılmaya başladı.}
+@@28591
+Elbette âcilen
+@@28592
+⟦A1: عَاجِلاً [Meali: Hemen, şimdi.]⟧
+üçü veren ve âcilen
+⟦A2: آجِلاً [Meali: Sonra, bilahare.]⟧
+üçyüzünü kazanan, hasaret etmiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@28593
+{*: Yine bak mâşâallah hem Nur'un Zülfikar ve Hüccetullah-il Baliğa gibi mecmualarını, hem Yemen, Mısır, Cezayir, Hind, Fas, Kafkas, Fars ve Arab gibi İslâm milletlerini haber verir gibi şifreli bir fıkradır.}
+@@28594
+S- Heyhat! Nasıl hürriyetimiz umum âlem-i İslâm'ın hürriyetinin mukaddimesi ve fecr-i sadıkı olur?
+@@28595
+C- İki cihet ile:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· Bizde olan istibdad, Asya'nın hürriyetine zulmanî bir sed çekmişti. Ziya-yı hürriyet o muzlim perdeden geçemez idi ki, gözleri açsın, kemalâtı göstersin. İşte bu seddin tahribiyle, fikr-i hürriyet Çin'e kadar y …  kuvve-i maneviyemizi ihya etti. Şu hayat, âlem-i İslâm'daki galeyan eden fikr-i hürriyetten istimdad ederek umum âlem-i İslâm üzerine çökmüş olan istibdad-ı manevî-i umumînin perdelerini parça parça edecektir.
+· {*: Lillahilhamd, kırkbeş sene sonra parça parça etmeye başladı.}
+· ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
