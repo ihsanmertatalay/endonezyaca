@@ -1,0 +1,104 @@
+[
+ {
+  "baslik": "RISALAH TABIAT",
+  "sayfa": 2,
+  "seviye": 0,
+  "yol": "RISALAH TABIAT"
+ },
+ {
+  "baslik": "ADAPUN JALAN PERTAMA",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "ADAPUN JALAN PERTAMA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "ADAPUN JALAN PERTAMA > YANG PERTAMA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KEDUA",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "ADAPUN JALAN PERTAMA > KEMUSTAHILAN KEDUA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KETIGA",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "ADAPUN JALAN PERTAMA > KEMUSTAHILAN KETIGA"
+ },
+ {
+  "baslik": "ADAPUN MASALAH KEDUA",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "ADAPUN MASALAH KEDUA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "ADAPUN MASALAH KEDUA > YANG PERTAMA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KEDUA",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "ADAPUN MASALAH KEDUA > KEMUSTAHILAN KEDUA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KETIGA",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "ADAPUN MASALAH KEDUA > KEMUSTAHILAN KETIGA"
+ },
+ {
+  "baslik": "KATA KETIGA",
+  "sayfa": 17,
+  "seviye": 0,
+  "yol": "KATA KETIGA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "KATA KETIGA > YANG PERTAMA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KEDUA",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "KATA KETIGA > KEMUSTAHILAN KEDUA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KETIGA",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "KATA KETIGA > KEMUSTAHILAN KETIGA"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 35,
+  "seviye": 0,
+  "yol": "Penutup"
+ },
+ {
+  "baslik": "Pertanyaan Pertama",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "Penutup > Pertanyaan Pertama"
+ },
+ {
+  "baslik": "Pertanyaan Kedua",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "Penutup > Pertanyaan Kedua"
+ },
+ {
+  "baslik": "Pertanyaan Ketiga",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Penutup > Pertanyaan Ketiga"
+ }
+]

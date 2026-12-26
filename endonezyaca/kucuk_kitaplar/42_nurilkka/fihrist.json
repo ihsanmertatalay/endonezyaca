@@ -1,0 +1,416 @@
+[
+ {
+  "baslik": "GERBANG PERTAMA NUR",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "GERBANG PERTAMA NUR"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Mukadimah"
+ },
+ {
+  "baslik": "Pelajaran Pertama",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "Pelajaran Pertama"
+ },
+ {
+  "baslik": "Pelajaran Kedua",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "Pelajaran Kedua"
+ },
+ {
+  "baslik": "Pelajaran Ketiga",
+  "sayfa": 23,
+  "seviye": 0,
+  "yol": "Pelajaran Ketiga"
+ },
+ {
+  "baslik": "Pelajaran Keempat",
+  "sayfa": 34,
+  "seviye": 0,
+  "yol": "Pelajaran Keempat"
+ },
+ {
+  "baslik": "Pelajaran Kelima",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Pelajaran Kelima"
+ },
+ {
+  "baslik": "Pelajaran Keenam",
+  "sayfa": 43,
+  "seviye": 0,
+  "yol": "Pelajaran Keenam"
+ },
+ {
+  "baslik": "Pelajaran Ketujuh",
+  "sayfa": 48,
+  "seviye": 0,
+  "yol": "Pelajaran Ketujuh"
+ },
+ {
+  "baslik": "Pelajaran Kedelapan",
+  "sayfa": 52,
+  "seviye": 0,
+  "yol": "Pelajaran Kedelapan"
+ },
+ {
+  "baslik": "Pelajaran Kesembilan",
+  "sayfa": 55,
+  "seviye": 0,
+  "yol": "Pelajaran Kesembilan"
+ },
+ {
+  "baslik": "Mukadimah Pertama",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Pertama"
+ },
+ {
+  "baslik": "Mukadimah Kedua",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Kedua"
+ },
+ {
+  "baslik": "Mukadimah Ketiga",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Ketiga"
+ },
+ {
+  "baslik": "Mukadimah Keempat",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Keempat"
+ },
+ {
+  "baslik": "Mukadimah Kelima",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Kelima"
+ },
+ {
+  "baslik": "Mukadimah Keenam",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Keenam"
+ },
+ {
+  "baslik": "Mukadimah Ketujuh",
+  "sayfa": 61,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Ketujuh"
+ },
+ {
+  "baslik": "Mukadimah Kedelapan",
+  "sayfa": 62,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Kedelapan"
+ },
+ {
+  "baslik": "Mukadimah Kesembilan",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "Pelajaran Kesembilan > Mukadimah Kesembilan"
+ },
+ {
+  "baslik": "Pelajaran Kesepuluh",
+  "sayfa": 67,
+  "seviye": 0,
+  "yol": "Pelajaran Kesepuluh"
+ },
+ {
+  "baslik": "Pelajaran Kesebelas",
+  "sayfa": 84,
+  "seviye": 0,
+  "yol": "Pelajaran Kesebelas"
+ },
+ {
+  "baslik": "Pelajaran Kedua Belas",
+  "sayfa": 99,
+  "seviye": 0,
+  "yol": "Pelajaran Kedua Belas"
+ },
+ {
+  "baslik": "Pelajaran Ketiga Belas",
+  "sayfa": 102,
+  "seviye": 0,
+  "yol": "Pelajaran Ketiga Belas"
+ },
+ {
+  "baslik": "Pelajaran Keempat Belas",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "Pelajaran Keempat Belas"
+ },
+ {
+  "baslik": "CAHAYA PERTAMA",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA PERTAMA"
+ },
+ {
+  "baslik": "CAHAYA KEDUA",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEDUA"
+ },
+ {
+  "baslik": "CAHAYA KETIGA",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KETIGA"
+ },
+ {
+  "baslik": "CAHAYA KEEMPAT",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT"
+ },
+ {
+  "baslik": "CAHAYA KELIMA",
+  "sayfa": 111,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KELIMA"
+ },
+ {
+  "baslik": "CAHAYA KEENAM",
+  "sayfa": 112,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEENAM"
+ },
+ {
+  "baslik": "CAHAYA KETUJUH",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KETUJUH"
+ },
+ {
+  "baslik": "CAHAYA KEDELAPAN",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEDELAPAN"
+ },
+ {
+  "baslik": "CAHAYA KESEMBILAN",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KESEMBILAN"
+ },
+ {
+  "baslik": "CAHAYA KESEPULUH",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KESEPULUH"
+ },
+ {
+  "baslik": "CAHAYA KESEBELAS",
+  "sayfa": 118,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KESEBELAS"
+ },
+ {
+  "baslik": "CAHAYA KEDUA BELAS",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEDUA BELAS"
+ },
+ {
+  "baslik": "CAHAYA KETIGA BELAS",
+  "sayfa": 121,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KETIGA BELAS"
+ },
+ {
+  "baslik": "CAHAYA KEEMPAT BELAS",
+  "sayfa": 122,
+  "seviye": 1,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS"
+ },
+ {
+  "baslik": "Percikan Pertama",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Pertama"
+ },
+ {
+  "baslik": "Percikan Kedua",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kedua"
+ },
+ {
+  "baslik": "Percikan Ketiga",
+  "sayfa": 124,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Ketiga"
+ },
+ {
+  "baslik": "Percikan Keempat",
+  "sayfa": 125,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Keempat"
+ },
+ {
+  "baslik": "Percikan Kelima",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kelima"
+ },
+ {
+  "baslik": "Percikan Keenam",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Keenam"
+ },
+ {
+  "baslik": "Percikan Ketujuh",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Ketujuh"
+ },
+ {
+  "baslik": "Percikan Kedelapan",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kedelapan"
+ },
+ {
+  "baslik": "Percikan Kesembilan",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kesembilan"
+ },
+ {
+  "baslik": "Percikan Kesepuluh",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kesepuluh"
+ },
+ {
+  "baslik": "Percikan Kesebelas",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kesebelas"
+ },
+ {
+  "baslik": "Percikan Kedua Belas",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Kedua Belas"
+ },
+ {
+  "baslik": "Percikan Ketiga Belas",
+  "sayfa": 134,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Ketiga Belas"
+ },
+ {
+  "baslik": "Percikan Keempat Belas",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Pelajaran Keempat Belas > CAHAYA KEEMPAT BELAS > Percikan Keempat Belas"
+ },
+ {
+  "baslik": "Lukisan yang Menggambarkan Lembaran Gelap Kaum yang Sesat",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "Lukisan yang Menggambarkan Lembaran Gelap Kaum yang Sesat"
+ },
+ {
+  "baslik": "Lukisan yang Menggambarkan Lembaran Bercahaya Kaum yang Mendapat Hidayah",
+  "sayfa": 151,
+  "seviye": 0,
+  "yol": "Lukisan yang Menggambarkan Lembaran Bercahaya Kaum yang Mendapat Hidayah"
+ },
+ {
+  "baslik": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas",
+  "sayfa": 153,
+  "seviye": 0,
+  "yol": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas"
+ },
+ {
+  "baslik": "Segi Pertama",
+  "sayfa": 153,
+  "seviye": 1,
+  "yol": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas > Segi Pertama"
+ },
+ {
+  "baslik": "Segi Kedua adalah sebagai berikut",
+  "sayfa": 154,
+  "seviye": 1,
+  "yol": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas > Segi Kedua adalah sebagai berikut"
+ },
+ {
+  "baslik": "Segi Ketiga",
+  "sayfa": 155,
+  "seviye": 1,
+  "yol": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas > Segi Ketiga"
+ },
+ {
+  "baslik": "Segi Keempat",
+  "sayfa": 156,
+  "seviye": 1,
+  "yol": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas > Segi Keempat"
+ },
+ {
+  "baslik": "Segi Kelima",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "Pelajaran bagi Orang-Orang yang Ditimpa Penyakit Waswas > Segi Kelima"
+ },
+ {
+  "baslik": "Pertanyaan Keempat dari Isyarat Kedua Belas Cahaya Ketiga Belas",
+  "sayfa": 160,
+  "seviye": 0,
+  "yol": "Pertanyaan Keempat dari Isyarat Kedua Belas Cahaya Ketiga Belas"
+ },
+ {
+  "baslik": "Dari Poin Ketiga Isyarat Ketiga Belas Cahaya Ketiga Belas",
+  "sayfa": 163,
+  "seviye": 0,
+  "yol": "Dari Poin Ketiga Isyarat Ketiga Belas Cahaya Ketiga Belas"
+ },
+ {
+  "baslik": "Kata Sambutan Mehmed Kaya, Seorang Pahlawan Nur, tentang Risalah Nur",
+  "sayfa": 165,
+  "seviye": 0,
+  "yol": "Kata Sambutan Mehmed Kaya, Seorang Pahlawan Nur, tentang Risalah Nur"
+ },
+ {
+  "baslik": "Sebuah Ceramah yang Dibacakan di Universitas Ankara",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Sebuah Ceramah yang Dibacakan di Universitas Ankara"
+ },
+ {
+  "baslik": "Kesaksian para filsuf asing yang membenarkan Al-Qur'an",
+  "sayfa": 203,
+  "seviye": 0,
+  "yol": "Kesaksian para filsuf asing yang membenarkan Al-Qur'an"
+ },
+ {
+  "baslik": "Pernyataan Pangeran Bismarck (Bismark)",
+  "sayfa": 203,
+  "seviye": 0,
+  "yol": "Pernyataan Pangeran Bismarck (Bismark)"
+ },
+ {
+  "baslik": "Agama yang Paling Murni dan Paling Benar adalah Islam",
+  "sayfa": 205,
+  "seviye": 0,
+  "yol": "Agama yang Paling Murni dan Paling Benar adalah Islam"
+ },
+ {
+  "baslik": "Seiring Berlalunya Zaman, Rahasia-Rahasia Luhur Al-Qur'an Kian Tersingkap",
+  "sayfa": 206,
+  "seviye": 0,
+  "yol": "Seiring Berlalunya Zaman, Rahasia-Rahasia Luhur Al-Qur'an Kian Tersingkap"
+ }
+]

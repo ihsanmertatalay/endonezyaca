@@ -1,0 +1,110 @@
+[
+ {
+  "baslik": "RISALAH ANA DAN ZARAH",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "RISALAH ANA DAN ZARAH"
+ },
+ {
+  "baslik": "Tujuan Pertama",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Tujuan Pertama"
+ },
+ {
+  "baslik": "Misalnya",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Tujuan Pertama > Misalnya"
+ },
+ {
+  "baslik": "Contoh Kedua",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Tujuan Pertama > Contoh Kedua"
+ },
+ {
+  "baslik": "Contoh Ketiga",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "Tujuan Pertama > Contoh Ketiga"
+ },
+ {
+  "baslik": "Contoh Keempat",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "Tujuan Pertama > Contoh Keempat"
+ },
+ {
+  "baslik": "Tujuan Kedua",
+  "sayfa": 30,
+  "seviye": 0,
+  "yol": "Tujuan Kedua"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Tujuan Kedua > Mukadimah"
+ },
+ {
+  "baslik": "POIN PERTAMA",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "Tujuan Kedua > POIN PERTAMA"
+ },
+ {
+  "baslik": "Pembahasan Pertama",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Pertama"
+ },
+ {
+  "baslik": "Pembahasan Kedua",
+  "sayfa": 38,
+  "seviye": 2,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Kedua"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 38,
+  "seviye": 3,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Kedua > Yang Pertama"
+ },
+ {
+  "baslik": "Yang kedua",
+  "sayfa": 39,
+  "seviye": 3,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Kedua > Yang kedua"
+ },
+ {
+  "baslik": "Yang ketiga",
+  "sayfa": 39,
+  "seviye": 3,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Kedua > Yang ketiga"
+ },
+ {
+  "baslik": "Yang keempat",
+  "sayfa": 40,
+  "seviye": 3,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Kedua > Yang keempat"
+ },
+ {
+  "baslik": "Yang kelima",
+  "sayfa": 41,
+  "seviye": 3,
+  "yol": "Tujuan Kedua > POIN PERTAMA > Pembahasan Kedua > Yang kelima"
+ },
+ {
+  "baslik": "POIN KEDUA",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Tujuan Kedua > POIN KEDUA"
+ },
+ {
+  "baslik": "POIN KETIGA",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Tujuan Kedua > POIN KETIGA"
+ }
+]

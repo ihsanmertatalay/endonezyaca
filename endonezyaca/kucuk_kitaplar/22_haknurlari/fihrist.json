@@ -1,0 +1,374 @@
+[
+ {
+  "baslik": "CAHAYA-CAHAYA HAKIKAT",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "CAHAYA-CAHAYA HAKIKAT"
+ },
+ {
+  "baslik": "Surat Kedelapan",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Surat Kedelapan"
+ },
+ {
+  "baslik": "Cahaya Ketiga",
+  "sayfa": 9,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "Cahaya Keempat",
+  "sayfa": 20,
+  "seviye": 0,
+  "yol": "Cahaya Keempat"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "Cahaya Keempat > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 22,
+  "seviye": 1,
+  "yol": "Cahaya Keempat > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "Cahaya Keempat > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "Surat Kedua Puluh",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "Surat Kedua Puluh"
+ },
+ {
+  "baslik": "KATA PERTAMA",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA PERTAMA"
+ },
+ {
+  "baslik": "KATA KEDUA",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KEDUA"
+ },
+ {
+  "baslik": "KATA KETIGA",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KETIGA"
+ },
+ {
+  "baslik": "KATA KEEMPAT",
+  "sayfa": 33,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KEEMPAT"
+ },
+ {
+  "baslik": "KATA KELIMA",
+  "sayfa": 34,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KELIMA"
+ },
+ {
+  "baslik": "KATA KEENAM",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KEENAM"
+ },
+ {
+  "baslik": "KATA KETUJUH",
+  "sayfa": 36,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KETUJUH"
+ },
+ {
+  "baslik": "KATA KEDELAPAN",
+  "sayfa": 36,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KEDELAPAN"
+ },
+ {
+  "baslik": "KATA KESEMBILAN",
+  "sayfa": 37,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KESEMBILAN"
+ },
+ {
+  "baslik": "KATA KESEPULUH",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KESEPULUH"
+ },
+ {
+  "baslik": "KATA KESEBELAS",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "Surat Kedua Puluh > KATA KESEBELAS"
+ },
+ {
+  "baslik": "Surat Kelima",
+  "sayfa": 47,
+  "seviye": 0,
+  "yol": "Surat Kelima"
+ },
+ {
+  "baslik": "Sembilan Talwih",
+  "sayfa": 51,
+  "seviye": 0,
+  "yol": "Sembilan Talwih"
+ },
+ {
+  "baslik": "TALWIH PERTAMA",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH PERTAMA"
+ },
+ {
+  "baslik": "TALWIH KEDUA",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KEDUA"
+ },
+ {
+  "baslik": "TALWIH KETIGA",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KETIGA"
+ },
+ {
+  "baslik": "TALWIH KEEMPAT",
+  "sayfa": 58,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KEEMPAT"
+ },
+ {
+  "baslik": "TALWIH KELIMA",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KELIMA"
+ },
+ {
+  "baslik": "TALWIH KEENAM",
+  "sayfa": 67,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KEENAM"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > TALWIH KEENAM > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > TALWIH KEENAM > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 69,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > TALWIH KEENAM > Poin Ketiga"
+ },
+ {
+  "baslik": "TALWIH KETUJUH",
+  "sayfa": 70,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KETUJUH"
+ },
+ {
+  "baslik": "Nuktah Pertama",
+  "sayfa": 70,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > TALWIH KETUJUH > Nuktah Pertama"
+ },
+ {
+  "baslik": "Nuktah Kedua",
+  "sayfa": 72,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > TALWIH KETUJUH > Nuktah Kedua"
+ },
+ {
+  "baslik": "Nuktah Ketiga",
+  "sayfa": 72,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > TALWIH KETUJUH > Nuktah Ketiga"
+ },
+ {
+  "baslik": "TALWIH KEDELAPAN",
+  "sayfa": 76,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KEDELAPAN"
+ },
+ {
+  "baslik": "TALWIH KESEMBILAN",
+  "sayfa": 80,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > TALWIH KESEMBILAN"
+ },
+ {
+  "baslik": "Suplemen",
+  "sayfa": 85,
+  "seviye": 1,
+  "yol": "Sembilan Talwih > Suplemen"
+ },
+ {
+  "baslik": "Langkah Pertama",
+  "sayfa": 87,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > Suplemen > Langkah Pertama"
+ },
+ {
+  "baslik": "Langkah Kedua",
+  "sayfa": 88,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > Suplemen > Langkah Kedua"
+ },
+ {
+  "baslik": "Langkah Ketiga",
+  "sayfa": 88,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > Suplemen > Langkah Ketiga"
+ },
+ {
+  "baslik": "Langkah Keempat",
+  "sayfa": 89,
+  "seviye": 2,
+  "yol": "Sembilan Talwih > Suplemen > Langkah Keempat"
+ },
+ {
+  "baslik": "Surat Kelima Belas",
+  "sayfa": 93,
+  "seviye": 0,
+  "yol": "Surat Kelima Belas"
+ },
+ {
+  "baslik": "MAKAM PERTAMA",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "Surat Kelima Belas > MAKAM PERTAMA"
+ },
+ {
+  "baslik": "MAKAM KEDUA",
+  "sayfa": 96,
+  "seviye": 1,
+  "yol": "Surat Kelima Belas > MAKAM KEDUA"
+ },
+ {
+  "baslik": "Surat Kedelapan Belas",
+  "sayfa": 99,
+  "seviye": 0,
+  "yol": "Surat Kedelapan Belas"
+ },
+ {
+  "baslik": "MASALAH PENTING PERTAMA",
+  "sayfa": 99,
+  "seviye": 1,
+  "yol": "Surat Kedelapan Belas > MASALAH PENTING PERTAMA"
+ },
+ {
+  "baslik": "MASALAH PENTING KEDUA",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "Surat Kedelapan Belas > MASALAH PENTING KEDUA"
+ },
+ {
+  "baslik": "MASALAH KETIGA",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Surat Kedelapan Belas > MASALAH KETIGA"
+ },
+ {
+  "baslik": "Masalah Keempat",
+  "sayfa": 118,
+  "seviye": 0,
+  "yol": "Masalah Keempat"
+ },
+ {
+  "baslik": "Masalah Kesembilan",
+  "sayfa": 124,
+  "seviye": 0,
+  "yol": "Masalah Kesembilan"
+ },
+ {
+  "baslik": "Masalah Kesepuluh",
+  "sayfa": 128,
+  "seviye": 0,
+  "yol": "Masalah Kesepuluh"
+ },
+ {
+  "baslik": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga",
+  "sayfa": 132,
+  "seviye": 0,
+  "yol": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 133,
+  "seviye": 1,
+  "yol": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 134,
+  "seviye": 1,
+  "yol": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga > Poin Ketiga"
+ },
+ {
+  "baslik": "Poin Keempat",
+  "sayfa": 138,
+  "seviye": 1,
+  "yol": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga > Poin Keempat"
+ },
+ {
+  "baslik": "Poin Kelima",
+  "sayfa": 138,
+  "seviye": 1,
+  "yol": "Masalah Ketiga dari Surat Kedua Puluh Delapan, yaitu Risalah Ketiga > Poin Kelima"
+ },
+ {
+  "baslik": "Empat tanya jawab penting di akhir Risalah tentang Para Sahabat",
+  "sayfa": 144,
+  "seviye": 0,
+  "yol": "Empat tanya jawab penting di akhir Risalah tentang Para Sahabat"
+ },
+ {
+  "baslik": "SEBUAH PRINSIP",
+  "sayfa": 150,
+  "seviye": 0,
+  "yol": "SEBUAH PRINSIP"
+ }
+]

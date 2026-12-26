@@ -1,0 +1,2132 @@
+[
+ {
+  "baslik": "AL-LAMA'AT",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "AL-LAMA'AT"
+ },
+ {
+  "baslik": "Cahaya Pertama",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Cahaya Pertama"
+ },
+ {
+  "baslik": "Cahaya Kedua",
+  "sayfa": 8,
+  "seviye": 0,
+  "yol": "Cahaya Kedua"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "Cahaya Kedua > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "Cahaya Kedua > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "Segi Pertama",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "Cahaya Kedua > NUKTAH KEDUA > Segi Pertama"
+ },
+ {
+  "baslik": "Segi Kedua",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "Cahaya Kedua > NUKTAH KEDUA > Segi Kedua"
+ },
+ {
+  "baslik": "Segi Ketiga",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "Cahaya Kedua > NUKTAH KEDUA > Segi Ketiga"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "Cahaya Kedua > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "NUKTAH KEEMPAT",
+  "sayfa": 10,
+  "seviye": 1,
+  "yol": "Cahaya Kedua > NUKTAH KEEMPAT"
+ },
+ {
+  "baslik": "NUKTAH KELIMA",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "Cahaya Kedua > NUKTAH KELIMA"
+ },
+ {
+  "baslik": "Cahaya Ketiga",
+  "sayfa": 14,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "Cahaya Keempat",
+  "sayfa": 19,
+  "seviye": 0,
+  "yol": "Cahaya Keempat"
+ },
+ {
+  "baslik": "Makam Pertama",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Cahaya Keempat > Makam Pertama"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 19,
+  "seviye": 2,
+  "yol": "Cahaya Keempat > Makam Pertama > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "Cahaya Keempat > Makam Pertama > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 21,
+  "seviye": 2,
+  "yol": "Cahaya Keempat > Makam Pertama > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "NUKTAH KEEMPAT",
+  "sayfa": 22,
+  "seviye": 2,
+  "yol": "Cahaya Keempat > Makam Pertama > NUKTAH KEEMPAT"
+ },
+ {
+  "baslik": "Makam Kedua",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Cahaya Keempat > Makam Kedua"
+ },
+ {
+  "baslik": "Cahaya Kelima",
+  "sayfa": 27,
+  "seviye": 0,
+  "yol": "Cahaya Kelima"
+ },
+ {
+  "baslik": "Cahaya Keenam",
+  "sayfa": 27,
+  "seviye": 0,
+  "yol": "Cahaya Keenam"
+ },
+ {
+  "baslik": "Cahaya Ketujuh",
+  "sayfa": 28,
+  "seviye": 0,
+  "yol": "Cahaya Ketujuh"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG PERTAMA"
+ },
+ {
+  "baslik": "YANG KEDUA",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG KEDUA"
+ },
+ {
+  "baslik": "YANG KETIGA",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG KETIGA"
+ },
+ {
+  "baslik": "YANG KEEMPAT",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG KEEMPAT"
+ },
+ {
+  "baslik": "YANG KELIMA",
+  "sayfa": 30,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG KELIMA"
+ },
+ {
+  "baslik": "YANG KEENAM",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG KEENAM"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 31,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > YANG KEENAM > Yang Pertama"
+ },
+ {
+  "baslik": "Sisi kedua dari pemberitaan gaib itu adalah sebagai berikut",
+  "sayfa": 31,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > YANG KEENAM > Sisi kedua dari pemberitaan gaib itu adalah sebagai berikut"
+ },
+ {
+  "baslik": "YANG KETUJUH",
+  "sayfa": 32,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > YANG KETUJUH"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 32,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > YANG KETUJUH > Yang Pertama"
+ },
+ {
+  "baslik": "Segi Kedua",
+  "sayfa": 32,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > YANG KETUJUH > Segi Kedua"
+ },
+ {
+  "baslik": "SEBUAH PELENGKAP",
+  "sayfa": 33,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > SEBUAH PELENGKAP"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > SEBUAH PELENGKAP > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 34,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > SEBUAH PELENGKAP > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "Kesimpulannya",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > SEBUAH PELENGKAP > Kesimpulannya"
+ },
+ {
+  "baslik": "PENJELASAN KEDUA BAGI PELENGKAP INI",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh > SEBUAH PELENGKAP > PENJELASAN KEDUA BAGI PELENGKAP INI"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 38,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh > Penutup"
+ },
+ {
+  "baslik": "Cahaya Kedelapan",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Cahaya Kedelapan"
+ },
+ {
+  "baslik": "Cahaya Kesembilan",
+  "sayfa": 39,
+  "seviye": 0,
+  "yol": "Cahaya Kesembilan"
+ },
+ {
+  "baslik": "Cahaya Kesepuluh",
+  "sayfa": 40,
+  "seviye": 0,
+  "yol": "Cahaya Kesepuluh"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG PERTAMA"
+ },
+ {
+  "baslik": "YANG KEDUA",
+  "sayfa": 41,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KEDUA"
+ },
+ {
+  "baslik": "YANG KETIGA",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KETIGA"
+ },
+ {
+  "baslik": "YANG KEEMPAT",
+  "sayfa": 42,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KEEMPAT"
+ },
+ {
+  "baslik": "YANG KELIMA",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KELIMA"
+ },
+ {
+  "baslik": "YANG KEENAM",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KEENAM"
+ },
+ {
+  "baslik": "YANG KETUJUH",
+  "sayfa": 43,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KETUJUH"
+ },
+ {
+  "baslik": "YANG KEDELAPAN",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KEDELAPAN"
+ },
+ {
+  "baslik": "YANG KESEMBILAN",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KESEMBILAN"
+ },
+ {
+  "baslik": "YANG KESEPULUH",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KESEPULUH"
+ },
+ {
+  "baslik": "YANG KESEBELAS",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KESEBELAS"
+ },
+ {
+  "baslik": "YANG KEDUA BELAS",
+  "sayfa": 45,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KEDUA BELAS"
+ },
+ {
+  "baslik": "YANG KETIGA BELAS",
+  "sayfa": 46,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KETIGA BELAS"
+ },
+ {
+  "baslik": "YANG KEEMPAT BELAS",
+  "sayfa": 46,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > YANG KEEMPAT BELAS"
+ },
+ {
+  "baslik": "PERTANYAAN",
+  "sayfa": 47,
+  "seviye": 1,
+  "yol": "Cahaya Kesepuluh > PERTANYAAN"
+ },
+ {
+  "baslik": "Cahaya Kesebelas",
+  "sayfa": 49,
+  "seviye": 0,
+  "yol": "Cahaya Kesebelas"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "NUKTAH KEEMPAT",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KEEMPAT"
+ },
+ {
+  "baslik": "NUKTAH KELIMA",
+  "sayfa": 52,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KELIMA"
+ },
+ {
+  "baslik": "NUKTAH KEENAM",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KEENAM"
+ },
+ {
+  "baslik": "NUKTAH KETUJUH",
+  "sayfa": 54,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KETUJUH"
+ },
+ {
+  "baslik": "NUKTAH KEDELAPAN",
+  "sayfa": 55,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KEDELAPAN"
+ },
+ {
+  "baslik": "NUKTAH KESEMBILAN",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEMBILAN"
+ },
+ {
+  "baslik": "NUKTAH KESEPULUH",
+  "sayfa": 57,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEPULUH"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 57,
+  "seviye": 2,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEPULUH > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 58,
+  "seviye": 2,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEPULUH > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEPULUH > Poin Ketiga"
+ },
+ {
+  "baslik": "NUKTAH KESEBELAS",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEBELAS"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEBELAS > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 59,
+  "seviye": 2,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEBELAS > Masalah Kedua"
+ },
+ {
+  "baslik": "Masalah Ketiga",
+  "sayfa": 60,
+  "seviye": 2,
+  "yol": "Cahaya Kesebelas > NUKTAH KESEBELAS > Masalah Ketiga"
+ },
+ {
+  "baslik": "Cahaya Kedua Belas",
+  "sayfa": 62,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Belas"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 62,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 62,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Poin Kedua"
+ },
+ {
+  "baslik": "Masalah Penting Pertama",
+  "sayfa": 64,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Pertama"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 64,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Pertama > Yang Pertama"
+ },
+ {
+  "baslik": "Yang kedua",
+  "sayfa": 65,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Pertama > Yang kedua"
+ },
+ {
+  "baslik": "Yang ketiga",
+  "sayfa": 65,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Pertama > Yang ketiga"
+ },
+ {
+  "baslik": "Yang keempat",
+  "sayfa": 66,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Pertama > Yang keempat"
+ },
+ {
+  "baslik": "Masalah Penting Kedua",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua"
+ },
+ {
+  "baslik": "Kaidah Pertama",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Kaidah Pertama"
+ },
+ {
+  "baslik": "Yang kedua",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Yang kedua"
+ },
+ {
+  "baslik": "Yang ketiga",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Yang ketiga"
+ },
+ {
+  "baslik": "Yang keempat",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Yang keempat"
+ },
+ {
+  "baslik": "Yang kelima",
+  "sayfa": 67,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Yang kelima"
+ },
+ {
+  "baslik": "Yang keenam",
+  "sayfa": 68,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Yang keenam"
+ },
+ {
+  "baslik": "Yang ketujuh",
+  "sayfa": 68,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Belas > NUKTAH PERTAMA > Masalah Penting Kedua > Yang ketujuh"
+ },
+ {
+  "baslik": "Cahaya Ketiga Belas",
+  "sayfa": 70,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga Belas"
+ },
+ {
+  "baslik": "ISYARAT PERTAMA: Pertanyaan",
+  "sayfa": 70,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT PERTAMA: Pertanyaan"
+ },
+ {
+  "baslik": "ISYARAT KEDUA: Pertanyaan",
+  "sayfa": 71,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDUA: Pertanyaan"
+ },
+ {
+  "baslik": "ISYARAT KETIGA: Pertanyaan",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KETIGA: Pertanyaan"
+ },
+ {
+  "baslik": "ISYARAT KEEMPAT",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEEMPAT"
+ },
+ {
+  "baslik": "ISYARAT KELIMA",
+  "sayfa": 73,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KELIMA"
+ },
+ {
+  "baslik": "ISYARAT KEENAM",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEENAM"
+ },
+ {
+  "baslik": "ISYARAT KETUJUH: Pertanyaan",
+  "sayfa": 76,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KETUJUH: Pertanyaan"
+ },
+ {
+  "baslik": "ISYARAT KEDELAPAN: Pertanyaan",
+  "sayfa": 78,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDELAPAN: Pertanyaan"
+ },
+ {
+  "baslik": "ISYARAT KESEMBILAN: Pertanyaan",
+  "sayfa": 80,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KESEMBILAN: Pertanyaan"
+ },
+ {
+  "baslik": "ISYARAT KESEPULUH",
+  "sayfa": 82,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KESEPULUH"
+ },
+ {
+  "baslik": "ISYARAT KESEBELAS",
+  "sayfa": 83,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KESEBELAS"
+ },
+ {
+  "baslik": "ISYARAT KEDUA BELAS",
+  "sayfa": 84,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDUA BELAS"
+ },
+ {
+  "baslik": "Pertanyaan Pertama",
+  "sayfa": 84,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDUA BELAS > Pertanyaan Pertama"
+ },
+ {
+  "baslik": "Pertanyaan Kedua",
+  "sayfa": 84,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDUA BELAS > Pertanyaan Kedua"
+ },
+ {
+  "baslik": "Pertanyaan Ketiga",
+  "sayfa": 85,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDUA BELAS > Pertanyaan Ketiga"
+ },
+ {
+  "baslik": "Pertanyaan Keempat",
+  "sayfa": 85,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KEDUA BELAS > Pertanyaan Keempat"
+ },
+ {
+  "baslik": "ISYARAT KETIGA BELAS",
+  "sayfa": 87,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KETIGA BELAS"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 87,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KETIGA BELAS > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 87,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KETIGA BELAS > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 88,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Belas > ISYARAT KETIGA BELAS > Poin Ketiga"
+ },
+ {
+  "baslik": "Cahaya Keempat Belas",
+  "sayfa": 90,
+  "seviye": 0,
+  "yol": "Cahaya Keempat Belas"
+ },
+ {
+  "baslik": "Makam Pertama",
+  "sayfa": 90,
+  "seviye": 1,
+  "yol": "Cahaya Keempat Belas > Makam Pertama"
+ },
+ {
+  "baslik": "Jawaban",
+  "sayfa": 90,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Jawaban"
+ },
+ {
+  "baslik": "Asas Pertama",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Asas Pertama"
+ },
+ {
+  "baslik": "Asas Kedua",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Asas Kedua"
+ },
+ {
+  "baslik": "Asas Ketiga",
+  "sayfa": 91,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Asas Ketiga"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 92,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Yang Pertama"
+ },
+ {
+  "baslik": "Segi Kedua",
+  "sayfa": 92,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Segi Kedua"
+ },
+ {
+  "baslik": "Segi Ketiga",
+  "sayfa": 93,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > Segi Ketiga"
+ },
+ {
+  "baslik": "PERTANYAAN KEDUA",
+  "sayfa": 94,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Pertama > PERTANYAAN KEDUA"
+ },
+ {
+  "baslik": "Makam Kedua",
+  "sayfa": 96,
+  "seviye": 1,
+  "yol": "Cahaya Keempat Belas > Makam Kedua"
+ },
+ {
+  "baslik": "Rahasia Pertama",
+  "sayfa": 96,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Kedua > Rahasia Pertama"
+ },
+ {
+  "baslik": "Rahasia Kedua",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Kedua > Rahasia Kedua"
+ },
+ {
+  "baslik": "Rahasia Ketiga",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Kedua > Rahasia Ketiga"
+ },
+ {
+  "baslik": "Rahasia Keempat",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Kedua > Rahasia Keempat"
+ },
+ {
+  "baslik": "Rahasia Kelima",
+  "sayfa": 100,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Kedua > Rahasia Kelima"
+ },
+ {
+  "baslik": "Rahasia Keenam",
+  "sayfa": 101,
+  "seviye": 2,
+  "yol": "Cahaya Keempat Belas > Makam Kedua > Rahasia Keenam"
+ },
+ {
+  "baslik": "Cahaya Kelima Belas",
+  "sayfa": 103,
+  "seviye": 0,
+  "yol": "Cahaya Kelima Belas"
+ },
+ {
+  "baslik": "Cahaya Keenam Belas",
+  "sayfa": 103,
+  "seviye": 0,
+  "yol": "Cahaya Keenam Belas"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 103,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > YANG PERTAMA"
+ },
+ {
+  "baslik": "PERTANYAAN KEDUA YANG MENGGUGAH RASA INGIN TAHU",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > PERTANYAAN KEDUA YANG MENGGUGAH RASA INGIN TAHU"
+ },
+ {
+  "baslik": "PERTANYAAN KETIGA YANG MENGGUGAH RASA INGIN TAHU",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > PERTANYAAN KETIGA YANG MENGGUGAH RASA INGIN TAHU"
+ },
+ {
+  "baslik": "PERTANYAAN KEEMPAT YANG MENGGUGAH RASA INGIN TAHU",
+  "sayfa": 105,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > PERTANYAAN KEEMPAT YANG MENGGUGAH RASA INGIN TAHU"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 106,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > Penutup"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > Yang Pertama"
+ },
+ {
+  "baslik": "Pertanyaan Kedua Kalian",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > Pertanyaan Kedua Kalian"
+ },
+ {
+  "baslik": "Pertanyaan Ketiga Kalian",
+  "sayfa": 110,
+  "seviye": 1,
+  "yol": "Cahaya Keenam Belas > Pertanyaan Ketiga Kalian"
+ },
+ {
+  "baslik": "Cahaya Ketujuh Belas",
+  "sayfa": 113,
+  "seviye": 0,
+  "yol": "Cahaya Ketujuh Belas"
+ },
+ {
+  "baslik": "NOTA PERTAMA",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA PERTAMA"
+ },
+ {
+  "baslik": "NOTA KEDUA",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEDUA"
+ },
+ {
+  "baslik": "NOTA KETIGA",
+  "sayfa": 114,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA"
+ },
+ {
+  "baslik": "NOTA KEEMPAT",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEEMPAT"
+ },
+ {
+  "baslik": "NOTA KELIMA",
+  "sayfa": 115,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KELIMA"
+ },
+ {
+  "baslik": "NOTA KEENAM",
+  "sayfa": 120,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEENAM"
+ },
+ {
+  "baslik": "NOTA KETUJUH",
+  "sayfa": 122,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETUJUH"
+ },
+ {
+  "baslik": "NOTA KEDELAPAN",
+  "sayfa": 123,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEDELAPAN"
+ },
+ {
+  "baslik": "NOTA KESEMBILAN",
+  "sayfa": 127,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KESEMBILAN"
+ },
+ {
+  "baslik": "NOTA KESEPULUH",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KESEPULUH"
+ },
+ {
+  "baslik": "NOTA KESEBELAS",
+  "sayfa": 128,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KESEBELAS"
+ },
+ {
+  "baslik": "NOTA KEDUA BELAS",
+  "sayfa": 129,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEDUA BELAS"
+ },
+ {
+  "baslik": "NOTA KETIGA BELAS",
+  "sayfa": 130,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA BELAS"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 130,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA BELAS > Yang Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA BELAS > Masalah Kedua"
+ },
+ {
+  "baslik": "Masalah Ketiga",
+  "sayfa": 132,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA BELAS > Masalah Ketiga"
+ },
+ {
+  "baslik": "Masalah Keempat",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA BELAS > Masalah Keempat"
+ },
+ {
+  "baslik": "Masalah Kelima",
+  "sayfa": 134,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KETIGA BELAS > Masalah Kelima"
+ },
+ {
+  "baslik": "NOTA KEEMPAT BELAS",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEEMPAT BELAS"
+ },
+ {
+  "baslik": "Rumuz Pertama",
+  "sayfa": 135,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEEMPAT BELAS > Rumuz Pertama"
+ },
+ {
+  "baslik": "Rumuz Kedua",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEEMPAT BELAS > Rumuz Kedua"
+ },
+ {
+  "baslik": "Rumuz Ketiga",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEEMPAT BELAS > Rumuz Ketiga"
+ },
+ {
+  "baslik": "Rumuz Keempat",
+  "sayfa": 136,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KEEMPAT BELAS > Rumuz Keempat"
+ },
+ {
+  "baslik": "NOTA KELIMA BELAS",
+  "sayfa": 137,
+  "seviye": 1,
+  "yol": "Cahaya Ketujuh Belas > NOTA KELIMA BELAS"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 137,
+  "seviye": 2,
+  "yol": "Cahaya Ketujuh Belas > NOTA KELIMA BELAS > Masalah Pertama"
+ },
+ {
+  "baslik": "Cahaya Kedelapan Belas",
+  "sayfa": 138,
+  "seviye": 0,
+  "yol": "Cahaya Kedelapan Belas"
+ },
+ {
+  "baslik": "Cahaya Kesembilan Belas",
+  "sayfa": 139,
+  "seviye": 0,
+  "yol": "Cahaya Kesembilan Belas"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 139,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 139,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 140,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "NUKTAH KEEMPAT",
+  "sayfa": 141,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KEEMPAT"
+ },
+ {
+  "baslik": "NUKTAH KELIMA",
+  "sayfa": 143,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KELIMA"
+ },
+ {
+  "baslik": "NUKTAH KEENAM",
+  "sayfa": 143,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KEENAM"
+ },
+ {
+  "baslik": "NUKTAH KETUJUH",
+  "sayfa": 144,
+  "seviye": 1,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KETUJUH"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KETUJUH > Yang Pertama"
+ },
+ {
+  "baslik": "Akibat kedua dari ketamakan",
+  "sayfa": 145,
+  "seviye": 2,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KETUJUH > Akibat kedua dari ketamakan"
+ },
+ {
+  "baslik": "Akibat Ketiga",
+  "sayfa": 146,
+  "seviye": 2,
+  "yol": "Cahaya Kesembilan Belas > NUKTAH KETUJUH > Akibat Ketiga"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh",
+  "sayfa": 148,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh"
+ },
+ {
+  "baslik": "POIN PERTAMA",
+  "sayfa": 149,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 149,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > YANG PERTAMA"
+ },
+ {
+  "baslik": "SEBAB KEDUA",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > SEBAB KEDUA"
+ },
+ {
+  "baslik": "SEBAB KETIGA",
+  "sayfa": 151,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > SEBAB KETIGA"
+ },
+ {
+  "baslik": "SEBAB KEEMPAT",
+  "sayfa": 153,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > SEBAB KEEMPAT"
+ },
+ {
+  "baslik": "SEBAB KELIMA",
+  "sayfa": 153,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > SEBAB KELIMA"
+ },
+ {
+  "baslik": "SEBAB KEENAM",
+  "sayfa": 155,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > SEBAB KEENAM"
+ },
+ {
+  "baslik": "SEBAB KETUJUH",
+  "sayfa": 156,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh > POIN PERTAMA > SEBAB KETUJUH"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Satu",
+  "sayfa": 159,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Satu"
+ },
+ {
+  "baslik": "PRINSIP PERTAMA KALIAN",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP PERTAMA KALIAN"
+ },
+ {
+  "baslik": "PRINSIP KEDUA KALIAN",
+  "sayfa": 160,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP KEDUA KALIAN"
+ },
+ {
+  "baslik": "PRINSIP KETIGA KALIAN",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP KETIGA KALIAN"
+ },
+ {
+  "baslik": "PRINSIP KEEMPAT KALIAN",
+  "sayfa": 162,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP KEEMPAT KALIAN"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 164,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP KEEMPAT KALIAN > Yang Pertama"
+ },
+ {
+  "baslik": "Penghalang kedua yang merusak keikhlasan",
+  "sayfa": 165,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP KEEMPAT KALIAN > Penghalang kedua yang merusak keikhlasan"
+ },
+ {
+  "baslik": "Penghalang Ketiga",
+  "sayfa": 166,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Satu > PRINSIP KEEMPAT KALIAN > Penghalang Ketiga"
+ },
+ {
+  "baslik": "Sebuah surat khusus kepada sebagian saudara saya",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Satu > Sebuah surat khusus kepada sebagian saudara saya"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Dua",
+  "sayfa": 168,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Dua"
+ },
+ {
+  "baslik": "ISYARAT PERTAMA",
+  "sayfa": 169,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Dua > ISYARAT PERTAMA"
+ },
+ {
+  "baslik": "ISYARAT KEDUA",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Dua > ISYARAT KEDUA"
+ },
+ {
+  "baslik": "ISYARAT KETIGA",
+  "sayfa": 172,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Dua > ISYARAT KETIGA"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 174,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Dua > Penutup"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Tiga",
+  "sayfa": 176,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Tiga"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 177,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Tiga > Mukadimah"
+ },
+ {
+  "baslik": "ADAPUN JALAN PERTAMA",
+  "sayfa": 178,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN JALAN PERTAMA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 178,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN JALAN PERTAMA > YANG PERTAMA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KEDUA",
+  "sayfa": 179,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN JALAN PERTAMA > KEMUSTAHILAN KEDUA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KETIGA",
+  "sayfa": 179,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN JALAN PERTAMA > KEMUSTAHILAN KETIGA"
+ },
+ {
+  "baslik": "ADAPUN MASALAH KEDUA",
+  "sayfa": 180,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN MASALAH KEDUA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 180,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN MASALAH KEDUA > YANG PERTAMA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KEDUA",
+  "sayfa": 180,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN MASALAH KEDUA > KEMUSTAHILAN KEDUA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KETIGA",
+  "sayfa": 181,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > ADAPUN MASALAH KEDUA > KEMUSTAHILAN KETIGA"
+ },
+ {
+  "baslik": "KATA KETIGA",
+  "sayfa": 182,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Tiga > KATA KETIGA"
+ },
+ {
+  "baslik": "YANG PERTAMA",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > KATA KETIGA > YANG PERTAMA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KEDUA",
+  "sayfa": 182,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > KATA KETIGA > KEMUSTAHILAN KEDUA"
+ },
+ {
+  "baslik": "KEMUSTAHILAN KETIGA",
+  "sayfa": 184,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > KATA KETIGA > KEMUSTAHILAN KETIGA"
+ },
+ {
+  "baslik": "Contoh Pertama",
+  "sayfa": 184,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Puluh Tiga > KATA KETIGA > KEMUSTAHILAN KETIGA > Contoh Pertama"
+ },
+ {
+  "baslik": "Contoh Kedua",
+  "sayfa": 185,
+  "seviye": 3,
+  "yol": "Cahaya Kedua Puluh Tiga > KATA KETIGA > KEMUSTAHILAN KETIGA > Contoh Kedua"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 189,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Tiga > Penutup"
+ },
+ {
+  "baslik": "Pertanyaan Pertama",
+  "sayfa": 189,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > Penutup > Pertanyaan Pertama"
+ },
+ {
+  "baslik": "Pertanyaan Kedua",
+  "sayfa": 191,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > Penutup > Pertanyaan Kedua"
+ },
+ {
+  "baslik": "Pertanyaan Ketiga",
+  "sayfa": 193,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Tiga > Penutup > Pertanyaan Ketiga"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Empat",
+  "sayfa": 195,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Empat"
+ },
+ {
+  "baslik": "Hikmah Pertama",
+  "sayfa": 195,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Empat > Hikmah Pertama"
+ },
+ {
+  "baslik": "Hikmah Kedua",
+  "sayfa": 196,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Empat > Hikmah Kedua"
+ },
+ {
+  "baslik": "Hikmah Ketiga",
+  "sayfa": 197,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Empat > Hikmah Ketiga"
+ },
+ {
+  "baslik": "Hikmah Keempat",
+  "sayfa": 198,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Empat > Hikmah Keempat"
+ },
+ {
+  "baslik": "Percakapan dengan kaum wanita beriman, saudari-saudari akhirat saya",
+  "sayfa": 199,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Empat > Percakapan dengan kaum wanita beriman, saudari-saudari akhirat saya"
+ },
+ {
+  "baslik": "NUKTAH PERTAMA",
+  "sayfa": 199,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Empat > Percakapan dengan kaum wanita beriman, saudari-saudari akhirat saya > NUKTAH PERTAMA"
+ },
+ {
+  "baslik": "NUKTAH KEDUA",
+  "sayfa": 201,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Empat > Percakapan dengan kaum wanita beriman, saudari-saudari akhirat saya > NUKTAH KEDUA"
+ },
+ {
+  "baslik": "NUKTAH KETIGA",
+  "sayfa": 203,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Empat > Percakapan dengan kaum wanita beriman, saudari-saudari akhirat saya > NUKTAH KETIGA"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Lima",
+  "sayfa": 205,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Lima"
+ },
+ {
+  "baslik": "Peringatan dan Permohonan Maaf",
+  "sayfa": 205,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > Peringatan dan Permohonan Maaf"
+ },
+ {
+  "baslik": "OBAT PERTAMA",
+  "sayfa": 206,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT PERTAMA"
+ },
+ {
+  "baslik": "OBAT KEDUA",
+  "sayfa": 206,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA"
+ },
+ {
+  "baslik": "OBAT KETIGA",
+  "sayfa": 206,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KETIGA"
+ },
+ {
+  "baslik": "OBAT KEEMPAT",
+  "sayfa": 207,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEEMPAT"
+ },
+ {
+  "baslik": "OBAT KELIMA",
+  "sayfa": 207,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KELIMA"
+ },
+ {
+  "baslik": "OBAT KEENAM",
+  "sayfa": 208,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEENAM"
+ },
+ {
+  "baslik": "OBAT KEENAM",
+  "sayfa": 208,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEENAM"
+ },
+ {
+  "baslik": "OBAT KETUJUH",
+  "sayfa": 209,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KETUJUH"
+ },
+ {
+  "baslik": "OBAT KEDELAPAN",
+  "sayfa": 209,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDELAPAN"
+ },
+ {
+  "baslik": "OBAT KESEMBILAN",
+  "sayfa": 210,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KESEMBILAN"
+ },
+ {
+  "baslik": "OBAT KESEPULUH",
+  "sayfa": 210,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KESEPULUH"
+ },
+ {
+  "baslik": "OBAT KESEBELAS",
+  "sayfa": 211,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KESEBELAS"
+ },
+ {
+  "baslik": "OBAT KEDUA BELAS",
+  "sayfa": 211,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA BELAS"
+ },
+ {
+  "baslik": "OBAT KETIGA BELAS",
+  "sayfa": 212,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KETIGA BELAS"
+ },
+ {
+  "baslik": "OBAT KEEMPAT BELAS",
+  "sayfa": 212,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEEMPAT BELAS"
+ },
+ {
+  "baslik": "OBAT KELIMA BELAS",
+  "sayfa": 213,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KELIMA BELAS"
+ },
+ {
+  "baslik": "OBAT KEENAM BELAS",
+  "sayfa": 214,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEENAM BELAS"
+ },
+ {
+  "baslik": "OBAT KETUJUH BELAS",
+  "sayfa": 214,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KETUJUH BELAS"
+ },
+ {
+  "baslik": "OBAT KEDELAPAN BELAS",
+  "sayfa": 215,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDELAPAN BELAS"
+ },
+ {
+  "baslik": "OBAT KESEMBILAN BELAS",
+  "sayfa": 216,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KESEMBILAN BELAS"
+ },
+ {
+  "baslik": "OBAT KEDUA PULUH",
+  "sayfa": 217,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA PULUH"
+ },
+ {
+  "baslik": "OBAT KEDUA PULUH SATU",
+  "sayfa": 218,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA PULUH SATU"
+ },
+ {
+  "baslik": "OBAT KEDUA PULUH DUA",
+  "sayfa": 218,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA PULUH DUA"
+ },
+ {
+  "baslik": "OBAT KEDUA PULUH TIGA",
+  "sayfa": 219,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA PULUH TIGA"
+ },
+ {
+  "baslik": "OBAT KEDUA PULUH EMPAT",
+  "sayfa": 219,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA PULUH EMPAT"
+ },
+ {
+  "baslik": "OBAT KEDUA PULUH LIMA",
+  "sayfa": 220,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > OBAT KEDUA PULUH LIMA"
+ },
+ {
+  "baslik": "Suplemen Cahaya Kedua Puluh Lima",
+  "sayfa": 221,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Lima > Suplemen Cahaya Kedua Puluh Lima"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Enam",
+  "sayfa": 222,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Enam"
+ },
+ {
+  "baslik": "HARAPAN PERTAMA",
+  "sayfa": 223,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN PERTAMA"
+ },
+ {
+  "baslik": "HARAPAN KEDUA",
+  "sayfa": 223,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEDUA"
+ },
+ {
+  "baslik": "HARAPAN KETIGA",
+  "sayfa": 224,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KETIGA"
+ },
+ {
+  "baslik": "HARAPAN KEEMPAT",
+  "sayfa": 225,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT"
+ },
+ {
+  "baslik": "HARAPAN KELIMA",
+  "sayfa": 226,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KELIMA"
+ },
+ {
+  "baslik": "HARAPAN KEENAM",
+  "sayfa": 227,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEENAM"
+ },
+ {
+  "baslik": "HARAPAN KETUJUH",
+  "sayfa": 228,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KETUJUH"
+ },
+ {
+  "baslik": "HARAPAN KEDELAPAN",
+  "sayfa": 231,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEDELAPAN"
+ },
+ {
+  "baslik": "HARAPAN KESEMBILAN",
+  "sayfa": 234,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KESEMBILAN"
+ },
+ {
+  "baslik": "HARAPAN KESEPULUH",
+  "sayfa": 236,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KESEPULUH"
+ },
+ {
+  "baslik": "HARAPAN KESEBELAS",
+  "sayfa": 238,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KESEBELAS"
+ },
+ {
+  "baslik": "HARAPAN KEDUA BELAS",
+  "sayfa": 243,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEDUA BELAS"
+ },
+ {
+  "baslik": "HARAPAN KETIGA BELAS",
+  "sayfa": 247,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KETIGA BELAS"
+ },
+ {
+  "baslik": "HARAPAN KEEMPAT BELAS",
+  "sayfa": 253,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS"
+ },
+ {
+  "baslik": "Tingkatan Pertama Cahaya Hasbiyah",
+  "sayfa": 253,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS > Tingkatan Pertama Cahaya Hasbiyah"
+ },
+ {
+  "baslik": "Tingkatan Kedua Cahaya Hasbiyah",
+  "sayfa": 254,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS > Tingkatan Kedua Cahaya Hasbiyah"
+ },
+ {
+  "baslik": "Tingkatan Ketiga Cahaya Hasbiyah",
+  "sayfa": 254,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS > Tingkatan Ketiga Cahaya Hasbiyah"
+ },
+ {
+  "baslik": "Tingkatan Keempat Cahaya Hasbiyah",
+  "sayfa": 256,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS > Tingkatan Keempat Cahaya Hasbiyah"
+ },
+ {
+  "baslik": "Tingkatan Kelima Cahaya Hasbiyah",
+  "sayfa": 256,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS > Tingkatan Kelima Cahaya Hasbiyah"
+ },
+ {
+  "baslik": "Tingkatan Keenam Cahaya Hasbiyah",
+  "sayfa": 257,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KEEMPAT BELAS > Tingkatan Keenam Cahaya Hasbiyah"
+ },
+ {
+  "baslik": "HARAPAN KELIMA BELAS",
+  "sayfa": 258,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KELIMA BELAS"
+ },
+ {
+  "baslik": "Hikmah dan faedah pertama",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KELIMA BELAS > Hikmah dan faedah pertama"
+ },
+ {
+  "baslik": "Hikmah dan faedah kedua",
+  "sayfa": 266,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KELIMA BELAS > Hikmah dan faedah kedua"
+ },
+ {
+  "baslik": "Hikmah dan faedah ketiga",
+  "sayfa": 267,
+  "seviye": 2,
+  "yol": "Cahaya Kedua Puluh Enam > HARAPAN KELIMA BELAS > Hikmah dan faedah ketiga"
+ },
+ {
+  "baslik": "Suplemen Cahaya Kedua Puluh Enam",
+  "sayfa": 267,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Enam > Suplemen Cahaya Kedua Puluh Enam"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Tujuh",
+  "sayfa": 267,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Tujuh"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Delapan",
+  "sayfa": 268,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Delapan"
+ },
+ {
+  "baslik": "Cahaya Kedua Puluh Sembilan",
+  "sayfa": 284,
+  "seviye": 0,
+  "yol": "Cahaya Kedua Puluh Sembilan"
+ },
+ {
+  "baslik": "Penjelasan Maksud",
+  "sayfa": 284,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Sembilan > Penjelasan Maksud"
+ },
+ {
+  "baslik": "Permohonan Maaf",
+  "sayfa": 303,
+  "seviye": 1,
+  "yol": "Cahaya Kedua Puluh Sembilan > Permohonan Maaf"
+ },
+ {
+  "baslik": "Cahaya Ketiga Puluh",
+  "sayfa": 304,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga Puluh"
+ },
+ {
+  "baslik": "Nuktah Pertama",
+  "sayfa": 304,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Pertama"
+ },
+ {
+  "baslik": "Nuktah Kedua dari Cahaya Ketiga Puluh",
+  "sayfa": 308,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kedua dari Cahaya Ketiga Puluh"
+ },
+ {
+  "baslik": "Nuktah Ketiga",
+  "sayfa": 311,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga"
+ },
+ {
+  "baslik": "Poin Pertama dari Nuktah Ketiga",
+  "sayfa": 311,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Pertama dari Nuktah Ketiga"
+ },
+ {
+  "baslik": "Poin Kedua dari Nuktah Ketiga",
+  "sayfa": 312,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Kedua dari Nuktah Ketiga"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 312,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Kedua dari Nuktah Ketiga > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua dari Poin Kedua",
+  "sayfa": 312,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Kedua dari Nuktah Ketiga > Masalah Kedua dari Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 313,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Ketiga"
+ },
+ {
+  "baslik": "Poin Keempat",
+  "sayfa": 315,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Keempat"
+ },
+ {
+  "baslik": "Poin Kelima",
+  "sayfa": 316,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Kelima"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 316,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Kelima > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 316,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Poin Kelima > Masalah Kedua"
+ },
+ {
+  "baslik": "Kesimpulannya",
+  "sayfa": 317,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Ketiga > Kesimpulannya"
+ },
+ {
+  "baslik": "Nuktah Keempat dari Cahaya Ketiga Puluh",
+  "sayfa": 318,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh"
+ },
+ {
+  "baslik": "Isyarat Pertama",
+  "sayfa": 318,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Pertama"
+ },
+ {
+  "baslik": "Stempel Pertama",
+  "sayfa": 318,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Pertama > Stempel Pertama"
+ },
+ {
+  "baslik": "Stempel Kedua",
+  "sayfa": 318,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Pertama > Stempel Kedua"
+ },
+ {
+  "baslik": "Stempel Ketiga",
+  "sayfa": 319,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Pertama > Stempel Ketiga"
+ },
+ {
+  "baslik": "Isyarat Kedua",
+  "sayfa": 319,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Kedua"
+ },
+ {
+  "baslik": "Isyarat Ketiga",
+  "sayfa": 320,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Ketiga"
+ },
+ {
+  "baslik": "Isyarat Keempat",
+  "sayfa": 320,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 320,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat > Yang Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 322,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 323,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat > Poin Ketiga"
+ },
+ {
+  "baslik": "Misalnya",
+  "sayfa": 323,
+  "seviye": 4,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat > Poin Ketiga > Misalnya"
+ },
+ {
+  "baslik": "Perumpamaan Kedua",
+  "sayfa": 323,
+  "seviye": 4,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat > Poin Ketiga > Perumpamaan Kedua"
+ },
+ {
+  "baslik": "Perumpamaan Ketiga",
+  "sayfa": 323,
+  "seviye": 4,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keempat > Poin Ketiga > Perumpamaan Ketiga"
+ },
+ {
+  "baslik": "Isyarat Kelima",
+  "sayfa": 324,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Kelima"
+ },
+ {
+  "baslik": "Isyarat Keenam",
+  "sayfa": 326,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Keenam"
+ },
+ {
+  "baslik": "Isyarat Ketujuh",
+  "sayfa": 327,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Ketujuh"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 327,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Ketujuh > Yang Pertama"
+ },
+ {
+  "baslik": "Yang kedua",
+  "sayfa": 327,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Ketujuh > Yang kedua"
+ },
+ {
+  "baslik": "Yang ketiga",
+  "sayfa": 328,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keempat dari Cahaya Ketiga Puluh > Isyarat Ketujuh > Yang ketiga"
+ },
+ {
+  "baslik": "Nuktah Kelima dari Cahaya Ketiga Puluh",
+  "sayfa": 329,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kelima dari Cahaya Ketiga Puluh"
+ },
+ {
+  "baslik": "Rumuz Pertama",
+  "sayfa": 329,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kelima dari Cahaya Ketiga Puluh > Rumuz Pertama"
+ },
+ {
+  "baslik": "Rumuz Kedua",
+  "sayfa": 331,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kelima dari Cahaya Ketiga Puluh > Rumuz Kedua"
+ },
+ {
+  "baslik": "Rumuz Ketiga",
+  "sayfa": 332,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kelima dari Cahaya Ketiga Puluh > Rumuz Ketiga"
+ },
+ {
+  "baslik": "Rumuz Keempat",
+  "sayfa": 333,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kelima dari Cahaya Ketiga Puluh > Rumuz Keempat"
+ },
+ {
+  "baslik": "Rumuz Kelima",
+  "sayfa": 337,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Kelima dari Cahaya Ketiga Puluh > Rumuz Kelima"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 339,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Penutup"
+ },
+ {
+  "baslik": "Nuktah Keenam dari Cahaya Ketiga Puluh",
+  "sayfa": 340,
+  "seviye": 1,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh"
+ },
+ {
+  "baslik": "Sinar Pertama",
+  "sayfa": 341,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Pertama"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 343,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Pertama > Yang Pertama"
+ },
+ {
+  "baslik": "Sisi Kedua",
+  "sayfa": 343,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Pertama > Sisi Kedua"
+ },
+ {
+  "baslik": "Sinar Kedua",
+  "sayfa": 344,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Kedua"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 344,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Kedua > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 345,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Kedua > Masalah Kedua"
+ },
+ {
+  "baslik": "Sinar Ketiga",
+  "sayfa": 347,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Ketiga"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 347,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Ketiga > Yang Pertama"
+ },
+ {
+  "baslik": "Cabang kedua dari hikmah di dalam aktivitas Ilahi yang tak terbatas, yang tertuju kepada rahasia qayyumiyah",
+  "sayfa": 348,
+  "seviye": 3,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Ketiga > Cabang kedua dari hikmah di dalam aktivitas Ilahi yang tak terbatas, yang tertuju kepada rahasia qayyumiyah"
+ },
+ {
+  "baslik": "Sinar Keempat",
+  "sayfa": 348,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Sinar Keempat"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 351,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua dari Sinar Kelima",
+  "sayfa": 353,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Masalah Kedua dari Sinar Kelima"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 353,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Yang Pertama"
+ },
+ {
+  "baslik": "Tugas Kedua",
+  "sayfa": 354,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Tugas Kedua"
+ },
+ {
+  "baslik": "Tugas Ketiga",
+  "sayfa": 354,
+  "seviye": 2,
+  "yol": "Cahaya Ketiga Puluh > Nuktah Keenam dari Cahaya Ketiga Puluh > Tugas Ketiga"
+ },
+ {
+  "baslik": "Cahaya Ketiga Puluh Satu",
+  "sayfa": 357,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga Puluh Satu"
+ },
+ {
+  "baslik": "Cahaya Ketiga Puluh Dua",
+  "sayfa": 357,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga Puluh Dua"
+ },
+ {
+  "baslik": "Cahaya Ketiga Puluh Tiga",
+  "sayfa": 357,
+  "seviye": 0,
+  "yol": "Cahaya Ketiga Puluh Tiga"
+ },
+ {
+  "baslik": "Munajat",
+  "sayfa": 358,
+  "seviye": 0,
+  "yol": "Munajat"
+ },
+ {
+  "baslik": "Daftar Isi",
+  "sayfa": 375,
+  "seviye": 0,
+  "yol": "Daftar Isi"
+ }
+]

@@ -1,0 +1,692 @@
+[
+ {
+  "baslik": "AL-MATSNAWI AN-NURI",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "AL-MATSNAWI AN-NURI"
+ },
+ {
+  "baslik": "Permohonan Maaf",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Permohonan Maaf"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 7,
+  "seviye": 0,
+  "yol": "Mukadimah"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "Mukadimah > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 7,
+  "seviye": 1,
+  "yol": "Mukadimah > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "Mukadimah > Poin Ketiga"
+ },
+ {
+  "baslik": "Poin Keempat",
+  "sayfa": 8,
+  "seviye": 1,
+  "yol": "Mukadimah > Poin Keempat"
+ },
+ {
+  "baslik": "Poin Kelima",
+  "sayfa": 9,
+  "seviye": 1,
+  "yol": "Mukadimah > Poin Kelima"
+ },
+ {
+  "baslik": "Kilatan-Kilatan",
+  "sayfa": 10,
+  "seviye": 0,
+  "yol": "Kilatan-Kilatan"
+ },
+ {
+  "baslik": "PERHATIAN",
+  "sayfa": 11,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > PERHATIAN"
+ },
+ {
+  "baslik": "CAHAYA PERTAMA",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA PERTAMA"
+ },
+ {
+  "baslik": "CAHAYA KEDUA",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KEDUA"
+ },
+ {
+  "baslik": "CAHAYA KETIGA",
+  "sayfa": 13,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KETIGA"
+ },
+ {
+  "baslik": "CAHAYA KEEMPAT",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KEEMPAT"
+ },
+ {
+  "baslik": "CAHAYA KELIMA",
+  "sayfa": 14,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KELIMA"
+ },
+ {
+  "baslik": "CAHAYA KEENAM",
+  "sayfa": 15,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KEENAM"
+ },
+ {
+  "baslik": "CAHAYA KETUJUH",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KETUJUH"
+ },
+ {
+  "baslik": "CAHAYA KEDELAPAN",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KEDELAPAN"
+ },
+ {
+  "baslik": "CAHAYA KESEMBILAN",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KESEMBILAN"
+ },
+ {
+  "baslik": "CAHAYA KESEPULUH",
+  "sayfa": 17,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KESEPULUH"
+ },
+ {
+  "baslik": "CAHAYA KESEBELAS",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KESEBELAS"
+ },
+ {
+  "baslik": "CAHAYA KEDUA BELAS",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KEDUA BELAS"
+ },
+ {
+  "baslik": "CAHAYA KETIGA BELAS",
+  "sayfa": 19,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KETIGA BELAS"
+ },
+ {
+  "baslik": "CAHAYA KEEMPAT BELAS",
+  "sayfa": 20,
+  "seviye": 1,
+  "yol": "Kilatan-Kilatan > CAHAYA KEEMPAT BELAS"
+ },
+ {
+  "baslik": "Percikan-Percikan",
+  "sayfa": 21,
+  "seviye": 0,
+  "yol": "Percikan-Percikan"
+ },
+ {
+  "baslik": "PERCIKAN PERTAMA",
+  "sayfa": 21,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN PERTAMA"
+ },
+ {
+  "baslik": "PERCIKAN KEDUA",
+  "sayfa": 22,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KEDUA"
+ },
+ {
+  "baslik": "PERCIKAN KETIGA",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KETIGA"
+ },
+ {
+  "baslik": "PERCIKAN KEEMPAT",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KEEMPAT"
+ },
+ {
+  "baslik": "PERCIKAN KELIMA",
+  "sayfa": 24,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KELIMA"
+ },
+ {
+  "baslik": "PERCIKAN KEENAM",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KEENAM"
+ },
+ {
+  "baslik": "PERCIKAN KETUJUH",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KETUJUH"
+ },
+ {
+  "baslik": "PERCIKAN KEDELAPAN",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KEDELAPAN"
+ },
+ {
+  "baslik": "PERCIKAN KESEMBILAN",
+  "sayfa": 26,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KESEMBILAN"
+ },
+ {
+  "baslik": "PERCIKAN KESEPULUH",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KESEPULUH"
+ },
+ {
+  "baslik": "PERCIKAN KESEBELAS",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KESEBELAS"
+ },
+ {
+  "baslik": "PERCIKAN KEDUA BELAS",
+  "sayfa": 29,
+  "seviye": 1,
+  "yol": "Percikan-Percikan > PERCIKAN KEDUA BELAS"
+ },
+ {
+  "baslik": "Lasiyyama",
+  "sayfa": 33,
+  "seviye": 0,
+  "yol": "Lasiyyama"
+ },
+ {
+  "baslik": "Tetesan",
+  "sayfa": 50,
+  "seviye": 0,
+  "yol": "Tetesan"
+ },
+ {
+  "baslik": "PENJELASAN MAKSUD",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Tetesan > PENJELASAN MAKSUD"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 51,
+  "seviye": 1,
+  "yol": "Tetesan > Mukadimah"
+ },
+ {
+  "baslik": "Tuturan Pertama",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Tetesan > Mukadimah > Tuturan Pertama"
+ },
+ {
+  "baslik": "Tuturan Kedua",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Tetesan > Mukadimah > Tuturan Kedua"
+ },
+ {
+  "baslik": "Tuturan Ketiga",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Tetesan > Mukadimah > Tuturan Ketiga"
+ },
+ {
+  "baslik": "Tuturan Keempat",
+  "sayfa": 52,
+  "seviye": 2,
+  "yol": "Tetesan > Mukadimah > Tuturan Keempat"
+ },
+ {
+  "baslik": "Bab Pertama",
+  "sayfa": 53,
+  "seviye": 1,
+  "yol": "Tetesan > Bab Pertama"
+ },
+ {
+  "baslik": "KATA SAMBUTAN",
+  "sayfa": 64,
+  "seviye": 1,
+  "yol": "Tetesan > KATA SAMBUTAN"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 65,
+  "seviye": 1,
+  "yol": "Tetesan > Penutup"
+ },
+ {
+  "baslik": "Penyakit Pertama",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Penyakit Pertama"
+ },
+ {
+  "baslik": "Penyakit Kedua",
+  "sayfa": 65,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Penyakit Kedua"
+ },
+ {
+  "baslik": "Penyakit Ketiga",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Penyakit Ketiga"
+ },
+ {
+  "baslik": "Penyakit Keempat",
+  "sayfa": 66,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Penyakit Keempat"
+ },
+ {
+  "baslik": "Hakikat Pertama",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Hakikat Pertama"
+ },
+ {
+  "baslik": "Hakikat Kedua",
+  "sayfa": 67,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Hakikat Kedua"
+ },
+ {
+  "baslik": "Hakikat Ketiga",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Hakikat Ketiga"
+ },
+ {
+  "baslik": "Hakikat Keempat",
+  "sayfa": 68,
+  "seviye": 2,
+  "yol": "Tetesan > Penutup > Hakikat Keempat"
+ },
+ {
+  "baslik": "Suplemen Tetesan",
+  "sayfa": 76,
+  "seviye": 0,
+  "yol": "Suplemen Tetesan"
+ },
+ {
+  "baslik": "Gelembung",
+  "sayfa": 84,
+  "seviye": 0,
+  "yol": "Gelembung"
+ },
+ {
+  "baslik": "Suplemen Gelembung",
+  "sayfa": 107,
+  "seviye": 0,
+  "yol": "Suplemen Gelembung"
+ },
+ {
+  "baslik": "Biji",
+  "sayfa": 116,
+  "seviye": 0,
+  "yol": "Biji"
+ },
+ {
+  "baslik": "Suplemen Biji",
+  "sayfa": 134,
+  "seviye": 0,
+  "yol": "Suplemen Biji"
+ },
+ {
+  "baslik": "Suplemen dari Suplemen",
+  "sayfa": 143,
+  "seviye": 0,
+  "yol": "Suplemen dari Suplemen"
+ },
+ {
+  "baslik": "Bunga",
+  "sayfa": 149,
+  "seviye": 0,
+  "yol": "Bunga"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 149,
+  "seviye": 1,
+  "yol": "Bunga > Mukadimah"
+ },
+ {
+  "baslik": "NOTA PERTAMA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Bunga > NOTA PERTAMA"
+ },
+ {
+  "baslik": "NOTA KEDUA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KEDUA"
+ },
+ {
+  "baslik": "NOTA KETIGA",
+  "sayfa": 150,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KETIGA"
+ },
+ {
+  "baslik": "NOTA KEEMPAT",
+  "sayfa": 151,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KEEMPAT"
+ },
+ {
+  "baslik": "NOTA KELIMA",
+  "sayfa": 151,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KELIMA"
+ },
+ {
+  "baslik": "NOTA KEENAM",
+  "sayfa": 158,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KEENAM"
+ },
+ {
+  "baslik": "NOTA KETUJUH",
+  "sayfa": 159,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KETUJUH"
+ },
+ {
+  "baslik": "NOTA KEDELAPAN",
+  "sayfa": 161,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KEDELAPAN"
+ },
+ {
+  "baslik": "NOTA KESEMBILAN",
+  "sayfa": 165,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KESEMBILAN"
+ },
+ {
+  "baslik": "NOTA KESEPULUH",
+  "sayfa": 166,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KESEPULUH"
+ },
+ {
+  "baslik": "NOTA KESEBELAS",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KESEBELAS"
+ },
+ {
+  "baslik": "NOTA KEDUA BELAS",
+  "sayfa": 168,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KEDUA BELAS"
+ },
+ {
+  "baslik": "NOTA KETIGA BELAS",
+  "sayfa": 170,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KETIGA BELAS"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 170,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KETIGA BELAS > Yang Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 171,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KETIGA BELAS > Masalah Kedua"
+ },
+ {
+  "baslik": "Masalah Ketiga",
+  "sayfa": 172,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KETIGA BELAS > Masalah Ketiga"
+ },
+ {
+  "baslik": "Masalah Keempat",
+  "sayfa": 173,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KETIGA BELAS > Masalah Keempat"
+ },
+ {
+  "baslik": "Masalah Kelima",
+  "sayfa": 175,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KETIGA BELAS > Masalah Kelima"
+ },
+ {
+  "baslik": "NOTA KEEMPAT BELAS",
+  "sayfa": 175,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KEEMPAT BELAS"
+ },
+ {
+  "baslik": "Rumuz Pertama",
+  "sayfa": 175,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KEEMPAT BELAS > Rumuz Pertama"
+ },
+ {
+  "baslik": "Rumuz Kedua",
+  "sayfa": 176,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KEEMPAT BELAS > Rumuz Kedua"
+ },
+ {
+  "baslik": "Rumuz Ketiga",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KEEMPAT BELAS > Rumuz Ketiga"
+ },
+ {
+  "baslik": "Rumuz Keempat",
+  "sayfa": 177,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KEEMPAT BELAS > Rumuz Keempat"
+ },
+ {
+  "baslik": "NOTA KELIMA BELAS",
+  "sayfa": 178,
+  "seviye": 1,
+  "yol": "Bunga > NOTA KELIMA BELAS"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 178,
+  "seviye": 2,
+  "yol": "Bunga > NOTA KELIMA BELAS > Masalah Pertama"
+ },
+ {
+  "baslik": "Zarah",
+  "sayfa": 180,
+  "seviye": 0,
+  "yol": "Zarah"
+ },
+ {
+  "baslik": "Embusan",
+  "sayfa": 192,
+  "seviye": 0,
+  "yol": "Embusan"
+ },
+ {
+  "baslik": "Risalah Kesepuluh",
+  "sayfa": 204,
+  "seviye": 0,
+  "yol": "Risalah Kesepuluh"
+ },
+ {
+  "baslik": "PERCIKAN KEEMPAT BELAS",
+  "sayfa": 230,
+  "seviye": 0,
+  "yol": "PERCIKAN KEEMPAT BELAS"
+ },
+ {
+  "baslik": "TETESAN PERTAMA",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN PERTAMA"
+ },
+ {
+  "baslik": "TETESAN KEDUA",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KEDUA"
+ },
+ {
+  "baslik": "TETESAN KETIGA",
+  "sayfa": 230,
+  "seviye": 1,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA"
+ },
+ {
+  "baslik": "Poin Pertama",
+  "sayfa": 230,
+  "seviye": 2,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA > Poin Pertama"
+ },
+ {
+  "baslik": "Poin Kedua",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA > Poin Kedua"
+ },
+ {
+  "baslik": "Poin Ketiga",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA > Poin Ketiga"
+ },
+ {
+  "baslik": "Poin Keempat",
+  "sayfa": 231,
+  "seviye": 2,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA > Poin Keempat"
+ },
+ {
+  "baslik": "Poin Kelima",
+  "sayfa": 232,
+  "seviye": 2,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA > Poin Kelima"
+ },
+ {
+  "baslik": "Poin Keenam",
+  "sayfa": 232,
+  "seviye": 2,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KETIGA > Poin Keenam"
+ },
+ {
+  "baslik": "TETESAN KEEMPAT",
+  "sayfa": 232,
+  "seviye": 1,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KEEMPAT"
+ },
+ {
+  "baslik": "TETESAN KEENAM",
+  "sayfa": 234,
+  "seviye": 1,
+  "yol": "PERCIKAN KEEMPAT BELAS > TETESAN KEENAM"
+ },
+ {
+  "baslik": "Nyala",
+  "sayfa": 236,
+  "seviye": 0,
+  "yol": "Nyala"
+ },
+ {
+  "baslik": "Suplemen Nyala",
+  "sayfa": 243,
+  "seviye": 0,
+  "yol": "Suplemen Nyala"
+ },
+ {
+  "baslik": "Poin",
+  "sayfa": 245,
+  "seviye": 0,
+  "yol": "Poin"
+ },
+ {
+  "baslik": "PENJELASAN MAKSUD",
+  "sayfa": 245,
+  "seviye": 1,
+  "yol": "Poin > PENJELASAN MAKSUD"
+ },
+ {
+  "baslik": "Burhan Pertama",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Poin > Burhan Pertama"
+ },
+ {
+  "baslik": "Burhan Kedua",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Poin > Burhan Kedua"
+ },
+ {
+  "baslik": "Burhan Ketiga",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Poin > Burhan Ketiga"
+ },
+ {
+  "baslik": "Burhan Keempat",
+  "sayfa": 246,
+  "seviye": 1,
+  "yol": "Poin > Burhan Keempat"
+ },
+ {
+  "baslik": "PENERANGAN",
+  "sayfa": 257,
+  "seviye": 0,
+  "yol": "PENERANGAN"
+ },
+ {
+  "baslik": "TENTANG ISI KANDUNGAN",
+  "sayfa": 259,
+  "seviye": 0,
+  "yol": "TENTANG ISI KANDUNGAN"
+ },
+ {
+  "baslik": "Daftar Isi",
+  "sayfa": 260,
+  "seviye": 0,
+  "yol": "Daftar Isi"
+ }
+]

@@ -1,0 +1,374 @@
+[
+ {
+  "baslik": "AL-MUHAKAMAT",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "AL-MUHAKAMAT"
+ },
+ {
+  "baslik": "Muhakamat Badiuzzaman",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Muhakamat Badiuzzaman"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "Mukadimah"
+ },
+ {
+  "baslik": "Artikel Pertama",
+  "sayfa": 12,
+  "seviye": 0,
+  "yol": "Artikel Pertama"
+ },
+ {
+  "baslik": "Mukadimah Pertama",
+  "sayfa": 12,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Pertama"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Artikel Pertama > Mukadimah Pertama > Yang Pertama"
+ },
+ {
+  "baslik": "Yang kedua",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Artikel Pertama > Mukadimah Pertama > Yang kedua"
+ },
+ {
+  "baslik": "Yang ketiga",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Artikel Pertama > Mukadimah Pertama > Yang ketiga"
+ },
+ {
+  "baslik": "Yang keempat",
+  "sayfa": 14,
+  "seviye": 2,
+  "yol": "Artikel Pertama > Mukadimah Pertama > Yang keempat"
+ },
+ {
+  "baslik": "Mukadimah Kedua",
+  "sayfa": 16,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kedua"
+ },
+ {
+  "baslik": "Mukadimah Ketiga",
+  "sayfa": 18,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Ketiga"
+ },
+ {
+  "baslik": "Mukadimah Keempat",
+  "sayfa": 23,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Keempat"
+ },
+ {
+  "baslik": "Mukadimah Kelima",
+  "sayfa": 25,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kelima"
+ },
+ {
+  "baslik": "Mukadimah Keenam",
+  "sayfa": 28,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Keenam"
+ },
+ {
+  "baslik": "Mukadimah Ketujuh",
+  "sayfa": 31,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Ketujuh"
+ },
+ {
+  "baslik": "Mukadimah Kedelapan",
+  "sayfa": 35,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kedelapan"
+ },
+ {
+  "baslik": "Mukadimah Kesembilan",
+  "sayfa": 40,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kesembilan"
+ },
+ {
+  "baslik": "Mukadimah Kesepuluh",
+  "sayfa": 44,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kesepuluh"
+ },
+ {
+  "baslik": "Mukadimah Kesebelas",
+  "sayfa": 47,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kesebelas"
+ },
+ {
+  "baslik": "Mukadimah Kedua Belas",
+  "sayfa": 49,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Mukadimah Kedua Belas"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 56,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 59,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Kedua"
+ },
+ {
+  "baslik": "Masalah Ketiga",
+  "sayfa": 63,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Ketiga"
+ },
+ {
+  "baslik": "Masalah Keempat",
+  "sayfa": 66,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Keempat"
+ },
+ {
+  "baslik": "Masalah Kelima",
+  "sayfa": 70,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Kelima"
+ },
+ {
+  "baslik": "Masalah Keenam",
+  "sayfa": 72,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Keenam"
+ },
+ {
+  "baslik": "Masalah Ketujuh",
+  "sayfa": 74,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Ketujuh"
+ },
+ {
+  "baslik": "Masalah Kedelapan",
+  "sayfa": 75,
+  "seviye": 1,
+  "yol": "Artikel Pertama > Masalah Kedelapan"
+ },
+ {
+  "baslik": "Artikel Kedua",
+  "sayfa": 86,
+  "seviye": 0,
+  "yol": "Artikel Kedua"
+ },
+ {
+  "baslik": "Masalah Pertama",
+  "sayfa": 86,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Pertama"
+ },
+ {
+  "baslik": "Masalah Kedua",
+  "sayfa": 89,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kedua"
+ },
+ {
+  "baslik": "Masalah Ketiga",
+  "sayfa": 90,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Ketiga"
+ },
+ {
+  "baslik": "Masalah Keempat",
+  "sayfa": 93,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Keempat"
+ },
+ {
+  "baslik": "Masalah Kelima",
+  "sayfa": 94,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kelima"
+ },
+ {
+  "baslik": "Masalah Keenam",
+  "sayfa": 97,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Keenam"
+ },
+ {
+  "baslik": "Masalah Ketujuh",
+  "sayfa": 102,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Ketujuh"
+ },
+ {
+  "baslik": "Masalah Kedelapan",
+  "sayfa": 103,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kedelapan"
+ },
+ {
+  "baslik": "Masalah Kesembilan",
+  "sayfa": 104,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kesembilan"
+ },
+ {
+  "baslik": "Masalah Kesepuluh",
+  "sayfa": 107,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kesepuluh"
+ },
+ {
+  "baslik": "Masalah Kesebelas",
+  "sayfa": 108,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kesebelas"
+ },
+ {
+  "baslik": "Masalah Kedua Belas",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "Artikel Kedua > Masalah Kedua Belas"
+ },
+ {
+  "baslik": "Artikel Ketiga",
+  "sayfa": 115,
+  "seviye": 0,
+  "yol": "Artikel Ketiga"
+ },
+ {
+  "baslik": "Isyarat",
+  "sayfa": 116,
+  "seviye": 1,
+  "yol": "Artikel Ketiga > Isyarat"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "Artikel Ketiga > Mukadimah"
+ },
+ {
+  "baslik": "Tujuan Pertama",
+  "sayfa": 117,
+  "seviye": 1,
+  "yol": "Artikel Ketiga > Tujuan Pertama"
+ },
+ {
+  "baslik": "Isyarat",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Pertama > Isyarat"
+ },
+ {
+  "baslik": "Perhatian",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Pertama > Perhatian"
+ },
+ {
+  "baslik": "Waham dan Perhatian",
+  "sayfa": 123,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Pertama > Waham dan Perhatian"
+ },
+ {
+  "baslik": "Waham dan Perhatian",
+  "sayfa": 126,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Pertama > Waham dan Perhatian"
+ },
+ {
+  "baslik": "Waham dan Perhatian",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Pertama > Waham dan Perhatian"
+ },
+ {
+  "baslik": "Tujuan Kedua",
+  "sayfa": 135,
+  "seviye": 1,
+  "yol": "Artikel Ketiga > Tujuan Kedua"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 135,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Mukadimah"
+ },
+ {
+  "baslik": "Isyarat",
+  "sayfa": 137,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Isyarat"
+ },
+ {
+  "baslik": "Isyarat dan Bimbingan",
+  "sayfa": 143,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Isyarat dan Bimbingan"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 144,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Mukadimah"
+ },
+ {
+  "baslik": "Jalan Pertama",
+  "sayfa": 145,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Jalan Pertama"
+ },
+ {
+  "baslik": "Jalan Kedua",
+  "sayfa": 148,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Jalan Kedua"
+ },
+ {
+  "baslik": "Jalan Ketiga",
+  "sayfa": 150,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Jalan Ketiga"
+ },
+ {
+  "baslik": "Penutup",
+  "sayfa": 158,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Penutup"
+ },
+ {
+  "baslik": "Jalan Kelima",
+  "sayfa": 164,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Jalan Kelima"
+ },
+ {
+  "baslik": "Perhatian",
+  "sayfa": 165,
+  "seviye": 2,
+  "yol": "Artikel Ketiga > Tujuan Kedua > Perhatian"
+ },
+ {
+  "baslik": "Tujuan Ketiga",
+  "sayfa": 167,
+  "seviye": 1,
+  "yol": "Artikel Ketiga > Tujuan Ketiga"
+ }
+]

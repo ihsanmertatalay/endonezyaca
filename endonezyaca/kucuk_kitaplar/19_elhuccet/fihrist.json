@@ -1,0 +1,374 @@
+[
+ {
+  "baslik": "AL-HUJJAH AZ-ZAHRA",
+  "sayfa": 4,
+  "seviye": 0,
+  "yol": "AL-HUJJAH AZ-ZAHRA"
+ },
+ {
+  "baslik": "Terdiri atas Dua Makam",
+  "sayfa": 5,
+  "seviye": 0,
+  "yol": "Terdiri atas Dua Makam"
+ },
+ {
+  "baslik": "Makam Pertama",
+  "sayfa": 6,
+  "seviye": 0,
+  "yol": "Makam Pertama"
+ },
+ {
+  "baslik": "Terdiri atas Tiga Bagian",
+  "sayfa": 6,
+  "seviye": 1,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian"
+ },
+ {
+  "baslik": "Kata Pertama",
+  "sayfa": 8,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Pertama"
+ },
+ {
+  "baslik": "Kata Kedua",
+  "sayfa": 9,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Kedua"
+ },
+ {
+  "baslik": "Kata Ketiga",
+  "sayfa": 10,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Ketiga"
+ },
+ {
+  "baslik": "Kata Keempat",
+  "sayfa": 11,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Keempat"
+ },
+ {
+  "baslik": "Kata Kelima",
+  "sayfa": 12,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Kelima"
+ },
+ {
+  "baslik": "Kata Keenam",
+  "sayfa": 13,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Keenam"
+ },
+ {
+  "baslik": "Kata Ketujuh",
+  "sayfa": 14,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Ketujuh"
+ },
+ {
+  "baslik": "Kata Kedelapan",
+  "sayfa": 16,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Kedelapan"
+ },
+ {
+  "baslik": "Kata Kesembilan",
+  "sayfa": 17,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Kesembilan"
+ },
+ {
+  "baslik": "Kata Kesepuluh",
+  "sayfa": 20,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Kesepuluh"
+ },
+ {
+  "baslik": "Kata Kesebelas",
+  "sayfa": 23,
+  "seviye": 2,
+  "yol": "Makam Pertama > Terdiri atas Tiga Bagian > Kata Kesebelas"
+ },
+ {
+  "baslik": "Sebuah Ringkasan Singkat Al-Fatihah yang Mulia",
+  "sayfa": 27,
+  "seviye": 1,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia"
+ },
+ {
+  "baslik": "Kata Pertama",
+  "sayfa": 28,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Pertama"
+ },
+ {
+  "baslik": "Kata Kedua",
+  "sayfa": 29,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Kedua"
+ },
+ {
+  "baslik": "Kata Ketiga",
+  "sayfa": 30,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Ketiga"
+ },
+ {
+  "baslik": "Kata Keempat",
+  "sayfa": 33,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Keempat"
+ },
+ {
+  "baslik": "Kata Kelima",
+  "sayfa": 35,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Kelima"
+ },
+ {
+  "baslik": "Kata Keenam",
+  "sayfa": 42,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Keenam"
+ },
+ {
+  "baslik": "Kata Ketujuh",
+  "sayfa": 44,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Ketujuh"
+ },
+ {
+  "baslik": "Kata Kedelapan",
+  "sayfa": 45,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Kedelapan"
+ },
+ {
+  "baslik": "Kata Kesembilan",
+  "sayfa": 48,
+  "seviye": 2,
+  "yol": "Makam Pertama > Sebuah Ringkasan Singkat Al-Fatihah yang Mulia > Kata Kesembilan"
+ },
+ {
+  "baslik": "Mukadimah",
+  "sayfa": 50,
+  "seviye": 1,
+  "yol": "Makam Pertama > Mukadimah"
+ },
+ {
+  "baslik": "Isyarat Pertama",
+  "sayfa": 51,
+  "seviye": 2,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Pertama"
+ },
+ {
+  "baslik": "Isyarat Kedua",
+  "sayfa": 53,
+  "seviye": 2,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua"
+ },
+ {
+  "baslik": "Yang Pertama",
+  "sayfa": 54,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Yang Pertama"
+ },
+ {
+  "baslik": "Kesaksian Kedua",
+  "sayfa": 56,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Kedua"
+ },
+ {
+  "baslik": "Kesaksian Universal Ketiga",
+  "sayfa": 57,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Universal Ketiga"
+ },
+ {
+  "baslik": "Kesaksian Keempat",
+  "sayfa": 59,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Keempat"
+ },
+ {
+  "baslik": "Kesaksian Universal Kelima, Keenam, Ketujuh, dan Kedelapan",
+  "sayfa": 60,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Universal Kelima, Keenam, Ketujuh, dan Kedelapan"
+ },
+ {
+  "baslik": "Yang mengisyaratkan Kesaksian Kesembilan, Kesepuluh, Kesebelas, dan Kedua Belas ialah",
+  "sayfa": 63,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Yang mengisyaratkan Kesaksian Kesembilan, Kesepuluh, Kesebelas, dan Kedua Belas ialah"
+ },
+ {
+  "baslik": "Kesaksian Ketiga Belas",
+  "sayfa": 66,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Ketiga Belas"
+ },
+ {
+  "baslik": "Kesaksian Keempat Belas",
+  "sayfa": 69,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Keempat Belas"
+ },
+ {
+  "baslik": "Kesaksian Kelima Belas",
+  "sayfa": 71,
+  "seviye": 3,
+  "yol": "Makam Pertama > Mukadimah > Isyarat Kedua > Kesaksian Kelima Belas"
+ },
+ {
+  "baslik": "Makam Kedua dari Al-Hujjah az-Zahra",
+  "sayfa": 77,
+  "seviye": 0,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra"
+ },
+ {
+  "baslik": "Pengembaraan khayal dalam Surah An-Nur@Ayat yang pertama, yaitu Ayat Nur",
+  "sayfa": 77,
+  "seviye": 1,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pengembaraan khayal dalam Surah An-Nur@Ayat yang pertama, yaitu Ayat Nur"
+ },
+ {
+  "baslik": "Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu",
+  "sayfa": 85,
+  "seviye": 1,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu"
+ },
+ {
+  "baslik": "Makna bagian berbahasa Arab yang menunjukkan ilmu yang meliputi@Sekarang kami akan mengisyaratkan",
+  "sayfa": 97,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Makna bagian berbahasa Arab yang menunjukkan ilmu yang meliputi@Sekarang kami akan mengisyaratkan"
+ },
+ {
+  "baslik": "Dalil ke-1@Yang Pertama dari Lima Belas Dalil",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-1@Yang Pertama dari Lima Belas Dalil"
+ },
+ {
+  "baslik": "Dalil ke-2@Dalil Kedua",
+  "sayfa": 98,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-2@Dalil Kedua"
+ },
+ {
+  "baslik": "Dalil ke-3@Dalil Ketiga",
+  "sayfa": 99,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-3@Dalil Ketiga"
+ },
+ {
+  "baslik": "Dalil ke-4@Dalil Keempat",
+  "sayfa": 100,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-4@Dalil Keempat"
+ },
+ {
+  "baslik": "Dalil ke-5 dan ke-6@Dalil Kelima dan Keenam",
+  "sayfa": 102,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-5 dan ke-6@Dalil Kelima dan Keenam"
+ },
+ {
+  "baslik": "Dalil ke-7 dan ke-8@Dalil Ketujuh dan Kedelapan",
+  "sayfa": 103,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-7 dan ke-8@Dalil Ketujuh dan Kedelapan"
+ },
+ {
+  "baslik": "Dalil ke-9 dan ke-10@Dalil Kesembilan dan Kesepuluh",
+  "sayfa": 105,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-9 dan ke-10@Dalil Kesembilan dan Kesepuluh"
+ },
+ {
+  "baslik": "Dalil ke-11@Lima dalil dan hujah universal",
+  "sayfa": 106,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Ilmu@Nah, hal-hal lain yang disaksikan pengembara itu > Dalil ke-11@Lima dalil dan hujah universal"
+ },
+ {
+  "baslik": "Pembahasan Kehendak@Sekarang kita memulai masalah",
+  "sayfa": 109,
+  "seviye": 1,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kehendak@Sekarang kita memulai masalah"
+ },
+ {
+  "baslik": "Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan",
+  "sayfa": 113,
+  "seviye": 1,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan"
+ },
+ {
+  "baslik": "Anak Tangga ke-1@Nah, petikan berbahasa Arab tersebut",
+  "sayfa": 116,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-1@Nah, petikan berbahasa Arab tersebut"
+ },
+ {
+  "baslik": "Anak Tangga ke-2@Anak Tangga Kedua",
+  "sayfa": 118,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-2@Anak Tangga Kedua"
+ },
+ {
+  "baslik": "Anak Tangga ke-3@Anak Tangga Ketiga",
+  "sayfa": 122,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-3@Anak Tangga Ketiga"
+ },
+ {
+  "baslik": "Anak Tangga ke-4 dan ke-5@Anak Tangga Keempat dan Kelima",
+  "sayfa": 127,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-4 dan ke-5@Anak Tangga Keempat dan Kelima"
+ },
+ {
+  "baslik": "Anak Tangga ke-6@Anak Tangga Keenam",
+  "sayfa": 128,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-6@Anak Tangga Keenam"
+ },
+ {
+  "baslik": "Anak Tangga ke-7@Anak Tangga Ketujuh",
+  "sayfa": 129,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-7@Anak Tangga Ketujuh"
+ },
+ {
+  "baslik": "Anak Tangga ke-8@Anak Tangga Kedelapan",
+  "sayfa": 131,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-8@Anak Tangga Kedelapan"
+ },
+ {
+  "baslik": "Anak Tangga ke-9@Anak Tangga Kesembilan",
+  "sayfa": 133,
+  "seviye": 2,
+  "yol": "Makam Kedua dari Al-Hujjah az-Zahra > Pembahasan Kekuasaan@Petikan berbahasa Arab tentang kekuasaan > Anak Tangga ke-9@Anak Tangga Kesembilan"
+ },
+ {
+  "baslik": "Sebuah kata sambutan tentang apakah Risalah Nur itu dan bagaimanakah esensi Risalah Nur dan Penerjemahnya di hadapan hakikat-hakikat",
+  "sayfa": 137,
+  "seviye": 0,
+  "yol": "Sebuah kata sambutan tentang apakah Risalah Nur itu dan bagaimanakah esensi Risalah Nur dan Penerjemahnya di hadapan hakikat-hakikat"
+ },
+ {
+  "baslik": "Adapun Risalah Nur dan Penerjemahnya",
+  "sayfa": 139,
+  "seviye": 0,
+  "yol": "Adapun Risalah Nur dan Penerjemahnya"
+ },
+ {
+  "baslik": "Mukadimah terjemahan pelajaran berbahasa Arab yang bernama Khotbah Syam.",
+  "sayfa": 146,
+  "seviye": 0,
+  "yol": "Mukadimah terjemahan pelajaran berbahasa Arab yang bernama Khotbah Syam."
+ }
+]
