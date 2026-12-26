@@ -1,7 +1,7 @@
 export const meta = {
   name: 'terim-birligi',
   description: 'Redaktörlerin işaretlediği parçalar arası tutarsızlıkları Türkçesiyle karşılaştırıp düzeltme listesi çıkarır, ikinci ajan denetler',
-  phases: [{ title: 'Öneri', detail: 'grup başına bir ajan', model: 'opus' }, { title: 'Denetim', detail: 'bağımsız denetçi', model: 'opus' }],
+  phases: [{ title: 'Öneri', detail: 'grup başına bir ajan' }, { title: 'Denetim', detail: 'bağımsız denetçi' }],
 }
 const S = { type: 'object', required: ['duzeltmeler', 'not'], properties: {
   duzeltmeler: { type: 'array', items: { type: 'object', required: ['birim', 'eski', 'yeni', 'sebep'], properties: {
@@ -22,7 +22,7 @@ KURALLAR:
 - Geçici dosya gerekiyorsa yalnız kendi klasörünü kullan: /tmp/birlik_`
 const adlar = args.adlar
 const r = await pipeline(adlar,
-  a => agent(`${ORTAK}${a}/\n\nGÖREV LİSTESİ: ${K}/birlik/${a}.txt dosyasını oku ve bütün maddelerini tek tek yap.`, { label: `öneri:${a}`, phase: 'Öneri', schema: S, model: 'opus', effort: 'xhigh' }),
-  (o, a) => o && agent(`${ORTAK}${a}_d/\n\nSen bağımsız denetçisin. Görev listesi: ${K}/birlik/${a}.txt. Başka bir uzman aşağıdaki düzeltmeleri önerdi. Her birini aslıyla ve bütün birimle birlikte oku: mana, dil, terim, "eski"nin birebir ve tek geçişi, işaretler. Yanlış, gereksiz ya da ekleme yapan öneriyi çıkar, kusurluyu düzelt, listede atlanan maddeyi tamamla. SONUÇ olarak uygulanacak TAM ve son listeyi döndür (değiştirmediklerin dahil).\n\nÖNERİLER:\n${JSON.stringify(o.duzeltmeler)}\n\nNOT: ${o.not}`, { label: `denetim:${a}`, phase: 'Denetim', schema: S, model: 'opus', effort: 'xhigh' })
+  a => agent(`${ORTAK}${a}/\n\nGÖREV LİSTESİ: ${K}/birlik/${a}.txt dosyasını oku ve bütün maddelerini tek tek yap.`, { label: `öneri:${a}`, phase: 'Öneri', schema: S, effort: 'xhigh' }),
+  (o, a) => o && agent(`${ORTAK}${a}_d/\n\nSen bağımsız denetçisin. Görev listesi: ${K}/birlik/${a}.txt. Başka bir uzman aşağıdaki düzeltmeleri önerdi. Her birini aslıyla ve bütün birimle birlikte oku: mana, dil, terim, "eski"nin birebir ve tek geçişi, işaretler. Yanlış, gereksiz ya da ekleme yapan öneriyi çıkar, kusurluyu düzelt, listede atlanan maddeyi tamamla. SONUÇ olarak uygulanacak TAM ve son listeyi döndür (değiştirmediklerin dahil).\n\nÖNERİLER:\n${JSON.stringify(o.duzeltmeler)}\n\nNOT: ${o.not}`, { label: `denetim:${a}`, phase: 'Denetim', schema: S, effort: 'xhigh' })
     .then(d => ({ ad: a, oneri: o.duzeltmeler.length, ...(d || { duzeltmeler: [], not: 'DENETİM YOK' }) })))
 return r.map((x, i) => x || { ad: adlar[i], eksik: true })

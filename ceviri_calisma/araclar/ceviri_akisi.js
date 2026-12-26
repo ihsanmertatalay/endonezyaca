@@ -7,7 +7,7 @@ export const meta = {
   ],
 }
 const D = '/home/user/endonezyaca/ceviri_calisma'
-const OPT = { model: 'opus', effort: 'xhigh' }
+const OPT = { effort: 'xhigh' }
 const list = args.adlar || Array.from({ length: args.son - args.bas + 1 }, (_, i) => `${args.onek}_${String(args.bas + i).padStart(3, '0')}`).filter(n => !(args.haric || []).includes(n))
 const SCH = {
   type: 'object', required: ['durum', 'not'],
