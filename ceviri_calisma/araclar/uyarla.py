@@ -3,10 +3,17 @@ from parca import *
 from birlestir import yukle
 from difflib import SequenceMatcher
 def main():
-    T,M=yukle(); NO={k['kod']:'%02d'%k['sira'] for k in kitaplar()}; r=[]
+    T,M=yukle(); H=set()
+    from denetlenen import bitenler
+    from denetle import oku
+    for a in bitenler():
+        if os.path.exists(P+'/'+a+'.id.txt'): H|={int(k) for k in oku(P+'/'+a+'.id.txt')[0] if k.isdigit()}
+    NO={k['kod']:'%02d'%k['sira'] for k in kitaplar()}; r=[]
+    import glob
+    VAR={int(m) for f in glob.glob(P+'/*_u[0-9][0-9].tr.txt') for m in re.findall(r'^@@(\d+)$',open(f).read(),re.M)}
     for b in sys.argv[1:]:
-        L=[u for u in U if u['kitap']==b and not yeni_mi(u) and u['id'] not in T]
-        haz=[u for u in L if all(x in T for x in u['refs'])]
+        L=[u for u in U if u['kitap']==b and not yeni_mi(u) and u['id'] not in T and u['id'] not in VAR]
+        haz=[u for u in L if all(x in T and x in H for x in u['refs'])]
         if len(haz)<len(L): print(b,'kaynağı hazır olmayan',len(L)-len(haz),file=sys.stderr)
         ch=[];cur=[];sz=0
         for u in haz:

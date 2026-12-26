@@ -1,0 +1,129 @@
+# PARÇA 11_barla_u01 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "devayi" → "deryayi"
+@@20136
+Sözlerinizin (yani Risalelerinizin) her biri birer derya-yı azîmdir. Sözlerinizden pek çok feyz alıyorum. O kadar ki, okudukça tekrar etmeyi istiyorum. Ve tekrarında duyduğum İlahî bir zevki tarif edemeyeceğim. Bugün Sözlerinizden değil hepsini, bir tanesini alan insaf ile okursa, hakkı teslime ve münkir ise gittiği yolu terke, fâsık ise tövbeye mecbur olacağına kat'iyyen ümidvarım.
+# FARK (önceki metin → bu metin): "kiymetdar" → "kiymetdari" ; "" → "olmasi"
+@@20225
+Senin hararetli mektubunun gösterdiği intibah-ı ruhî şâyan-ı tebriktir. Biliniz ki mevcudat içinde en kıymetdar, hayattır. Ve vazifeler içinde en kıymetdar, hayata hizmettir. Ve hidemat-ı hayatiye içinde en kıymetdarı, hayat-ı fâniyenin hayat-ı bâkiyeye inkılab etmesi için sa'y etmektir. Şu hayatın bütün kıymeti ve ehemmiyeti ise hayat-ı bâkiyeye çekirdek ve mebde ve menşe olması cihetindedir. Yoksa hayat-ı ebediyeyi zehirleyecek ve bozacak bir tarzda şu hayat-ı fâniyeye hasr-ı nazar etmek; âni bir şimşeği, sermedî bir güneşe tercih etmek gibi bir divaneliktir.
+# FARK (önceki metin → bu metin): "olacagi" → "oldugu" ; "" → "ziyade" ; "ve" → "eder" ; "bilirsin ki omur kisadir luzumlu isler pek coktur acaba benim gibi sen dahi kafani teftis etsen malumatin icinde ne kadar luzumsuz faidesiz ehemmiyetsiz odun yiginlari gibi camid seyleri bulursun cunki ben teftis ettim cok luzumsuz seyleri buldum iste o fenni malumati o felsefi maarifi faideli nurlu ruhlu yapmak caresini aramak lazimdir sen dahi cenabi haktan bir intibah iste ki senin fikrini haki" → ""
+@@20226
+Hakikat nazarında herkesten ziyade hasta olan, maddî ve gafil doktorlardır. Eğer eczahane-i kudsiye-i Kur'aniyeden tiryak-misal imanî ilâçları alabilseler, hem kendi hastalıklarını, hem beşeriyetin yaralarını tedavi ederler, inşâallah. Senin şu intibahın senin yarana bir merhem olduğu gibi, seni dahi doktorların marazına bir ilâç yapar. Hem bilirsin, me'yus ve ümidsiz bir hastaya manevî bir teselli, bazan bin ilâçtan daha ziyade nâfi'dir. Halbuki tabiat bataklığında boğulmuş bir tabib, o bîçare marîzin elîm ye'sine bir zulmet daha katar. İnşâallah bu intibahın seni öyle bîçarelere medar-ı teselli eder, nurlu bir tabib yapar.
+# FARK (önceki metin → bu metin): "hem bilirsin meyus ve umidsiz bir hastaya manevi bir teselli bazan bin ilactan daha nafidir halbuki tabiat batakliginda bogulmus bir tabib o bicare marizin elim yesine bir zulmet daha katar insaallah bu intibahin seni oyle bicarelere medari teselli ve nurlu bir tabib yapar" → "" ; "" → "ta" ; "fenniye" → "fenniyen"
+@@20227
+Bilirsin ki; ömür kısadır, lüzumlu işler pek çoktur. Acaba benim gibi sen dahi kafanı teftiş etsen, malûmatın içinde ne kadar lüzumsuz, ⟦c1⟧faidesiz, ehemmiyetsiz, odun yığınları gibi camid şeyleri bulursun. Çünki ben teftiş ettim, çok lüzumsuz şeyleri buldum. İşte o fennî malûmatı, o felsefî maarifi; faideli, nurlu, ruhlu yapmak çaresini aramak lâzımdır. Sen dahi Cenab-ı Hak'tan bir intibah iste ki, senin fikrini Hakîm-i Zülcelal'in hesabına çevirsin, tâ o odunlara bir ateş verip nurlandırsın. Lüzumsuz maarif-i fenniyen, kıymetdar maarif-i İlahiye hükmüne geçsin.
+# FARK (önceki metin → bu metin): "onlarla" → "onlar ile" ; "vermesem de" → "yazmasam da" ; "cevap" → ""
+@@20228
+Zeki dostum! Kalb çok arzu ederdi; ehl-i fenden envâr-ı imaniyeye ve esrar-ı Kur'aniyeye iştiyak derecesinde ihtiyacını hissetmek cihetinde Hulusi Bey'e benzeyecek adamlar ileri atılsın. Hem madem Sözler senin vicdanınla konuşabilirler. Her bir Söz'ü, şahsımdan değil belki Kur'an'ın dellâlından sana bir mektubdur ve eczahane-i kudsiye-i Kur'aniyeden birer reçetedir farzet. Gaybubet içinde hazırane bir musahabe dairesini onlar ile aç. Hem arzu ettiğin vakit bana mektub yaz. Ben cevab yazmasam da gücenme. Çünki eskiden beri mektubları pek az yazarım. Hattâ üç senedir kardeşimin çok mektublarına karşı bir tek yazdım.
+# FARK (önceki metin → bu metin): "dustur" → "dusturu" ; "" → "ki"
+@@20603
+Uhuvvet için bir düsturu beyan edeceğim ki; o düsturu cidden nazara almalısınız. Hayat, vahdet ve ittihadın neticesidir. İmtizackârane ittihad gittiği vakit, manevî hayat da gider.
+# FARK (önceki metin → bu metin): "yazilsa" → "ictima etse" ; "etseler" → "etse"
+@@20604
+⟦A1: وَ لَا تَنَازَعُوا فَتَفْشَلُوا وَ تَذْهَبَ ر۪يحُكُمْ [Meali: "İhtilâfa düşmeyin; sonra cesaretiniz kırılır, kuvvetiniz de elden gider." Enfâl Sûresi, 8:46.]⟧
+işaret ettiği gibi, tesanüd bozulsa cemaatın tadı kaçar. Bilirsiniz ki; üç elif ayrı ayrı yazılsa kıymeti üçtür. Tesanüd-ü adedî ile içtima etse, yüzonbir kıymetinde olduğu gibi.. sizin gibi üç-dört hâdim-i hak, ayrı ayrı ve taksim-ül a'mal olmamak cihetiyle hareket etse, kuvvetleri üç-dört adam kadardır. Eğer hakikî bir uhuvvetle, birbirinin faziletleriyle iftihar edecek bir tesanüdle, birbirinin aynı olmak derecede bir tefani sırrıyla hareket etseler; o dört adam, dörtyüz adam kuvvetinin kıymetindedirler.
+# FARK (önceki metin → bu metin): "bilmedigimiz" → "bilmedigim"
+@@20678
+Biliniz, kardeşlerim ve ders arkadaşlarım! Benim hatamı gördüğünüz vakit serbestçe bana söyleseniz mesrur olacağım. Hattâ başıma vursanız, Allah razı olsun diyeceğim. Hakk'ın hatırını muhafaza için, başka hatırlara bakılmaz. Nefs-i emmarenin enaniyeti hesabına, Hakk'ın hatırı olan bilmediğim bir hakikatı müdafaa değil, alerre'si vel'ayn kabul ederim.
+# FARK (önceki metin → bu metin): "kerametim" → "keramatim"
+@@20681
+Kardeşlerim; bu zamanda dalalet ve gaflete karşı pek çok manevî kuvvete muhtacız. Maatteessüf ben şahsım itibariyle çok zaîf ve müflisim. Hârika keramatım yok ki, bu hakaiki onunla isbat edeyim ve kudsî bir himmetim yok ki, onunla kulûbü celbedeyim. Ulvî bir dehâm yok ki, onunla ukûlü teshir edeyim. Belki Kur'an-ı Hakîm'in dergâhında, bir dilenci hâdim hükmündeyim. Bu muannid ehl-i dalaletin inadını kırmak ve insafa getirmek için, Kur'an-ı Hakîm'in esrarından bazan istimdad ederim. Keramat-ı Kur'aniye olarak, tevafukatta bir ikram-ı İlahî hissettim, iki elimle sarıldım.
+# FARK (önceki metin → bu metin): "nur" → "nurun" ; "" → "guzel"
+@@20723
+(Risale-i Nur'un tesvidinde çok hizmeti sebkat eden temiz kalbli, ihlaslı, güzel bir hâfız, müdakkik bir hoca olan Hâfız Hâlid'in bir fıkrasıdır.)
+# FARK (önceki metin → bu metin): "adi" → "ismi" ; "mehmed" → "muhammed" ; "ve" → ""
+@@20724
+Üstadım -kendisi- Nur ism-i celiline mazhardır. Bu ism-i şerif, kendileri hakkında bir ism-i a'zamdır. Kendi karyesinin ismi Nurs, vâlidesinin ismi Nuriye, Kadirî üstadının ismi Nureddin, Nakşî üstadının ismi Seyyid Nur Muhammed, Kur'an üstadlarından Hâfız Nuri, hizmet-i Kur'aniyede hususî imamı Zinnureyn; fikrini, kalbini tenvir eden âyet-i Nur olması ve müşkil mesailini izaha vasıta olan nur temsilâtı gayet kıymetdardır. Resailin mecmuuna Risale-i Nur tesmiyesi, Nur ismi onun hakkında ism-i a'zam olduğunu teyid etmektedir.
+# FARK (önceki metin → bu metin): "ait" → "dair" ; "coklari" → "coklarin" ; "kurtarmis" → "kurtarmislar"
+@@20725
+Risale-i Nur adlı hârika te'lifatının bir kısmı Arabî olmakla beraber, Risale-i Nur eczaları şimdiye kadar yüz ondokuza baliğ olmuştur. Her bir risale, kendi mevzuunda hârikadır. Gayet yüksek olmakla beraber, Onuncu Söz ismiyle iştihar eden haşre dair olan risalesi pek hârikadır, câmi'dir. Ülemaca sırf naklî olan haşri ve neşri, gayet kuvvetli ve kat'î delail-i akliye ile isbat etmiştir. Onunla çokların imanını kurtarmışlar.
+# FARK (önceki metin → bu metin): "beyandan" → "beyanin" ; "nuru" → "nuri"
+@@20726
+⟦A1: هُوَ الَّذ۪ى جَعَلَ الشَّمْسَ ضِيَٓاءً وَ الْقَمَرَ نُورًا [Meali: "Güneşi bir ışık, ayı bir nur yapan Odur." Yûnus Sûresi, 10:5.]⟧
+âyetinin sırrıyla diyebilirim ki; Risale-i Nur bir kamer-i marifettir ki, şems-i hakikat olan Kur'an-ı Mu'ciz-ül Beyan'ın nurunu istifaza eylemiş ki,
+⟦A2: نُورُ الْقَمَرِ مُسْتَفَادٌ مِنَ الشَّمْسِ [Meali: Ayın ışığı güneşten gelir.]⟧
+olan meşhur kaziye-i felekiyeye mâsadak olmuştur. Hem diyebilirim ki, üstadım Kur'an hakkında bir kamer hükmünde olup, sema-i risaletin şemsi olan Resul-i Ekrem Aleyhissalâtü Vesselâm'dan (nurî istifade) edip, Risale-i Nur şeklinde tezahür etmiş.
+# FARK (önceki metin → bu metin): "hasletlerin" → "hasletlerinden" ; "gorunur" → "gorunuyor" ; "" → "ve" ; "" → "ciheti" ; "" → "der" ; "" → "der"
+@@20727
+Üstadım, başkalarında nâdiren bulunan mümtaz hasletlerinden, zahirî tavrının pek fevkinde bir vaziyet gösteriyor. Zahir hale bakılsa, ilm-i hali bilmiyor gibi görünüyor; birden, bakarsın bir derya kesiliyor. Me'zun olduğu mikdarı ve Resul-i Ekrem Aleyhissalâtü Vesselâm'dan istifade derecesi nisbetinde söyler. Resul-i Ekrem Aleyhissalâtü Vesselâm'dan cihet-i istifadesi olmadığı vakitlerde, yeni ay gibi mahviyet gösterir. Bende nur yok, kıymet yok der. Bu hasleti de, tam tevazu'dur ve
+⟦A1: مَنْ تَوَاضَعَ رَفَعَهُ اللّٰهُ [Meali: "Tevâzu göstereni Allah yüceltir." el-Münâvî, Feyzül-Kadîr, 6:108, hadis no: 8605; Aynı manayı ifade eden diğer rivayetler için bk. İbn-i Mâce, Zühd: 16; Müsned, 3:76.]⟧
+hadîsiyle tam âmil olmasıdır. İşte bu haslet îcabatındandır ki; bizim gibi talebelerinden bazı mesail-i ilmiyede muhalefet bulunsa, onların sözlerini içinde arar, hak bulduğu vakit, kemal-i tevazu ile ve lezzetle kabul ederek teslim eder. Mâşâallah der. Siz benden daha iyi bildiniz der, Allah razı olsun der. Hak ve hakikatı, nefsin gurur ve enaniyetine daima tercih eder. Hattâ ben bazı mes'elelerde muhalefet ediyordum. Bana karşı gayet mültefit, memnunane bir tavır alır; eğer yanlış yapsam, güzelce, damarıma dokunmayarak beni ikaz eder. Eğer güzel birşey söylemiş isem çok memnun olur.
+# FARK (önceki metin → bu metin): "" → "manen" ; "r a" → "aleyhi nazarur rahmani" ; "r a" → "" ; "r a" → "" ; "telifatini" → "telifatindan" ; "maneviye" → "maneviyeye"
+@@20728
+Bundan onüç sene evvel, "Dâr-ül Hikmet-il İslâmiye" âzâsından iken, küçükten beri şimdiye kadar manen izn-i İlahî ile onun bir ⟦c1⟧muini ve nâsırı ve muhafızı olan kutb-u Rabbanî ve kandil-i nuranî Abdülkadir-i Geylanî (aleyhi nazar-ur Rahmanî) Hazretlerinin Fütuh-ul Gayb risalesini tefe'ülen açtığı esnada,
+⟦A1: اَنْتَ فِى دَارِ الْحِكْمَةِ فَاطْلُبْ طَب۪يبًا يُدَاو۪ى قَلْبَكَ [Meali: Sen dârül-hikmettesin; önce, kalbini tedavi edecek bir tabip ara.]⟧
+ibaresi çıktı. O ibare, onun hakkında pek manidar olarak, Eski Said'i Yeni Said'e çevirmesine sebebiyet vermiştir. Eski Said olduğu zamanlarda, İngilizlerin dinî suallerine gayet latif ve müskit bir cevab vermiştir. Ve ilm-i mantıkta, İbn-i Sina'nın te'lifatından geçecek "Ta'likat" namında hârika bir risalesi var. İşkal-i mantıkıyeyi kıyas-ı istikraî cihetiyle on bine kadar iblağ edip, hiçbir âlimin yetişemediği bir derece-i ihata göstermiş. "Sünuhat" isminde bir risalesinde gördüm ki; Resul-i Ekrem Aleyhissalâtü Vesselâm, âlem-i manada, bir medresede ona ders verdiğini görmüş. O ders-i maneviyeye binaen "İşarat-ül İ'caz" namındaki hârika tefsiri yazmış. Bana bir gün dedi ki:
+# FARK (önceki metin → bu metin): "maksadiyla" → "maksadi ile"
+@@20730
+Üstadımla yedi-sekiz sene musahabetim esnasında mühim meşhudatım çoktur. Fakat
+⟦A1: اَلْقَطْرَةُ تَدُلُّ عَلَى الْبَحْرِ [Meali: Bir damla su denize delâlet eder.]⟧
+mûcibince, deryaya delalet maksadı ile bu fıkra kâfi görüldü. Çünki Üstadımdan iftirak zamanı idi, acele yazdım. Üstadım,
+⟦A2: وَالصَّاحِبِ بِالْجَنْبِ [Meali: "Yanınızdaki arkadaşa..." Nisâ Sûresi, 4:36.]⟧
+âyetinin sırrıyla çok defa yanlarında beni musahib bulmak hakkını ve teveccüh duasıyla yerine getireceklerine eminim.
+# FARK (önceki metin → bu metin): "sirruhu nun" → "sirruhunun" ; "hoca" → "hocam" ; "icerisinde bir sey" → "arasinda birsey" ; "halinde" → "halinden"
+@@20805
+Malûm olsun ki: "Zübdet-ür Resail Umdet-ül Vesail" namında kutb-ül ârifîn Ziyaeddin Mevlâna Şeyh Hâlid Kuddise Sırruhu'nun mektubat ve resail-i şerifelerinden muktebes nasayih-i kudsiyenin tercümesine dair bir risaleyi onüç sene mukaddem, Bursa'da Hocam Hasan Efendi'den almıştım. Nasılsa mütalaasına muvaffak olamamıştım. Tâ bugünlerde kitablarımın arasında birşey ararken elime geçti. Dedim: "Bu Hazret-i Mevlâna Hâlid, Üstadımın hemşehrisidir. Hem İmam-ı Rabbanî'den sonra, tarîk-i Nakşî'nin en mühim kahramanıdır. Hem Tarîk-i Hâlidiye-i Nakşiye'nin pîridir." Risaleyi mütalaa ederken Hazret-i Mevlâna'nın tercüme-i halinden şu fıkrayı gördüm:
+# FARK (önceki metin → bu metin): "serifine" → "seriflerine" ; "aliyyeti" → "aliyye" ; "muceddidiyeti" → "muceddidiyye"
+@@20806
+⟦A1: اِنَّ اللّٰهَ يَبْعَثُ لِهٰذِهِ اْلاُمَّةِ عَلٰى رَاْسِ كُلِّ مِاَةِ سَنَةٍ مَنْ يُجَدِّدُ لَهَا د۪ينَهَا [Meali: "Allah Teâla bu ümmet için her yüz senenin başında dinlerini tecdid eden bir müceddid gönderir." el-Hakim, el-Müstedrek, 4:522; el-Münâvî, Feyzül-Kadîr, 2:281, hadis no: 1845.]⟧
+yani "Her yüz senede Cenab-ı Hak bir müceddid-i din gönderiyor." hadîs-i şeriflerine mazhar ve mâsadak ve müzhir-i tâm olan Mevlâna eşşehîr kutb-ül ârifîn, gavs-ül vâsılîn, vâris-i Muhammedî, kâmil-üt tarîkat-ül aliyye ve-l müceddidiyye Hâlid-i Zülcenaheyn Kuddise Sırruhu.. ilh...
+# FARK (önceki metin → bu metin): "celbedip" → "celbettiginden" ; "k s" → ""
+@@20808
+Sonra 1238'de, ehl-i siyasetin nazar-ı dikkatini celbettiğinden, vatanını terk ederek diyar-ı Şam'a hicretle gitmiştir. Hem içinde gördüm ki, Hazret-i Mevlâna'nın nesli, Hazret-i Osman bin Affan Radıyallahü Anh'a mensubdur.
+# FARK (önceki metin → bu metin): "evvel" → "" ; "vakit" → "vakt"
+@@20809
+Sonra gördüm ki; tercüme-i halinde istidad-ı fıtrî ve kabiliyet-i hârika ile, sinni yirmiye baliğ olmadan a'lem-i ülema-i asr ve allâme-i vakt olmuş. Süleymaniye kasabasında tedris-i ulûm ile iştigal eylemiştir.
+# FARK (önceki metin → bu metin): "arabi" → ""
+@@20810
+Hazret-i Mevlâna 1193'te dünyaya gelmiş. Üstadım ise 1293'te. Tam Mevlâna Hâlid'in yüz senesi hitam bulduktan sonra dünyaya gelmiş.
+# FARK (önceki metin → bu metin): "" → "halid" ; "ustad" → "ustadim" ; "zamana karsi" → "zamanla"
+@@20813
+Hazret-i Mevlâna Hâlid, yaşı yirmiye baliğ olmadan evvel allâme-i zaman hükmünde, fuhûl-ü ülemanın üstünde görünmüş, ders okutmuş. Üstadım ise, tarihçe-i hayatını görenlere ve bilenlere malûmdur ki; ondört yaşında icazet alıp a'lem-i ülema-i zamanla muarazaya girişmiş, ondört yaşında iken, icazet almaya yakın talebeleri tedris etmiştir.
+# FARK (önceki metin → bu metin): "" → "halid" ; "" → "da" ; "arkasinda" → "arkasindan" ; "k s" → ""
+@@20814
+Hem Hazret-i Mevlâna Hâlid neslen Osmanlı olduğu ve Sünnet-i Seniyeye bütün kuvvetiyle çalıştığı gibi, üstadım da Kur'an-ı Hakîm'e hizmet noktasında, meşreben Hazret-i Osman-ı Zinnureyn'in arkasından gidip, Hazret-i Mevlâna gibi, Risale-i Nur eczalarıyla -bütün kuvvetiyle- Sünnet-i Seniyenin ihyasına çalıştı.
+# FARK (önceki metin → bu metin): "mevlananin k s" → "mevlana halidin"
+@@20815
+İşte bu dört noktadaki tevafukat, tam yüz sene fasıla ile Risale-i Nur'un takviye-i din hususundaki tesiratı; Hazret-i Mevlâna Hâlid'in ⟦c1⟧Tarîk-ı Nakşiye vasıtasıyla hizmeti gibi azîm görünüyor.
+# FARK (önceki metin → bu metin): "" → "madem" ; "k s" → "halid" ; "ittifakiyla" → "ittifaklariyla" ; "cihetle" → "ciheti"
+@@20816
+{(Haşiye): Madem Hazret-i Mevlâna Hâlid, milyonlar etba'larının ittifaklarıyla müceddiddir ve baştaki hadîs-i şerifin bir mâsadakıdır. Ve madem tam yüz sene sonra, dört mühim cihet-i tevafukla beraber Risale-i Nur aynı vazifeyi görüyor. Demek nass-ı hadîs ile, Risale-i Nur eczaları tecdid ve takviye-i din vazifesini görüyorlar.}
+# FARK (önceki metin → bu metin): "onda" → "" ; "" → "onda" ; "k s" → "" ; "k s" → "" ; "" → "tahti" ; "k s" → "" ; "" → "bidayeten" ; "naksibendle k s" → "naksibend ile" ; "k s" → "" ; "k s" → "" ; "k s" → "" ; "iltimasini" → "iltimaslarini" ; "birden" → "" ; "k s" → "birden" ; "tamam oldu" → "hitam buldu"
+@@20817
+Hazret-i Mevlâna, zülcenaheyndir. Yani hem Kadirî, hem Nakşî tarîkat sahibi iken, Nakşîlik Tarîkatı onda daha galibdir. Üstadım bilakis Kadirî meşrebi ve Şazelî mesleği daha ziyade onda hükmediyor. Ben üstadımdan işittim ki: Hazret-i Mevlâna Hindistan'dan Tarîk-ı Nakşî'yi getirdiği vakit, Bağdad dairesi Şah-ı Geylanî'nin ba'de-l memat hayatta olduğu gibi, taht-ı tasarrufunda idi. Hazret-i Mevlâna'nın manen tasarrufu -bidayeten- cây-ı kabul göremedi. Şah-ı Nakşibend ile İmam-ı Rabbanî'nin ruhaniyetleri Bağdad'a gelip Şah-ı Geylanî'nin ziyaretine giderek rica etmişler ki; "Mevlâna Hâlid senin evlâdındır, kabul et!" Şah-ı Geylanî, onların iltimaslarını kabul ederek Mevlâna Hâlid'i kabul etmiş. Ondan sonra Mevlâna Hâlid birden parlamış. Bu vakıa; ehl-i keşifçe vaki' ve meşhud olmuştur. O hâdise-i ruhaniyeyi, o zaman ehl-i velayetin bir kısmı müşahede etmiş, bazı da rü'ya ile görmüşler. Üstadımın sözü burada hitam buldu.
+# FARK (önceki metin → bu metin): "degil" → "yoktur" ; "goruyor" → "goruyorlar"
+@@20821
+Benim üstadım daima diyor ki: "Ben bir neferim, fakat müşir hizmetini görüyorum. Yani kıymet bende yoktur. Belki Kur'an-ı Hakîm'in feyzinden tereşşuh eden Risale-i Nur eczaları, bir müşiriyet-i maneviye hizmetini görüyorlar."
+# FARK (önceki metin → bu metin): "tevafukati" → "tevafuku"
+@@20823
+Risale-i Nur'un Isparta'ya ne derece rahmet olduğuna delalet eden bir tevafuk-u acibe:
+# FARK (önceki metin → bu metin): "" → "ispartada" ; "ispartada" → "" ; "etti" → "ettiler"
+@@20824
+Risale-i Nur'un mazhar olduğu inayatın külliyetinden mühim bir ferdi de şudur ki: Isparta Vilayeti sekiz seneden beri Risale-i Nur'un müellifini sinesinde saklamıştı ve Barla gibi şirin bir nahiyesinde -Cenab-ı Hakk'ın lütf u keremiyle- muhafaza etmişti. Bu müddet zarfında yavaş yavaş intişar eden Risale-i Nur'dan Isparta'da binler adam imanlarını takviye ettiler. Bilhâssa gençler pek çok istifade ve istifaza ettiler.
+# FARK (önceki metin → bu metin): "risalei nur" → "" ; "kesretle" → "kesretli" ; "inayetden" → "inayatindan" ; "rahmetiyle" → "merhametiyle"
+@@20827
+Bu hâdise ise: Müellifinin Isparta'ya teşrifini müteakib bir asır içinde bir veya iki defa vukua gelen, bu yaz mevsimindeki yağmurun kesretli yağması olmuştur. Pek hârika bir surette yağan bu yağmur Isparta'nın her tarafını tamamen iska etmiş, nebatata yeniden hayat bahşedilmiş; bağlar, bahçeler başka bir letafet kesbetmiş; ekserîsi hemen hemen ziraatla iştigal eden halkın yüzleri -Risale-i Nur'un nâil olduğu inayatından ve bereketinden olan bu yağmurdan istifade ederek- gülmüş, ruhları inbisat etmişti. Cenab-ı Hak kemal-i merhametiyle, bu yaz mevsiminin bu şiddetli ve hararetli vaziyetini, baharın en letafetli, en şirin ve en hoş vaziyetine tebdil etti. Güya Risale-i Nur yüz ondokuz parçasıyla, müellifi olan Üstadımıza bir taraftan hoşâmedî etmek ve mahzun olan kalbine teselli vermek ve gamnâk ruhunu tatyib etmek ve diğer taraftan da, sekiz seneden beri yaşadığı Barla'yı unutturmak ve o muhteşem çınar ağacını ve dostlarını ve alâkadar olduğu şeylerden gelen firak hüznünü hatırlatmamak için, Cenab-ı Hak'tan yüz ondokuz risalenin eliyle, yüz ondokuz bin kelimeleri diliyle dua etti, yağmur istedi. Cenab-ı Hak öyle bereketli bir yağmur ihsan etti ki, bir misli doksanüç tarihinde yağdığını ihtiyarlarımızdan işitiyoruz ki; bu tarih, üstadımızın tarih-i veladetine tesadüf etmekle beraber, bu umumî hâdise-i rahmet olan kesretli yağmur, hususî bir surette Risale-i Nur'a baktığına bir delili de şudur ki:
+# FARK (önceki metin → bu metin): "ve" → "veya" ; "midir" → "mi"
+@@20828
+Risale-i Nur'un neşrine vasıta olan üstadımız geldiği gün, Isparta'yı gayet hararetli ve yağmursuzluktan toz-toprak içinde görmüş. Barla gibi bir yayladan gelip böyle bir yerde dayanamayacağım, diye telaş ediyordu. Üçüncü veya dördüncü günü bahçeleri kısmen gezdiği vakit, sebze ve ot ve çiçeklerin susuzluktan buruştuklarını görerek gayet müteessirane su istiyor, yağmur taleb ediyordu. Arkadaşımız olan Bekir Bey'den -değirmenleri çeviren suyu göstererek- "Isparta'nın suyu bu kadar mı?" diye sormuştu. Bekir Bey cevab verdi: "Gölcüğün suyu kesilmiş, gelmiyor. Isparta'nın dörtte birini sulayan bu sudan başka yoktur." dedi.
+# FARK (önceki metin → bu metin): "talebeleri" → "talebesi" ; "" → "bir" ; "" → "diyor ki isparta" ; "diyor" → ""
+@@20829
+Üstadımızın Isparta'da çok talebesi bulunduğundan, ruhen yağmurun gelmesini istiyordu. Aynı günde öyle bir yağmur geldi ki, elli seneden beri Isparta böyle bir hâdiseyi görmemiş. O yağmur yüzde doksandokuz menfaat vermiştir. Bundan anlaşılıyor ki, o tevafuk tesadüfî değil; bu rahmet, Isparta'ya rahmet olan Risale-i Nur'a bakıyor. Lillahilhamd. Bu kerem-i İlahî neticesi olarak üstadımız ⟦c1⟧diyor ki; "Isparta bana Barla'yı unutturdu. Unutamayacağım birşey varsa, o da -her yerde olduğu gibi- Barla'da bulunan ciddî dost ve talebelerimdir."
+# FARK (önceki metin → bu metin): "" → "barlada" ; "r h" → "" ; "r h" → ""
+@@20833
+Risale-i Nur'un vasıta-i neşri olan üstadımızın câmii, Barla'da seddedildi. Risale-i Nur'u yazacak hariçteki talebelerinin yanına gelmeleri men' edildiği hengâmda kuraklık başladı. Yağmura ihtiyac-ı şedid oldu. Sonra yağmur başladı, her tarafta yağdı. Yalnız Karaca Ahmed Sultan'dan itibaren, bir daire içinde kalan Barla mıntıkasına yağmur gelmedi. Üstadımız bundan pek müteessir olarak dua ediyordu. Sonra dedi ki: "Kur'an'ın hizmetine sed çekildi, bu köydeki mescidimiz kapandı. Bunda bir eser-i itab var ki, yağmur gelmiyor. Öyle ise, madem Kur'an'ın itabı var. Yâsin Suresini şefaatçı yapıp Kur'an'ın feyzini ve bereketini isteyeceğiz." Üstadımız, Muhacir Hâfız Ahmed Efendi'ye dedi ki: "Sen kırkbir Yâsin-i Şerif oku." Muhacir Hâfız Ahmed Efendi bir kamışa okudu. O kamışı suya koydular. Daha yağmur alâmeti görünmezken, ikindi namazı vaktinde, üstadımız daima itimad ettiği bir hatırasına binaen Muhacir Hâfız Ahmed Efendi'ye söyledi ki: "Yâsinler tılsımı açtı, yağmur gelecek."
+# FARK (önceki metin → bu metin): "olan" → ""
+@@20834
+Aynı gecede evvelce yağmadığı Barla dairesi içine öyle yağdı ki, üstadımızın odasının altındaki Çoban Ahmed'in bahçesindeki duvar ⟦c1⟧yağmurdan yıkıldı. Halbuki Karaca Ahmed Sultan'ın arkasında ve deniz kenarında balık avlamakla meşgul Şem'î ile arkadaşları bir damla yağmur görmediler.
+# FARK (önceki metin → bu metin): "kuran ile" → "kuranla" ; "" → "ki"
+@@20835
+İşte bu hâdise, kat'iyyen delalet ediyor ki; o yağmur, Hizmet-i Kur'an'la münasebetdardır. O rahmet-i âmme içinde bir hususiyet var ki; Sure-i Yâsin anahtar ve şefaatçı oldu ve yağmur kâfi mikdarda yağdı.
+# FARK (önceki metin → bu metin): "filan" → "ve sair kardeslerimiz" ; "gosteriyor" → "gosterdi" ; "ve" → "" ; "de" → ""
+@@20836
+Kuraklık zamanında, yirmi-otuz gün içinde yağmur Barla'ya yağmamışken, Yokuşbaşı Çeşmesi yapıldığı bir zamanda menba'ına yakın üstadımız ve biz (yani, Süleyman, Mustafa Çavuş, Ahmed Çavuş, Abbas Mehmed ve sair kardeşlerimiz) beraber cemaatla namaz kıldık. Tesbihattan sonra dua için elimizi kaldırdık, üstadımız yağmur duası etti. Kur'anı şefaatçı yaptı. Birden o güneş altında, herbirimizin ellerine yedi-sekiz damla yağmur düştü. Elimizi indirdik, yağmur kesildi. Cümlemiz bu hale hayret ettik. O vakte kadar yirmi-otuz gündür yağmur gelmemişti. Yalnız o yağmur duası ânında dua eden her ele, yedi-sekiz damla düşmesi gösterdi ki, bunda bir sır var. Üstadımız dedi ki: "Bu bir işaret-i İlahiyedir. Cenab-ı Hak manen diyor ki: Ben duayı kabul ediyorum, fakat şimdi yağmur vermiyorum." Demek sonra Sure-i Yâsin şefaat edecek. Nitekim öyle olmuştur.
+# FARK (önceki metin → bu metin): "" → "elhasil" ; "su" → "bu"
+@@20837
+Elhasıl: Isparta'daki kardeşlerimizin umumî rahmet içindeki Risale-i Nur'un bereketine dair dava ettikleri hususiyeti, bu iki kuvvetli delil ile tasdik ediyoruz.
+# FARK (önceki metin → bu metin): "" → "barlada" ; "r aleyhim" → ""
+@@20838
+Barla'da Şem'î, Mustafa Çavuş, Bekir Bey, Muhacir Hâfız Ahmed, Süleyman

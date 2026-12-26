@@ -1,0 +1,88 @@
+# PARÇA 39_munazarat_u01 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "2" → "" ; "ittihadi islamdir" → "veyahut"
+@@28515
+Azametli bahtsız bir kıt'anın, şanlı tali'siz bir devletin, değerli sahibsiz bir kavmin reçetesi
+veyahut
+# FARK (önceki metin → bu metin): "" → "c" ; "ve" → ""
+@@28529
+C- İslâmiyet güneş gibidir, üflemekle sönmez. Gündüz gibidir, göz yummakla gece olmaz. Gözünü kapayan, yalnız kendine gece yapar. Hem de mağlub bîçare bir reise yahut müdahin memurlara veyahut mantıksız bir kısım zabitlere itimad edilirse ve dinin himayesi onlara bırakılırsa mı daha iyidir, yoksa efkâr-ı âmme-i milletin arkasındaki hissiyat-ı İslâmiyenin madeni olan -herkesin kalbindeki şefkat-i imaniye olan- envâr-ı İlahînin lemaatının içtima'larından ve hamiyet-i İslâmiyenin şerarat-ı neyyiranesinin imtizacından hasıl olan amud-u nuranînin ve o seyf-i elmasın hamiyetine bırakılırsa mı daha iyidir, siz muhakeme ediniz.
+# FARK (önceki metin → bu metin): "eger" → "neam neam" ; "ve" → ""
+@@28533
+Evet, evet.. neam, neam.. sivrisinek tantanasını kesse, bal arısı demdemesini bozsa; sizin şevkiniz hiç bozulmasın, hiç teessüf etmeyiniz. Zira kâinatı nağamatıyla raksa getiren hakaikın esrarını ihtizaza veren musika-i İlahiye hiç durmuyor. Mütemadiyen güm güm eder.
+# FARK (önceki metin → bu metin): "padisahlar" → "padisahlarin" ; "kulagi ile" → "kulagiyla"
+@@28534
+Padişahların padişahı olan Sultan-ı Ezelî, Kur'an denilen musika-i İlahiyesi ile umum âlemi doldurarak kubbe-i âsumanda şiddetli ses getirmekle, sadef-i kehf-misal olan ülema ve meşayih ve hutebanın dimağ, kalb ve femlerine vurarak, aks-i sadâsı onların lisanlarından çıkıp seyr ü seyelan ederek, çeşit çeşit sadâlarla dünyayı güm güm ile ihtizaza getiren o sadânın tecessüm ve intıba'ıyla; umum kütüb-ü İslâmiyeyi bir tanbur ve kanunun bir teli ve bir şeridi hükmüne getiren ve her bir tel, bir nev'iyle onu ilân eden o sadâ-yı semavî ve ruhanîyi kalbin kulağıyla işitmeyen veya dinlemeyen; acaba o sadâya nisbeten sivrisinek gibi bir emîrin demdemelerini ve karasinekler gibi bir hükûmetin adamlarının vızvızlarını işitecek midir?
+# FARK (önceki metin → bu metin): "" → "c" ; "munazarat 14" → ""
+@@28543
+C- Hiçbir müfsid ben müfsidim demez. Daima suret-i haktan görünür. Yahut bâtılı hak görür. Evet kimse demez ayranım ekşidir. Fakat siz mihenge vurmadan almayınız. Zira çok silik söz ticarette geziyor. Hattâ benim sözümü de, ben söylediğim için hüsn-ü zan edip tamamını kabul etmeyiniz. Belki ben de müfsidim veya bilmediğim halde ifsad ediyorum. Öyle ise her söylenen sözün kalbe girmesine yol vermeyiniz. İşte size söylediğim sözler hayalin elinde kalsın, mihenge vurunuz. Eğer altun çıktı ise kalbde saklayınız. Bakır çıktı ise çok gıybeti üstüne ve bedduayı arkasına takınız, bana reddediniz gönderiniz.
+# FARK (önceki metin → bu metin): "" → "c evet" ; "munazarat 15" → ""
+@@28545
+C- Evet hakkı tanıyan, hakkın hatırını hiçbir hatıra feda etmez. Zira, hakkın hatırı âlîdir. Hiçbir hatıra feda edilmemek gerektir. Fakat şu hüsn-ü zannınızı kabul etmem. Zira bir müfside, bir dessasa hüsn-ü zan edebilirsiniz. Delil ve akibete bakınız.
+# FARK (önceki metin → bu metin): "etmemek" → "vermemek"
+@@28569
+S- Hürriyeti bize çok fena tefsir etmişler. Hattâ âdeta hürriyette insan her ne sefahet ve rezalet işlerse, başkasına zarar vermemek şartıyla birşey denilmez diye bize anlatmışlar. Acaba böyle midir?
+# FARK (önceki metin → bu metin): "ve" → "" ; "biz olsek de islamiyet sag kalir o milleti kudsiye sag olsun" → ""
+@@28600
+C- Korkmayınız. Medeniyet, fazilet, hürriyet; âlem-i insaniyette galebe çalmağa başladığından, bizzarure terazinin öteki yüzü şey'en fe-şey'en hafifleşecektir. Farz-ı muhal olarak, Allah etmesin, eğer bizi parça parça edip öldürseler; emin olunuz, biz yirmi olarak öleceğiz, üçyüz olarak dirileceğiz. Başımızdan rezail ve ihtilafatın gubarını silkip, hakikî münevver ve müttehid olarak kervan-ı benî beşere pişdarlık edeceğiz. Biz, en şedid, en kavî ve en bâki hayatı intac eden öyle bir ölümden korkmayız.
+# FARK (önceki metin → bu metin): "c korkmayiniz medeniyet fazilet ve hurriyet alemi insaniyette galebe calmaga basladigindan bizzarure terazinin oteki yuzu seyen feseyen hafiflesecektir farzi muhal olarak allah etmesin eger bizi parca parca edip oldurseler emin olunuz biz yirmi olarak olecegiz ucyuz olarak dirilecegiz basimizdan rezail ve ihtilafatin gubarini silkip hakiki munevver ve muttehid olarak kervani beni besere pisdarlik " → "" ; "milleti" → "milliyeti"
+@@28601
+Biz ölsek de, İslâmiyet sağ kalır. O milliyet-i kudsiye sağ olsun.
+# FARK (önceki metin → bu metin): "" → "c faraza" ; "munazarat 42" → ""
+@@28644
+C- Farazâ, bazılarının altında büyük fenalıkları varsa da, hücum edilmemek gerektir. Zira çok fenalık vardır ki; iyilik perdesi altında kaldıkça ve perde yırtılmadıkça ve ondan tegafül edildikçe, mahdud ve mahsur kaldığı gibi, sahibi ⟦c1⟧de perde-i hicab ve hayâ altında kendisinin ıslahına çalışır. Lâkin vakta ki perde yırtılsa, hayâ atılır; hücum gösterilse, fenalık fena tevessü' eder.
+# FARK (önceki metin → bu metin): "farketmeyenler" → "farkedemiyenler"
+@@28645
+Ben 31 Mart hâdisesinde şuna yakın bir hal gördüm. Zira İslâmiyet'in meşrutiyetperver ve hamiyetli fedaileri, cevher-i hayat makamında bildikleri nimet-i meşrutiyeti şeriata tatbik edip, ehl-i hükûmeti adalet namazında kıbleye irşad ve nam-ı mukaddes şeriatı meşrutiyet kuvvetiyle i'lâ; ve meşrutiyeti şeriat kuvvetiyle ibka; ve bütün seyyiat-ı sâbıkayı, muhalefet-i şeriat üzerine ilka etmek için bazı telkinatta ve teferruatın tatbikatında bulundular. Sonra, sağını solundan farkedemiyenler, hâşâ şeriatı istibdada müsaid zannederek, tuti kuşları taklidi gibi "Şeriat isteriz!" demekle, hakikî maksad ortada anlaşılmaz oldu. Zâten plânlar serilmişti. İşte o zaman yalan olarak hamiyet maskesini takınan bazı herifler, o ism-i mukaddese tecavüz ettiler. İşte cây-ı ibret bir nokta-i siyah!
+# FARK (önceki metin → bu metin): "hasiye" → "1"
+@@28646
+{1: Gitme, dikkat et. Âlîhimmet olanlar, o hâdisede sükût ettiler. Garazkâr cerideler, hakikî hürriyetin sadâsını susturdular. Meşrutiyet pek az adamların üstüne münhasır kaldı. Fedakârları da dağıldılar.}
+# FARK (önceki metin → bu metin): "baskalarinin" → "baskalarin" ; "tatmis" → "tanimis" ; "emellerine" → ""
+@@28650
+Hem de tarih bize bildiriyor ki: Ehl-i İslâm'ın temeddünü, hakikat-ı İslâmiyete ittiba'ları nisbetindedir. Başkaların temeddünü ise, dinleriyle makûsen mütenasibdir. Hem de hakikat bize bildiriyor ki: Mütenebbih olan beşer, dinsiz olamaz. Lâsiyyema uyanmış, insaniyeti tanımış, müstakbele ve ebede namzed olmuş adam dinsiz yaşayamaz. Zira uyanmış bir beşer, kâinatın tehacümüne karşı istinad edecek ve gayr-ı mahdud âmâline neşv ü nema verecek ve istimdadgâhı olacak noktayı -yani din-i hak olan dane-i hakikatı- elde etmezse yaşamaz. Bu sırdandır ki; herkeste din-i hakkı bulmak için bir meyl-i taharri uyanmıştır. Demek istikbalde nev'-i beşerin din-i fıtrîsi İslâmiyet olacağına beraat-ül istihlal vardır.
+# FARK (önceki metin → bu metin): "ve" → ""
+@@28651
+Ey insafsızlar! Umum âlemi yutacak, birleştirecek, besleyecek, ziyalandıracak bir istidadda ⟦c1⟧olan hakikat-ı İslâmiyeti nasıl dar buldunuz ki, fukaraya ve mutaassıb bir kısım hocalara tahsis edip, İslâmiyet'in yarı ehlini dışarıya atmak istiyorsunuz. Hem de, umum kemalâtı câmi', bütün nev'-i beşerin hissiyat-ı âliyesini besleyecek mevaddı muhit olan o kasr-ı nuranî-yi İslâmiyeti, ne cür'etle matem tutmuş bir siyah çadır gibi bir kısım fukaraya ve bedevilere ve mürteci'lere has olduğunu tahayyül ediyorsunuz? Evet herkes âyinesinin müşahedatına tâbi'dir. Demek sizin siyah ve yalancı âyineniz size öyle göstermiştir.
+# FARK (önceki metin → bu metin): "goruyorsun" → "gosteriyorsun"
+@@28652
+S- İfrat ediyorsun, hayali hakikat gösteriyorsun. Bizi de techil ile tahkir ediyorsun. Zaman âhirzamandır, gittikçe daha fenalaşacak.
+# FARK (önceki metin → bu metin): "" → "ilerilesmis"
+@@28655
+Şu zamanın memesinden bizimle süt emen ve gözleri arkada maziye bakan ve tasavvuratları kendileri gibi hakikatsız ve ilerileşmiş (ayrılmış) olan bu çocuklar, varsınlar şu kitabın
+# FARK (önceki metin → bu metin): "c" → "" ; "sonradaki" → "sonraki"
+@@28657
+Ey Türkler ve Kürdler, acaba şimdi bir miting yapsam; sizin bin sene evvelki ecdadınızı ve iki asır sonraki evlâdlarınızı şu gürültühane olan asr-ı hazır meclisine davet etsem... Acaba sağ tarafta saf tutan eski ecdadınız demiyecekler mi:
+# FARK (önceki metin → bu metin): "safinda" → "tarafinda"
+@@28658
+"Hey mirasyedi yaramaz çocuklar! Netice-i hayatımız siz misiniz? Heyhat! Bizi akîm bir kıyas ettiniz, bizi kısır bıraktınız!" Hem de sol tarafında duran ve şehristan-ı istikbalden gelen evlâdlarınız, sağdaki ecdadlarınızı tasdik ederek demiyecekler mi ki:
+# FARK (önceki metin → bu metin): "hasiye1" → "2"
+@@28661
+{2: Hayal dahi bir simotoğraftır.}
+üstünde gördünüz ⟦c1⟧ki, şu büyük mitingde iki taraf da sizi protesto ettiler.
+# FARK (önceki metin → bu metin): "ve" → "" ; "" → "ise" ; "dusturuyla" → "dusturu ile" ; "degil" → "" ; "pergeliyle" → "pergariyla" ; "degil" → "" ; "degil" → "" ; "ilahiye" → "ilahi" ; "degildir" → "degillerdir" ; "herbir" → "" ; "muhita" → "muhitayi" ; "durdurulmaz" → "durdurmaz"
+@@28670
+Hâyır, aslâ... Belki manası şudur: Güya şikayetçi der ki: İstediğim emir ve arzu ettiğim şey ve teşehhi ettiğim hal ise, hikmet-i ezeliyenin düsturu ile tanzim olunan âlemin mahiyeti müstaid ve inayet-i ezeliyenin pergârıyla nakşolunan feleğin kanunu müsaid ve meşiet-i ezeliyenin matbaasında tab'olunan zamanın tabiatı muvafık ve mesalih-i umumiyeyi tesis eden hikmet-i İlahî razı değillerdir ki; şu âlem-i imkân, Feyyaz-ı Mutlak'ın yed-i kudretinden şu ukûlümüzün hendesesiyle ve tehevvüsümüzün iştihasıyla istediğimiz semeratı koparsın. Verse de tutamaz, düşse de kaldıramaz. Evet bir şahsın tehevvüsü için büyük bir daire-i muhitayı hareket-i mühimmesinden durdurmaz.
+# FARK (önceki metin → bu metin): "bizim" → "" ; "taaccub ile" → "taaccuble"
+@@28691
+Maatteessüf güzel şeylerimiz gayr-ı müslimler eline geçtiği gibi, güzel olan ahlâklarımızı da yine gayr-ı müslimler çalmışlar. Güya bir kısım içtimaî ahlâk-ı âliyemiz yanımızda revac bulmadığından, bize darılıp onlara gitmiş. Ve ⟦c1⟧onların bir kısım rezaili, kendileri içinde çok revaç bulmadığından cehaletimizin pazarına getirilmiş!.. Hem büyük bir taaccüble görmüyor musunuz ki: Terakkiyat-ı hazıranın üss-ül esası ve belki din-i hakkın muktezası olan "Ben ölürsem; devletim, milletim ve ahbablarım sağdırlar" gibi kelime-i beyza ve haslet-i hamrayı gayr-ı müslimler çalmışlar. Çünki onların bir fedaisi der: "Ben ölürsem milletim sağ olsun, içinde bir hayat-ı maneviyem vardır." Ve bütün sefaletin ve şahsiyatın esası olan "Ben öldükten sonra dünya ne olursa olsun. İsterse tufan olsun." Veyahut
+⟦A1: وَاِنْ مِتُّ عَطْشًا فَلَا نَزَلَ الْقَطْرُ [Meali: Ben susuzluktan ölürsem, tek damla yağmur bile yağmasın!]⟧
+olan kelime-i hamka ve seciye-i avrâ', himmetimizin elini tutmuş rehberlik ediyor. İşte en iyi haslet ki, dinimizin muktezasıdır. Biz ruhumuzla, canımızla, vicdanımızla, fikrimizle ve bütün kuvvetimizle demeliyiz ki: "Biz ölsek, milletimiz olan İslâmiyet haydır, ilelebed bâkidir. Milletim sağ olsun. Sevab-ı uhrevî bana kâfidir. Milletin hayatındaki hayat-ı maneviyem beni yaşattırır, ⟦c2⟧âlem-i ulvîde beni mütelezziz eder.
+# FARK (önceki metin → bu metin): "" → "§"
+@@28692
+⟦A1: وَالْمَوْتُ يَوْمُ نَوْرُوزِنَا [Meali: Ölüm, Nevruz günümüzdür, baharımızdır.]⟧
+deyip, Nur'un ve hamiyetin nurlu rehberlerini kendimize rehber etmeliyiz.
+# FARK (önceki metin → bu metin): "etmekle" → "ile" ; "simdi" → ""
+@@28708
+Eyyüherrüus verrüesa!.. Tekasülî olan tevekkülden sakınınız. İşi birbirinize havale etmeyiniz. Elinizdeki malımızla ve yanınızdaki aklımızla bize hizmet ediniz. Çünki şu mesakini istihdam ile ücretinizi almışsınız. İşte hizmet vaktidir...
+# FARK (önceki metin → bu metin): "" → "birden" ; "bir" → ""
+@@28763
+Şeriat, muaddildir. Yani gayet vahşi ve gaddar bir suretten çıkarıp, ehven-üş şer ve muaddel ve tabiat-ı beşere tatbiki mümkün ve tamamen hüsn-ü hakikîye geçebilmek için zaman ve zeminden alınmış bir surete ifrağ etmiştir. Çünki birden tabiat-ı beşerde umumen hükümferma olan bir emri birden ref' etmek, bir tabiat-ı beşeri birden kalbetmek iktiza eder. Binaenaleyh şeriat vâzı-ı esaret değildir, belki en vahşi suretten böyle tamamen hürriyete yol açacak ve geçebilecek surete indirmiştir, ta'dil etmiştir.
+# FARK (önceki metin → bu metin): "" → "elhasil"
+@@28843
+Elhasıl: Sırr-ı İnna A'tayna'da çok geniş bir daire, dar bir dairede tatbik edilmiş. Nur müjdesi ise; dar ve manevî fakat yüksek bir daireyi, geniş ve maddî bir daire suretinde tasvir edilmişti. Cenab-ı Hakk'a yüzbin şükür ediyorum ki; bu iki kusurumu, kuvvetli bir ihtar-ı manevî ile ıslah etti.
+# FARK (önceki metin → bu metin): "risaletun" → "risalei"
+@@28845
+Üstadım bana ve dinleyen her zevi-l ukûle, "Tarîkat zamanı değil, imanı kurtarmak zamanıdır, beş vakit namazını hakkıyla eda et, namazın nihayetindeki tesbihleri yap, ittiba'-ı sünnet et, yedi kebairi işleme!" dersini vermiştir. Ben gerek bu derse, gerek Risale-i Nur ile verilen derslere, Kur'an'dan istinbat buyurarak gösterdiği hakikatlere karşı Allah'ın ⟦c1⟧tevfikiyle can u dilden belî dedim, tasdik ettim. Ve bana böylece hakikat dersini veren bu zâta da ömrümde ilk defa olarak Üstad dedim. Hata etmedim, isabet ettim.
+# FARK (önceki metin → bu metin): "ettigim" → "ettigimin" ; "ikinci sebebi" → "ikincisi"
+@@28846
+Biliyorsunuz ki, çok ifadelerimde sizi taklid ettiğimin birinci sebebi, merbutiyet-i hâlisanemin; ikincisi, kudret-i kalemiyemin kifayetsizliğidir. Fakat mübarek Yirmidördüncü Söz'de misali geçen fakir gibi, ben de derim: Ey sevgili Üstadım, eğer gücüm yetse, elimden gelse bütün o nurlu Sözler ayarında kelimelerden mürekkeb cümlelerle size maruzatta bulunmak isterim. Fakat biliyorsunuz ki, yok. Niyetime göre muamele buyurunuz.

@@ -1,0 +1,8 @@
+# PARÇA 35_miftah_u02 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "selbedilmeyecegine" → "selbedilemeyecegine"
+@@28416
+İman-ı tahkikî ilmelyakînden hakkalyakîne yakınlaştıkça daha selbedilemeyeceğine ehl-i keşf ve tahkik hükmetmişler. Demişler ki: Sekerat vaktinde şeytan vesvesesiyle ancak akla şübheler verip tereddüde düşürebilir. Bu nevi iman-ı tahkikî ise yalnız akılda durmuyor. Belki hem kalbe, hem ruha, hem sırra, hem öyle letaife sirayet ediyor, kökleşiyor ki, şeytanın eli o yerlere yetişemiyor; öylelerin imanı zevalden mahfuz kalıyor. Bu iman-ı tahkikînin vusulüne vesile olan bir yolu, velayet-i kâmile ile keşf ve şuhud ile hakikata yetişmektir. Bu yol ehass-ı havassa mahsustur, iman-ı şuhudîdir.
+# FARK (önceki metin → bu metin): "risalei" → "risaletin"
+@@28417
+İkinci Yol: İman-ı bilgayb cihetinde sırr-ı vahyin feyziyle bürhanî ve Kur'anî bir tarzda, akıl ve kalbin imtizacıyla hakkalyakîn derecesinde bir kuvvet ile, zaruret ve bedahet derecesine gelen bir ilmelyakîn ile hakaik-i imaniyeyi tasdik etmektir. Bu ikinci yol; Risalet-in Nur'un esası, mâyesi, temeli, ruhu, hakikatı olduğunu has talebeleri görüyorlar. Başkaları dahi insafla baksalar, Risale-i Nur'un hakaik-i imaniyeye muhalif olan yolları gayr-ı mümkin ve muhal ve mümteni' derecesinde gösterdiğini görecekler.

@@ -1,0 +1,83 @@
+# PARÇA 18_dvan_u01 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "1" → "" ; "zurefadan" → "zurafadan" ; "giymesi" → "iktisai" ; "gonderdigi" → "yolladigi" ; "onun icin yalniz memleketimin maddi ve manevi mamulatini giyiyorum buyurmustur boykotlari ve en musevves ve heyecanli zamanlarda akilane hareketlerinde bu nasihatin tesiri olmustur padisaha karsi irtibatlarini tadil etmeye ve boykotajlarla avrupaya karsi harbi iktisadi acmaga sebebiyet verdigimden demek cinayet ettim ki bu belaya dustum" → ""
+@@26469
+Bedîüzzaman'a zurafadan biri bir gün irfanıyla ⟦c1⟧mütenasib bir esvab iktisaı lüzumundan bahseder. Müşarün-ileyh de: "Siz Avusturya'ya güya boykot yapıyorsunuz. Hem onun yolladığı kalpakları giyiyorsunuz. Ben ise bütün Avrupa'ya boykot yapıyorum,
+# FARK (önceki metin → bu metin): "eyledi" → "yapti"
+@@26478
+Vakta ki hürriyet divanelikle yâdolunurdu; zayıf istibdad tımarhaneyi bana mekteb eyledi. Vakta ki itidal, istikamet; irtica ile iltibas olundu; meşrutiyette şiddetli istibdad, hapishaneyi mekteb yaptı.
+# FARK (önceki metin → bu metin): "" → "su" ; "31 mart hadisesinde divani harbi orfide dedim ki" → ""
+@@26479
+Ey şu şehadetnamemi temaşa eden zevat! Lütfen ruh ve hayalinizi misafireten, yeni medeniyete karışmış asabî bir bedevi talebenin hâl-i ihtilâlde olan cesed ve dimağına gönderiniz. Tâ tahtie ile hataya düşmeyiniz.
+# FARK (önceki metin → bu metin): "istiyakla" → "istiyak ile"
+@@26480
+Ben hapishane denilen âlem-i berzahın kapısında dururken ve darağacı denilen istasyonda âhirete giden şimendiferi beklerken, cem'iyet-i beşeriyenin gaddarane hallerini tenkid ederek; değil yalnız sizlere, belki bu zamandaki nev'-i benî-beşere îrad ettiğim bir nutuktur. Onun için
+⟦A1: يَوْمَ تُبْلَى السَّرَٓائِرُ [Meali: "O gün ki, bütün sırlar ortaya serilir." Târık Sûresi, 86:9.]⟧
+sırrınca kabr-i kalbden hakaik çıplak çıktı. Nâmahrem olan kimseler nazar etmesin. Âhirete kemal-i iştiyak ile müheyyayım, bu asılanlarla beraber gitmeye hazırım. Nasılki bir bedevi garaibperest, İstanbul'un acaib ve mehasinini işitmiş, fakat görmemiş; nasıl kemal-i hâhişle görmeyi arzu eder! Ben de ma'rez-i acaib ve garaib olan âlem-i âhireti o hâhişle görmek istiyorum. Şimdi de öyleyim. Beni oraya nefyetmek, bana ceza değil; sizin elinizden gelirse, beni vicdanen tazib ediniz! Ve illâ başka suretle azab, azab değil, benim için bir şandır!
+# FARK (önceki metin → bu metin): "ediyordu" → "ederdi"
+@@26481
+Bu hükûmet zaman-ı istibdadda akla husumet ederdi. Şimdi de hayata adavet ediyor. Eğer hükûmet böyle olursa; yaşasın cünun, yaşasın mevt!.. Zalimler için de yaşasın Cehennem!.. Ben zâten bir zemin istiyordum ki, efkârımı onda beyan edeyim. Şimdi bu Divan-ı Harb-i Örfî iyi bir zemin oldu.
+# FARK (önceki metin → bu metin): "seriat" → "seriati"
+@@26482
+Bidayetlerde herkesten sual olunduğu gibi, Divan-ı Harb'de bana da sual ettiler: "Sen de şeriatı istemişsin?"
+# FARK (önceki metin → bu metin): "" → "s"
+@@26483
+Hem de dediler: İttihad-ı Muhammediye'ye (A.S.M.) dâhil misin?
+# FARK (önceki metin → bu metin): "kabahatlerini" → "kabahatini" ; "eskilerden" → "eskisinden"
+@@26485
+Mukaddeme olarak söylüyorum: Mert olan cinayete tenezzül etmez. Şayet isnad olunsa cezadan korkmaz. Hem de haksız yere i'dam olunsam, iki şehid sevabını kazanırım. Şayet hapiste kalsam, böyle hürriyeti lafızdan ibaret bulunan gaddar bir hükûmetin en rahat mevkii hapishane olsa gerektir. Mazlumiyetle ölmek, zalimiyetle yaşamaktan daha hayırlıdır. Bunu da derim ki: Siyaseti dinsizliğe âlet yapan bazı adamlar, kabahatını setr için başkasını irtica ile ve dinini siyasete âlet yapmakla itham ederler. Şimdiki hafiyeler eskisinden beterdirler. Bunların sadakatına nasıl itimad olunur? Adalet onların sözlerine nasıl bina ⟦c1⟧olunur? Hem de cerbeze ile insan, adalet yaparken zulme düşüyor. Zira insan kusursuz olmaz. Fakat uzun zamanda ve efrad-ı kesîre içinde ve tahallül-ü mehasinle ta'dil olunan müteferrik kusurları cerbeze ile cem'edip, bir zaman-ı vâhidde bir şahs-ı vâhidden sudûrunu tevehhüm ederek şedid cezaya müstehak görür. Halbuki bu tarz, bir zulm-ü şediddir.
+# FARK (önceki metin → bu metin): "burhan" → "burhani kati"
+@@26486
+Herhangi bir nutuk îrad ettim ise; herbir kelimesine kimsenin bir itirazı varsa, bürhan-ı kat'î ile isbata hazırım. Ve dedim ki: "Asıl şeriatın meslek-i hakikîsi, hakikat-ı meşrutiyet-i meşruadır." Demek meşrutiyeti, delail-i şer'iye ile kabul ettim. Başka medeniyetçiler gibi, taklidî ve hilaf-ı şeriat telakki etmedim. Ve şeriatı rüşvet vermedim. Ve ülema ve şeriatı, Avrupa'nın zunûn-u fasidesinden iktidarıma göre kurtarmağa çalıştığımdan cinayet ettim ki, bu tarz muamelenizi gördüm...
+# FARK (önceki metin → bu metin): "1" → "" ; "boykotlari" → "boykotajlari"
+@@26487
+{(*): Bedîüzzaman'a zurefadan biri bir gün, irfanıyla mütenasib bir esvab giymesi lüzumundan bahseder. Müşarünileyh de: "Siz, Avusturya'ya güya boykot yapıyorsunuz, hem onun gönderdiği kalpakları giyiyorsunuz. Ben ise bütün Avrupa'ya boykot yapıyorum, onun için yalnız memleketimin maddî ve manevî mamulâtını giyiyorum." buyurmuştur.} ⟦c1⟧boykotajları ve en müşevveş ve heyecanlı zamanlarda âkılane hareketlerinde bu nasihatın tesiri olmuştur. Padişaha karşı irtibatlarını ta'dil etmeye ve boykotajlarla Avrupa'ya karşı harb-i iktisadî açmağa sebebiyet verdiğimden, demek cinayet ettim ki, bu belaya düştüm...
+# FARK (önceki metin → bu metin): "lafizlarla" → "lafizlar ile" ; "bir derece heyecani teskin ettim yoksa bir firtina daha olacakti ben ki bedevi bir adamim medenilerin entrikalarini bildigim halde islerine karistim demek cinayet ettim" → ""
+@@26488
+Kaç defa büyük içtimalarda, heyecanları hissettim. Korktum ki, avam-ı nâs siyasete karışmakla asayişi ihlâl etsinler. Türkçeyi yeni öğrenen köylü bir talebenin lisanına yakışacak lafızlar ile heyecanı teskin ettim. Ezcümle: Bayezid'de talebenin içtimaında ve Ayasofya mevlidinde ve Ferah Tiyatrosu'ndaki heyecana yetiştim.
+# FARK (önceki metin → bu metin): "" → "bir"
+@@26491
+Ben vilayat-ı şarkıyede aşiretlerin hal-i perişaniyetini görüyordum. Anladım ki: Dünyevî bir saadetimiz, bir cihetle fünun-u cedide-i medeniye ile olacak. O fünunun da gayr-ı müteaffin bir mecrası ülema ve bir menbaı da medreseler olmak lâzımdır. Tâ ülema-i din, fünun ile ünsiyet peyda etsin.
+# FARK (önceki metin → bu metin): "nasihati" → "nasihatimi" ; "zaifem" → "zaifim" ; "esirger isem" → "esirgersem" ; "sureten" → "sureta" ; "hareket" → "hilafi seriat"
+@@26493
+Ey ulü-l emr! Bir haysiyetim vardı, onunla İslâmiyet milliyetine hizmet edecektim; ⟦c1⟧kırdınız. Kendi kendine olmuş, istemediğim bir şöhret-i kâzibem vardı; onunla avama nasihatımı tesir ettiriyordum, maal-memnuniye mahvettiniz. Şimdi usandığım bir hayat-ı zaîfim var. Kahrolayım, eğer i'dama esirgersem. Mert olmayayım, eğer ölmeye gülmekle gitmezsem. Sureta mahkûmiyetim, vicdanen mahkûmiyetinizi intac edecektir. Bu hal bana zarar değil, belki şandır. Fakat millete zarar ettiniz. Zira nasihatımdaki tesiri kırdınız. Sâniyen: Kendinize zarardır. Zira hasmınızın elinde bir hüccet-i katıa olurum. Beni mihenk taşına vurdunuz. Acaba fırka-i hâlise dediğiniz adamlar böyle mihenge vurulsalar, kaç tanesi sağlam çıkacaktır. Eğer meşrutiyet, bir fırkanın istibdadından ibaret ise ve hilâf-ı şeriat hilâf-ı şeriat ise:
+# FARK (önceki metin → bu metin): "" → "diye"
+@@26494
+Bütün kuvvetimle derim ki: Terakkimiz, ancak milliyetimiz olan İslâmiyetin terakkisiyle ve hakaik-i şeriatın tecellisiyledir. Yoksa "Yürüyüşünü terk etti, başkasının da yürüyüşünü öğrenmedi." diye olan darb-ı mesele mâsadak olacağız.
+# FARK (önceki metin → bu metin): "medeniyet" → ""
+@@26495
+Ey paşalar, zabitler! Cinayetlerime ceza ve şimdi suallerime de cevab isterim. İslâmiyet ise insaniyet-i kübra ve şeriat ise medeniyet-i fuzla (en faziletli) olduğundan; âlem-i İslâmiyet, medine-i fâzıla-i Eflatuniye olmağa sezadır.
+# FARK (önceki metin → bu metin): "ekseri" → "ekser"
+@@26496
+Müsavatı ihlâl ve yalnız bazılara tahsis ve haklarında kanunu tamamıyla tatbik etmek zahiren adalet iken, bir cihette acaba müsavatsızlıkla zulüm ve garaz ⟦c1⟧olmaz mı? Hem de tebrie ve tahliye ile masumiyetleri tebeyyün eden ekser mahpusînin, belki yüzde sekseni masum iken; acaba ekseriyet nokta-i nazarında bu hâl hüküm-ferma olsa, garaz ve fikr-i intikam olmaz mı? Divan-ı Harb'e diyeceğim yok, ihbar edenler düşünsünler.
+# FARK (önceki metin → bu metin): "hapishanenizin" → "hapishanenin"
+@@26497
+Sizin işkenceli hapishanenin hâli; zaman müdhiş, mekân muvahhiş, mahpusîn mütevahhiş, gazeteler mürcif, efkâr müşevveş, kalbler hazîn, vicdanlar müteessir ve me'yus, bidayet-i halde memurlar şematetli, nöbetçiler müz'iç olmakla beraber vicdanım beni tazib etmediği için o hâl bana eğlence gibi idi. Musibetlerin tenevvüü, musikînin nağmelerinin tenevvüü gibi bana geliyordu.
+# FARK (önceki metin → bu metin): "hem de gecen sene timarhanede tahsil ettigim dersi simdi bu mektebde itmam ettim" → "" ; "zaife" → "zayifa"
+@@26499
+Musibet zamanının uzunluğundan, ⟦c1⟧uzun dersler gördüm. Dünyanın ruhanî lezzeti olan hüzn-ü masumane ve mazlumaneden, zayıfa şefkat ve gadre şiddet-i nefret dersini aldım.
+# FARK (önceki metin → bu metin): "bildigime gore edibler edebli olurlar" → "" ; "umumiye" → "umumi" ; "ki" → ""
+@@26502
+Edebsiz bazı gazeteleri naşir-i ağraz görüyorum. Eğer edeb böyle ise ve efkâr-ı umumî böyle karmakarışık olsa; şahid olunuz, böyle edebiyattan vazgeçtim. Bunda da dâhil değilim. Vatanımın yüksek dağlarında yani Başit başındaki ecram ve elvah-ı âlemi, gazetelere bedel mütalaa edeceğim.
+# FARK (önceki metin → bu metin): "seriatin" → "seriat"
+@@26503
+Yaşasın meşrutiyet-i meşrua!.. Sağ olsun hakikat-ı Şeriat terbiyesinden tam ders alan neyyir-i hürriyet!
+# FARK (önceki metin → bu metin): "ilahinin" → "ilahiyenin" ; "islamiyetle" → "islamiyet ile" ; "" → "aleyhissalatu vesselam"
+@@26515
+Ey evliya-i umûr! Tevfik isterseniz, kavanin-i âdetullaha tevfik-i hareket ediniz. Yoksa tevfiksizlik ile cevab-ı red alacaksınız. Zira maruf umum enbiyanın memalik-i İslâmiye ve Osmaniyeden zuhuru, kader-i ⟦c1⟧İlahiyenin bir işaret ve remzidir ki, bu memleket insanlarının makine-i tekemmülâtının buharı diyanettir. Ve bu Asya ve Afrika tarlasının ve Rumeli bostanının çiçekleri, ziya-yı İslâmiyet ile neşv ü nema bulacaktır. Dünya için din feda olunmaz. Gebermiş istibdadı muhafaza için, vaktiyle mesail-i şeriat rüşvet verilirdi. Dinin mes'eleleri terk ve feda edilmesinden, zarardan başka ne faydası görüldü? Milletin kalb hastalığı za'f-ı diyanettir. Bunu takviye ile sıhhat bulabilir. Bizim cemaatımızın meşrebi: Muhabbete muhabbet ve husumete husumettir. Yani beyn-el İslâm muhabbete imdad ve husumet askerini bozmaktır. Mesleğimiz ise, ahlâk-ı Ahmediye (Aleyhissalâtü Vesselâm) ile tahalluk ve Sünnet-i Peygamberîyi ihya etmektir. Ve rehberimiz Şeriat-ı Garra ve kılıncımız da berahin-i katıa ve maksadımız i'lâ-i Kelimetullahtır.
+# FARK (önceki metin → bu metin): "mesrutiyet" → "cumhuriyet" ; "adalet ve mesveret ve kanunda inhisari kuvvetten ibarettir onuc asir evvel seriati garra teessus ettiginden ahkamda avrupaya dilencilik etmek dini islama buyuk bir cinayettir ve simale muteveccihen namaz kilmak gibidir" → ""
+@@26517
+Biz Kalû Belâ'dan Cem'iyet-i Muhammedî'de dâhiliz. Cihet-ül vahdet-i ittihadımız tevhiddir. Peyman ve yeminimiz imandır. Mademki muvahhidiz, müttehidiz. Herbir mü'min i'lâ-i Kelimetullah ile mükelleftir. Bu zamanda en büyük sebebi, maddeten terakki etmektir. Zira ecnebiler fünun ve sanayi silâhıyla bizi istibdad-ı manevîleri altında eziyorlar. Biz de fen ve san'at silâhıyla i'lâ-i Kelimetullahın en müdhiş düşmanı olan cehil ve fakr ve ihtilaf-ı efkâra cihad edeceğiz. ⟦c1⟧Amma cihad-ı haricîyi şeriat-ı garranın berahin-i katıasının elmas kılınçlarına havale edeceğiz. Zira medenîlere galebe çalmak ikna iledir, söz anlamayan vahşiler gibi icbar ile değildir. Biz muhabbet fedaileriyiz, husumete vaktimiz yoktur. Cumhuriyet ki,
+# FARK (önceki metin → bu metin): "ki" → "" ; "bedeviyi" → "sarkliyi" ; "ve" → ""
+@@26533
+Ey hürriyet-i şer'î! Öyle müdhiş ve fakat güzel ve müjdeli bir sadâ ile çağırıyorsun, benim gibi bir şarklıyı tabakat-ı gaflet altında yatmışken uyandırıyorsun. Sen olmasaydın, ben ve umum millet, zindan-ı esarette kalacaktık. Seni ömr-ü ebedî ile tebşir ediyorum. Eğer aynülhayat-ı şeriatı menba-ı hayat yapsan ve o cennette neşv ü nema bulsan, bu millet-i mazlûmenin de eski zamana nisbeten bin derece terakki edeceğini müjde veriyorum. Eğer hakkıyla seni rehber etse, ağraz-ı şahsî ve fikr-i intikam ile sizi lekedar etmezse...
+# FARK (önceki metin → bu metin): "" → "ve" ; "" → "zira davete icabet vacibdir"
+@@26535
+Asya'nın ve Rumeli'nin köşelerinde medfun olan medeniyet-i kadîme hayata başlamış ve menfaatini mazarrat-ı umumiyede arayan ve istibdadı arzu edenler
+⟦A1: يَا لَيْتَن۪ى كُنْتُ تُرَابًا [Meali: "Ne olurdu, keşke toprak olaydım!" Nebe' Sûresi, 78:40.]⟧
+demeye başladılar. Yeni Hükûmet-i Meşrutamız mu'cize gibi doğduğu için inşâallah bir seneye kadar,
+⟦A2: تَكَلَّمَ فِى الْمَهْدِ صَبِيًّا [Meali: Beşikte çocuk iken konuştu.]⟧
+sırrına mazhar olacağız. Mütevekkilane, sabûrane tuttuğumuz otuz sene ramazan-ı sükûtun sevabıdır ki, azabsız cennet-i terakki ve medeniyet kapılarını bize açmıştır. Hâkimiyet-i milliyenin beraat-i istihlali olan kanun-u şer'î, hâzin-i Cennet gibi bizi duhûle davet ediyor. Ey mazlum ihvan-ı vatan! Gidelim dâhil olalım! Birinci kapısı, şeriat dairesinde ittihad-ı kulûb; ⟦c1⟧ikincisi, muhabbet-i milliye; üçüncüsü, maarif; dördüncüsü, sa'y-i insanî; beşincisi, terk-i sefahettir. Ötekilerini sizin zihninize havale ediyorum. Zira davete icabet vâcibdir.
+# FARK (önceki metin → bu metin): "sakin" → "" ; "" → "hamiyetli" ; "" → "a s m" ; "kisa zamanda" → "zamani kasirada tekemmulu mebadi cihetiyle" ; "ve" → "" ; "acligin" → "cuun"
+@@26539
+Ey hamiyetli ihvan-ı vatan! İsrafat ve hilaf-ı ⟦c1⟧şeriat ve lezaiz-i nâmeşrua ile tekrar ihya etmeyiniz! Demek şimdiye kadar mezarda idik, çürüyorduk. Şimdi bu ittihad-ı millet ve meşrutiyet ile rahm-ı madere geçtik, neşv ü nema bulacağız. Yüz bu kadar sene geri kaldığımız mesafe-i terakkiden inşâallah mu'cize-i Peygamberî (A.S.M.) ile, şimendifer-i kanun-u şer'iye-i esasiyeye amelen ve burak-ı meşveret-i şer'iyeye fikren bineceğiz. Bu vahşet-engiz sahra-yı kebiri zaman-ı kasırada tekemmül-ü mebadi cihetiyle tayyetmekle beraber, milel-i mütemeddine ile omuz omuza müsabaka edeceğiz. Zira onlar kâh öküz arabasına binmişler, yola gitmişler. Biz birdenbire şimendifer ve balon gibi mebadiye bineceğiz, geçeceğiz. Belki câmi'-i ahlâk-ı hasene olan hakikat-ı İslâmiyenin ve istidad-ı fıtrînin, feyz-i imanın ve şiddet-i cû'un hazma verdiği teshil yardımıyla fersah fersah geçeceğiz. Nasıl ki vaktiyle geçmiştik.

@@ -53,7 +53,7 @@ const redakte = n => {
 ${KAPSAM(n)}`
 }
 const R = await pipeline(list,
-  n => agent(cevir(n), { ...OPT, label: `çeviri ${n}`, phase: 'Çeviri', schema: SCH }),
+  n => args.yalnizDenetim ? { durum: 'tamam', not: 'taslak hazır' } : agent(cevir(n), { ...OPT, label: `çeviri ${n}`, phase: 'Çeviri', schema: SCH }),
   (r, n) => r === null ? { n, c: null, r: null }
     : agent(redakte(n), { ...OPT, label: `redaksiyon ${n}`, phase: 'Redaksiyon', schema: SCH }).then(x => ({ n, c: r, r: x })))
 const eksik = list.filter((n, i) => !R[i] || !R[i].c || !R[i].r)

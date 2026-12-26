@@ -1,0 +1,166 @@
+# PARÇA 12_kastamonu_u01 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "beyan ediyor" → "ifade eder" ; "risaletun" → "risalei"
+@@22097
+Mustafa'lar, Küçük Ali, mübarek ve münevver kardeşler! Mektubunuz, Büyük Ali'nin mektubu gibi acib bir hakikatı ifade eder. O hakikat, Risale-i Nur hakkında haktır. Fakat benim haddim değil ki, o hududa gireyim.
+# FARK (önceki metin → bu metin): "" → "evet" ; "k s" → "" ; "k s" → "" ; "k s" → "" ; "irsadlariyla" → "irsadatlariyla" ; "tesanudle" → "tesanud ile" ; "" → "bir"
+@@22098
+Evet
+⟦A1: عُلَمَٓاءُ اُمَّت۪ى كَاَنْبِيَٓاءِ بَن۪ٓى اِسْرَٓائيِلَ [Meali: "Ümmetimin alimleri İsrâiloğullarının peygamberleri gibidir." Bu hadîs, kaynaklarda haber-i meşhur olarak geçmektedir. bk. Aclûnî, Keşfül-Hafâ: 2:64; Tecrîd-i Sarîh Tercemesi: 1:107 (Diyanet İşleri Yayınları)]⟧
+ferman etmiş. Gavs-ı A'zam Şah-ı Geylanî, İmam-ı Gazalî, İmam-ı Rabbanî gibi hem şahsen, hem vazifeten büyük ve hârika zâtlar bu hadîsi, kıymetdar irşadatlarıyla ve eserleriyle fiilen tasdik etmişler. O zamanlar bir cihette ferdiyet zamanı olduğundan hikmet-i Rabbaniye onlar gibi ferîdleri ve kudsî dâhîleri ümmetin imdadına göndermiş. Şimdi ise aynı vazifeye, fakat müşkilâtlı ve dehşetli şerait içinde, bir şahs-ı manevî hükmünde bulunan Risalet-ün Nur'u ve sırr-ı tesanüd ile bir ferd-i ferîd manasında olan şakirdlerini bu cemaat zamanında o mühim vazifeye koşturmuş. Bu sırra binaen, benim gibi bir neferin, ağırlaşmış müşiriyet makamında ancak bir dümdarlık vazifesi var.
+# FARK (önceki metin → bu metin): "ilmiyesine" → "ilmiyeye" ; "" → "olarak" ; "a s m" → "" ; "" → "ve" ; "" → "bir" ; "" → "bir"
+@@22117
+Evet bu asrın ehemmiyetli ve manevî ve ilmî bir mürşidi olan Risalet-ün Nur'un heyet-i mecmuası, sair şahsî büyük mürşidler gibi kendine muvafık ve hakikat-ı ilmiyeye münasib olarak, birkaç nevide ve bilhâssa hakaik-i imaniyenin izharında, intişarında azîm kerametleri olduğu gibi; üç keramet-i zahiresi bulunan Mu'cizat-ı Ahmediye, Onuncu Söz ve Yirmidokuzuncu Söz ve Âyet-ül Kübra gibi çok risaleleri dahi herbiri kendine mahsus kerametleri bulunduğunu çok emareler ve vakıalar bana kat'î bir kanaat vermiş. Hattâ sekeratta bulunan talebelerine imanını kurtarmak için bir mürşid gibi yetiştiğine müteaddid vakıalar şübhe bırakmıyor.
+# FARK (önceki metin → bu metin): "tarafindan" → "taraflarindan"
+@@22123
+Evliya divanlarını ve ülemanın kitablarını çok mütalaa eden bir kısım zâtlar taraflarından soruldu: "Risale-i Nur'un verdiği zevk ve şevk ve iman ve iz'an onlardan çok kuvvetli olmasının sebebi nedir?"
+# FARK (önceki metin → bu metin): "ekseri" → "ekser" ; "yok idi" → "yoktu"
+@@22124
+Eski mübarek zâtların ekser divanları ve ülemanın bir kısım risaleleri imanın ve marifetin neticelerinden ve meyvelerinden ve feyizlerinden bahsederler. Onların zamanlarında imanın esasatına ve köklerine hücum yoktu ve erkân-ı iman sarsılmıyordu. Şimdi ise köklerine ve erkânına şiddetli ve cemaatli bir surette taarruz var. O divanlar ve risalelerin çoğu has mü'minlere ve ferdlere hitab ederler, bu zamanın dehşetli taarruzunu def'edemiyorlar.
+# FARK (önceki metin → bu metin): "risalei" → "risaletun" ; "ve muhkem" → "" ; "tahakkukuna" → "tahkikine"
+@@22125
+Risalet-ün Nur ise, Kur'an'ın bir manevî mu'cizesi olarak imanın esasatını kurtarıyor ve mevcud imandan istifade cihetine değil, belki çok deliller ve parlak bürhanlar ile imanın isbatına ve tahkikine ve muhafazasına ve şübehattan kurtarmasına hizmet ettiğinden; herkese bu zamanda ekmek gibi, ilâç gibi lüzumu var olduğunu dikkatle bakanlar hükmediyorlar.
+# FARK (önceki metin → bu metin): "risalei" → "risaletun"
+@@22126
+Risalet-ün Nur ise der: "Her kim olursan ol; bak, gör, yalnız gözünü aç, hakikatı müşahede et, saadet-i ebediyenin anahtarı olan imanını kurtar."
+# FARK (önceki metin → bu metin): "vermiyor" → "vermez" ; "aklin" → "akil" ; "yetisemedigi" → "yetismedigi"
+@@22127
+Hem Risalet-ün Nur, sair ülemanın eserleri gibi, yalnız aklın ayağı ve nazarıyla ders vermez ve evliya misillü yalnız kalbin keşf ü zevkiyle hareket etmiyor; belki akıl ve kalbin ittihad ve imtizacı ve ruh vesair letaifin teavünü ayağıyla hareket ederek evc-i a'lâya uçar; taarruz eden felsefenin değil ayağı, belki gözü yetişmediği yerlere çıkar; hakaik-i imaniyeyi kör gözüne de gösterir.
+# FARK (önceki metin → bu metin): "" → "ve"
+@@22174
+İman-ı tahkikî ilmelyakînden hakkalyakîne yakınlaştıkça daha selbedilmeyeceğine ehl-i keşf ve tahkik hükmetmişler ve demişler ki: Sekerat vaktinde şeytan vesvesesiyle ancak akla şübheler verip tereddüde düşürebilir. Bu nevi iman-ı tahkikî ise yalnız akılda durmuyor. Belki hem kalbe, hem ruha, hem sırra, hem öyle letaife sirayet ediyor, kökleşiyor ki, şeytanın eli o yerlere yetişemiyor; öylelerin imanı zevalden mahfuz kalıyor. Bu iman-ı tahkikînin vusulüne vesile olan bir yolu, velayet-i kâmile ile keşf ve şuhud ile hakikata yetişmektir. Bu yol ehass-ı havassa mahsustur, iman-ı şuhudîdir.
+# FARK (önceki metin → bu metin): "ikinci yol" → "" ; "risalei" → "risaletun" ; "baskalari" → "baskalar" ; "baksalar risalei nurun" → "baksa risaletun nur"
+@@22175
+İman-ı bilgayb cihetinde sırr-ı vahyin feyziyle bürhanî ve Kur'anî bir tarzda, akıl ve kalbin imtizacıyla hakkalyakîn derecesinde bir kuvvet ile, zaruret ve bedahet derecesine gelen bir ilmelyakîn ile hakaik-i imaniyeyi tasdik etmektir. Bu ikinci yol; Risalet-ün Nur'un esası, mâyesi, temeli, ruhu, hakikatı olduğunu has talebeleri görüyorlar. Başkalar dahi insafla baksa, Risalet-ün Nur ⟦c1⟧hakaik-i imaniyeye muhalif olan yolları gayr-ı mümkin ve muhal ve mümteni' derecesinde gösterdiğini görecekler.
+# FARK (önceki metin → bu metin): "risalei" → "risaletun" ; "sakirdlerinin" → "sakirdleri"
+@@22176
+Risalet-ün Nur'un sadık şakirdleri, hüsn-ü akibetlerine ve iman-ı kâmil kazanmalarına o derece kesretli ve makbul ve samimî dualar oluyor ki, o duaların içinde hiçbiri kabul olmamasına akıl imkân veremiyor.
+# FARK (önceki metin → bu metin): "ezcumle risalei" → "risaletun" ; "laakal risalei" → "risaletun" ; "risalei" → "risaletun" ; "iman ile" → "imanla"
+@@22177
+Risalet-ün Nur'un bir hâdimi ve bir tek şakirdi, yirmidört saatte, Risalet-ün Nur talebelerinin hüsn-ü akibetlerine ve saadet-i ebediyeye mazhar olmalarına, yüz defa Risalet-ün Nur talebelerine ettiği duaları içinde hiç olmazsa yirmi-otuz defa selâmet-i imanlarına ve hususî hüsn-ü akibetlerine ve imanla kabre girmelerine aynı duayı en ziyade kabule medar olan şerait içinde ediyor.
+# FARK (önceki metin → bu metin): "risalei nur" → "risaletun nurun" ; "etmez" → "etmezler" ; "de" → ""
+@@22178
+Hem Risalet-ün Nur'un talebeleri bu zamanda her cihetten ziyade hücuma maruz iman hususunda birbirine selâmet-i iman hakkındaki samimî, masum lisanlarıyla dualarının yekûnü öyle bir kuvvettedir ki, rahmet ve hikmet onun reddine müsaade etmezler. Farazâ mecmuu itibariyle reddedilse, tek bir tane onların içinde kabul olunsa, yine her biri selâmet-i iman ile kabre gireceğine kâfi geliyor. Çünki herbir dua umuma bakar.
+# FARK (önceki metin → bu metin): "" → "rahmetullahi aleyh" ; "" → "ve" ; "iman ile" → "imanla" ; "vasiaten amin" → "vasia"
+@@22200
+Hatib Mehmed (Rahmetullahi Aleyh) namında ciddî bir ihtiyar talebe, İhtiyarlar Risalesi'ni yazıyordu. Tâ Onbirinci Rica'nın âhirlerinde ve merhum Abdurrahman'ın vefatının tam mukabilinde, kalemi "Lâ ilahe illâ hû" yazıp ve lisanı dahi "Lâ ilahe illallah" diyerek hüsn-ü hâtimenin hâtemiyle sahife-i hayatını mühürleyip, Risalet-ün Nur talebelerinin imanla kabre gireceklerine dair olan işarî beşaret-i Kur'aniyeyi vefatıyla imza etmiş. (Rahmetullahi Aleyhi Rahmeten Vâsia.)
+# FARK (önceki metin → bu metin): "" → "bir" ; "kalemle" → "kalem ile" ; "biz" → "" ; "ederek" → "edip" ; "hafiz ve" → ""
+@@22201
+Sizin te'lifiniz olan Fihriste'nin tashihinde, bir müstensihin noksan bıraktığı bir sahifeyi, Tahsin'e dedim: "Yaz!" O da yazmağa başladı. Simsiyah bir mürekkepten ve temiz kalem ile birden yazdığınız ikinci cild fihristenin makbuliyetine hüccet olarak o siyah mürekkep güzel bir kırmızı suretini aldı. Tâ yarım sahife ⟦c1⟧kadar bu garib hâdiseye taaccüb edip bakarken, o mürekkep simsiyaha döndü. Sahifenin öteki yarısı, aynı kalem, aynı hokka tam siyah yazıldı. Bir zaman Barla'da, bağlardaki köşkte, Şamlı, Mes'ud ve Süleyman'ın müşahedesiyle aynı hâdiseyi başka şekilde gördük. Şöyle ki:
+# FARK (önceki metin → bu metin): "risalei nur" → "risaletun nurun" ; "" → "bir"
+@@22202
+Ben, sevmediğim için siyah bir mürekkebi kısmen döktüm; birden mütebâkisi çok beğendiğim güzel bir kırmızıya tahavvül etti. Risalet-ün Nur'un kâtiblerini şevklendirdi. Gözümüze silsile-i kerametin bir ucunu ve bir tereşşuhunu gösterdi.
+# FARK (önceki metin → bu metin): "sene" → "" ; "selameti" → "selamet"
+@@22208
+Geçen Ramazan-ı Şerif'te, Ehl-i Sünnet'in selâmet ve necatı için edilen pek çok duaların şimdilik aşikâre kabulleri görünmemesine hususî iki sebeb ihtar edildi:
+# FARK (önceki metin → bu metin): "meseleyi" → "hadiseyi"
+@@22213
+Bu beş senede, beş-altı defa aynı mes'eleye müteveccih olup muvaffak olamıyordum. Yalnız o mes'elenin teferruatından bana ait bir hâdiseyi beyan etmek ihtar edildi. Şöyle ki:
+# FARK (önceki metin → bu metin): "risaletun" → "risalei" ; "" → "de" ; "" → "merhum" ; "hadiselere" → "hadisata" ; "ediyordum" → "ederdim" ; "iki harbi umumi ile" → "" ; "kirdi" → "kirardi"
+@@22214
+Hürriyetin bidayetinde, Risale-i Nur'dan çok evvel, kuvvetli bir ümid ve itikad ile, ehl-i imanın me'yusiyetlerini izale için, "İstikbalde bir ışık var, bir nur görüyorum" diye müjdeler veriyordum. Hattâ Hürriyetten evvel de talebelerime beşaret ederdim. Tarihçe-i Hayatımda merhum Abdurrahman'ın yazdığı gibi, Sünuhat misillü risalelerde dahi "Ben bir ışık görüyorum" diye dehşetli hâdisata karşı o ümid ile dayanıp mukabele ederdim. Ben de herkes gibi o ışığı siyaset âleminde ve hayat-ı içtimaiye-i İslâmiyede ve çok geniş bir dairede tasavvur ederdim. Halbuki hâdisat-ı âlem beni o gaybî ihbarda ve beşarette bir derece tekzib edip ümidimi kırardı.
+# FARK (önceki metin → bu metin): "kirk" → ""
+@@22216
+Evet otuz sene evvel bir hiss-i kabl-el vuku ile hissettin. Fakat nasıl kırmızı bir perde ile siyah bir yere bakılsa, karayı kırmızı görür. Sen dahi doğru gördün, fakat yanlış tatbik ettin. Siyaset cazibesi seni aldattı."
+# FARK (önceki metin → bu metin): "ona cevaben dediler" → "" ; "ve" → "" ; "ve" → "" ; "umumiyi" → "umumi" ; "ve" → "" ; "esaslarin" → "esaslar" ; "cereyanlarin" → "cereyanlar" ; "seairlerin" → "seairler" ; "bozulmaga" → "bozulmaya" ; "ve" → "o" ; "tahribata ve" → "" ; "" → "ve" ; "ve" → "" ; "diye" → "diyerek"
+@@22234
+"Risale-i Nur, yalnız bir cüz'î tahribatı, bir küçük haneyi tamir etmiyor. Belki küllî bir tahribatı ve İslâmiyeti içine alan, dağlar büyüklüğünde taşları bulunan bir muhit kal'ayı tamir ediyor. Ve yalnız hususî bir kalbi ve has bir vicdanı ıslaha çalışmıyor, belki bin seneden beri tedarik ve teraküm edilen müfsid âletler ile dehşetli rahnelenen kalb-i umumî ve efkâr-ı âmmeyi ve umumun bâhusus avam-ı mü'minînin istinadgâhları olan İslâmî esaslar ve cereyanlar ve şeairler kırılması ile bozulmaya yüz tutan vicdan-ı umumîyi, Kur'an'ın i'cazıyla o geniş yaralarını Kur'anın ve imanın ilâçları ile tedavi etmeğe çalışıyor. Elbette böyle küllî ve dehşetli rahnelere ve yaralara, hakkalyakîn derecesinde ve dağlar kuvvetinde hüccetler, cihazlar ve bin tiryak hâsiyetinde mücerreb ilâçlar, hadsiz edviyeler bulunmak gerektir ki; bu zamanda Kur'an-ı Mu'ciz-ül Beyan'ın i'caz-ı manevîsinden çıkan Risale-i Nur o vazifeyi görmekle beraber, imanın hadsiz mertebelerinde terakkiyat ve inkişafata medardır." ⟦c1⟧diyerek uzun bir mükâleme cereyan etti. Ben de tamamen işittim, hadsiz şükrettim. Kısa kesiyorum.
+# FARK (önceki metin → bu metin): "tevhid" → "tevhidi" ; "risaletun" → "risalei" ; "ayetul" → "ayeti" ; "ettim" → "etmistim" ; "sey" → "seyi"
+@@22235
+Ben namaz tesbihatının âhirinde, otuzüç defa kelime-i tevhidi zikrederken, birden kalbime geldi ki: Hadîs-i şerifte "Bazan bir saat tefekkür, bir sene ibadet hükmüne geçer" Risale-i Nur'da o saat var; çalış, o saati bul, ihtar edildi. Âdeta ihtiyarsız bir surette, Kur'anın âyet-ül kübrasının iki tefsiri olan iki Âyet-i Kübra Risalelerinden mülahhas tefekkürî bir tekellüm, tam bir saat devam etti. Baktım; size gönderdiğim Âyet-ül Kübra Risalesi'nin Birinci Makamı'nın hülâsasından müntehab güzel bir sırrını hülâsa ile, Yirmidokuzuncu Lem'a-i Arabiye'den müstahrec nurlu, tatlı fıkralardan terekküb ediyor. Ben, kemal-i lezzetle, her gün tefekkürle okumağa başladım. Birkaç gün sonra hatırıma geldi ki: Madem Risale-i Nur bu zamanın bir mürşididir, talebelerine bir vird-i ekber olabilir diye kaleme aldım. Ve bütün risalelerin hususî menba'ları, madenleri olan binden ziyade âyât-ı Kur'aniyeyi, kendi Kur'anımda evvelce işaretler koyup bir Hizb-i A'zam-ı Kur'anî yapmak niyet etmiştim. Şimdi bu hizb-i a'zam ve bu vird-i ekber, Risale-i Nur mensublarına bazı eyyam-ı mübarekede okunması için bir zaman size de göndermek hakkınız var. İnşâallah bir zaman sonra size gönderilecek. Bazı kelimelerini tercüme ve bir kısım kayıdlarını tefhim için, vakit bulsam gayet kısa haşiye gibi bir şeyi yazacağım.
+# FARK (önceki metin → bu metin): "istihracidir" → "istihraci" ; "gelen ayetleri hafizdan dinledim surei ahzabdan" → ""
+@@22294
+Risale-i Nur'un faal bir şakirdi olan Ahmed Nazif Çelebi'nin bir istihracı ve bir fıkrasıdır. Bunu hem Birinci Şua'ın otuzikinci âyeti olarak ve hem Yirmiyedinci Mektub'un fıkralarında kaydetmek münasib görüldü. O kendisi diyor:
+# FARK (önceki metin → bu metin): "cereyani" → "cereyan" ; "herbir" → "her" ; "o" → "ve" ; "bu" → "ve" ; "aded" → ""
+@@22295
+Bu âyetlerde Risale-i Nur'a îma ve remz ve belki işaret var, diye hissettim. Evet madem bu âyet gibi vazife-i risalet ve davete bakan âyetler her asra bakıyorlar ve her asırda efradları ve mâsadakları var. Ve madem bu âyetlerde Resul-ü Ekrem'e (A.M.) verilen sıfatlar ve ünvanlar her zamanda cereyan ve her asırda hükmetmek haysiyetiyle ve ünvanların altında mana-yı remziyle Risale-i Nur gibi o vazifeyi yerine getiren eserler ve zâtlar bu gibi âyâtın daire-i şümullerine girmeleri, Kur'andaki i'caz-ı manevîsinin şe'nidir belki muktezasıdır ve lâzımıdır. Madem Risale-i Nur, bu acib asırda müstesna bir surette ve âyetin işaret ettiği vazifeyi yapıyor ve manasının daire-i külliyesinde bir ferdidir. Elbette müteaddid emareler ve gizli karineler ile diyebiliriz ki; bu âyette dahi Birinci Şua'ın sair otuzbir âyetleri gibi Risale-i Nur'a mana-yı işariyle bakar. Şöyle ki:
+# FARK (önceki metin → bu metin): "" → "1370"
+@@22296
+⟦A1: لِيُخْرِجَكُمْ مِنَ الظُّلُمَاتِ اِلَى النُّورِ وَكَانَ بِالْمُؤْمِن۪ينَ رَح۪يمًا [Meali: "…sizi inkâr karanlıklarından nura çıkarmak için rahmetine eriştirir. Müminler için O çok merhametlidir." Ahzap Sûresi, 33:43.]⟧
+cümlesi, mana-yı işarîsiyle diyor: "Bin üçyüz yetmişe (1370) kadar tecavüz eden en karanlık bir zulüm, en karanlık bir zulmetten sizi ey ehl-i iman ve-l Kur'an! Kur'andan gelen Nurlara ve imanın ışıklarına çıkaran ve isminde Nur ve manasında rahîmiyet bulunan ve ism-i Nur ve ism-i Rahîm'in mazharı olan bir lem'a-i Kur'aniyeye ve bu asrımıza bakıp îma ediyor. Mana mutabakatından başka, bir emare ve karinesi budur ki:
+# FARK (önceki metin → bu metin): "bin ucyuz yirmiuc" → ""
+@@22298
+⟦A1: اِنَّٓا اَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّرًا [Meali: "… Biz seni insanlar için bir şahit, bir müjdeci olarak gönderdik." Ahzap Sûresi, 33:45.]⟧
+cümlesi, -şeddeler sayılmaz ve âhirde tenvin vakıftır, elif sayılır- makam-ı cifrîsi ki, 1323 tarihini gösterir. O tarihte, Merkez-i Hilafette dehşetli bir inkılabın mebde-i infilâki içinde ye'se düşen ehl-i imana müjde verip, İslâmiyet'in hakkaniyetine ⟦c1⟧ve kuvvetine kuvvetli şehadet eden ve veraset-i nübüvvet noktasında davette bulunan hakikî bir şahide işaret eder.
+# FARK (önceki metin → bu metin): "elliyedi" → "57dir" ; "uc" → "3"
+@@22300
+⟦A1: وَدَاعِيًا اِلَى اللّٰهِ [Meali: "… Allah yolunda çağırıcı…" Ahzap Sûresi, 33:46.]⟧
+kelimesi, Risale-i Nur'un hakikî bir ismi olan Bedîüzzaman'ın makamına tamtamına tevafuku ve manen mutabakatı olduğu gibi, yalnız
+⟦A2: وَدَاعِيًا⟧
+kelimesi de, Risale-i Nur'un tercümanı olan Said ismine üç harf ile ittihad ve üç farkla tevafuk eder. Çünki tenvin, elif ve vav mecmuu 57'dir. "Sin"den (3) fark var. Risale-i Nur talebelerinden Küçük Abdurrahman Tahsin}
+# FARK (önceki metin → bu metin): "bin ikiyuz ellialti" → "" ; "yuz doksanbir" → "" ; "yuz doksanbir" → "" ; "tam tamina" → "tamtamina"
+@@22301
+-tenvinler vakf olmadığından sayılırlar- makam-ı cifrîsi 1256 tarihini göstermekle, bu asırda ve bu zamandaki İslâmiyetin inhisafını bir asır evvel ihzar eden mukaddematına bakarak,
+⟦A1: وَدَاعِيًا اِلَى اللّٰهِ [Meali: "… Allah yolunda çağırıcı…" Ahzap Sûresi, 33:46.]⟧
+kelimesi (191) ederek Risale-i Nur'un bir hakikî ismi olan Bedîüzzaman'ın makam-ı cifrîsi bulunan (191) adedine tamtamına tevafukla îma eder ki; Risale-i Nur dahi, o inhisaf içinde bir "dâî-i ilallah"tır.
+# FARK (önceki metin → bu metin): "bin ucyuz ellidokuz" → "" ; "" → "bu" ; "fazli" → "fadlun"
+@@22303
+⟦A1: مُن۪يرًا⟧
+daki (mim, ye),
+⟦A2: النُّورِ⟧
+daki şeddeli "nun"a mukabildir. Evet İmam-ı Ali (R.A.) keramet-i gaybiyesinde Risale-i Nur'a "Siracünnur" namını vermesi, bu âyetin bu fıkrasından mülhemdir denilebilir ve çekinmeyerek deriz
+⟦A3: وَبَشِّرِ الْمُؤْمِن۪ينَ بِاَنَّ لَهُمْ مِنَ اللّٰهِ [Meali: Allahtan (büyük bir lütfa erişeceklerini) müminlere müjdele." Ahzap Sûresi, 33:47.]⟧
+cümlesi, şedde sayılmak cihetiyle makam-ı cifrîsiyle 1359 tarihini göstermekle bu asrımızın tam bulunduğumuz bu senesine bakarak ehl-i imana bir büyük ihsanı var diye mana-yı remziyle haber veriyor. Biz bakıyoruz, bu zamanda en büyük ihsan, imanı kurtarmaktır. Ve görüyoruz, imanı hârika bürhanlarla kurtaran başta Risale-i Nur'dur. Demek bu zamana nisbeten bir "fadlun kebir" de odur. Bu işareti kuvvetlendiren şudur:
+# FARK (önceki metin → bu metin): "dokuzyuz altmis" → "" ; "dokuzyuz altmisiki" → "" ; "tevafuku" → "tevafuk"
+@@22304
+⟦A1: فَضْلاً كَب۪يرًا [Meali: "Pek büyük bir lûtuf ve ihsan." Ahzâb Sûresi, 33:47.]⟧
+daki
+⟦A2: فَضْلاً⟧
+kelimesi 960 edip Risalet-ün Nur'un bu ismi, izafeden tavsif tarzına geçmekle "Risalet-ün Nuriye" olup, makamı olan 962 adedine manidar iki farkla tevafuk, onun başına remzen ve îmaen parmak basmasıdır.
+# FARK (önceki metin → bu metin): "risalei" → "risaletun"
+@@22305
+İlahî Yâ Rab! Sen Risale-i Nur'u ve Risale-i Nur müellifi Üstadımız Said Nursî'yi ve Risalet-ün Nur talebe ve şakirdlerini ve mensublarını, mahfaza-i hıfzında ve kal'a-i İlahiyen içinde muhafaza ve emin eyle.. âmîn.. ve hizmet-i Kur'an ve imanda sabit ve daim eyle.. âmîn.. ve bu kudsî hizmetlerinde, muvaffakıyetlerle yardım ve muavenetler ihsan eyle.. âmîn.. ve Kur'an-ı Mu'ciz-ül Beyan-ı Azîmüşşan'ın sırr-ı a'zamına, marifetullah, muhabbetullah ve muhabbet-i Resulullah sırr-ı kudsîsine ve "Hasbünallahü ve ni'melvekil" sırr-ı uzmasına ve rızaullah ve rü'yet-i Cemalullah lütf u ihsanına mazhar eyle, Yâ Rabb-el Âlemîn!
+# FARK (önceki metin → bu metin): "allah" → "hak"
+@@22307
+Hazineler dolusu mücevherattan daha fazla, hattâ bu fâni dünya hayatının zînetleriyle ölçülemeyecek derecede kıymetdar mektubunuzu, mübarek Ramazan-ı Şerifin yirmiüçüncü günü akşamı, iftardan on dakika evvel postadan aldım. Cenab-ı Hak kabul buyursun, iki iftarı bir yaptım.
+# FARK (önceki metin → bu metin): "dar" → "" ; "edemedigim" → "edemeyecegim" ; "beraber" → ""
+@@22308
+Evvelce yazdığım uzun satırların malayani ve boşluğundan, fazla meşgul ettiğimden ve gerek bizim ve gerekse mübarek Zekeriya kardeşimizin kıymetsiz, değersiz hediyelerini me'zuniyetsiz kabul ederek takdim etmek cesaretinde bulunduğumdan mütevellid, aziz Üstadımın adem-i kabul ve hoşnutsuzluğuyla tekdiratına maruz kalacağımdan korkarak intizarda iken müvezzi iki mektub verdi. İftar vakti olduğundan ayakta zarfı açtıktan sonra, kıymet takdir edemeyeceğim çok şirin ve cazib olan hatt-ı fâzılaneniz, sanki "korkma" diye hitabediyormuş gibi tebessüm ederek gözüme ilişince, sürurumdan okuyamadım. Hemen haneme koştum, iftar ile okumağa başladım.
+# FARK (önceki metin → bu metin): "" → "ve"
+@@22309
+Şefkatli Üstadım! Hizmet-i Kur'anda ve Risale-i Nur'un neşriyatındaki zerre-i vâhide kabîlinden olan mesaînin nezd-i âlî-i üstadanelerinde hüsn-ü kabule mazhariyeti, zayıf ve âciz, fakir hizmetkârınız ve iktidarsız, idraki nâkıs, ihatası dar, şuuru muhtel talebenizi ne derece sevinç ve sürura kalbettiğini tarif edemem. Böyle manevî ve kudsî takdirata mazhar buyurulan ve bizim gibi günahkârlara, otuz senelik iştiyakla, on senelik münacat ve niyaz mukabilinde siz Üstadımızı ihsan buyuran ve kullarının isyanlarına bakmayarak her istediklerini bilen, işiten ve bâligan mâ belag veren ve bütün mükevvenatı yed-i kudretinde tutan ve herşeye sahib ve mâlik ve hâkim bulunan Cenab-ı Hak ve Feyyaz-ı Mutlak Hazretlerine ne suretle hamd ve şükür edeceğimi bilemiyorum.
+# FARK (önceki metin → bu metin): "af" → "afv"
+@@22312
+Afv dilerim, kıymetli ve sevgili Üstadım! Bilirim ki, hediyeleri kabul etmiyorsun. Fakat zekat ve sadaka gibi muaveneti, arkadaşlarımızın ısrarı üzerine yazmağa mecbur oldum. Hem de maddî ihtiyaçlarınıza, ikametgâh kirası, odun ve kömür gibi mübrem ihtiyaçlar için lâzım olduğunu düşünmüştüm.
+# FARK (önceki metin → bu metin): "olmaz" → "olamaz" ; "cerr" → "cer"
+@@22313
+Esasen kaide-i Üstadaneleri bozulmamak için, arkadaşlarıma daima tavsiye ve telkinatım, hiçbir maddî menfaat düşünülmemesidir. Çünki din dünyaya âlet olamaz. Ve din, vasıta-i cer ve maddî menfaatı kat'iyyen kabul edemez. Hattâ Risale-i Nur'un neşriyatında, kimsenin minnetini almamak için kıymetli Üstadımı taklid ederim.
+# FARK (önceki metin → bu metin): "ve" → ""
+@@22314
+Kıymetli ve müşfik Üstadım! Şu kadar var ki: Hizmetkârınız, Üstad namına değil, kıymetli ve garib bir misafirimiz namına, rızaen lillah maddî yardım etmek istiyoruz. Hem manevî zarar görmemeniz için, kuvvet ve kudret ve azamet sahibi Cenab-ı Allah'a niyaz ve tazarru' ederek dergâh-ı İlahiyesinde hüsn-ü kabule mazhar eylemesini dua ediyoruz.
+# FARK (önceki metin → bu metin): "saidi" → "" ; "ederek" → "eder"
+@@22315
+Kıymetli Üstadım! Bayramda ziyaret ve arz-ı ta'zim makamına kaim olmak üzere, bütün arkadaşlarımızla beraber hem Ramazan-ı Şerif'i, hem Leyle-i Kadr'i, hem mübarek Îd-i Fıtr'ı, Risalet-ün Nur'un umum talebe ve şakirdleri ve Kur'anın kıymetli hizmetçileri makamında ve hükmünde kıymetli Üstadımızı tebrik eder, Cenab-ı Hak'tan daha çok kardeş ve arkadaşlarımız ile birlikte ve siz Üstadımız başımızda olarak Ramazan-ı Şerif'in emsal-i kesîresiyle müşerref olmaklığımızı niyaz ve tazarru' eyleriz ve mübarek iki ellerinizden öperek dua-i hayriyenizi ve kudsî irşadlarınızı istirham eyleriz kıymetli Üstadımız.
+# FARK (önceki metin → bu metin): "vakiadir" → "vakia ve" ; "" → "bir"
+@@22318
+Risale-i Nur şakirdlerine, maişet cihetinde bir ikram-ı İlahî ve küçük fakat şâyan-ı hayret ve gayet latif bir tevafuk, bir vakıa ve Risalet-ün Nur hizmetinin şübhesiz bir kerametidir. Evet Risale-i Nur'un bir silsile-i kerametinin bir menbaı olan tevafuk, bu vakıada o cinsten altı aded tevafukatın ittifakı ise, tesadüf ihtimalini köküyle keser diye hükmettik. Şöyle ki:
+# FARK (önceki metin → bu metin): "etmis isek" → "ettik ise" ; "" → "ki" ; "ve" → "" ; "miktarda" → "vakitte" ; "mikdarda" → "mikdar" ; "bir" → "" ; "edilecek" → "edilerek" ; "risaletun" → "risalei" ; "" → "bir" ; "rabbaniyeyi" → "rabbaniyi" ; "tami tamina" → "tamtamina" ; "" → "ve" ; "tatlisi" → "tatlisini" ; "memul hilafinda risaletun" → "memulun hilafina risalei" ; "tereyagin un" → "tereyagiun"
+@@22319
+Yemek yemekten affımızı rica ettik ise de emretti ki: "Rızkınızı yeyin, bana gelir." Emrini kırmamak için, lütuf buyurduğu tereyağı ve kabak tatlısını ekmekle yemeğe başladık. Daha sofrada iken, ümid edilmeyen bir vakitte, bir tarzda ve aynı vakitte bir adam geldi. Elinde yediğimiz kadar taze ekmek, aynı yediğimiz mikdar (fındık kadar) tereyağı ve diğer elinde bize verilenin tam misli kabak tatlısı olarak kapıyı açtı. Artık taaccüb edilerek, hiçbir cihette tesadüfe mahal kalmayarak, Risale-i Nur şakirdlerinin rızkındaki bir bereket-i Rabbanîyi gözümüzle gördük. Üstadımız emretti: "İhsan on misli olacak. Halbuki bu ikram tamtamına mislidir. Demek, tayin ciheti galebe etti. Tayin temini ise, mizan ile olur." Sonra aynı akşamda, sadaka ciheti dahi hükmünü gösterdi. Biz gördük ki, ekmek on misli ve tereyağı tatlısı o da on misli ve kabak tatlısını çok sevmediği için kabak, patlıcan turşusu on misli; me'mulün hilafına, Risale-i Nur'dan İkinci Şua'ın bir hafta mütalaasına mukabil bir manevî ücret olarak geldi, gözümüzle gördük. Demek, kabak tatlısının tatlılığı, tereyağı-un helvasına girdi, kendisi turşuda kaldı.
+# FARK (önceki metin → bu metin): "yediklerini" → "yedikleri" ; "" → "yalniz"
+@@22320
+Risale-i Nur şakirdlerinin, hüsn-ü hizmetine acele bir mükâfat gördükleri gibi; hizmette kusur edenler dahi tokat yedikleri -Isparta'da olduğu gibi- burada dahi gözümüzle gördük. Pek çok vukuatından yalnız beş-altısını beyan ediyoruz:
+# FARK (önceki metin → bu metin): "risaletun" → "risalei" ; "" → "bazan" ; "" → "birden bir gun" ; "ustadimin" → "ustadin" ; "yetiserek" → "yetisti"
+@@22322
+Üstadımıza ve Risale-i Nur'a dört-beş sene bazan hizmet eden ve okutturan ve cidden tarafdar bulunan bir zât, birden bir gün elinde dine ait bir gazete ile geldi. Risale-i Nur'un mesleğine muhalif bir cereyanın sahiblerine tarafdarane bir tavır gösterdiği zaman, Üstadın canı çok sıkıldı. Bir-iki gün sonra şiddetli fakat şefkatli bir tokat yedi. Bir doktor ona dedi ki: "Eğer ameliyat yaptırmazsan yüzde yüz ölüm var." O da bilmecburiye ameliyat yaptırdı. Fakat şefkat ciheti imdada yetişti, çabuk kurtuldu.
+# FARK (önceki metin → bu metin): "risaletun" → "risalei" ; "hem" → "" ; "" → "cok" ; "" → "bir"
+@@22323
+Bir memur, Risale-i Nur'u kemal-i iştiyakla okurdu. Üstad ile görüşmeye ve tam ders almağa çok çalışıyordu. Birden bir komiser tarafından ona evham verildi. O da görüşmeyi ve okumayı bırakıp başka bir şehre giderken, birden sebebsiz bir tarzda bir ayağı kırıldı, bir ay çekti. Yine şefkat yâr oldu ki, şimdi tekrar okumaya şevk ile başladı.
+# FARK (önceki metin → bu metin): "simdilik" → "simdi"
+@@22326
+Bir hocaya ait bir hâdisedir. Belki helâl etmez. Biz de onu görmüyoruz. Tokadı şimdi kaldı.
+# FARK (önceki metin → bu metin): "" → "ve" ; "gecti" → "gecmesi kati"
+@@22331
+Ehemmiyetli yedi-sekiz risale ve İşarat-ı Kur'aniye Şua'ını mühim bir mektubla beraber bir torbada ehemmiyetli bir kardeşimize bir şehre göndermiştik. Şoför o paketi düşürmüştü. Böyle bir zamanda böyle eserleri, münafıklar ve casuslar haber almadan, emin bir el ile beş gün sonra elimize geçmesi; kat'î kanaatımız geldi ki, bir inayet bizi himaye ediyor.
+# FARK (önceki metin → bu metin): "af" → "afv" ; "o" → "" ; "" → "butun"
+@@22337
+Maddî ve manevî borcumuz olan hizmetleri îfadan kendimizi çekmek, hissizlik ve bîganelik fıtratımızda ve yaradılışımızda yoktur ki kalalım. Madem Cenab-ı Hâlık-ı Rahîm bizleri insan yaratmıştır. İnsanlığın emrettiği vezaifin binde birini dahi îfa edemediğimiz halde, büsbütün nasıl bîgane kalalım. Bu hususta mazur görmenizle beraber, azimkâr ve cefakâr ve fedakâr ve hadsiz mütehammil, garib ve kudsî ve aziz bir misafirimiz olan çok kıymetli Üstadımızın biz âsi ve günahkârların kalblerini nurlarla doldurduğu halde, mukabil borcumuzu, maneviyata uzanamadığımızdan ancak değersiz ve kıymetsiz olan maddiyatla ödeyebiliriz zannıyla teselli bulmaktayız. Afv buyurunuz Üstadım! Dellâl-ı Kur'an'ın nidalarını işiten hangi Müslüman vardır ki, kulaklarını tıkasın. Hâşâ sümme hâşâ! Nurlarınızın şuaı gözlerimizi kamaştırıyor. Kalblerimizi bütün safiyetiyle Allah'a, Kur'an'a, ve Resul-i Mücteba'ya (A.M.) ve İki Cihan Serveri'nin aziz vârislerine bağlıyor ve bağlamıştır. Bu bağ öyle bir bağ ki, inayet-i Hak'la hiçbir maddiyyunun ve hiçbir mülhid ve firak-ı dâllenin değil, bütün dünya kâfirlerinin bütün kuvvetleri bir araya gelse, bu kudsî rabıta-i kalbiye bağını koparamaz.
+# FARK (önceki metin → bu metin): "en" → ""
+@@22338
+Zât-ı fâzılanelerince lüzum görülüp, îcab etmeden hiçbir zaman mektub yazmak zahmetlerini ihtiyar etmenize razı olamam. Bu hususta gücenmek şöyle dursun, kıymetli Üstadımın kudsî vazifelerinin îfasına mani' teşkil eden işgali, büyük hata ve hürmetsizlik sayarım.
+# FARK (önceki metin → bu metin): "radiyallahu anhu risaletun" → "r a risalei" ; "o sir" → ""
+@@22342
+Aziz kardeşlerim! Çok defa kalbime geliyordu. Neden İmam-ı Ali (R.A.) Risale-i Nur'a ve bilhâssa Âyet-ül Kübra Risalesi'ne ziyade ehemmiyet vermiş? diye sırrını beklerdim. Lillahilhamd ihtar edildi. İnkişaf eden o sırra şimdilik yalnız kısa bir işaret ediyorum. Şöyle ki:
+# FARK (önceki metin → bu metin): "risaletun" → "risalei" ; "ve" → "" ; "" → "ve" ; "sirada" → "sahrada" ; "istinadgahi" → "istinadgahini" ; "" → "o tabura" ; "olmaz" → "edilmez" ; "" → "ve" ; "kainati dagitamiyan onu dagitamaz" → "senin" ; "maglubiyetin" → "maglubiyetinin bir" ; "maneviye" → "maneviyeye" ; "dairelerden" → "dairelerinden"
+@@22343
+Risale-i Nur'un mümtaz bir hâsiyeti, imanın en son ve en küllî istinad noktasını, kuvvetli ve kat'î beyan olduğundan; bu hâsiyet Âyet-ül Kübra Risalesi'nde fevkalâde parlak görünüyor. Ve bu acib asırda mübareze-i küfür ve iman, en son nokta-i istinada sirayet ederek ona dayandırıyor. Meselâ: Nasılki gayet büyük bir meydan muharebesinde ve iki tarafın bütün kuvvetleri toplandığı bir sahrada iki tabur çarpışıyorlar. Düşman tarafı, en büyük ordusunun cihazat-ı muharribesini kendi taburuna imdad ve kuvve-i maneviyesini fevkalâde takviye için her vasıtayı istimal ederek ehl-i iman taburunun kuvve-i maneviyesini bozmak ve efradının tesanüdünü kırmak için her vesileyi kullanır. Ehemmiyetli bir istinadgâhını kendine temayül ettirerek ihtiyat kuvvetini dağıtır. Müslüman taburunun herbir neferine karşı, cem'iyet ve komitecilik ruhuyla mütesanid bir cemaat gönderir. Bütün bütün kuvve-i maneviyesini mahvetmeğe çalıştığı bir hengâmda Hızır gibi biri çıkar, o tabura der: ⟦c1⟧"Me'yus olma! Senin öyle sarsılmaz bir nokta-i istinadın ve öyle mağlub edilmez muhteşem orduların ve tükenmez ihtiyat kuvvetlerin var ki, dünya toplansa karşısına ⟦c2⟧çıkamaz. Senin şimdilik mağlubiyetinin bir sebebi, bir cemaata ve bir şahs-ı maneviyeye karşı bir neferi göndermenizdir. Çalış ki, herbir neferin, istinad noktaları olan dairelerinden manen istifade ettiği kuvvetli kuvve-i maneviye ile bir şahs-ı manevî ve bir cem'iyet hükmüne geçsin" dedi ve tam kanaat verdi.

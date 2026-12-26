@@ -10,7 +10,11 @@ def yukle(sina=False):
         from parca import goster
         return {u['id']:goster(u,False) for u in U},{m:m for m in json.load(open(CAL+'/mealler.json'))}
     M={}; ML=json.load(open(CAL+'/mealler.json'))
+    bit=None
+    if '--biten' in sys.argv:
+        from denetlenen import bitenler; bit=bitenler()
     for f in sorted(glob.glob(P+'/*.id.txt')):
+        if bit is not None and os.path.basename(f)[:-7] not in bit: continue
         d,_=oku(f)
         for k,v in d.items():
             if not v: continue
@@ -23,6 +27,19 @@ def dilim(uid,a,b,T):
     s=0 if a==0 or a not in mk else re.search(r'⟦c%d⟧'%mk[a],t).start()
     e=len(t) if b not in mk else re.search(r'⟦c%d⟧'%mk[b],t).start()
     return t[s:e],mk
+NOK=re.compile(r'([.!?…:;,])["”»)\]}]*\s*$')
+def dilim_duzelt(t,uid,a,b,ilk,son):
+    """paragraf bir birimin ortasından başlıyor/bitiyorsa baş harf ve son noktalama aslına uydurulur"""
+    m=U[uid]['metin']; tk=toks(m)
+    if ilk and a>0:
+        k=m[tk[a][1]:]; k=re.sub(r'^[^\w⟦]+','',k)
+        x=re.match(r'((?:\s|⟦c\d+⟧|["“(\-—{])*)([a-zâîû])',t)
+        if x and k[:1].isupper(): t=x.group(1)+x.group(2).upper()+t[x.end():]
+    if son and b<len(tk):
+        k=m[:tk[b][1]].rstrip(); k=re.sub(r'⟦c\d+⟧\s*$','',k).rstrip(); y=re.search(r'([.!?:…])["”)]*$',k)
+        u=re.sub(r'(\s|⟦c\d+⟧)+$','',t)
+        if y and not re.search(r'(?:[.!?:…]["”»)\]}]*|⟦A\d+⟧)$',u): t=re.sub(r'[,;]$','',u)+y.group(1)+t[len(u):]
+    return t
 def blok(e,T,M,meal_etiket='Artinya'):
     """-> metin, sayfa işaretleri ⟦Pn⟧ ile; None: eksik"""
     if e['t']=='sep': 
@@ -32,6 +49,7 @@ def blok(e,T,M,meal_etiket='Artinya'):
     tam=True; out='';ofs=0;ai=0; pg=[(o,s) for o,s in e['sayfa']]
     for k,(uid,a,b) in enumerate(e['p']):
         t,mk=dilim(uid,a,b,T)
+        t=dilim_duzelt(t,uid,a,b,k==0,k==len(e['p'])-1)
         # sayfa başları
         for o,s in pg:
             uo=o-ofs+a

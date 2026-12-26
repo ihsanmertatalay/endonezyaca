@@ -1,0 +1,101 @@
+# PARÇA 46_sunuhat_u01 — uyarlama (küçük farklı tekrarlar)
+# --- BİRİMLER ---
+# FARK (önceki metin → bu metin): "94" → "mesela" ; "bir ulul emrin makamindaki ciddiyeti vakardir mahviyeti zillettir hanesindeki ciddiyeti kibirdir mahviyeti tevazudur ferd mutekellimi vahde olsa musamahasi ve fedakarligi ameli salihtir mutekellimi maalgayr olsa hiyanettir ameli talihtir bir sahis kendi namina hazmi nefs eder tefahur edemez millet namina tefahur eder hazmi nefs edemez" → ""
+@@29708
+Meselâ: Zaîfin kavîye karşı izzet-i nefsi, kavîde tekebbür olur. Kavînin zaîfe karşı tevazuu, zaîfte tezellül olur.
+# FARK (önceki metin → bu metin): "95" → "mesela" ; "ve" → ""
+@@29710
+Meselâ: Tertib-i mukaddematta tefviz, tenbelliktir. Terettüb-ü neticede tevekküldür. Semere-i sa'yine, kısmetine rıza kanaattır. Meyl-i sa'yi kuvvetlendirir. Mevcuda iktifa, dûnhimmetliktir.
+# FARK (önceki metin → bu metin): "85 rizk hayat kadar kudret nazarinda ehemmiyetlidir kudret cikariyor kader giydiriyor inayet besliyor" → "" ; "rizk" → "rizik" ; "acliktan olmek yoktur zira bedende sahm ve saire suretinde iddihar olunan gida bitmeden evvel oluyor demek terki adetten neset eden maraz oldurur riziksizlik degil" → ""
+@@29720
+Hayat, muhassal-ı mazbuttur, görünür. Rızık gayr-ı muhassal, tedricî münteşirdir, düşündürür.
+# FARK (önceki metin → bu metin): "48" → "" ; "hasiye sirp bir neferin avusturya veliahdine attigi bir tek gulle eski harbi umumiyi patlattirdi otuz milyon nufusun mahvina sebeb" → "nasilki" ; "" → "da" ; "ve" → ""
+@@29742
+Öyle zaman olur ki, bir kelime bir orduyu batırır; bir gülle otuz milyonun mahvına sebeb olur. Nasılki oldu da... Öyle şerait tahtında olur ki, küçük bir hareket insanı a'lâ-yı illiyyîne çıkarır. Öyle hal olur ki; küçük bir fiil, insanı esfel-i safilîne indirir.
+# FARK (önceki metin → bu metin): "83" → "mesela" ; "esmai" → "esmaul" ; "yirmi sene mubhem bir omur nihayeti muayyen bin sene omre mureccahtir" → ""
+@@29744
+Meselâ: İnsanlarda (veli), cum'ada (dakika-i icabe), ramazanda (leyle-i kadir), esma-ül hüsnada (ism-i a'zam), ömürde (ecel) meçhul kaldıkça, sair efrad dahi kıymetdar kalır, ehemmiyet verilir.
+# FARK (önceki metin → bu metin): "3" → "demek" ; "ve" → "" ; "zira hersey herseyle baglidir" → ""
+@@29753
+Demek arzı ve bütün nücum ve şümusu tesbih taneleri gibi kaldıracak, çevirecek kuvvetli bir ele mâlik olmayan kimse, kâinatta dava-yı halk ve iddia-yı icad edemez.
+# FARK (önceki metin → bu metin): "hadisatinin" → "hadisati" ; "yeis" → "yes" ; "" → "yalniz"
+@@29833
+1335 senesi eylülünde, dehrin hâdisatı verdiği ye's ile şiddetle muzdarib idim. Şu kesif zulmet içinde bir nur arıyordum. Manen rü'ya olan yakazada bulamadım. Hakikaten yakaza olan rü'ya-yı sadıkada bir ziya gördüm. Tafsilatı terk ile, yalnız bana söylettirilmiş noktaları kaydedeceğim. Şöyle ki:
+# FARK (önceki metin → bu metin): "edip" → "ettim" ; "ey felaket helaket asrinin adami senin de reyin var fikrini beyan et" → ""
+@@29834
+Gittim gördüm ki, münevver, emsalini dünyada görmediğim, selef-i sâlihînden ve a'sarın meb'uslarından her asrın meb'usları içinde bulunur bir meclis gördüm. Hicab ettim, kapıda durdum. Onlardan bir zât dedi ki:
+# FARK (önceki metin → bu metin): "dedim musibet serri mahz olmadigi icin bazan saadette felaket oldugu gibi felaketten dahi saadet cikar eskiden beri ilayi kelimetullah ve bekayi istiklaliyeti islam icin farzi kifayei cihadi deruhde ile kendini yekvucud olan alemi islama fedaya vazifedar ve hilafete bayraktar gormus olan bu devleti islamiyenin felaketi alemi islamin saadeti mustakbelesiyle telafi edilecektir" → "" ; "" → "bu"
+@@29837
+Zira şu musibet, maye-i hayatımız ve âb-ı hayatımız olan uhuvvet-i İslâmiyenin inkişaf ve ihtizazını hârikulâde ta'cil etti. Biz incinir iken, âlem-i İslâm ağlıyor. Avrupa ziyade incitse, bağıracaktır. Şayet ölsek, yirmi öleceğiz, üçyüz dirileceğiz. Hârikalar asrındayız. İki-üç sene mevtten sonra meydanda dirilenler var. Biz bu mağlubiyetle bir saadet-i ⟦c1⟧âcile-i (
+⟦A1: عَاجِلَهءِ [Meali: Aceleyle, derhal gerçekleşen.]⟧
+) muvakkata kaybettik; fakat bir saadet-i âcile-i (⟦A2: ﹛اٰجِلَهءِ|﹜⟧) müstemirre bizi bekliyor. Pek cüz'î ve mütehavvil ve mahdud olan hali, geniş istikbal ile mübadele eden kazanır.
+# FARK (önceki metin → bu metin): "dedim" → "" ; "" → "ve" ; "surecek" → "surukleyecek" ; "su medeniyeti habise ki biz ondan yalniz zarar gorduk ve nazari seriatta merdud ve seyyiati hasenatina galebe ettiginden maslahati beser fetvasiyla mensuh ve intibahi beserle mahkumu inkiraz sefih mutemerrid gaddar manen vahsi bir medeniyetin himayesini asyada deruhde edecek idik" → ""
+@@29840
+-Devletler, milletler muharebesi, tabakat-ı beşer muharebesine terk-i mevki ediyor. Zira beşer esir olmak istemediği gibi, ecîr olmak da istemez. Galib olsa idik, hasmımız ve düşmanımız elindeki cereyan-ı müstebidaneye belki daha şedidane kapılacak idik. Halbuki o cereyan hem zalimane, hem tabiat-ı âlem-i İslâma münafî, hem ehl-i imanın ekseriyet-i mutlakasının menfaatine mübayin, hem ömrü kısa, parçalanmaya namzeddir. Eğer ona yapışsa idik, âlem-i İslâmı fıtratına tabiatına muhalif bir yola sürükleyecek idik.
+# FARK (önceki metin → bu metin): "dedim devletler milletler muharebesi tabakati beser muharebesine terki mevki ediyor zira beser esir olmak istemedigi gibi ecir olmak da istemez galib olsa idik hasmimiz dusmanimiz elindeki cereyani mustebidaneye belki daha sedidane kapilacak idik halbuki o cereyan hem zalimane hem tabiati alemi islama munafi hem ehli imanin ekseriyeti mutlakasinin menfaatine mubayin hem omru kisa parcalanmaya namz" → "" ; "edecek idik" → "edecektik"
+@@29841
+Şu medeniyet-i habise ki, biz ondan yalnız zarar gördük. Ve nazar-ı şeriatta merdud ⟦c1⟧ve seyyiatı hasenatına galebe ettiğinden; maslahat-ı beşer fetvasıyla mensuh ve intibah-ı beşerle mahkûm-u inkıraz, sefih, mütemerrid, gaddar, manen vahşi bir medeniyetin himayesini Asya'da deruhde edecektik.
+# FARK (önceki metin → bu metin): "ve dini rusvet verip dunyayi da kazanamadilar" → "" ; "" → "reddeder"
+@@29844
+{(*): Bizim muradımız medeniyetin mehasini ve beşere menfaati bulunan iyilikleridir. Yoksa medeniyetin günahları, seyyiatları değil ki; ahmaklar o seyyiatları, o sefahetleri mehasin zannedip, taklid edip malımızı harab ettiler. Medeniyetin günahları iyiliklerine galebe edip seyyiatı hasenatına racih gelmekle, beşer iki harb-i umumî ile iki dehşetli tokat yiyip, o günahkâr medeniyeti zîr ü zeber edip öyle bir kustu ki, yeryüzünü kanla bulaştırdı. İnşâallah istikbaldeki İslâmiyet'in kuvveti ile medeniyetin mehasini galebe edecek, zemin yüzünü pisliklerden temizleyecek, sulh-u umumîyi de temin edecek.}
+reddeder?
+# FARK (önceki metin → bu metin): "dedim cunki bes menfi esas uzerine teessus etmistir noktai istinadi kuvvettir o ise seni tecavuzdur hedefi kasdi menfaattir o ise seni tezahumdur hayatta dusturu cidaldir o ise seni tenazudur kitleler mabeynindeki rabitasi aheri yutmakla beslenen unsuriyet ve menfi milliyettir o ise seni boyle mudhis tesadumdur cazibedar hizmeti heva ve hevesi tesci ve arzularini tatmin ve metalibini teshildir o h" → "" ; "hayali" → "" ; "ikisi ortasi" → "" ; "ki nevi besere rahmet olan kuran ancak umumun laakal ekseriyetin saadetini tazammun eden bir medeniyeti kabul eder hem serbest hevanin tahakkumuyle havaici gayri zaruriye havaici zaruriye hukmune gecmislerdir bedeviyette bir adam dort seye muhtac iken medeniyet yuz seye muhtac ve fakir etmistir say masrafa kafi gelmediginden hileye harama sevketmekle ahlakin esasini su noktadan ifsad etmistir cema" → ""
+@@29845
+İşte onun için bu medeniyet-i hazıra, beşerin yüzde seksenini meşakkate, şekavete atmış; onunu mümevveh saadete çıkarmış, diğer onu da beyne-beyne bırakmış. Saadet odur ki, külle ya eksere saadet ola. Bu ise ekall-i kalilindir.
+# FARK (önceki metin → bu metin): "dedim cunki bes menfi esas uzerine teessus etmistir noktai istinadi kuvvettir o ise seni tecavuzdur hedefi kasdi menfaattir o ise seni tezahumdur hayatta dusturu cidaldir o ise seni tenazudur kitleler mabeynindeki rabitasi aheri yutmakla beslenen unsuriyet ve menfi milliyettir o ise seni boyle mudhis tesadumdur cazibedar hizmeti heva ve hevesi tesci ve arzularini tatmin ve metalibini teshildir o h" → "bedavette"
+@@29846
+Bedâvette bir adam dört şeye muhtaç iken, medeniyet yüz şeye muhtaç ve fakir etmiştir. Sa'y masrafa kâfi gelmediğinden hileye harama sevketmekle, ahlâkın esasını şu noktadan ifsad etmiştir. Cemaate nev'e verdiği servet haşmete bedel, ferdi şahsı fakir, ahlâksız etmiştir.
+# FARK (önceki metin → bu metin): "alemi islamin su medeniyete karsi istinkafi ve soguk davranmasi ve kabulde izdirabi cayi dikkattir zira istigna ve istiklaliyet hassasiyla mumtaz olan seriattaki ilahi hidayet roma felsefesinin dehasiyla asilanmaz imtizac etmez bel olunmaz tabi olmaz" → "" ; "ikiz" → "" ; "dehalariyla" → "dehalari" ; "asirlar" → "ve" ; "calistigi halde" → "calismalarina ragmen" ; "tenasuhle" → "tenasuhla" ; "pis" → "" ; "mezc olunmaz" → "mezcolunmaz"
+@@29847
+Bir asıldan tev'em olarak neş'et eden eski Roma ve Yunan iki dehâları; su ve yağ gibi mürur-u a'sar ve medeniyet ve Hristiyanlığın temzicine çalışmalarına rağmen, yine istiklallerini muhafaza, âdeta tenasuhla o iki ruh şimdi de başka şekillerde yaşıyorlar. Onlar tev'em ve esbab-ı temzic varken imtizac olunmazsa, şeriatın ruhu olan nur-u hidayet, o muzlim medeniyetin esası olan Roma dehâsıyla ⟦c1⟧hiçbir vakit mezcolunmaz, bel' olunmaz...
+# FARK (önceki metin → bu metin): "dedim" → "" ; "" → "s" ; "iste noktai istinad kuvvete bedel haktir ki seni adalet ve tevazundur hedef de menfaat yerine fazilettir ki seni muhabbet ve tecazubdur cihetul vahdet de unsuriyet ve milliyet yerine rabitai dini vatani sinifidir ki seni samimi uhuvvet ve musalemet ve haricin tecavuzune karsi yalniz tedafudur hayatta dusturu cidal yerine dusturu teavundur ki seni ittihad ve tesanuddur heva yerine hudadir ki seni i" → ""
+@@29850
+-Şeriat-ı Ahmediye'nin (A.S.M) tazammun ettiği ve emrettiği medeniyet ise ki, medeniyet-i hazıranın inkişaından inkişaf edecektir. Onun menfî esasları yerine müsbet esaslar vaz'eder.
+# FARK (önceki metin → bu metin): "boguyordu" → "boguyor idi"
+@@29851
+Şark husumeti, İslâm inkişafını boğuyor idi; zâil oldu ve olmalı. Garb husumeti, İslâm'ın ittihadına, uhuvvetin inkişafına en müessir sebebdir, bâki kalmalı.
+# FARK (önceki metin → bu metin): "tekrar biri sordu" → "" ; "fiilinizle" → "fiiliniz ile"
+@@29854
+-Musibet cinayetin neticesi, mükâfatın mukaddemesidir. Hangi fiiliniz ile kadere fetva verdiniz ki, şu musibetle hükmetti. Musibet-i âmme, ekseriyetin hatasına terettüb eder. Hazırda mükâfatınız nedir?
+# FARK (önceki metin → bu metin): "o" → ""
+@@29856
+Baktım meclis istihsan etti. Heyecanımdan uyandım. Terli, elpençe yatakta oturmuş kendimi buldum. Gece böyle geçti.
+# FARK (önceki metin → bu metin): "53" → "" ; "mehasini" → "" ; "ve" → ""
+@@29929
+{(*): Hristiyanlığın malı olmayan medeniyeti ona mal etmek, İslâmiyet'in düşmanı olan tedenniyi ona dost göstermek, feleğin ters dönmesine delildir.}
+# FARK (önceki metin → bu metin): "ediyorlar" → "aliyor"
+@@29949
+-Tahsile gitmişler. İşte Hindistan, İslâm'ın müstaid bir veledidir, İngiliz mekteb-i idadisinde çalışıyor. Mısır, İslâm'ın zeki bir mahdumudur, İngiliz mekteb-i mülkiyesinden ders alıyor. Kafkas ve Türkistan, İslâm'ın iki bahadır oğullarıdır, Rus mekteb-i harbiyesinde talim alıyor, ilâ âhir.
+# FARK (önceki metin → bu metin): "c ben" → "" ; "islamiyete" → "islama" ; "bir" → "" ; "reyi" → "rey" ; "lakin burada iki noktai muhimme vardir" → ""
+@@29967
+Âlem-i İslâma gayr-ı muntazam veya intizamı bozulmuş bir meclis-i meb'usan ve encümen-i şûra nazarıyla bakıyorum. Şeriattan işitiyoruz ki: Re'y-i cumhur budur, fetva bunun üzerinedir. İşte şu, bu meclisteki re'y, ekseriyetin naziresidir. Re'y-i cumhurdan maada olan akval, eğer hakikat ve mağzdan hâlî ve boş olmazsa istidadatın re'ylerine bırakılır. Tâ herbir istidad, terbiyesine münasib gördüğünü intihab etsin.
+# FARK (önceki metin → bu metin): "mukallidi" → "mukallidleri" ; "" → "red ve" ; "ziyayi" → "ziyai"
+@@29968
+Şu istidadın meyelanı ile intihab olunan ve bir derece hakikatı tazammun eden ve ekalliyette kalan kavl, nefs-ül emirde mukayyed ve o istidad ile mahsus olduğu halde, sahibi ihmal edip mutlak bıraktı. Etbaı iltizam edip tamim etti. Mukallidleri taassub edip, o kavlin hıfzı için muhaliflerin red ve hedmine çalıştılar. Şu noktadan müsademe, müşagabe, cerh ve red o derece meydan aldı ki; ayakları altından çıkan toz ve ağızlarından feveran eden duman ve lisanlarından püsküren berkler, şimşekli ve bazan rahmetli bir bulut, şems-i İslâmiyet'in tecellisine bir hicab teşkil etmiştir. Lâkin ziya-i şemsten tefeyyüz etmesine istidad bahşeden rahmetli bulut derecesinde kalmadı. Yağmuru vermediği gibi, ziyayı dahi men'etmektedir.
+# FARK (önceki metin → bu metin): "istidadlardaki" → "istidadatlardaki" ; "mevrus" → "muris" ; "noktada" → "noktadan" ; "dahi" → ""
+@@29969
+Ekalliyette kalan kavl, eğer içindeki hakikat ve mağz, onu intihab eden istidadatlardaki heves ve heva ve mûris âyineye ve mizacına galebe çalmazsa, o kavl bir hatar-ı azîmde kalır. Zira istidad onunla ⟦c1⟧insibağ edip onun muktezasına inkılab etmek lâzım iken; o, onu kendine çevirir ve telkîh eder, kendi emrine müsahhar eder. İşte şu noktadan hüda hevaya tahavvül ve mezheb mizacdan teşerrüb eder. Arı su içer bal akıtır, yılan su içer zehir döker.
+# FARK (önceki metin → bu metin): "irad edecegim" → "" ; "" → "yorulmus yolcu" ; "de" → "" ; "emriyle" → "emri ile" ; "nefret ile" → "nefretle" ; "acaba beserin lezzeti hayatini gussedar eden boyle bir hayale hikmet ve maslahat ruyi riza gosterir mi" → ""
+@@29987
+Bu makamda size bir temsil: Meselâ: Sizden yorulmuş yolcu bir adam, yalnız bir saat tenezzüh etmek üzere, gayet müzeyyen ve müzehher bir bahçeye girse (nekaisten müberra olmak, cinan-ı Cennet'in mahsusatından ve her kemale bir noksanı karıştırmak, şu âlem-i kevn ü fesadın mukteziyatından olmakla) şu bahçenin müteferrik köşelerinde bazı pis ve murdar şeyler bulunduğu için, inhiraf-ı mizac sevki ve emri ile, yalnız o taaffünatı taharri ve o murdar şeylere idame-i nazar eder. Güya onda yalnız o var. Hülyanın hükmüyle fena hayal tevessü' ederek, o bostanı bir selhhane ve mezbele suretinde gösterdiğinden midesi bulanır ve istifrağ eder, kemal-i nefretle kaçar.
+# FARK (önceki metin → bu metin): "" → "c" ; "ve" → "" ; "tabolunan" → "tab olunan" ; "ilahiye" → "ilahi" ; "degildir" → "degillerdir" ; "tehevvusumuzun" → "tehevvusumuz" ; "herbir" → "" ; "evet bir sahsin tehevvusu icin buyuk bir dairei muhita hareketi muhimmesinden durdurulmaz" → ""
+@@29990
+C- Hâyır, aslâ. Belki manası şudur: Güya şikayetçi der ki; istediğim emir ve arzu ettiğim şey ve teşehhi ettiğim hal; hikmet-i ezeliyenin düsturuyla tanzim olunan âlemin mahiyeti müstaid değil ve inayet-i ezeliyenin pergeliyle nakşolunan feleğin kanunu müsaid değil ve meşiet-i ezeliyenin matbaasında tab' olunan zamanın tabiatı muvafık değil ve mesalih-i umumiyeyi tesis eden hikmet-i İlahî razı değillerdir ki, şu âlem-i imkân, Feyyaz-ı Mutlak'ın yed-i kudretinden şu ukûlümüzün hendesesiyle ve tehevvüsümüz iştihasıyla istediğimiz semeratı koparsın. Verse de tutamaz, düşse de kaldıramaz.
+# FARK (önceki metin → bu metin): "" → "ve abd" ; "bazi" → ""
+@@30031
+S- Taaddüd-ü zevcat ve abd gibi bazı mesaili, ecnebiler serrişte ederek, medeniyet nokta-i nazarında, şeriata bazı evham ve şübehatı îrad ediyorlar.
+# FARK (önceki metin → bu metin): "" → "bir"
+@@30035
+Binaenaleyh şeriat vâzı-ı esaret değildir. Belki en vahşi bir suretten, böyle tamamen hürriyete yol açacak ve geçebilecek bir surete indirmiştir, ta'dil etmiştir.
+# FARK (önceki metin → bu metin): "46" → "" ; "gerektir" → "elzemdir"
+@@30058
+Çaresi bulunan şeyde acze, çaresi bulunmayan şeyde cez'a iltica etmemek elzemdir.
+# FARK (önceki metin → bu metin): "87" → "" ; "diger" → "" ; "ve bogazdan" → "bogaza" ; "sonra" → "" ; "kuvvei" → ""
+@@30111
+Bir lokma kırk paraya, bir lokma on kuruşa, ağıza girmeden, boğaza geçtikten birdirler. Yalnız birkaç sâniye, ağızda bir fark var. Müfettiş ve kapıcı olan zaikayı taltif ve memnun etmek için, birden ona gitmek, israfın en sefihidir.
+# FARK (önceki metin → bu metin): "91" → "" ; "dahi" → ""
+@@30128
+Nisyan bir nimettir, yalnız her günün âlâmını çektirir, müterakimi unutturur.
+# FARK (önceki metin → bu metin): "92 derecei" → "derecati" ; "hayali" → "" ; "o da kalbi dover" → ""
+@@30129
+Derecat-ı hararet gibi, her musibette bir derece-i nimet vardır. Daha büyüğünü düşünüp, küçükteki derece-i nimeti görüp, Allah'a şükretmeli. Yoksa isti'zam ile üflense şişer, merak edilse ikileşir. Kalbdeki misali, hakikata inkılab eder.
