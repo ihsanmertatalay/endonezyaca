@@ -11,8 +11,10 @@ def main():
     NO={k['kod']:'%02d'%k['sira'] for k in kitaplar()}; r=[]
     import glob
     VAR={int(m) for f in glob.glob(P+'/*_u[0-9][0-9].tr.txt') for m in re.findall(r'^@@(\d+)$',open(f).read(),re.M)}
-    for b in sys.argv[1:]:
-        L=[u for u in U if u['kitap']==b and not yeni_mi(u) and u['id'] not in T and u['id'] not in VAR]
+    kar=None; ks=sys.argv[1:]
+    if ks[0]=='--karma': kar=ks[1]; ks=[ks[2:]]
+    for b in ks:
+        L=[u for u in U if (u['kitap'] in b if kar else u['kitap']==b) and not yeni_mi(u) and u['id'] not in T and u['id'] not in VAR]
         haz=[u for u in L if all(x in T and x in H for x in u['refs'])]
         if len(haz)<len(L): print(b,'kaynağı hazır olmayan',len(L)-len(haz),file=sys.stderr)
         ch=[];cur=[];sz=0
@@ -20,9 +22,9 @@ def main():
             if cur and sz+boy(u)>24000: ch.append(cur);cur=[];sz=0
             cur.append(u); sz+=boy(u)
         if cur: ch.append(cur)
-        n0=len([f for f in os.listdir(P) if re.match(NO[b]+'_'+b+r'_u\d+\.tr',f)])
+        on=kar or NO[b]+'_'+b; n0=len([f for f in os.listdir(P) if re.match(on+r'_u\d+\.tr',f)])
         for n,c in enumerate(ch,n0+1):
-            nm='%s_%s_u%02d'%(NO[b],b,n); r.append(nm)
+            nm='%s_u%02d'%(on,n); r.append(nm)
             out=['# PARÇA %s — uyarlama (küçük farklı tekrarlar)'%nm,'# --- BİRİMLER ---']; dr=[]
             for u in c:
                 rt=[];rp=[];txt=[];say=0

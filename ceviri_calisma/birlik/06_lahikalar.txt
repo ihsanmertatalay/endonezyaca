@@ -1,0 +1,15 @@
+Lâhikalar, Tarihçe, Şuâlar, küçük kitaplar:
+1. 24424 (14_emirdag2_001): "kilau kemukjizatan" → "kilatan kemukjizatan" (lem'a-i i'caziye).
+2. 14_emirdag2_017: Demokratlara/Başvekile hitap "kalian"; paralel metinde "Anda". Hitap edilenler resmî makam ise bütün parçada tutarlı "Anda" yap (talebelere hitap "kalian" kalır).
+3. "Ustaz kita": talebelerin kendi aralarında yazdığı mektuplarda "Ustaz kita" (muhatap dâhil) doğru olabilir; dışarıya/herkese hitapta ve takdim yazılarında "Ustaz kami" olmalı. Şu birimleri Türkçesiyle oku, yalnız yanlış olanları düzelt; aynı birim içinde iki biçim karışmasın: 15605, 15607, 15608, 15861, 16871, 19251, 19252, 19253, 19255, 19406, 19491, 19496, 20193, 20200, 20203, 20580, 20840, 21127, 21128, 21129, 21170, 21597, 21598, 23638, 24431, 24509.
+4. "Vird-ül Ekber": 15564 ve 22341'de "Wirid Agung", 23098'de "Wirdul Akbar". Tek biçim yap (kitap adı; KILAVUZ'a bak).
+5. 25146 ve 25452 "Saykal-ül İslâmiyet" = "Pengilap Islam": ikisi aynı kalsın; başka yerde farklı geçiyorsa eşitle (bir.py --aratr 'Saykal').
+6. 07_stgayb_015 ile 08_tarihce_040'taki nakarat mısraları (16486, 16499, 16542, 16588, 16607, 16611 ve paralelleri) aynı lafızda mı?
+7. 18613 / 24145 "Türkleşmiş olanların din kardeşleri" ve 23340'lar: paraleller aynı mı?
+8. "Fatîn-ül asr": 19436'da "Fathinul 'Ashr" kalmış; öbür yerde manaca verildi. İkisini anlaşılır tek biçime getir.
+9. "Marangoz Ahmed" = "Ahmed si Tukang Kayu"; "Mübarekler pehlivanı" = "pendekar kelompok Mubarak"; "Küçük Ali" adı: 28401'de "Küçük Ali", 23622'de "Ali Kecil". Lakap adlarda tek biçim: külliyattaki çoğunluğu say, azınlığı ona uydur (Hüsrev Kecil, Küçük Lütfü, Küçük Ali/Ali Kecil).
+10. "Alevîler" = "kaum Alevi"; "Şah-ı Velayet": tek biçim mi?
+11. "İnayet-i Seb'a" = "Tujuh Inayah", "Ağabey" = "Abang": bütün lâhikalarda tek biçim mi?
+12. "Birisi:" kalıbı: 04_sualar_022'de üç kez "Yang pertama:" (ortak birim 578). Türkçede "Birisi: … Birisi: …" diye ardışık sayım geçen yerlerde okununca yanıltıyorsa "Yang satu:" yap; 578'in geçtiği öbür yerlere de uymalı.
+13. "sefahet" karşılığı "kemaksiatan" kalan birimler (Türkçesinde sefahet/sefih geçip çevirisinde "kemaksiatan" olanlar: 8531, 8533, 8536, 8539, 11120 …): KILAVUZ'daki karşılıkla ("foya-foya / hidup berfoya-foya", bağlam ahlâk bozukluğu ise "kebejatan") akıcı biçimde değiştir.
+14. "kedengkian" ile çevrilmiş "garaz/garazkârlık" (24403, 24501, 24513, 24514, 24574, 24575, 24941 …): KILAVUZ'a göre "niat jahat / sarat niat jahat / berniat jahat".

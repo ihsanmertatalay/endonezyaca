@@ -1,0 +1,11 @@
+Muhakemat, İşârât-ül İ'caz, Mesnevî ve ilgili parçalar:
+1. "ifrat / tefrit": külliyatın çoğu ve KILAVUZ anlaşılır karşılığı kullanıyor (ifrat = sikap berlebihan / berlebih-lebihan, tefrit = sikap serba kurang / kurang). Şu birimlerde hâlâ "ifrat/tafrit" duruyor: 13261, 14009, 14011, 14013, 14014, 25467, 25514, 25675, 25677 ve bir.py --ara 'ifrat|tafrit' ile bulacağın öbürleri. Kılavuza bak, akıcı biçimde eşitle. 14009'da terim olarak tanıtılıyorsa cümleyi ona göre kur.
+2. 15133 "Perkiraan bentuk lengkap kalimatnya" → 010/018/019. parçalardaki "Susunan kalam yang diperkirakan" ile eşitle.
+3. 25804 "Nahu": Kürtçe/Arapça "nahu" (= işte/yani); 26027 ve 26029 ile birlikte bak, üçünde de anlaşılır ve tutarlı olsun ("Nah, yaitu:" Besmele'yi iki âyet sanki oymuş gibi göstermemeli).
+4. 13759-13760 (Mesnevî) ile 25819-25820 (Muhakemat) paraleldir: zamirler (Sâni'e dönenler -Nya) tutarlı olsun.
+5. 13892-13893: yarım kalan yerin doğal okunup okunmadığına bak.
+6. 14777: A1 ve A2 yalnız bozuk "ۛ" işaretidir; çevirideki cümle onlarla birlikte düzgün okunuyor mu? (İşaretleri silme, yerlerini en uygun noktaya al.)
+7. 26590-26591 (19_elhuccet_u01) ve 28376-28377: bu baskıda araya giren âyet atlandığı için cümle yarım kalıyor; 28376-28377'de "keberadaan beliau SAW … serta" diye bağlandı. 26590-26591'i de aynı yöntemle düzelt.
+8. 12880 ve 24703'te daha önce yapılan düzeltmelerin paralel birimlerde de olup olmadığını denetle.
+9. 28460 ve 3013: "hal menarik cinta" tutuk; Türkçesine bakıp ikisinde aynı akıcı karşılığı koy.
+10. 13687, 12614, 4911: "fenn-i hikmet / hikmet" için "ilmu hikmah" (Endonezyacada gizli ilim çağrışımı) veya "ilmu kebijaksanaan" (yanıltıcı) yazılmış; Türkçesine ve KILAVUZ'daki hikmet satırına göre anlaşılır tek karşılık seç (ör. "ilmu filsafat"/"filsafat"). 647 ve 29319 ("Hikmet dedikleri felsefe") için de aynı şekilde: "yang mereka sebut hikmah".

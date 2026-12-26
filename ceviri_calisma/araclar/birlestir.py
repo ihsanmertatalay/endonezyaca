@@ -17,7 +17,7 @@ def yukle(sina=False):
         if bit is not None and os.path.basename(f)[:-7] not in bit: continue
         d,_=oku(f)
         for k,v in d.items():
-            if not v: continue
+            if not v or k[0]=='F': continue
             if k[0]=='M': M[ML[int(k[1:])]]=v
             else: T[int(k)]=v
     return T,M
@@ -32,13 +32,13 @@ def dilim_duzelt(t,uid,a,b,ilk,son):
     """paragraf bir birimin ortasından başlıyor/bitiyorsa baş harf ve son noktalama aslına uydurulur"""
     m=U[uid]['metin']; tk=toks(m)
     if ilk and a>0:
-        k=m[tk[a][1]:]; k=re.sub(r'^[^\w⟦]+','',k)
+        k=m[tk[a][1]:]; k=re.sub(r'^[^\w⟦]+','',k); once=re.sub(r'(\s|⟦c\d+⟧)+$','',m[:tk[a][1]])
         x=re.match(r'((?:\s|⟦c\d+⟧|["“(\-—{])*)([a-zâîû])',t)
-        if x and k[:1].isupper(): t=x.group(1)+x.group(2).upper()+t[x.end():]
+        if x and k[:1].isupper() and re.search(r'[.!?:…*]\W*$',once): t=x.group(1)+x.group(2).upper()+t[x.end():]
     if son and b<len(tk):
         k=m[:tk[b][1]].rstrip(); k=re.sub(r'⟦c\d+⟧\s*$','',k).rstrip(); y=re.search(r'([.!?:…])["”)]*$',k)
         u=re.sub(r'(\s|⟦c\d+⟧)+$','',t)
-        if y and not re.search(r'(?:[.!?:…]["”»)\]}]*|⟦A\d+⟧)$',u): t=re.sub(r'[,;]$','',u)+y.group(1)+t[len(u):]
+        if y and not re.search(r'(?:[.!?:…]["”»)\]}]*|⟦A\d+⟧)$',u): t=(re.sub(r'[,;]("+)$',lambda m:y.group(1)+m.group(1),u) if re.search(r'[,;]"+$',u) else re.sub(r'[,;]$','',u)+y.group(1))+t[len(u):]
     return t
 def blok(e,T,M,meal_etiket='Artinya'):
     """-> metin, sayfa işaretleri ⟦Pn⟧ ile; None: eksik"""

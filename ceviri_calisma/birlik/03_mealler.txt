@@ -1,0 +1,14 @@
+Meal parçaları (00_meal_*.id.txt; kimlikler M<n>). Redaktörler aynı âyet/dua mealinin farklı parçalarda farklı kaldığını not etti. Her maddede ilgili birimleri bul (bir.py --ara / --aratr), Türkçesiyle karşılaştır, doğru olan ifadeyi seç ve ötekileri ona eşitle:
+1. Nahl 16:77: 00_meal_003, 025, 041'de "hanyalah sekejap mata"; 004, 021, 046'da "hanyalah seperti sekejap mata".
+2. M447 (Rum 30:5): "Maha Pengampun" mu "Maha Penyayang" mı? 00_meal_025'teki aynı ibareyle eşitle; ölçü bu depodaki Türkçe mealdir (Türkçesi "çok bağışlayıcıdır").
+3. 00_meal_038'de M881 ile aynı dua: "aku, penyebar risalah ini," → "aku, juga penyebar risalah ini beserta rekan-rekannya," (Türkçesine bak).
+4. M940'ın düzeltilen salavat cümlesi 00_meal_040'ta eski hâliyle ("secara tak terhingga layak").
+5. "tenezzülât" → "tanazul Ilahi", "beliğ" → "penuh balaghah": 00_meal_034/035'te hâlâ "perkenan Ilahi" ve "baligh".
+6. M2347'deki "memuji-Nya" düzeltmesi: aynı meal başka parçada eski biçimiyle duruyor.
+7. M2189 "sekaligus kemuliaan umat manusia" → 00_meal_016 M798 aynı metin.
+8. Tevbe 9:31: M2224'te "rahib", 00_meal_017'de "pendeta" → "rahib".
+9. M2408 ile aynı olan M1264 eski, tutuk ifadesiyle duruyor.
+10. M252 ile aynı metin 00_meal_046'da: "quthub cakrawala keindahan".
+11. M1043 / 00_meal_001 / 00_meal_038: parantez içinde kaynakta olmayan "berkata" eklenmiş; Türkçesinde yoksa üçünden de çıkar (cümle Endonezyacada anlaşılır kalmak şartıyla).
+12. M969 ("Allah bana yeter" / "bagi kami"), M2451 ("paling bermanfaat"): Türkçe meal metnine göre denetle; Türkçesinde olmayan eklemeyi kaldır.
+13. Ayrıca bütün 00_meal_* parçalarında AYNI Türkçe âyet mealinin (birebir aynı cümle, aynı sure:âyet) farklı Endonezyaca çevirileri varsa bunları bir betikle tara; yalnız belirgin farkları (yanlış, eksik ya da tutuk olanı) eşitle.

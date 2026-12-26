@@ -1,0 +1,16 @@
+Sözler, Mektubat, Lem'alar ve paralelleri:
+1. 4277'de düzeltilen "lambung akal, maka ruh, kalbu, …" cümlesi 6268 ve 27129'da eski hâliyle: aynı düzeltmeyi yap.
+2. 2314 (01_sozler) "Acz dahi, aşk gibi, belki daha eslem…" paragrafı düzeltildi; aynı metin 02_mektubat_063 içinde eski. Eşitle.
+3. 29830'un son cümlesinde "demi" yerine "karena" kondu; aynı cümle 7108'de "demi". Türkçesine bak, eşitle.
+4. "tevfik" (tevafuk ettirme manasında) "diselaraskan" yapıldı; 02_mektubat_067'de aynı cümle "dipertemukan". Eşitle.
+5. 5249 "Rasulullah" ile bitmeli, 5250 "SAW" ile başlıyor: birleşince doğru okunuyor mu? 7308-7309 ve 17599-17600 ek yerlerini de denetle: iki birim arka arkaya okununca cümle tam ve tekrarsız olmalı.
+6. 798 (01_sozler_024): deprem bahsinde "ihanet" "pengkhianatan" kalmış; 12_kastamonu_002'deki paralelinde "penghinaan". Türkçesine bak, doğru olanla eşitle.
+7. 01_sozler_012'de "al-Jawwad" → "al-Jawad" (bütün külliyatta tara).
+8. 01_sozler_022'de "Hikmet-ül Eşya" = "ilmu hikmah segala sesuatu" → "filsafat tentang segala sesuatu" (aynı kelime oyununun geçtiği bütün birimleri tara).
+9. Yirmibeşinci Söz: 059'daki "Meziyet-i Cezalet" başlıkları 060 ve 061'deki kalıpla aynı olsun (01_sozler_059, 060, 061).
+10. 8800 (03_lemalar_040): "Vekil" "Wakil" ve "bertimbangan" kalmış; paralel parçada "Pelindung" yapıldı (bir.py --aratr ile paralelini bul). Eşitle.
+11. "Kahhar" hâlâ "Maha Perkasa" (= Azîz) olan birimler: 16222 ve Türkçesinde "Kahhar" geçip çevirisinde yalnız "Maha Perkasa"/"Mahaperkasa" bulunanlar; karşılık "Maha Menundukkan" (16222 şiirdir: ahengi koru).
+12. 495, 9252, 10227, 19776, 1957: "Mahasuci/Mahatinggi" → kılavuza göre ayrı yaz ("Maha Suci", "Maha Tinggi").
+13. 03_lemalar_013'teki (7984) re's/zeneb ile 15_muhakemat'taki "titik kepala / titik ekor": ikisi de anlaşılırsa dokunma.
+14. 04_sualar_064, 01_sozler_075: "lâzım-ı zâtî" "kelaziman zati" kalmışsa → "keniscayaan zati".
+15. 02_mektubat_u01 içindeki İmam-ı Mübin/Kitab-ı Mübin bahsi (4628-4630), 2647-2649 ile; 2752/2754/2772 ile paralel birimleri: Türkçesi aynı olan cümlelerde çeviri de aynı olsun.
