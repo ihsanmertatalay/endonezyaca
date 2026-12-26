@@ -1,0 +1,111 @@
+===== GRUP 1 =====
+[M517] ARAPÇA: سُبْحَانَ الَّذ۪ٓى اَسْرٰى بِعَبْدِه۪ لَيْلاً مِنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَى الَّذ۪ى بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ اٰيَاتِنَا اِنَّهُ هُوَ السَّم۪يعُ الْبَص۪يرُ ٭ اِنْ هُوَ اِلَّا وَحْىٌ يُوحٰى ٭ عَلَّمَهُ شَد۪يدُ الْقُوٰى ٭ ذُو مِرَّةٍ فَاسْتَوٰى ٭ وَ هُوَ بِاْلاُفُقِ الْاَعْلٰى ٭ ثُمَّ دَنَا فَتَدَلّٰى ٭ فَكَانَ قَابَ قَوْسَيْنِ اَوْ اَدْنٰى ٭ فَاَوْحٰٓى اِلٰى عَبْدِه۪ مَٓا اَوْحٰى ٭ مَا كَذَبَ الْفُؤَادُ مَا رَاٰى ٭ اَفَتُمَارُونَهُ عَلٰى مَا يَرٰى ٭ وَلَقَدْ رَاٰهُ نَزْلَةً اُخْرٰى ٭ عِنْدَ سِدْرَةِ الْمُنْتَهٰى ٭ عِنْدَهَا جَنَّةُ الْمَاْوٰى ٭ اِذْ يَغْشَى السِّدْرَةَ مَا يَغْشٰى ٭ مَا زَاغَ الْبَصَرُ وَمَا طَغٰى ٭ لَقَدْ رَاٰى مِنْ اٰيَاتِ رَبِّهِ الْكُبْرٰى ٭
+[M517] TÜRKÇE MEAL: "Âyetlerimizden bir kısmını ona göstermek için kulunu bir gece Mescid-i Haramdan alıp, çevresini mübarek kıldığımız Mescid-i Aksâya seyahat ettiren Allah, her türlü noksandan münezzehtir. Şüphesiz ki O herşeyi hakkıyla işiten, herşeyi hakkıyla görendir." İsrâ Sûresi, 17:1 "O ancak kendisine vahyolunanı söyler. Onu muazzam kuvvetlere sahip olan öğretti ki, kendisine gerçek suretiyle görünmüştür. O, ufkun en yukarısında idi. Sonra indi ve yaklaştı. Nihayet kendisine iki yay kadar, hattâ daha da yakın oldu. Sonra da vahyolunacak şeyi Kendi kuluna vahyetti. Onun gördüğünü kalbi yalanlamadı. Şimdi onun gördüğü hakkında onunla mücadele mi edeceksiniz? And olsun ki, onu bir kere daha hakikî suretinde, Sidre-i Müntehâda gördü ki, onun yanında Mevâ Cenneti vardır. O zaman Sidreyi Allahın nuru kaplamıştı. Göz ne şaştı, ne de başka birşeye baktı. And olsun ki Rabbinin âyetlerinden en büyüklerini gördü." Necm Sûresi, 53:4-18
+[M517] MEVCUT ÇEVİRİ: "Maha Suci Allah dari segala kekurangan, yang telah memperjalankan hamba-Nya pada suatu malam dari Masjidil Haram ke Masjidil Aqsa yang Kami berkahi sekelilingnya, untuk memperlihatkan kepadanya sebagian ayat-ayat Kami. Sesungguhnya Dialah Yang Maha Mendengar segala sesuatu lagi Maha Melihat segala sesuatu." QS. Al-Isra', 17:1. "Ia hanya menyampaikan apa yang diwahyukan kepadanya. Yang mengajarkannya kepadanya ialah sosok yang memiliki kekuatan yang dahsyat, yang telah menampakkan diri kepadanya dalam rupanya yang asli. Sosok itu berada di ufuk yang paling tinggi. Kemudian ia turun dan mendekat, hingga menjadi sedekat dua busur panah darinya, bahkan lebih dekat lagi. Lalu Dia mewahyukan kepada hamba-Nya apa yang hendak diwahyukan. Kalbunya tidak mendustakan apa yang dilihatnya. Apakah kini kalian hendak membantahnya tentang apa yang dilihatnya? Sungguh, ia telah melihatnya sekali lagi dalam rupanya yang hakiki di Sidratul Muntaha, yang di dekatnya terdapat Surga Ma'wa. Ketika itu Sidrah diliputi oleh cahaya Allah. Penglihatan itu tidak menyimpang dan tidak pula memandang kepada sesuatu yang lain. Sungguh, ia telah melihat yang terbesar di antara ayat-ayat Tuhannya." QS. An-Najm, 53:4-18.
+
+[M2562] ARAPÇA: سُبْحَانَ الَّذ۪ٓى اَسْرٰى بِعَبْدِهِ لَيْلاً مِنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَى الَّذ۪ى بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ اٰيَاتِنَا اِنَّهُ هُوَ السَّم۪يعُ الْبَص۪يرُ ٭ اِنْ هُوَ اِلَّا وَحْىٌ يُوحٰى ٭ عَلَّمَهُ شَد۪يدُ الْقُوٰى ٭ ذُو مِرَّةٍ فَاسْتَوٰى ٭ وَ هُوَ بِاْلاُفُقِ الْاَعْلٰى ٭ ثُمَّ دَنَا فَتَدَلّٰى ٭ فَكَانَ قَابَ قَوْسَيْنِ اَوْ اَدْنٰى ٭ فَاَوْحٰٓى اِلٰى عَبْدِهِ مَٓا اَوْحٰى ٭ مَا كَذَبَ الْفُؤَادُ مَا رَاٰى ٭ اَفَتُمَارُونَهُ عَلٰى مَا يَرٰى ٭ وَلَقَدْ رَاٰهُ نَزْلَةً اُخْرٰى ٭ عِنْدَ سِدْرَةِ الْمُنْتَهٰى ٭ عِنْدَهَا جَنَّةُ الْمَاْوٰى ٭ اِذْ يَغْشَى السِّدْرَةَ مَا يَغْشٰى ٭ مَا زَاغَ الْبَصَرُ وَمَا طَغٰى ٭ لَقَدْ رَاٰى مِنْ اٰيَاتِ رَبِّهِ الْكُبْرٰى
+[M2562] TÜRKÇE MEAL: "Âyetlerimizden bir kısmını ona göstermek için kulunu bir gece Mescid-i Haramdan alıp, çevresini mübarek kıldığımız Mescid-i Aksâya seyahat ettiren Allah, her türlü noksandan münezzehtir. Şüphesiz ki O herşeyi hakkıyla işiten, herşeyi hakkıyla görendir." İsrâ Sûresi, 17:1 "O ancak kendisine vahyolunanı söyler. Onu muazzam kuvvetlere sahip olan öğretti ki, kendisine gerçek suretiyle görünmüştür. O, ufkun en yukarısında idi. Sonra indi ve yaklaştı. Nihayet kendisine iki yay kadar, hattâ daha da yakın oldu. Sonra da vahyolunacak şeyi Kendi kuluna vahyetti. Onun gördüğünü kalbi yalanlamadı. Şimdi onun gördüğü hakkında onunla mücadele mi edeceksiniz? And olsun ki, onu bir kere daha hakikî suretinde, Sidre-i Müntehâda gördü ki, onun yanında Me'vâ Cenneti vardır. O zaman Sidre'yi Allah'ın nuru kaplamıştı. Göz ne şaştı, ne de başka birşeye baktı. And olsun ki Rabbinin âyetlerinden en büyüklerini gördü." Necm Sûresi, 53:4-18
+[M2562] MEVCUT ÇEVİRİ: "Maha Suci dari segala kekurangan Allah yang telah memperjalankan hamba-Nya pada suatu malam dari Masjidil Haram ke Masjidil Aqsa yang Kami berkahi sekelilingnya, untuk memperlihatkan kepadanya sebagian ayat-ayat Kami. Sesungguhnya Dialah Yang Maha Mendengar segala sesuatu lagi Maha Melihat segala sesuatu." QS. Al-Isra', 17:1. "Ia hanya menyampaikan apa yang diwahyukan kepadanya. Yang mengajarkannya kepadanya ialah sosok yang memiliki kekuatan yang dahsyat, yang telah menampakkan diri kepadanya dalam rupanya yang asli. Sosok itu berada di ufuk yang paling tinggi. Kemudian ia turun dan mendekat, hingga menjadi sedekat dua busur panah darinya, bahkan lebih dekat lagi. Lalu Dia mewahyukan kepada hamba-Nya apa yang hendak diwahyukan. Kalbunya tidak mendustakan apa yang dilihatnya. Apakah kini kalian hendak membantahnya tentang apa yang dilihatnya? Sungguh, ia telah melihatnya sekali lagi dalam rupanya yang hakiki di Sidratul Muntaha, yang di dekatnya terdapat Surga Ma'wa. Ketika itu Sidrah diliputi oleh cahaya Allah. Penglihatan itu tidak menyimpang dan tidak pula memandang kepada sesuatu yang lain. Sungguh, ia telah melihat yang terbesar di antara ayat-ayat Tuhannya." QS. An-Najm, 53:4-18.
+
+===== GRUP 2 =====
+[M520] ARAPÇA: اَلسَّمَاءُ مَوْجٌ مَكْفُوفٌ
+[M520] TÜRKÇE MEAL: Tirmizî, 58. Sûrenin tefsiri: 1; Müsned, 2:370; el-Mubârekforî, Tuhfetül-Ahvezî, 3352; el-Heysemî, Mecmeuz-Zevâid, 8:132.
+[M520] MEVCUT ÇEVİRİ: Tirmidzi, Tafsir Surah ke-58: 1; Musnad, 2:370; al-Mubarakfuri, Tuhfah al-Ahwadzi, 3352; al-Haitsami, Majma' az-Zawa'id, 8:132.
+
+[M2563] ARAPÇA: اَلسَّمَٓاءُ مَوْجٌ مَكْفُوفٌ
+[M2563] TÜRKÇE MEAL: Gök, dalgası durdurulmuş (zapt altında tutulan) bir dalgadır. (Tirmizî, 58. Sûrenin tefsiri: 1; Müsned, 2:370; el-Mubârekforî, Tuhfetü'l-Ahvezî, 3352; el-Heysemî, Mecmeu'z-Zevâid, 8:132.)
+[M2563] MEVCUT ÇEVİRİ: Langit adalah gelombang yang alunnya telah dihentikan (tertahan dalam kendali). (Tirmidzi, Tafsir Surah ke-58: 1; Musnad, 2:370; al-Mubarakfuri, Tuhfah al-Ahwadzi, 3352; al-Haitsami, Majma' az-Zawa'id, 8:132.)
+
+===== GRUP 3 =====
+[M528] ARAPÇA: لَوْ كَانَ ف۪يهِمَٓا اٰلِهَةٌ اِلَّا اللّٰهُ لَفَسَدَتَا ٭ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَ اِلَيْهِ الْمَص۪يرُ
+[M528] TÜRKÇE MEAL: "Eğer göklerde ve yerde Allahtan başka ilâhlar olsaydı, ikisi de harap olup giderdi." Enbiyâ Sûresi, 21:22. "Allahtan başka ibadete lâyık hiçbir ilâh yoktur. O birdir ve hiçbir şeriki yoktur. Mülk umumen Onundur; hamd bütünüyle Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölüm ârız olmayan Hayy-ı Ezelîdir. Bütün hayır Onun elindedir. Onun kudreti herşeye yeter. Herkesin ve herşeyin dönüşü de Onadır." Buharî, Ezân 155, Teheccüd 21, Umre 12, Cihad 133, Bedül-Halk 11, Mağâzî 29, Daavât 18, 52, Rikâk 11, Itisâm 3; Müslim, Zikir 28, 30, 74, 75, 76, Vitir 24, Cihad 158, Edeb 101; Tirmizî, Mevâkıt 108, Hac 104, Daavât 35, 36; Nesâî, Sehiv 83-86, Menâsik 163, 170, Îmân 12; İbni Mâce, Ticârât 40, Menâsik 84, Edeb 58, Dua 10, 14, 16; Ebû Dâvud, Menâsik 56; Dârîmî, Salât 88, 90, Menâsik 34, İstizân 53, 57; Muvatta, Hac 127, 243, Kurân 20, 22
+[M528] MEVCUT ÇEVİRİ: "Sekiranya di langit dan di bumi ada tuhan-tuhan selain Allah, niscaya keduanya akan hancur binasa." QS. Al-Anbiya', 21:22. "Tidak ada tuhan yang layak disembah selain Allah. Dia Maha Esa dan tidak ada sekutu apa pun bagi-Nya. Kerajaan seluruhnya adalah milik-Nya; segala puji sepenuhnya adalah milik-Nya. Dialah yang memberi kehidupan dan Dia pulalah yang memberi kematian. Dialah Yang Maha Hidup secara azali, yang tidak pernah disentuh oleh kematian. Segala kebaikan berada di tangan-Nya. Kekuasaan-Nya menjangkau segala sesuatu. Kepada-Nya pula semua orang dan segala sesuatu akan kembali." Bukhari, Adzan 155, Tahajjud 21, 'Umrah 12, Jihad 133, Bad' al-Khalq 11, Maghazi 29, Da'awat 18, 52, Riqaq 11, I'tisham 3; Muslim, Dzikr 28, 30, 74, 75, 76, Witr 24, Jihad 158, Adab 101; Tirmidzi, Mawaqit 108, Hajj 104, Da'awat 35, 36; Nasa'i, Sahw 83-86, Manasik 163, 170, Iman 12; Ibnu Majah, Tijarat 40, Manasik 84, Adab 58, Du'a 10, 14, 16; Abu Dawud, Manasik 56; Darimi, Salat 88, 90, Manasik 34, Isti'dzan 53, 57; Muwaththa', Hajj 127, 243, Qur'an 20, 22.
+
+[M2708] ARAPÇA: لَوْ كَانَ ف۪يهِمَٓا اٰلِهَةٌ اِلَّا اللّٰهُ لَفَسَدَتَا ٭ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَر۪يكَ لَهُ لَهُ الْمُلْكُ وَ لَهُ الْحَمْدُ يُحْي۪ى وَ يُم۪يتُ وَ هُوَ حَىٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَ هُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ وَ اِلَيْهِ الْمَص۪يرُ
+[M2708] TÜRKÇE MEAL: "Eğer göklerde ve yerde Allah'tan başka ilâhlar olsaydı, ikisi de harap olup giderdi." Enbiyâ Sûresi, 21:22. "Allah'tan başka ibadete lâyık hiçbir ilâh yoktur. O birdir ve hiçbir şeriki yoktur. Mülk umumen Onundur; hamd bütünüyle Ona aittir. Hayatı veren de, ölümü veren de Odur. O, kendisine ölüm ârız olmayan Hayy-ı Ezelîdir. Bütün hayır Onun elindedir. Onun kudreti herşeye yeter. Herkesin ve herşeyin dönüşü de Onadır." Buharî, Ezân 155, Teheccüd 21, Umre 12, Cihad 133, Bed'ü'l-Halk 11, Mağâzî 29, Daavât 18, 52, Rikâk 11, I'tisâm 3; Müslim, Zikir 28, 30, 74, 75, 76, Vitir 24, Cihad 158, Edeb 101; Tirmizî, Mevâkıt 108, Hac 104, Daavât 35, 36; Nesâî, Sehiv 83-86, Menâsik 163, 170, Îmân 12; İbni Mâce, Ticârât 40, Menâsik 84, Edeb 58, Dua 10, 14, 16; Ebû Dâvud, Menâsik 56; Dârîmî, Salât 88, 90, Menâsik 34, İsti'zân 53, 57; Muvatta', Hac 127, 243, Kur'ân 20, 22
+[M2708] MEVCUT ÇEVİRİ: "Sekiranya di langit dan di bumi ada tuhan-tuhan selain Allah, niscaya keduanya akan hancur binasa." QS. Al-Anbiya', 21:22. "Tidak ada tuhan yang layak disembah selain Allah. Dia Maha Esa dan tidak memiliki sekutu apa pun. Kerajaan seluruhnya adalah milik-Nya; segala puji sepenuhnya milik-Nya. Dialah yang memberi kehidupan dan Dialah pula yang memberi kematian. Dialah Yang Maha Hidup lagi Azali, yang tidak tersentuh oleh kematian. Segala kebaikan berada di tangan-Nya. Kekuasaan-Nya menjangkau segala sesuatu. Kepada-Nya pula kembalinya setiap orang dan segala sesuatu." Bukhari, Adzan 155, Tahajjud 21, 'Umrah 12, Jihad 133, Bad' al-Khalq 11, Maghazi 29, Da'awat 18, 52, Riqaq 11, I'tisham 3; Muslim, Dzikr 28, 30, 74, 75, 76, Witr 24, Jihad 158, Adab 101; Tirmidzi, Mawaqit 108, Hajj 104, Da'awat 35, 36; Nasa'i, Sahw 83-86, Manasik 163, 170, Iman 12; Ibnu Majah, Tijarat 40, Manasik 84, Adab 58, Du'a' 10, 14, 16; Abu Dawud, Manasik 56; Darimi, Shalat 88, 90, Manasik 34, Isti'dzan 53, 57; Muwaththa', Hajj 127, 243, Al-Qur'an 20, 22.
+
+===== GRUP 4 =====
+[M545] ARAPÇA: اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَٓا اَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَٓا اُفٍّ
+[M545] TÜRKÇE MEAL: "Onlardan biri veya her ikisi senin yanında ihtiyarlık çağına erişecek olursa, sakın onlara ‘Öf bile deme." İsrâ Sûresi, 17:23.
+[M545] MEVCUT ÇEVİRİ: "Jika salah seorang dari keduanya atau kedua-duanya mencapai usia lanjut di sisimu, janganlah sekali-kali engkau mengatakan kepada mereka 'ah' sekalipun." QS. Al-Isra', 17:23.
+
+[M2338] ARAPÇA: اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَا اَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَا اُفٍّ
+[M2338] TÜRKÇE MEAL: "Onlardan biri veya her ikisi senin yanında ihtiyarlık çağına erişecek olursa, sakın onlara ‘Öf' bile deme." İsrâ Sûresi, 17:23.
+[M2338] MEVCUT ÇEVİRİ: "Jika salah seorang dari keduanya atau kedua-duanya mencapai usia lanjut di sisimu, janganlah sekali-kali engkau mengucapkan kepada mereka sekalipun hanya 'ah'." QS. Al-Isra', 17:23.
+
+===== GRUP 5 =====
+[M556] ARAPÇA: سَنُر۪يهِمْ اٰيَاتِنَا فِى اْلاٰفَاقِ وَف۪ٓى اَنْفُسِهِمْ حَتّٰى يَتَبَيَّنَ لَهُمْ اَنَّهُ الْحَقُّ اَوَلَمْ يَكْفِ بِرَبِّكَ اَنَّهُ عَلٰى كُلِّ شَيْءٍ شَه۪يدٌ
+[M556] TÜRKÇE MEAL: "Onlara, gerek içinde yaşadıkları âlemin her tarafında, gerekse kendi nefislerinde âyetlerimizi göstereceğiz tâ ki Kurânın hak olduğu onlara iyice açıklanmış olsun. Rabbinin herşeye şahit olması yetmez mi?" Fussılet Sûresi, 41:53
+[M556] MEVCUT ÇEVİRİ: "Kami akan memperlihatkan ayat-ayat Kami kepada mereka, baik di segala penjuru alam tempat mereka hidup maupun pada diri mereka sendiri, hingga benar-benar jelas bagi mereka bahwa Al-Qur'an itu benar. Tidakkah cukup bahwa Tuhanmu menjadi saksi atas segala sesuatu?" QS. Fushshilat, 41:53.
+
+[M2741] ARAPÇA: سَنُر۪يهِمْ اٰيَاتِنَا فِى اْلاٰفَاقِ وَف۪ٓى اَنْفُسِهِمْ حَتّٰى يَتَبَيَّنَ لَهُمْ اَنَّهُ الْحَقُّ اَوَلَمْ يَكْفِ بِرَبِّكَ اَنَّهُ عَلٰى كُلِّ شَيْءٍ شَه۪يدٌ
+[M2741] TÜRKÇE MEAL: "Onlara, gerek içinde yaşadıkları âlemin her tarafında, gerekse kendi nefislerinde âyetlerimizi göstereceğiz tâ ki Kur'ân'ın hak olduğu onlara iyice açıklanmış olsun. Rabbinin herşeye şahit olması yetmez mi?" Fussılet Sûresi, 41:53
+[M2741] MEVCUT ÇEVİRİ: "Kami akan memperlihatkan ayat-ayat Kami kepada mereka, baik di segala penjuru alam tempat mereka hidup maupun pada diri mereka sendiri, hingga menjadi benar-benar jelas bagi mereka bahwa Al-Qur'an itu hak. Tidakkah cukup bahwa Tuhanmu menjadi saksi atas segala sesuatu?" QS. Fushshilat, 41:53.
+
+===== GRUP 6 =====
+[M561] ARAPÇA: قُلْ مَنْ بِيَدِه۪ مَلَكُوتُ كُلِّ شَيْءٍ ٭ وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ ٭ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا ٭ اِنَّ رَبّ۪ى عَلٰى كُلِّ شَيْءٍ حَف۪يظٌ
+[M561] TÜRKÇE MEAL: "Hiçbir şey yoktur ki, Onu hamd ile tesbih etmesin." İsrâ Sûresi, 17:44. "De ki: Herşeyin mülk ve tasarrufu kimin elindedir?" Müminun Sûresi, 23:88. "Hiçbir şey yoktur ki, hazineleri Bizim yanımızda olmasın." Hicr Sûresi, 15:21. "Hiçbir canlı yoktur ki, Allah onu alnından tutup kudretine boyun eğdirmiş olmasın." Hûd Sûresi, 11:56. "Muhakkak ki benim Rabbim herşeyi hakkıyla koruyucudur." Hûd Sûresi
+[M561] MEVCUT ÇEVİRİ: "Tidak ada sesuatu pun yang tidak bertasbih kepada-Nya dengan memuji-Nya." QS. Al-Isra', 17:44. "Katakanlah: Di tangan siapakah kekuasaan dan pengaturan atas segala sesuatu?" QS. Al-Mu'minun, 23:88. "Tidak ada sesuatu pun melainkan khazanah-khazanahnya ada di sisi Kami." QS. Al-Hijr, 15:21. "Tidak ada satu makhluk hidup pun melainkan Allah memegang ubun-ubunnya dan menundukkannya kepada kekuasaan-Nya." QS. Hud, 11:56. "Sesungguhnya Tuhanku benar-benar Maha Memelihara segala sesuatu." QS. Hud.
+
+[M2745] ARAPÇA: قُلْ مَنْ بِيَدِه۪ مَلَكُوتُ كُلِّ شَيْءٍ ٭ وَاِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَٓائِنُهُ ٭ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِيَتِهَا ٭ اِنَّ رَبّ۪ى عَلٰى كُلِّ شَيْءٍ حَف۪يظٌ
+[M2745] TÜRKÇE MEAL: "De ki: Herşeyin mülk ve tasarrufu kimin elindedir?" Mü'minun Sûresi, 23:88 • "Hiçbir şey yoktur ki, hazineleri Bizim yanımızda olmasın." Hicr Sûresi, 15:21 • "Hiçbir canlı yoktur ki, Allah onu alnından tutup kudretine boyun eğdirmiş olmasın." Hûd Sûresi, 11:56 • "Muhakkak ki benim Rabbim herşeyi hakkıyla koruyucudur." Hûd Sûresi, 11:57.
+[M2745] MEVCUT ÇEVİRİ: "Katakanlah: Di tangan siapakah kekuasaan dan pengaturan atas segala sesuatu?" QS. Al-Mu'minun, 23:88 • "Tidak ada sesuatu pun melainkan khazanah-khazanahnya ada di sisi Kami." QS. Al-Hijr, 15:21 • "Tidak ada satu makhluk hidup pun melainkan Allah memegang ubun-ubunnya dan menundukkannya kepada kekuasaan-Nya." QS. Hud, 11:56 • "Sesungguhnya Tuhanku memelihara segala sesuatu dengan sebenar-benarnya." QS. Hud, 11:57.
+
+===== GRUP 7 =====
+[M582] ARAPÇA: اَلْحَمْدُ لِلّٰهِ الَّذ۪ٓى اَنْزَلَ عَلٰى عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا قَيِّمًا ٭ الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ اِلَى النُّورِ
+[M582] TÜRKÇE MEAL: "Hamd o Allaha mahsustur ki, kuluna kitabı dos doğru bir şekilde indirmiş ve o kitapta hiçbir tezat ve eğriliğe yer vermemiştir." Kehf Sûresi, 18:1-2. "Elif lâm râ. Bu bir kitap ki, insanları inkâr karanlıklarından iman nuruna çıkarman için sana indirdik." İbrahim Sûresi, 14:1
+[M582] MEVCUT ÇEVİRİ: "Segala puji hanyalah milik Allah, yang telah menurunkan kitab kepada hamba-Nya dalam keadaan benar-benar lurus dan tidak memberi tempat bagi pertentangan dan kebengkokan apa pun di dalamnya." QS. Al-Kahf, 18:1-2. "Alif lam ra. Inilah kitab yang Kami turunkan kepadamu agar engkau mengeluarkan manusia dari kegelapan pengingkaran menuju cahaya iman." QS. Ibrahim, 14:1.
+
+[M2752] ARAPÇA: َاَلْحَمْدُ لِلّٰهِ الَّذ۪ٓى اَنْزَلَ عَلٰى عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا قَيِّمًا ٭ الٓرٰ كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ لِتُخْرِجَ النَّاسَ مِنَ الظُّلُمَاتِ اِلَى النُّورِ
+[M2752] TÜRKÇE MEAL: "Hamd o Allah'a mahsustur ki, kuluna kitabı dos doğru bir şekilde indirmiş ve o kitapta hiçbir tezat ve eğriliğe yer vermemiştir." Kehf Sûresi, 18:1-2. "Elif lâm râ. Bu bir kitap ki, insanları inkâr karanlıklarından iman nuruna çıkarman için sana indirdik." İbrahim Sûresi, 14:1
+[M2752] MEVCUT ÇEVİRİ: "Segala puji hanyalah milik Allah, yang telah menurunkan kitab kepada hamba-Nya dalam keadaan benar-benar lurus dan tidak memberi tempat bagi pertentangan dan kebengkokan apa pun di dalamnya." QS. Al-Kahf, 18:1-2. "Alif lam ra. Inilah kitab yang Kami turunkan kepadamu agar engkau mengeluarkan manusia dari berbagai kegelapan pengingkaran menuju cahaya iman." QS. Ibrahim, 14:1.
+
+===== GRUP 8 =====
+[M590] ARAPÇA: اَللّٰهُ اَحَدٌ
+[M590] TÜRKÇE MEAL: "Allah birdir."
+[M590] MEVCUT ÇEVİRİ: "Allah Maha Esa."
+
+[M2072] ARAPÇA: اَللّٰهُ وَاحِدٌ
+[M2072] TÜRKÇE MEAL: Allah birdir.
+[M2072] MEVCUT ÇEVİRİ: Allah Maha Esa.
+
+===== GRUP 9 =====
+[M610] ARAPÇA: مَا شَٓاءَ اللّٰهُ بَارَكَ اللّٰهُ فَتَبَارَكَ اللّٰهُ اَحْسَنُ الْخَالِق۪ينَ
+[M610] TÜRKÇE MEAL: Allah dilemiş, ne güzel ve ne mübarek yaratmış. "Yaratıcılık mertebelerinin en güzelinde olan Allahın şânı ne yücedir." Müminûn Sûresi
+[M610] MEVCUT ÇEVİRİ: Allah telah menghendaki; betapa indah dan betapa penuh berkah Dia menciptakannya. "Betapa luhur keagungan Allah, yang berada pada tingkatan penciptaan yang paling indah." QS. Al-Mu'minun
+
+[M2485] ARAPÇA: مَا شَٓاءَ اللّٰهُ بَارَكَ اللّٰهُ فَتَبَارَكَ اللّٰهُ اَحْسَنُ الْخَالِق۪ينَ
+[M2485] TÜRKÇE MEAL: Allah dilemiş, ne güzel ve ne mübarek yaratmış. "Yaratıcılık mertebelerinin en güzelinde olan Allah'ın şânı ne yücedir." Mü'minûn Sûresi, 23:14.
+[M2485] MEVCUT ÇEVİRİ: Allah telah menghendaki; betapa indah dan betapa penuh berkah Dia menciptakannya. "Betapa luhur keagungan Allah, yang berada pada tingkatan penciptaan yang paling indah." QS. Al-Mu'minun, 23:14.
+
+===== GRUP 10 =====
+[M622] ARAPÇA: اِتَّبِعُوا مَنْ لَا يَسْئَلُكُمْ اَجْرًا وَهُمْ مُهْتَدُونَ
+[M622] TÜRKÇE MEAL: "Doğru yolda olan ve sizden hiçbir ücret istemeyen kimselere tâbi olun." Yâsin Sûresi, 36:21.
+[M622] MEVCUT ÇEVİRİ: "Ikutilah orang-orang yang berada di jalan yang benar dan tidak meminta imbalan apa pun dari kalian." QS. Yasin, 36:21.
+
+[M955] ARAPÇA: اِتَّبِعُوا مَنْ لَا يَسْئَلُكُمْ اَجْرًا
+[M955] TÜRKÇE MEAL: “Doğru yolda olan ve sizden hiçbir ücret istemeyen kimselere tâbi olun.” Yâsin Sûresi, 36:21.
+[M955] MEVCUT ÇEVİRİ: "Ikutilah orang-orang yang berada di jalan yang benar dan tidak meminta upah apa pun dari kalian." QS. Yasin, 36:21.
+
+===== GRUP 11 =====
+[M628] ARAPÇA: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ
+[M628] TÜRKÇE MEAL: Eğer senden yüz çevirecek olurlarsa de ki: Allah bana yeter. Ondan başka hiçbir ilâh yoktur. Ben Ona tevekkül ettim. Yüce Arşın Rabbi de Odur." Tevbe Sûresi, 9:129.
+[M628] MEVCUT ÇEVİRİ: Jika mereka berpaling darimu, katakanlah, "Cukuplah Allah bagiku. Tidak ada tuhan selain Dia. Kepada-Nya aku bertawakal. Dia pulalah Tuhan Arasy yang agung." QS. At-Taubah, 9:129.
+
+[M988] ARAPÇA: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ
+[M988] TÜRKÇE MEAL: "Eğer senden yüz çevirecek olurlarsa de ki: Allah bana yeter. Ondan başka hiçbir ilâh yoktur. Ben Ona tevekkül ettim. Yüce Arşın Rabbi de Odur." Tevbe Sûresi, 9:129.
+[M988] MEVCUT ÇEVİRİ: "Jika mereka berpaling darimu, katakanlah, 'Cukuplah Allah bagiku. Tidak ada tuhan selain Dia. Kepada-Nya aku bertawakal. Dia pulalah Tuhan Arasy yang agung.'" QS. At-Taubah, 9:129.
+
+[M1922] ARAPÇA: فَاِنْ تَوَلَّوْا فَقُلْ حَسْبِىَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظ۪يمِ
+[M1922] TÜRKÇE MEAL: "Rabbine şöyle niyaz etmişti: ‘Bana gerçekten zarar dokundu. Sen ise merhametlilerin en merhametlisisin." Enbiyâ Sûresi, 21:83.
+[M1922] MEVCUT ÇEVİRİ: "Ia bermunajat kepada Tuhannya, 'Sungguh, aku telah ditimpa kemudaratan, sedangkan Engkau adalah Yang Maha Penyayang di antara para penyayang.'" QS. Al-Anbiya', 21:83.
+
+===== GRUP 12 =====
+[M636] ARAPÇA: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪
+[M636] TÜRKÇE MEAL: Allahın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.
+[M636] MEVCUT ÇEVİRİ: Dengan nama Allah. "Tidak ada sesuatu pun yang tidak memuji dan bertasbih kepada-Nya." QS. Al-Isra', 17:44.
+
+[M2347] ARAPÇA: بِاسْمِهِ وَاِنْ مِنْ شَيْءٍ اِلَّا يُسَبِّحُ بِحَمْدِه۪
+[M2347] TÜRKÇE MEAL: Allah'ın adıyla. "Hiçbir şey yoktur ki Onu övüp tesbih etmesin." İsrâ Sûresi, 17:44.
+[M2347] MEVCUT ÇEVİRİ: Dengan nama Allah. "Tidak ada sesuatu pun yang tidak memuji-Nya dan bertasbih kepada-Nya." QS. Al-Isra', 17:44.

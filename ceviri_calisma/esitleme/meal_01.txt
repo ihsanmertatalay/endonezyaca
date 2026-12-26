@@ -1,0 +1,101 @@
+===== GRUP 1 =====
+[M1] ARAPÇA: وَ بِه۪ نَسْتَع۪ينُ
+[M1] TÜRKÇE MEAL: Rahmân ve Rahîm olan Allahın adıyla ve Onun yardımıyla.
+[M1] MEVCUT ÇEVİRİ: Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang dan dengan pertolongan-Nya.
+
+[M2217] ARAPÇA: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ وَ بِهِ نَسْتَع۪ينُ
+[M2217] TÜRKÇE MEAL: Rahmân ve Rahîm olan Allah'ın adıyla ve Onun yardımıyla.
+[M2217] MEVCUT ÇEVİRİ: Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang dan dengan pertolongan-Nya.
+
+[M2273] ARAPÇA: وَ بِهِ نَسْتَع۪ينُ
+[M2273] TÜRKÇE MEAL: Ve Onun yardımıyla (ancak Ondan yardım dileriz).
+[M2273] MEVCUT ÇEVİRİ: Dan dengan pertolongan-Nya (hanya kepada-Nya kami memohon pertolongan).
+
+===== GRUP 2 =====
+[M5] ARAPÇA: قَالَتْ يَٓا اَيُّهَا الْمَلَؤُ۬ا اِنّ۪ى اُلْقِىَ اِلَىَّ كِتَابٌ كَر۪يمٌ اِنَّهُ مِنْ سُلَيْمٰنَ وَ اِنَّهُ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ
+[M5] TÜRKÇE MEAL: ”(Hz. Süleyman’ın mektubunu alan Sebe’ Kraliçesi Belkıs:) Değerli danışmanlarım! Bana çok önemli bir mektup gönderildi. Mektup Süleyman’dandır ve Bismillâhirrahmânirrahîm (Rahmân ve Rahîm olan Allah’ın adıyla) diye başlıyor.” Neml Sûresi, 27:29-30.
+[M5] MEVCUT ÇEVİRİ: "(Balqis, Ratu Saba', yang menerima surat Nabi Sulaiman, berkata:) Wahai para penasihatku yang terhormat! Telah dikirimkan kepadaku sepucuk surat yang sangat penting. Surat itu dari Sulaiman dan diawali dengan Bismillahirrahmanirrahim (Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang)." QS. An-Naml, 27:29-30.
+
+[M1043] ARAPÇA: قَالَتْ يَٓا اَيُّهَا اْلَمَلَؤُا اِنّ۪ٓى اُلْقِىَ اِلَىَّ كِتَابٌ كَر۪يمٌ ٭ اِنَّهُ مِنْ سُلَيْمٰنَ وَ اِنَّهُ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ
+[M1043] TÜRKÇE MEAL: (Hz. Süleymanın mektubunu alan Sebe Kraliçesi Belkıs:) Değerli danışmanlarım! Bana çok önemli bir mektup gönderildi. Mektup Süleymandandır ve Bismillâhirrahmânirrahîm (Rahmân ve Rahîm olan Allahın adıyla) diye başlıyor. Neml Sûresi, 27:29-30.
+[M1043] MEVCUT ÇEVİRİ: (Balqis, Ratu Saba', yang menerima surat Nabi Sulaiman, berkata:) Wahai para penasihatku yang terhormat! Telah dikirimkan kepadaku sepucuk surat yang sangat penting. Surat itu dari Sulaiman dan diawali dengan Bismillahirrahmanirrahim (Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang). QS. An-Naml, 27:29-30.
+
+[M2341] ARAPÇA: قَالَتْ يَٓا اَيُّهَا اْلَمَلَؤُ۬ا اِنّ۪ٓى اُلْقِىَ اِلَىَّ كِتَابٌ كَر۪يمٌ اِنَّهُ مِنْ سُلَيْمٰنَ وَ اِنَّهُ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ
+[M2341] TÜRKÇE MEAL: (Hz. Süleyman'ın mektubunu alan Sebe' Kraliçesi Belkıs:) Değerli danışmanlarım! Bana çok önemli bir mektup gönderildi. Mektup Süleyman'dandır ve Bismillâhirrahmânirrahîm (Rahmân ve Rahîm olan Allah'ın adıyla) diye başlıyor." Neml Sûresi, 27:29-30.
+[M2341] MEVCUT ÇEVİRİ: "(Balqis, Ratu Saba', yang menerima surat Nabi Sulaiman, berkata:) Wahai para penasihatku yang terhormat! Telah dikirimkan kepadaku sepucuk surat yang sangat penting. Surat itu dari Sulaiman dan diawali dengan Bismillahirrahmanirrahim (Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang)." QS. An-Naml, 27:29-30.
+
+===== GRUP 3 =====
+[M17] ARAPÇA: اَلْحَمْدُ لِلّٰهِ عَلٰى د۪ينِ اْلاِسْلَامِ وَ كَمَالِ اْلا۪يمَانِ
+[M17] TÜRKÇE MEAL: Bize ihsan ettiği İslâm dini ve mükemmel iman nimeti sebebiyle Allaha hamd olsun.
+[M17] MEVCUT ÇEVİRİ: Segala puji bagi Allah atas nikmat agama Islam dan iman yang sempurna yang telah Dia anugerahkan kepada kami.
+
+[M2503] ARAPÇA: اَلْحَمْدُ لِلّٰهِ عَلٰى د۪ينِ اْلاِسْلَامِ وَ كَمَالِ اْلا۪يمَانِ
+[M2503] TÜRKÇE MEAL: Bize ihsan ettiği İslâm dini ve mükemmel iman nimeti sebebiyle Allah'a hamd olsun.
+[M2503] MEVCUT ÇEVİRİ: Segala puji bagi Allah atas nikmat agama Islam dan iman yang sempurna, yang telah Dia anugerahkan kepada kami.
+
+===== GRUP 4 =====
+[M21] ARAPÇA: اَلصَّلٰوةُ عِمَادُ الدّ۪ينِ
+[M21] TÜRKÇE MEAL: Namaz dinin direğidir. (Tirmizi, İmân: 8; İbni Mâce, Fiten: 12; Müsned, 5:231, 237; el-Hâkim, el-Müstedrek, 2:76.)
+[M21] MEVCUT ÇEVİRİ: Salat adalah tiang agama. (Tirmidzi, Iman: 8; Ibnu Majah, Fitan: 12; Musnad, 5:231, 237; al-Hakim, al-Mustadrak, 2:76.)
+
+[M1572] ARAPÇA: عِمَادُ الدّ۪ينِ
+[M1572] TÜRKÇE MEAL: "(Namaz) Dinin direğidir. (Tirmizi, İmân: 8; İbni Mâce, Fiten: 12; Müsned, 5:231, 237; el-Hâkim, el-Müstedrek, 2:76.)
+[M1572] MEVCUT ÇEVİRİ: "(Salat) adalah tiang agama." (Tirmidzi, Iman: 8; Ibnu Majah, Fitan: 12; Musnad, 5:231, 237; al-Hakim, al-Mustadrak, 2:76.)
+
+[M2456] ARAPÇA: اَلصَّلَاةُ عِمَادُ الدّ۪ينِ
+[M2456] TÜRKÇE MEAL: Namaz dinin direğidir. (Tirmizi, İmân: 8; İbni Mâce, Fiten: 12; Müsned, 5:231, 237; el-Hâkim, el-Müstedrek, 2:76.)
+[M2456] MEVCUT ÇEVİRİ: Salat adalah tiang agama. (Tirmidzi, Iman: 8; Ibnu Majah, Fitan: 12; Musnad, 5:231, 237; al-Hakim, al-Mustadrak, 2:76.)
+
+===== GRUP 5 =====
+[M29] ARAPÇA: يَٓا اَللّٰهُ
+[M29] TÜRKÇE MEAL: Ey Allah! Kendisinden başka İlâh olmayan Allah.
+[M29] MEVCUT ÇEVİRİ: Ya Allah! Allah yang tidak ada tuhan selain Dia.
+
+[M2509] ARAPÇA: يَٓا اَللّٰهُ
+[M2509] TÜRKÇE MEAL: Ey Allah!
+[M2509] MEVCUT ÇEVİRİ: Ya Allah!
+
+===== GRUP 6 =====
+[M34] ARAPÇA: يَٓا اَللّٰهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ الْحَىُّ الْقَيُّومُ
+[M34] TÜRKÇE MEAL: "Allah Teâlâ ki, Ondan başka hiçbir ilâh yoktur. Hayy Odur (Hayatı ezelî ve ebedî olan ve bütün varlıklara hayat veren Odur). Kayyum Odur (Bizzat kâim olan Odur. Varlığı sonsuza kadar devam eder, bütün varlıklar Onunla ayakta durur ve varlıkları Onunla devam eder)."
+[M34] MEVCUT ÇEVİRİ: "Allah Ta'ala, tidak ada tuhan selain Dia. Dialah al-Hayy (Dialah yang kehidupan-Nya azali dan abadi serta yang memberikan kehidupan kepada segala yang ada). Dialah al-Qayyum (Dialah yang berdiri dengan Zat-Nya sendiri. Keberadaan-Nya berlangsung tanpa akhir; segala yang ada tegak dengan-Nya dan keberadaannya berlangsung dengan-Nya)."
+
+[M2511] ARAPÇA: يَٓا اَللّٰهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَ الْحَىُّ الْقَيُّومُ
+[M2511] TÜRKÇE MEAL: Ey Allah! Allah'tan başka ilâh yoktur. Allah ki, Ondan başka hiçbir ilâh yoktur. Hayy Odur (Hayatı ezelî ve ebedî olan ve bütün varlıklara hayat veren Odur). Kayyum Odur (Bizzat kâim olan Odur. Varlığı sonsuza kadar devam eder, bütün varlıklar Onunla ayakta durur ve varlıkları Onunla devam eder).
+[M2511] MEVCUT ÇEVİRİ: Ya Allah! Tidak ada tuhan selain Allah. Dialah Allah, yang tidak ada satu tuhan pun selain Dia. Dialah al-Hayy (Dialah yang kehidupan-Nya azali dan abadi serta yang memberikan kehidupan kepada segala yang ada). Dialah al-Qayyum (Dialah yang berdiri dengan Zat-Nya sendiri. Keberadaan-Nya berlangsung tanpa akhir; segala yang ada tegak dengan-Nya dan keberadaannya berlangsung dengan-Nya).
+
+===== GRUP 7 =====
+[M44] ARAPÇA: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلٰى كُلِّ شَيْءٍ قَد۪يرٌ
+[M44] TÜRKÇE MEAL: "Şimdi bak Allahın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kadirdir." Rum Sûresi, 30:50.
+[M44] MEVCUT ÇEVİRİ: "Sekarang, perhatikanlah jejak-jejak rahmat Allah: bagaimana Dia menghidupkan bumi setelah kematiannya. Dia yang melakukan hal itu tentu akan menghidupkan pula orang-orang mati dengan cara demikian; Dia Maha Kuasa atas segala sesuatu." QS. Ar-Rum, 30:50.
+
+[M2176] ARAPÇA: فَانْظُرْ اِلٰٓى اٰثَارِ رَحْمَتِ اللّٰهِ كَيْفَ يُحْيِى الْاَرْضَ بَعْدَ مَوْتِهَا اِنَّ ذٰلِكَ لَمُحْيِى الْمَوْتٰى وَهُوَ عَلَى كُلِّ شَيْءٍ قَد۪يرٌ
+[M2176] TÜRKÇE MEAL: "Şimdi bak Allah'ın rahmet eserlerine: Yeryüzünü ölümünün ardından nasıl diriltiyor. Bunu yapan, elbette ölüleri de öylece diriltecektir; O herşeye hakkıyla kadirdir." Rum Sûresi, 30:50.
+[M2176] MEVCUT ÇEVİRİ: "Sekarang, perhatikanlah jejak-jejak rahmat Allah: bagaimana Dia menghidupkan bumi setelah kematiannya. Dia yang melakukan hal itu tentu akan menghidupkan pula orang-orang mati dengan cara demikian. Dia Maha Kuasa atas segala sesuatu." QS. Ar-Rum, 30:50.
+
+===== GRUP 8 =====
+[M52] ARAPÇA: اٰمَنْتُ بِاللّٰهِ وَ مَلٰٓئِكَتِه۪ وَ كُتُبِه۪ وَ رُسُلِه۪ وَ الْيَوْمِ اْلاٰخِرِ وَ بِالْقَدَرِ خَيْرِه۪ وَ شَرِّه۪ مِنَ اللّٰهِ تَعَالٰى وَ الْبَعْثُ بَعْدَ الْمَوْتِ حَقٌّ وَ اَنَّ الْجَنَّةَ حَقٌّ وَ النَّارَ حَقٌّ وَ اَنَّ الشَّفَاعَةَ حَقٌّ وَ اَنَّ مُنْكَرًا وَ نَك۪يرًا حَقٌّ وَ اَنَّ اللّٰهَ يَبْعَثُ مَنْ فِى الْقُبُورِ اَشْهَدُ اَنْ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَ اَشْهَدُ اَنَّ مُحَمَّدًا رَسُولُ اللّٰهِ
+[M52] TÜRKÇE MEAL: Ben Allahü Teâlâya, meleklerine, kitaplarına, peygamberlerine, âhiret gününe, kadere; hayır ve şerrin Allahü Teâlânın yaratmasıyla olduğuna inandım. Öldükten sonra dirilmek de haktır.Ben şehadet ederim ki, Allâhü Telâdan başka ilâh yoktur. Ve yine şehadet ederim ki, Muhammed (s.a.v) Onun kulu ve peygamberidir.
+[M52] MEVCUT ÇEVİRİ: Aku beriman kepada Allah Ta'ala, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan takdir; bahwa kebaikan dan keburukan terjadi dengan penciptaan Allah Ta'ala. Kebangkitan setelah mati pun adalah benar. Aku bersaksi bahwa tidak ada tuhan selain Allah Ta'ala. Aku bersaksi pula bahwa Muhammad SAW adalah hamba dan rasul-Nya.
+
+[M2388] ARAPÇA: اٰمَنْتُ بِاللّٰهِ وَ مَلٰٓئِكَتِه۪ وَ كُتُبِه۪ وَ رُسُلِه۪ وَ الْيَوْمِ اْلاٰخِرِ وَ بِالْقَدَرِ خَيْرِه۪ وَ شَرِّه۪ مِنَ اللّٰهِ تَعَالٰى وَ الْبَعْثُ بَعْدَ الْمَوْتِ حَقٌّ وَ اَنَّ الْجَنَّةَ حَقٌّ وَ النَّارَ حَقٌّ وَ اَنَّ الشَّفَاعَةَ حَقٌّ وَ اَنَّ مُنْكَرًا وَ نَك۪يرًا حَقٌّ وَ اَنَّ اللّٰهَ يَبْعَثُ مَنْ فِى الْقُبُورِ اَشْهَدُ اَنْ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَ اَشْهَدُ اَنَّ مُحَمَّدًا رَسُولُ اللّٰهِ
+[M2388] TÜRKÇE MEAL: Allah'a, meleklerine, kitaplarına, peygamberlerine, âhiret gününe, kadere, hayır ve şerrin Allah Teâlâdan geldiğine, ölümden sonra dirilişin hak olduğuna, Cennetin hak olduğuna, Cehennem ateşinin hak olduğuna, şefaatin hak olduğuna, Münker ve Nekir'in hak olduğuna, Allah'ın kabirlerdeki ölüleri tekrar dirilteceğine iman ettim. Allah'tan başka ibadete lâyık hiçbir ilâh bulunmadığına ve Muhammed'in Allah resulü olduğuna şehadet ederim.
+[M2388] MEVCUT ÇEVİRİ: Aku beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan takdir; bahwa kebaikan dan keburukan datang dari Allah Ta'ala; bahwa kebangkitan setelah kematian adalah benar; bahwa surga adalah benar; bahwa api neraka adalah benar; bahwa syafaat adalah benar; bahwa Munkar dan Nakir adalah benar; dan bahwa Allah akan menghidupkan kembali orang-orang mati yang berada di dalam kubur. Aku bersaksi bahwa tidak ada tuhan yang layak disembah selain Allah dan bahwa Muhammad adalah rasul Allah.
+
+===== GRUP 9 =====
+[M53] ARAPÇA: اَللّٰهُمَّ صَلِّ عَلٰٓى اَلْطَفِ وَ اَشْرَفِ وَ اَكْمَلِ وَ اَجْمَلِ ثَمَرَاتِ طُوبَٓاءِ رَحْمَتِكَ الَّذ۪ٓى اَرْسَلْتَهُ رَحْمَةً لِلْعَالَم۪ينَ وَ وَس۪يلَةً لِوُصُولِنَٓا اِلٰٓى اَزْيَنِ وَ اَحْسَنِ وَ اَجْلٰى وَ اَعْلٰى ثَمَرَاتِ تِلْكَ الطُّوبَٓاءِ الْمُتَدَلِّيَةِ عَلٰى دَارِ اْلاٰخِرَةِ اَىِ الْجَنَّةِ ٭ اَللّٰهُمَّ اَجِرْنَا وَ اَجِرْ وَالِدَيْنَا مِنَ النَّارِ وَ اَدْخِلْنَا وَ اَدْخِلْ وَالِدَيْنَا الْجَنَّةَ مَعَ الْاَبْرَارِ بِجَاهِ نَبِيِّكَ الْمُخْتَارِ اٰم۪ينَ
+[M53] TÜRKÇE MEAL: Allaha, meleklerine, kitaplarına, peygamberlerine, âhiret gününe, kadere, hayır ve şerrin Allah Teâlâdan geldiğine, ölümden sonra dirilişin hak olduğuna, Cennetin hak olduğuna, Cehennem ateşinin hak olduğuna, şefaatin hak olduğuna, Münker ve Nekirin hak olduğuna, Allahın kabirlerdeki ölüleri tekrar dirilteceğine iman ettim. Allahtan başka ibadete lâyık hiçbir ilâh bulunmadığına ve Muhammedin Allah resulü olduğuna şehadet ederim. Allahım! Tûbâ-i rahmetinin en lâtif, en şerif, en mükemmel ve en güzel meyvesi olan, âlemlere rahmet olarak ve Cennet demek olan dâr-ı âhireti gösteren şu tûbâ ağacının en süslü, en güzel, en parlak ve en âli semerelerine vesile-i vusulümüz olarak gönderdiğin zâta salât ve selâm et. Allahım, bizi ve anne ve babamızı ateşten koru. Bizi ve anne ve babamızı, ebrâr ile beraber, Seçkin Peygamberinin hürmetine Cennete dahil et. Âmin
+[M53] MEVCUT ÇEVİRİ: Aku beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan takdir; bahwa kebaikan dan keburukan datang dari Allah Ta'ala; bahwa kebangkitan setelah kematian adalah benar; bahwa surga adalah benar; bahwa api neraka adalah benar; bahwa syafaat adalah benar; bahwa Munkar dan Nakir adalah benar; dan bahwa Allah akan menghidupkan kembali orang-orang mati yang berada di dalam kubur. Aku bersaksi bahwa tidak ada tuhan yang layak disembah selain Allah dan bahwa Muhammad adalah rasul Allah. Ya Allah! Limpahkanlah selawat dan salam kepada sosok yang merupakan buah paling lembut, paling mulia, paling sempurna, dan paling elok dari pohon Tuba rahmat-Mu; sosok yang Engkau utus sebagai rahmat bagi semesta alam dan sebagai perantara bagi kami untuk mencapai buah-buah yang paling berhias, paling indah, paling cemerlang, dan paling luhur dari pohon Tuba itu, yang menjuntai di atas negeri akhirat, yakni surga. Ya Allah, lindungilah kami serta ibu dan bapak kami dari api neraka. Masukkanlah kami serta ibu dan bapak kami ke dalam surga bersama orang-orang yang berbakti, demi kemuliaan Nabi pilihan-Mu. Amin.
+
+[M2389] ARAPÇA: اَللّٰهُمَّ صَلِّ عَلٰى اَلْطَفِ وَ اَشْرَفِ وَ اَكْمَلِ وَ اَجْمَلِ ثَمَرَاتِ طُوبَٓاءِ رَحْمَتِكَ الَّذ۪ٓى اَرْسَلْتَهُ رَحْمَةً لِلْعَالَم۪ينَ وَ وَس۪يلَةً لِوُصُولِنَا اِلٰى اَزْيَنِ وَ اَحْسَنِ وَ اَجْلٰى وَ اَعْلٰى ثَمَرَاتِ تِلْكَ الطُّوبَٓاءِ الْمُتَدَلِّيَةِ عَلٰى دَارِ اْلاٰخِرَةِ اَىِ الْجَنَّةِ ٭ اَللّٰهُمَّ اَجِرْنَا وَ اَجِرْ وَالِدَيْنَا مِنَ النَّارِ وَ اَدْخِلْنَا وَ اَدْخِلْ وَالِدَيْنَا الْجَنَّةَ مَعَ الْاَبْرَارِ بِجَاهِ نَبِيِّكَ الْمُخْتَارِ اٰم۪ينَ
+[M2389] TÜRKÇE MEAL: Allahım! Rahmet tûbâsının en lâtif, en şerif, en mükemmel ve en güzel meyvesi olan, âlemlere rahmet olarak gönderdiğin ve dâr-ı âhiret, yani Cennet üzerine sarkan o tûbânın en süslü, en güzel, en parlak ve en âli meyvelerine ulaşmamıza vesile kıldığın zâta salât et. Allahım, bizi ve anne babamızı ateşten koru. Bizi ve anne babamızı, Seçkin Peygamberinin hürmetine ebrâr ile beraber Cennete dahil et. Âmin.
+[M2389] MEVCUT ÇEVİRİ: Ya Allah! Limpahkanlah selawat kepada sosok yang merupakan buah paling lembut, paling mulia, paling sempurna, dan paling elok dari pohon Tuba rahmat-Mu; sosok yang Engkau utus sebagai rahmat bagi semesta alam dan Engkau jadikan perantara bagi kami untuk mencapai buah-buah yang paling berhias, paling indah, paling cemerlang, dan paling luhur dari pohon Tuba itu, yang menjuntai di atas negeri akhirat, yakni surga. Ya Allah, lindungilah kami serta ibu dan bapak kami dari api neraka. Masukkanlah kami serta ibu dan bapak kami ke dalam surga bersama orang-orang yang berbakti, demi kemuliaan Nabi pilihan-Mu. Amin.
+
+===== GRUP 10 =====
+[M54] ARAPÇA: اَلْحَشْرُ لَيْسَ عَلٰى مَقَاي۪يسَ عَقْلِيَّةٍ
+[M54] TÜRKÇE MEAL: El-Gazâlî, el-İktisâd fil-İktisâd s.210-213; İbn Haldun, Mukaddime 2:1254.
+[M54] MEVCUT ÇEVİRİ: Al-Ghazali, al-Iqtishad fi al-I'tiqad, hlm. 210-213; Ibnu Khaldun, Muqaddimah 2:1254.
+
+[M2390] ARAPÇA: اَلْحَشْرُ لَيْسَ عَلٰى مَقَاي۪يسَ عَقْلِيَّةٍ
+[M2390] TÜRKÇE MEAL: Haşir, aklî ölçülere göre değildir. (El-Gazâlî, el-İktisâd fi'l-İ'tikâd s.210-213; İbn Haldun, Mukaddime 2:1254.)
+[M2390] MEVCUT ÇEVİRİ: Kebangkitan tidaklah berlaku menurut ukuran-ukuran akal. (Al-Ghazali, al-Iqtishad fi al-I'tiqad, hlm. 210-213; Ibnu Khaldun, Muqaddimah 2:1254.)

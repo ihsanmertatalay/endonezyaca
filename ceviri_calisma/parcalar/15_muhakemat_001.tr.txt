@@ -1,0 +1,98 @@
+# PARÇA 15_muhakemat_001 — kitap: muhakemat
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@25450
+MUHAKEMAT
+# (bağlam, çevrilmez — başka yerde çevrildi): Müellifi
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedîüzzaman Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): Mariz bir asrın, hasta bir unsurun, alîl bir uzvun reçetesi / veyahut
+@@25452
+Saykal-ül İslâmiyet
+veyahut
+@@25453
+Bedîüzzaman'ın Muhakematı
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@25454
+Cümle tahiyyat, ol Hâkim-i Ezel ve Hakîm-i Ezelî ve Rahman-ı Lemyezelî'ye elyaktır ki: Bizi İslâmiyetle serfiraz ve şeriat-ı garra ile sırat-ı müstakime hidayet etmiştir.
+@@25455
+Öyle bir şeriat ki; akıl ve nakil, dest be-dest ittifak vererek ol şeriatın hakaikinin hakkaniyetini tasdik etmişlerdir.
+@@25456
+Öyle hakaik ki; kökleri hakikat zemininde rüsuh ile beraber dal ve budakları kemalâtın göklerine yükselip, intişar edip.. öyle füruat ki; meyveleri saadet-i dâreyndir. Ve bizi Kur'an-ı Mu'ciz ile irşad eylemiş...
+@@25457
+Öyle kitab ki: Kaideleri ile hilkat-i âlemin kitabından dest-i kader ve kalem-i hikmet ile mektub ve cari olan kavanin-i amîka-i dakika-i İlahiyeyi izhar ettiğinden; ahkâm-ı âdilanesiyle nev'-i beşerin nizam ve müvazenet ve terakkisine kefil-i mutlak ve üstad-ı küll olmuştur.
+@@25458
+Salavat-ı bînihaye, ol Server-i Kâinat ve Fahr-i Âlem'e hediye olsun ki: Âlem, enva' ve ecnasıyla onun risaletine şehadet ve mu'cizelerine delalet ve hazine-i gaybdan ⟦c1⟧getirdiği metâ-ı âlîye dellâllık ediyor. Güya âleme teşrif ettiğinden herbir nev', kendi lisan-ı mahsusuyla alkışladığı gibi; Sultan-ı Ezel, zemin ve âsumanın evtarını intak edip herbir tel başka lisan ile mu'cizatının nağamatını inşad etmekle, o sadâ-yı şirin bu kubbe-i minada ilelebed tanin-endaz etmiştir. Güya âsuman, kendi mi'rac ve melek ve kamerin elsine-i semaviyesiyle risaletini tebrik ve zemin kendi hacer ve şecer ve hayvanın dilleriyle mu'cizelerine senâhân ve cevv-i feza, kendi cinn ve bulutların işaratıyla nübüvvetine beşaret ve sâyebân ve zaman-ı mazi, enbiya ve kütüb ve kâhinlerin rumuz ve telvihatıyla o şems-i hakikatın fecr-i sadıkını göstererek müjdeci ve zaman-ı hal yani asr-ı saadet lisan-ı haliyle tabiat-ı Arabdaki inkılab-ı azîmin ve bedeviyet-i sırftan medeniyet-i mahzanın def'aten tevellüdünü şahid göstererek nübüvvetini isbat ve zaman-ı müstakbel kendi vukuat ve fünununun etvar-ı müdakkikanesiyle onun mevkib-i ikbalini istikbal ve lisan-ı hakîmane ile irşadatına teşekkür; nev'-i beşer kendi muhakkikleriyle bahusus hatib-i beligi ki, şems gibi kendi kendine bürhan olan Muhammed'in (A.S.M.) lisan-ı fasihanesiyle haktan geldiğini ilân ve Zât-ı Zülcelal kendi Kur'anının lisan-ı beliganesiyle ol Nebiyy-i Ümmi'nin ferman-ı risaletini kıraat ediyorlar ve oluyorlar.
+@@25459
+Beyt:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@25460
+Emma ba'd: Şu fakir, garib Nursî ki, Bid'atü'z-zaman lakabıyla müsemma olmaya lâyık iken haberi olmadan Bedîüzzaman ile meşhur olan bîçare; tedenni-i milletten ciğeri yanmış gibi feryad u figan ederek, ah!. ah!.. ah!.. vâ esefâ der ki: İslâmiyetin mağz ve lübbünü terkederek kışrına ve zahirine vakf-ı nazar ettik ve aldandık. Ve sû'-i fehm ve sû'-i edeb ile İslâmiyetin hakkını ve müstehak olduğu hürmeti îfa edemedik. Tâ o da bizden nefret ederek evham ve hayalâtın bulutlarıyla sarılıp tesettür eyledi.
+@@25461
+Hem de hakkı var. Zira biz İsrailiyatı usûlüne ve hikâyatı akaidine ve mecazatı hakaikine karıştırarak kıymetini takdir edemedik. O da ceza olarak bizi dünyada te'dib için zillet ve sefalet içinde bıraktı. Bizi kurtaracak yine onun merhametidir.
+@@25462
+Öyle ise, ey ihvan-ı müslimîn!.. Geliniz, ona tarziye vereceğiz. El birliğiyle dest-i sadakatı uzatacağız, biat edeceğiz. Onun habl-ül metinine sarılacağız.
+@@25463
+Hem de bilâ-perva olarak ilân ederim: Beni geçmiş asırların efkârına karşı mübarezeye heyecan ve şecaate getiren ve yüzer senelerden beri sevk-ül ceyş ile kuvvet bulan hayalât ve evhamın müdafaasına beni gayrete getiren itikadım ve yakînimdir ki: Hak neşv ü nema bulacaktır, eğer çendan toprakta gizlense... Ve tarafdar ve mültezimleri muzaffer olacaklardır, eğer çendan zaman ve zeminin merhametsizliğinden az ve zayıf olsalar...
+@@25464
+Hem de itikadımdır ki: İstikbale hüküm sürecek ve her kıt'asında hâkim-i mutlak olacak yalnız hakikat-ı İslâmiyettir. Evet saadet-saray-ı istikbalde taht-nişin hakaik ve maarif yalnız İslâmiyet olacaktır. Onu fethedecek yalnız odur; emareler görünüyorlar... Zira mazi ⟦c1⟧kıt'asında, vahşetâbâd sahralarında hayme-nişin taassub ve taklid; veyahut cehlistan ülkesinde menzil-nişin müzahrefat ve istibdad olanlara, Şeriat-ı Garra'nın galebe-i mutlak ve istila-i tâmmına sed ve mani olan sekiz emir, üç hakikat ile zîr ü zeber olmuşlardır ve oluyorlar. O maniler ise: Ecnebilerde taklid ve cehalet ve taassub ve kıssîslerin riyaseti. Ve bizdeki mani ise; istibdad-ı mütenevvi ve ahlâksızlık ve müşevveşiyet-i ahval ve ataleti intac eden ye'stir ki, şems-i İslâmiyetin küsufa yüz tutmasına sebeb olmuşlardır.
+@@25465
+Sekizinci ve en birinci mani ve bela budur: Biz ile ecnebiler; bazı zevahir-i İslâmiyet ve bazı mesail-i fünun ortasında hayal-i bâtıl (!) ile tevehhüm eylediğimiz müsademet ve münakazattır. Âferin maarifin himmet-i feyyazanesine ve fünunun himmet-i merdanesine ki; meyl-i taharri-i hakikat ve muhabbet-i insaniyet ve meyl-i insaf olan hakaiki techiz ederek o manilere gönderip zîr ü zeber etmiş ve ediyor.
+@@25466
+Evet en büyük sebeb ki: Bizi dünya rahatından ve ecnebileri âhiret saadetinden mahrum eden, şems-i İslâmiyet'i münkesif ettiren, sû'-i tefehhüm ile tevehhüm-ü müsademet ve muhalefettir. Feya lil'aceb!... Köle efendisine ve hizmetkâr reisine ve veled pederine nasıl düşman ve muarız olabilir? Halbuki İslâmiyet, fünunun seyyidi ve mürşidi ve ulûm-u hakikiyenin reis ve pederidir. Fakat vâ esefâ bu sû'-i tefehhüm ve şu tevehhüm-ü bâtıl, şimdiye kadar hükmünü icra ederek vesvesesiyle ye'si ilka edip bâb-ı medeniyet ve maarifi Ekrad ve emsallerine kapattırdı. Zira bazı zevahir-i diniyeyi, fünunun bazı mesailine muarız tahayyül ederek ürktüler. Ezcümle: Küreviyet-i arz ki, fünunun en birinci derecesi olan coğrafyanın en birinci basamağıdır. İleride gelecek ⟦c1⟧altı mes'eleye münafî zannettiklerinden, bu bedihî mes'elede mükâbere etmekten çekinmediler.
+@@25467
+Ey benim şu kitabıma im'an-ı nazar ile nazar eden zât, malûmun olsun! Bu kitabla istediğim hizmet budur: İslâmiyette olan tarîk-ı müstakimi göstermekle ehl-i tefrit olan a'da-yı dinin teşkikatını red ve yüzlerine vurmakla beraber; tarîk-ı müstakimin öteki canibini ve sadîk-ı ahmak ünvanına lâyık olan ehl-i ifrat ve zahirperestlerin tevehhümlerini tard ve asılsızlığını göstermek ve asıl rehber-i hakikat ve âlem-i İslâmiyetin ikbal ve istikbaline yol açan ve sırat-ı müstakimde kemal-i ümid-i zafer ile çalışan muhakkikîn-i İslâm ve âkıl sıddıklara yardım etmek ve kuvvet vermektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+@@25468
+Maksadım: Ol elmas kılınca saykal vurmaktır.
+@@25469
+Eğer sual edersen: Senin bu telaşın ve ulûm-u mütearife hükmüne geçen şeylere bürhan getirmeye ne lüzum vardır? Zira telahuk-u efkâr ve tecarübün keşfiyatıyla meydan-ı bedahete gelen mesaile bürhan getirmek, malûmu i'lam demektir?..
+@@25470
+Cevaben derim: Maatteessüf benim ile şu zamanın kıt'asında iştirak eden cümlesi; eğer çendan, sureten onüçüncü asrın evlâdıdırlar, fakat fikir ve terakki cihetiyle kurûn-u vustânın yadigârlarıdırlar. Güya muasırlarımız, üçüncü asrın nihayetinden onüçüncü asra kadar geçmiş olan asırların fihristesi veyahut enmuzeci veyahut melez bir kavimdirler. Hattâ bu zamanın çok bedihiyatı, onlarca mevhumat sayılır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Mukaddeme
+@@25471
+Bu kitab üç makale ile üç kitab üzerine mürettebdir. Birinci Makale, unsur-u hakikatın veyahut bazı mukaddemat ve mesail ile İslâmiyete saykal vurmanın beyanındadır. İkinci Makale, unsur-u belâgatı keşfeder. Üçüncüsü, unsur-u akide ile ecvibe-i Japoniye beyanındadır. Kitablar ise Kur'an'da işaret olunan ilm-üs sema ve ilm-ül arz ve ilm-ül beşeri tahkik ile bir nevi tefsirdir.
+@@25472
+Birinci Makale
+@@25473
+Maksada urûc etmek için mukaddemelerden istimdad etmek, ehl-i tahkikin düsturlarındandır. Öyle ise biz de oniki basamaklı bir merdiven yapacağız.
+@@25474
+< Birinci Mukaddeme
+@@25475
+Takarrur etmiş usûldendir: Akıl ve nakil taâruz ettikleri vakitte, akıl asıl itibar ve nakil tevil olunur. Fakat o akıl, akıl olsa gerektir.
+# benzer birim: 13697
+@@25476
+Hem de tahakkuk etmiş: Kur'an'ın herbir tarafında intişar eden makasıd-ı esasiye ve anasır-ı asliye dörttür.
+@@25477
+Onlar da: İsbat-ı Sâni'-i Vâhid ve nübüvvet ve haşr-i cismanî ve adalettir. Yani hikmet tarafından kâinata îrad olunan suallere şöyle: "Ey kâinat!. Nereden ve kimin emriyle geliyorsunuz? Sultanınız kimdir? Delil ve hatibiniz kimdir? Ne edeceksiniz? Ve nereye gideceksiniz?" Kat'î cevab verecek yalnız Kur'an'dır. Öyle ise Kur'anda makasıddan başka olan kâinat bahsi istitradîdir. Tâ san'atın intizamıyla Sâni'-i Zülcelal'e istidlal yolu gösterilsin. Evet intizam görünür ve kemal-i vuzuh ile kendini gösterir. Sâni'in vücud ve kasd ve iradesine kat'iyyen şehadet eden intizam-ı san'at, kâinatın her cihetinde boynunu kaldırarak her canibinden lemaan eden hüsn-ü hilkati nazar-ı hikmete gösteriyor. Güya herbir masnu' birer lisan olup Sâni'in hikmetini tesbih ediyor. Ve herbir nev' parmağını kaldırarak şehadet ve işaret ediyor. Madem maksad budur ve madem kâinatın kitabından intizama olan rumuz ve işaratını taallüm ediyoruz. Ve madem netice bir çıkar; teşekkülât-ı kâinat nefsülemirde nasıl olursa olsun, bize bizzât taalluk etmez. Fakat o meclis-i âlî-i Kur'anî'ye girmiş olan kâinatın her ferdi dört vazife ile muvazzaftır:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birincisi:
+@@25478
+İntizam ve ittifak ile Sultan-ı Ezel'in saltanatını ilân...
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+@@25479
+Herbiri birer fenn-i hakikînin mevzu ve müntehabı olduklarından İslâmiyet fünun-u hakikiyenin zübdesi olduğunu izhar...
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+@@25480
+Herbiri birer nev'in nümunesi olduklarından hilkatte cari olan kavanin ve nevamis-i İlahiyeye İslâmiyeti tatbik ve mutabık olduğunu isbat.. tâ o nevamis-i fıtriyenin imdadıyla, İslâmiyet neşv ü nema bulsun. Evet bu hâsiyetle Din-i Mübin-i İslâm; sair heva ⟦c1⟧ve heves içinde muallak ve mededsiz, bazan ışık ve bazan zulmet veren ve çabuk tegayyüre yüz tutan dinlerden mümtaz ve serfirazdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+@@25481
+Herbiri birer hakikatın nümunesi olduklarından, efkârı hakaik cihetine tevcih ve teşvik ve tenbih etmektir. Ezcümle: Kur'an'da kasem ile temeyyüz etmiş olan ecram-ı ulviye ve süfliyeyi tefekkürden gaflet edenleri daima ikaz ederler. Evet kasemat-ı Kur'aniye, nevm-i gaflette dalanlara kar'-ul asâdır.
+@@25482
+Şimdi tahakkuk etmiş şu şöyledir. Öyle ise: Şek ve şübhe etmemek lâzımdır ki; mu'ciz ve en yüksek derece-i belâgatta olan Kur'an-ı Mürşid, esalib-i Arab'a en muvafıkı ve tarîk-i istidlalin en müstakim ve en vazıhı ve en kısasını ihtiyar edecektir. Demek hissiyat-ı âmmeyi tefhim ve irşad için, bir derece ihtiram edecektir. Demek delil olan intizam-ı kâinatı öyle bir vecih ile zikredecek ki; onlarca maruf ve akıllarına me'nus ola... Yoksa delil, müddeadan daha hafî olmuş olur. Bu ise, tarîk-ı irşada ve meslek-i belâgata ve mezheb-i i'caza muhaliftir. Meselâ: Eğer Kur'an dese idi: Yâ eyyühennâs!.. Fezada uçan meczub ve misafir ve müteharrik olan küre-i zemine ve cereyanıyla beraber müstekarrında istikrar eden şemse ve ecram-ı ulviyeyi birbiriyle bağlayan cazibe-i umumiyeye ve feza-yı gayr-ı mütenahîde dal ve budakları münteşir olan şecere-i hilkatten, anasır-ı kesîreden olan münasebat-ı kimyeviyeye nazar ve tedebbür ediniz; tâ Sâni'-i Âlem'in azametini tasavvur edesiniz. Veyahut: O kadar küçüklüğüyle beraber bir âlem-i hayvanat-ı hurdebîniyeyi istiab eden bir katre suya, aklın hurdebîniyle temaşa ediniz; tâ Sâni'-i Kâinat'ın herşeye kadir olduğunu tasdik edesiniz.
+@@25483
+Acaba o halde; delil müddeadan daha hafî ve daha muhtac-ı izah olmaz mı idi? Hem de onlarca muzlim bir şeyle, hakikatı tenvir etmek veyahut onların bedahet-i hislerine karşı mugalata-i nefis gibi bir emr-i gayr-ı makule teklif olmaz mı idi? Halbuki i'caz-ı Kur'an pek yüksek ve pek münezzehtir ki; onun safi ve parlak damenine, ihlâl-i ifham olan gubar konabilsin.
+@@25484
+Bununla beraber Kur'an-ı Mu'ciz-ül Beyan âyât-ı beyyinatın telâfifinde maksad-ı hakikîye telvih ve işaret ettiği gibi, bazı zevahir-i âyâtı -kinayede olduğu gibi- maksada menâr etmiştir.
+@@25485
+Hem de usûl-i mukarreredendir: Sıdk ve kizb yahut tasdik ve tekzib; kinayat ve emsallerinde, fenn-i Beyan'da "maânî-i ûlâ" tabir olunan suret-i manaya raci' değildirler. Ancak "maânî-i sânevî" ile tabir olunan maksad ve garaza teveccüh ederler. Meselâ: "Filanın kılıncının bendi uzundur" denilse; kılıncı olmazsa da, fakat kameti uzun olursa, yine hüküm doğrudur, yalan değildir. Hem de nasıl kelâmda bir kelime, istiareye karine-i mecazdır. Öyle de; kelime-i vâhid hükmünde olan Kelâmullah'ın bir kısım âyâtı, sair ihvanının hakikat ve cevherlerine karine ve rehnüma ve komşularının kalblerindeki sırlara delil ve tercüman oluyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+@@25486
+Bu hakikatı pîş-i nazara getiremeyen ve âyetleri müvazene ve doğru muhakeme edemeyen, meşhur Bektaşî gibi ki: Namazın terkinde taallül yolunda demiş: "Kur'an diyor:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@25487
+İlerisine de hâfız değilim." Nazar-ı hakikate karşı maskara olacaktır.
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· İkinci Mukaddeme
+· Mazide nazarî olan birşey, müstakbelde bedihî olabilir. Şöyle tahakkuk etmiştir. Âlemde meyl-ül istikmal vardır.
+· {1: Bizim bir Kürd demiştir:

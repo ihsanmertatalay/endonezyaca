@@ -1,0 +1,154 @@
+# PARÇA 08_tarihce_001 — kitap: tarihce
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+
+# --- ÇEVRİLECEK BİRİMLER ---
+@@16752
+Risale-i Nur Müellifi
+# (bağlam, çevrilmez — başka yerde çevrildi): Bedîüzzaman Said Nursî
+@@16753
+Tarihçe-i Hayatı
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16754
+Önsöz
+# benzer birim: 7158
+@@16755
+Bu önsöz Medine-i Münevvere'de bulunan mühim bir âlim tarafından yazılmıştır.
+@@16756
+Büyük İkbal'e ait olan "Önsöz"de demiştim ki: "Büyüklerin tarih-i hayatları okunurken, ulvî menkıbeler söylenip, aziz hatıraları anılırken; insan, başka bir âleme girdiğini hissediyor. Gönlünü, tertemiz sevgi hislerinin ulvî ateşi yakıyor ve İlahî feyzi sarıyor. Tarih öyle büyük insanlar kaydeder ki, birçok büyükler, onlara nisbetle küçük kalır.
+@@16757
+Tarihe şerefler veren erler anılırken
+@@16758
+Yükselmede ruh en geniş âlemlere yerden
+@@16759
+Bin rayihanın feyzi sarar ruhu derinden
+@@16760
+Geçmiş gibi Cennet'teki gül bahçelerinden...
+@@16761
+Bu derin hakikatı, "Önsöz"ü yazarken bütün azamet ve ihtişamıyla idrak etmiş bulunuyorum. Zira aziz ve muhterem okuyucularımıza en derin bir ihlas ve samimiyetle takdim ettiğimiz bu eser, hemen bir asra yaklaşan uzun ve bereketli ömrünün her safhası, binlerle hârikaya sahne olan, gönüller fâtihi büyük Üstad Bedîüzzaman Said Nursî'ye, onun yüzotuz parçadan ibaret olan Risale-i Nur Külliyatı'na; ve ahlâk ve faziletleri, ihlas ve samimiyetleri, iman ve irfanları ile hayatın her safhasında sadece bir ülkeye değil, ⟦c1⟧bütün insanlık âlemine tertemiz örnekler vermekte devam eden Nur Talebelerine aittir.
+@@16762
+Bir kitabın "Mukaddeme"sini, o kitabın hülâsası diye tarif ederler. Halbuki her mevzuu müstakil bir esere sığmayacak kadar derin ve geniş olan bu muazzam kitabın muhteviyatını, böyle birkaç sahifelik mukaddemeye sığdırmak kabil midir?
+@@16763
+Bugüne kadar âcizane yazdığım manzum ve mensur yazılarımın hiçbirisinde bu kadar acz ve hayret içerisinde kalmamıştım. Binaenaleyh bu eseri derin bir zevk, İlahî bir neş'e ve coşkun bir heyecanla okuyacak olanlar, hayranlıkla görecekler ki; Bedîüzzaman, çocukluğundan beri müstesna bir şekilde yetişen ve bütün ömrü boyunca İlahî tecellilere mazhar olan bambaşka bir âlim ve mümtaz bir şahsiyettir.
+@@16764
+Ben bu büyük zâtı, eserlerini ve talebelerini inceden inceye tedkik edip de o nur âleminde hissen, fikren ve ruhen yaşadıktan sonra, büyük ve eski bir Arab şâirinin bir beytiyle, çok derin bir hakikatı ifade ettiğini öğrendim. "Bütün âlemi bir şahsiyette toplamak, Cenab-ı Hakk'a zor gelmez..."
+@@16765
+Gayesinin ulviyetinden, davasının ihtişamından ve imanının azametinden feyz ü ilham alan bu kutbun cazibesine takılanların adedi günden güne çoğalmaktadır.
+@@16766
+Akıllara hayret veren bu ulvî hâdise; münkirleri kahrettiği gibi, mü'minleri de şâd ve mesrur eylemekte devam edip gidiyor.
+@@16767
+İmanlı gönüllerde manevî bir rabıta halinde yaşayan bu İlahî hâdiseyi büyük bir mücahid, kalbleri vecd içinde bırakan bir üslûbla bakınız nasıl ifade ediyor:
+@@16768
+"Ahlâksızlık çirkefinin bir tufan halinde her istikamete taşıp uzanarak her fazileti boğmaya koyulduğu kara günlerde, onun yani Bedîüzzaman'ın feyzini bir sır gibi kalbden kalbe, mukavemeti imkânsız bir hamle halinde intikal eder görmekle teselli buluyoruz... Gecelerimiz çok karardı ve çok kararan gecelerin sabahları pek yakın olur."
+@@16769
+Evet bir sır gibi kalbden kalbe mukavemeti imkânsız bir halde ⟦c1⟧yayılıp dağılan bu nurun, memleketin her köşesinde feyz ü tesirini görenler, hayret ve dehşetler içinde sormaya başladılar: "Şöhreti memleketimizin her tarafını kaplayan bu zât kimdir? Hayatı, eserleri, meslek ve meşrebi nedir? Tuttuğu yol bir tarîkat mı, bir cem'iyet mi, yoksa siyasî bir teşekkül müdür?"
+@@16770
+Bununla da kalmadı; derhal gerek idarî ve gerek adlî çok mühim takibler ve pek ciddî tedkikler, uzun ve müselsel mahkemeler cereyan ⟦c1⟧etti... Neticede, bu İlahî tecellinin gönüller ülkesine kurulan bir "İman ve İrfan Müessesesi"nden başka birşey olmadığı tahakkuk edince, adaletin İlahî bir surette tecellisi şu şekilde zuhur etti: "Bedîüzzaman Said Nursî ve bütün Risale-i Nur eserlerinin beraeti" kararı resmen ilân edildi. Ve artık ruhun maddeye, hakkın bâtıla, nurun zulmete, imanın küfre her zaman galebe çalacağı, ezelden ebede değişmeyecek olan İlahî kanunların başında gelen bir hakikat olduğu, güneşler gibi belirdi.
+@@16771
+Herhangi bir iklimde zuhur eden bir ıslahatçının mahiyet ve hakikatını, sadakat ve samimiyetini gösteren en gerçek miyar, davasını ilâna başladığı ilk günlerle, muzaffer olduğu son günler arasında ferdî ve içtimaî, uzvî ve ruhî hayatında vücuda gelen değişiklik farklarıdır, derler.
+@@16772
+Meselâ: O adam ilk günlerde mütevazi, âlîcenab, feragat ve mahviyetkâr, hülâsa; bütün ahlâk ve fazilet bakımından cidden örnek olan gayet temiz ve son derecede mümtaz bir şahsiyetti. Bakalım, cihadında muzaffer olup hislerde, emellerde, gönüllerde yer tuttuktan sonra yine o eski temiz ve örnek halinde kalabilmiş mi? Yoksa, zafer neş'esiyle birçok büyük sanılan kimseler gibi, yere göğe sığmaz mı olmuş?
+@@16773
+İşte büyük küçük herhangi bir dava ve gaye sahibinin mahiyet ve hakikatını, şahsiyet ve hüviyetini en hakikî çehresiyle aksettirecek olan en berrak âyine budur.
+@@16774
+Tarih boyunca, bu müdhiş imtihanı kazanmanın şaheser misalini, evvelâ Peygamberler ve bilhâssa Sultan-ül Enbiya Sallallahü Aleyhi Vesellem Efendimiz, sonra onun halife ve sahabeleri ve daha sonra onların nurlu yolunda yürüyen büyük zâtlar vermişlerdir.
+@@16775
+Peygamber Efendimiz, şu
+@@16776
+⟦A1: اَلْعُلَمَٓاءُ وَرَثَةُ الْاَنْبِيَٓاءِ [Meali: "Âlimler peygamberlerin mirasçılarıdırlar." Buharî, İlim: 10; Ebû Dâvud, İlim: 1; İbn-i Mâce, Mukaddime: 17; Dârimî, Mukaddime: 32; Müsned, 5:196.]⟧
+yani: "Âlimler, Peygamberlerin vârisleridirler" hadîs-i şerifleriyle âlim olmanın pek kolay bir şey olmadığını, i'cazkâr belâgatları ile beyan buyuruyorlar.
+@@16777
+Zira mademki bir âlim, Peygamberlerin vârisidir; o halde hak ve hakikatın tebliğ ve neşri hususunda, aynen onların tutmuş oldukları ⟦c1⟧yolu takib etmesi lâzımdır. Her ne kadar bu yol; bütün dağ, taş, çamur, çakıl, uçurum, daha beteri takib, tevkif, muhakeme, hapis, zindan, sürgün, tecrid, zehirlenme, i'dam sehpaları ve daha akl u hayale gelmeyen nice bin zulüm ve işkencelerle dolu da olsa...
+@@16778
+İşte Bedîüzzaman; yarım asırdan fazla o mukaddes cihadı ile bütün ömrü boyunca bu çetin yolda yürüyen ve karşısına çıkan binlerle engeli bir yıldırım sür'ati ile aşan ve Peygamberlerin vârisi olan bir âlim olduğunu amelî bir surette isbat eden bir zâttır.
+@@16779
+Kendisinin ilmî, ahlâkî, edebî, birçok fazilet ve meziyetleri arasında beni en çok meftun eden şey; onun o, dağlardan daha sağlam, denizlerden daha derin, semalardan daha yüksek ve geniş olan imanıdır.
+@@16780
+Rabbim, o ne muazzam iman! O ne bitmez ve tükenmez sabır! O ne çelikten irade! Hayal ve hatıralara ürpermeler veren bunca tazyik, tehdid, tazib ve işkencelere rağmen; o ne eğilmez baş, ne boğulmaz ses ve nasıl kısılmaz nefestir!
+@@16781
+Büyük İkbal'in heyecanlı şiirlerinden aldığım coşkun bir ilham neş'esi ile vaktiyle yazdığım "Mücahid" ünvanını taşıyan bir manzumede, aşağıdaki mısraları okuyanlardan, belki şâirane bir mübalağada bulunduğumu söyleyenler olmuştur. Lâkin şu mukaddemesini yazmakla şeref duyduğum şaheseri okuyanlar, vecdle dolu bir hayranlıkla anlayacaklar ki, Allah'ın ne kulları varmış. Eğer bir iman, kemalini bulursa, neler yapar ve ne hârikalar doğururmuş.
+@@16782
+Bir azm, eğer iman dolu bir kalbe girerse
+@@16783
+İnsan da, o imandaki son sırra ererse
+@@16784
+En azgın ölümler ona zincir vuramazlar
+@@16785
+Volkan gibi coşkun akıyor durduramazlar
+@@16786
+Rabbimden iner azmine kuvvet veren ilham
+@@16787
+Peygamber'i rü'yada görür belki her akşam
+@@16788
+Hep nur onun iman dolu kalbindeki mihrab
+@@16789
+Kandil olamaz ufkuna dünyadaki mehtab
+@@16790
+Kar, kış demez, irkilmez, üzülmez, acı duymaz
+@@16791
+Mevsim bütün ömrünce ılık gölgeli bir yaz
+@@16792
+Cennet'teki âlemleri dünyada görür de
+@@16793
+Mahvolsa eğilmez sıradağlar gibi derde
+@@16794
+En sarp uçurumlar gelip etrafını sarsa
+@@16795
+Ay batsa, güneş sönse, ufuklar da kararsa
+@@16796
+Gökler yıkılıp çökse, yolundan yine dönmez
+@@16797
+Ruhundaki imanla yanan meş'ale sönmez
+@@16798
+Kalbinde yanardağ gibi, iman ne mukaddes
+@@16799
+Vicdanına her an şunu haykırmada bir ses:
+@@16800
+Ey yolcu! Şafaklar sökecek durma, ilerle
+@@16801
+Zulmetlere kan ağlatacak meş'alelerle
+@@16802
+Yıldızlara bas, çık yüce âlemlere yüksel
+@@16803
+İnsanlığı kurtarmaya Cennet'ten inen el!..
+@@16804
+Sanki bu mısralar iman kahramanı büyük mücahid Bedîüzzaman Hazretleri için yazılmış. Zira bu yüksek sıfatlar, hep onun sıfatlarıdır. Cenab-ı Hak şu âyet-i kerimede bakınız mücahidlere neler va'dediyor:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16805
+Meal-i şerifi: "Bizim uğrumuzda mücahede edenlere mutlaka yollarımızı gösteririz. Ve hiç şübhe yok ki, Allah muhsinlerle -Allah'ı görür gibi ibadet eden mücahidlerle- beraberdir."
+@@16806
+Demek ki, iman ve Kur'an uğrunda, candan ve cihandan geçen mücahidlere, büyük Allah, hakikat ve hidayet yollarını göstereceğini va'd buyuruyor. Hâşâ, Cenab-ı Hak va'dinde hulfetmez.. yeter ki, bu azîm va'd-i İlahîyi îcab ettirecek şartlar tahakkuk etsin.
+@@16807
+Bu âyet-i kerime, "Üstad"ın karakter ve şahsiyetini tahlil hususunda bize nurdan bir rehber oluyor ve o nurun billur ışığı altında ⟦c1⟧artık en ince çizgileri ve en hassas noktaları görüp sezebiliyoruz. Zira madem ki bir insan Cenab-ı Hakk'ın hıfz u himayesinde bulunmak nimetine mazhar olmuştur; artık onun için korku, endişe, üzüntü, yılma, usanma vesaire gibi şeyler bahis mevzuu olamaz.
+@@16808
+Allah'ın nuru ile nurlanan bir gönlün semasını hangi bulutlar kaplayabilir? Her an huzur-u İlahîde bulunmak bahtiyarlığına eren ⟦c1⟧bir kulun ruhunu, hangi fâni emel ve arzular, hangi zavallı teveccüh ve iltifatlar ve hangi pespaye gaye ve ihtiraslar tatmin, teskin ve teselli edebilir?
+@@16809
+Allah'tır onun yârı, mürebbisi, velisi
+@@16810
+Andıkça bütün nur oluyor duygusu, hissi
+@@16811
+Yükselmededir marifet iklimine her an
+@@16812
+Bambaşka ufuklar açıyor ruhuna Kur'an
+@@16813
+Kur'an ona yâdettiriyor "Bezm-i Elest"i
+@@16814
+Âşık, o tecellinin ezelden beri mesti...
+@@16815
+İşte Bedîüzzaman, böyle hârikalar hârikası bir inayete mazhar olan mübarek bir şahsiyettir. Ve bunun içindir ki, zindanlar ona bir gülistan olmuş; oradan ebediyetlerin nurlu ufuklarını görür. İ'dam sehpaları, birer va'z u irşad kürsüsüdür. Oradan insanlığa ulvî bir gaye uğrunda sabr u sebat, metanet ve celadet dersleri verir. Hapishaneler birer Medrese-i Yusufiyeye inkılab eder. Oraya girerken, bir profesörün üniversiteye ders vermek için girdiği gibi girer. Zira oradakiler, onun feyz ü irşadına muhtaç olan talebeleridir. Her gün birkaç vatandaşın imanını kurtarmak ve cânileri melek gibi bir insan haline getirmek, onun için dünyalara değişilmez bir saadettir.
+@@16816
+Böyle bir yüksek iman ve ihlas şuuruna mâlik olan insan, hiç şübhesiz ki, zaman ve mekân mefhumlarının fâniler üzerinde bıraktığı yaldızlı tesirleri kesif madde âleminde bırakarak; ruhu ile maneviyat âleminin pırıl pırıl nurlar saçan ufuklarına yükselmiş bir haldedir.
+@@16817
+Büyük mutasavvıfların (R.A.) Fena fillah, Beka billah diye tarif ve tavsif buyurdukları yüksek mertebe, işte bu kudsî şerefe nail olmaktır.
+@@16818
+Evet her mü'minin kendine mahsus bir huzur, huşu', tefeyyüz, tecerrüd ve istiğrak hali vardır. Ve herkes iman ve irfanı, salah ve takvası, feyiz ve maneviyatı nisbetinde bu İlahî hazdan feyizyab olabilir. ⟦c1⟧Lâkin bu güzel hal, bu tatlı visal ve bu emsalsiz haz; geçen âyet-i kerimedeki ihsan erbabı olan o büyük mücahidlerde her zaman devam ediyor. Ve işte onlar bu sebebden dolayıdır ki, Mevlâ'yı unutmak gafletine düşmüyorlar. Nefisleri ile, arslanlar gibi bütün ömürleri boyunca çarpışıyorlar. Ve hayatlarının her lahzası, ⟦c2⟧en yüksek terakki ve tekâmül hatıraları kaydediyor. Ve bütün varlıkları; o cemal, kemal ve celal sıfatları ile muttasıf olan Rabb-ül Âlemîn'in rızasında erimiş bulunuyorlar.
+@@16819
+Mevlâ, bizleri de o bahtiyarlar zümresine ilhak eylesin, âmîn.
+@@16820
+Yukarıdaki sahifelerde, büyük Üstadın, dostlarını meftun ve hayran ettiği kadar da düşmanlarını dehşetler içerisinde bırakan azametli imanından bahsettik. Biraz da mümtaz şahsiyeti, nurdan bir hâle halinde sarmakta olan üstün meziyetlerinden, ahlâk ve kemalâtından bahsedelim.
+@@16821
+Malûm ya, her şahsiyeti, muhtelif ve muayyen meziyetler çerçeveler. Binaenaleyh Üstad'ın şahsiyetini tekvin eden başlıca sıfatlar şunlardır:
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· Feragatı:
+· Bir dava sahibinin ve bilhâssa ıslahatçının muvaffakıyet şartlarının en mühimmi feragattır. Zira gözler ve gönüller, bu mühim noktayı en ince bir hassasiyetle tedkik ve takibe meyyaldirler. Üstadın bütün hayatı ise, baştanbaşa feragatın şaheser misalleri ile dolup taşmaktadır.
+· Allâme Şeyhülislâm Mustafa Sabri Efendi merhumdan, feragate ait şöyle bir söz işitmiştim: "İslâm, bugün öyle mücahidler ister ki; dünyasını değil, âhiretini dahi feda etmeye hazır olacak."

@@ -1,0 +1,795 @@
+# PARÇA 07_stgayb_015 — kitap: stgayb
+# --- ÖNCESİ (yalnız bağlam, çevrilmez) ---
+· Bunlardı o a'dayı boğan bir alay arslan
+· Hak uğruna, nur uğruna olmuş çoğu kurban
+· Bunlardan o gün ehl-i nifak cümle kaçardı
+· Müşrik ise, ol aklı anın kalmaz uçardı
+# --- ÇEVRİLECEK BİRİMLER ---
+@@16287
+Bunlardı o Peygamberin ashabı ve âli
+@@16288
+Dünyada ve ukbada da hem şanları âlî
+@@16289
+Tavsif ediyor bunları hep şöylece Kur'an:
+@@16290
+Sulh vakti koyun, kavgada kükrek birer arslan
+@@16291
+Hep yüzleri pâk, sözleri hak, yolları haktı
+@@16292
+Merkebleri yeller gibi Düldül'dü, Burak'tı
+@@16293
+Bir cezbe-i "Yâ Hayy!" ile seller gibi aktı
+@@16294
+A'daya varıp herbiri şimşek gibi çaktı
+@@16295
+Bunlardı o gün halka-i tevhidi kuranlar
+@@16296
+Bunlardı o gün baltalayıp küfrü kıranlar
+@@16297
+Bunlardı mübarek yüce cem'iyet-i şûra
+@@16298
+Bunlardı o nurdan dizilen halka-i kübra
+@@16299
+Bunlardı alan Suriye, Irak, ülke-i Kisra
+@@16300
+Bunlarla ziyadar o karanlık koca sahra
+@@16301
+Bunlardı veren hasta, alîl gözlere bir fer
+@@16302
+Bunlardı o tarihe geçen şanlı gazanfer
+@@16303
+Her hepsi de bir zerre-i nuru o Habib'in
+@@16304
+Her an görünür gözlere ondan nice yüzbin
+@@16305
+Nur altına girmiş bulunan türlü cemaat
+@@16306
+Hem buldu beka, hem de bütün gördü adalet
+@@16307
+Derhal açılıp gökyüzü hem parladı ol nurdan gelen Risale-in Nur
+@@16308
+Hallak-ı Rahîm eyledi mahlukunu mesrur
+@@16309
+Zulmet dağılıp başladı bir yepyeni gündüz
+@@16310
+Bir neş'e duyup sustu biraz ağlayan o göz
+@@16311
+Bir dem bile düşmezken onun âhı dilinden
+@@16312
+Kurtuldu, yazık dertli beşer derdin elinden
+@@16313
+Ol taze güneş, ülkeye serptikçe ışıklar
+@@16314
+Hep şâd olacak, şevk bulacak kalbi kırıklar
+@@16315
+Her kalbe sürur, her göze nur doldu bu günden
+@@16316
+Bir müjde verir sanki o bir şanlı düğünden
+@@16317
+Arzeyleyelim ol yüce Allah'a şükürler
+@@16318
+Kalkar bu kahr, cehl ü dalal, şirk ü küfürler
+@@16319
+Ol nur-u Hüda saldı ziya, kalbe safa hem
+@@16320
+Gösterdi beka, göçtü fena, buldu vefa hem
+@@16321
+Çıkmıştı şakî, geldi nakî gördü adavet
+@@16322
+Eylerdi nefiy, oldu hafî nur-u hidayet
+@@16323
+Fışkırdı Risale-i Nur, ufuktan nur-u Risalet
+@@16324
+Ol nur-u Risalet verecek emn ü adalet
+@@16325
+Allah'a şükür, kalkmada hep cümle karanlık
+@@16326
+Allah'a şükür, dolmada hep kalbe ferahlık
+@@16327
+Allah'a şükür, işte bugün perde açıldı
+@@16328
+Âlemlere artık yine bir neş'e saçıldı
+@@16329
+Artık bu sönük canlara can üfledi canan
+@@16330
+Artık bu gönül derdine ol eyledi derman
+@@16331
+Bir fasl-ı bahar başladı illerde bu günden
+@@16332
+Bir sohbet-i gül başladı dillerde bu günden
+@@16333
+Benden bana ben gitmek için Risale-i Nur diye koştum
+@@16334
+Nur derdine düştüm de denizler gibi coştum
+@@16335
+Bir zerrecik olsun bulayım der de ararken
+@@16336
+Düştüm yine derya gibi bir nura bugün ben
+@@16337
+Verdim ona ben gönlümü baştan başa artık
+@@16338
+Maşukum odur şimdi benim, ben ona âşık
+@@16339
+Ol nur-u ezel hem kararan kalblere lâyık
+@@16340
+Ol nurdan alır feyzini hem cümle halâyık
+@@16341
+Kahreyledi ol zulmeti Risale-i Nur'a akanlar
+@@16342
+Nur kahrına uğrar, ona hasmane bakanlar
+@@16343
+Küfrün bütün alayı hücum etse de ey nur
+@@16344
+Etmez seni dûr, kendi olur belki de makhur
+@@16345
+Sensin yine hazır, yine sensin bize nâzır
+@@16346
+Ey nur-u Rahîm, ey ebedî bir cilve-i kudret-i Fâtır
+@@16347
+Bir neş'e duyurdun imanla sırr-ı ezelden
+@@16348
+Bir müjde getirdin bize ol namlı güzelden
+@@16349
+Madem ki içirdin bize ol âb-ı hayattan
+@@16350
+Bir zerre kadar kalmadı havf şimdi memattan
+@@16351
+Hasret yaşadık nuruna yıllarca bütün biz
+@@16352
+Masum ve alîl, türlü bela çekti sebebsiz
+@@16353
+Yıllarca akan, kan dolu gözyaşları dinsin
+@@16354
+Zalim yere batsın, o zulüm bir yere sinsin
+@@16355
+Yıllarca, asırlarca bu nurun yine yansın
+@@16356
+Öksüz ve yetim, dul ve alîl hepsi de kansın
+@@16357
+Ey nur gülü, nur çehreni öpsem dudağından
+@@16358
+Kalb bahçesinin kalbine diksem budağından
+@@16359
+Her dem kokarak hem o güzel rayihasından
+@@16360
+Çıksam yine ben âlem-i fâni tasasından
+@@16361
+Nur güllerin açsın, yine miskler gibi tütsün
+@@16362
+Sinemde bu can bülbülü tevhid ile ötsün
+@@16363
+Sensin bize bir neş'e veren ol gül-ü hâlis
+@@16364
+Sensin bize hem cümleden a'lâ, dahi muhlis
+@@16365
+Ey Nur-u Risalet'ten gelen bir bürhan-ı Kur'an
+@@16366
+Ey sırr-ı Furkan'dan çıkan hüccet-i iman
+@@16367
+Sendin bize matlub, yine sendin bize mev'ud
+@@16368
+Sayende bugün herkes olur zinde ve mes'ud
+@@16369
+Her an seni bekler ve sayıklardı bu dünya
+@@16370
+Hak kendini gösterdi, bugün bitti o rü'ya
+@@16371
+Bin üçyüz senedir toprağa dönmüş nice milyar
+@@16372
+Mü'min ve muvahhid seni gözlerdi hep ey yâr
+@@16373
+Her hepsi de senden yana söylerdi kelâmı
+@@16374
+Her hepsi de her an sana eylerdi selâmı
+@@16375
+Nur çehreni açsan, atarak perdeyi yüzden
+@@16376
+Söyler bana ruhum yine
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16377
+Vallah, ezelden bunu ben eyledim ezber
+@@16378
+Risale-in Nur'dur vallah o son müceddid-i ekber
+@@16379
+Yüzlerce sened, hem nice yüzlerce işaret
+@@16380
+Eyler bu mukaddes koca davaya şehadet
+@@16381
+En başta gelen şahid-i adl Hazret-i Kur'an
+@@16382
+Göstermiş ayânen otuzüç yerde o bürhan
+⟦A1: يَا مُدْرِكًا [Meali: Ey (felâket asrına) ulaşan!]⟧
+nin kalbine gömmüş Esedullah
+@@16383
+Çok sır ki, bilenler oluyor hep sana âgâh
+@@16384
+⟦A1: كُنْ قَادِرِىَّ الْوَقْتِ [Meali: Zamanın kâdirîsi ol.]⟧
+demiş ol pîr-i muazzam
+@@16385
+Binlerce veli hem yine yapmış buna bin zam
+@@16386
+Mu'cizdir o söz, haktır o öz, görmedi her göz
+@@16387
+Artık bu muammaları gel sen bize bir çöz
+@@16388
+Altıncı Söz'ün aldı bütün fiil ü sıfâtı
+@@16389
+Verdim de arındım ona hem zât u hayatı
+@@16390
+Müflis ve fakir bekliyorum şimdi kapında
+@@16391
+Tevhide eriştir beni, gel varını sun da
+@@16392
+Ben ben diye, yazdımsa da sensin yine ol ben
+@@16393
+Hiçten ne çıkar, hem bana benlik yine senden
+@@16394
+Afvet beni ey afvı büyük, lütfu büyük Risale-in Nur
+@@16395
+Bir dem bile hem eyleme senden beni ya Rabbena mehcur
+@@16396
+Nur aşkına, Hak aşkına, dost aşkına ey nur
+@@16397
+Nurunla ve sırrınla bugün kıl bizi mesrur
+@@16398
+Ey Nur-u Ezel'den gelen Nur-u Muhammed (A.M.)
+@@16399
+Ey sırr-ı imandan gelen nur-u müebbed
+@@16400
+Binlerce yetimin duyulan âhını bir kes
+@@16401
+Sarsar o büyük arşı da vallah bu çıkan ses
+@@16402
+Vallah cemilsin, yeter artık bu celalin
+@@16403
+Göster bize ey Nur-u Muhammed, bir kerre cemalin
+@@16404
+Dergâhını aç, et bize ihsan, yine ey nur-u Risalet
+@@16405
+Biz dertli kuluz, kıl bize derman, yine ey nur-u hakikat
+@@16406
+Emmare olan nefsimizin emrine uyduk
+@@16407
+Ver bizlere sen nur ile îkan, yine ey Nur-u Kur'an
+@@16408
+Hırs ateşi sönsün de gönül gülşene dönsün
+@@16409
+Saç nurunu, hem feyzini her an, yine ey nur-u iman
+@@16410
+Sen nur-u Bedî', Nur-u Rahîm'sin bize lütfet
+@@16411
+Hep isteğimiz aşk ile iman, yine ey Nur-u İlahî
+@@16412
+Dinin çekilip, dev gibi saldırmada vahşet
+@@16413
+Rahm et, bizi garketmeye tufan, yine ey Nur-u Rahmanî
+@@16414
+Pür-nura boyansın bütün âfâkı cihanın
+@@16415
+Her yerde okunsun da bu Kur'an, yine ey Nur-u Sübhanî
+@@16416
+Mahbubuna uyduk, hepimiz ümmeti olduk
+@@16417
+Ağlatma yeter, et bizi handan, yine Ey Nur-u Rabbanî
+@@16418
+Ol Ravza-i Pâk-i Ahmed'i (A.S.M.) göster bize bir dem
+@@16419
+Artık olalım hep ona kurban, yine Ey Nur-u Samedanî
+@@16420
+İslâm'a zafer ver, bizi kurtar, bizi güldür
+@@16421
+A'damızı et hâk ile yeksan, yine ey Nur-u Furkanî
+@@16422
+Her belde-i İslâm ile, olsun bu yeşil yurd
+@@16423
+Tâ haşre kadar cennet-i canan, yine ey Nur-u imanî
+@@16424
+Ol Fahr-i Cihan, Âl-i Abâ hakkı için hem ya Rab
+@@16425
+Hıfzet bizi âfât u beladan ya Nur-el Envâr bihakkı ismike-n Nur!
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16426
+Mübarek Üstadım Efendim!
+@@16427
+O büyük ve güzel has nurunun bu fakir ve bîçâre talebenize bu vâdide ve bu şekilde olan ihsan ve ikramatını aynen huzur-u irfanınıza sunuyor ve bu vesile ile mübarek ellerinizi ve dâmen-i pâkinizi bir daha öpmek şerefiyle müşerref oluyorum, kabul buyurulmasını Hazretinizden istirham ederim efendim.
+@@16428
+Âciz ve bîçare talebeniz
+@@16429
+Hasan Feyzi
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16430
+Yirmisekizinci Mektub'dan Yedinci Mes'ele
+⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Şu mes'ele "Yedi İşaret"tir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ tahdis-i nimet suretinde birkaç sırr-ı inayeti izhar eden "Yedi Sebeb"i beyan ederiz:
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski Harb-i Umumî'den evvel ve evâilinde, bir vakıa-i sadıkada görüyorum ki: Ararat Dağı denilen meşhur Ağrı Dağı'nın altındayım.  …  şu i'cazın bir nev'i şu zamanda izharına, haddimin fevkınde olarak, benim gibi bir adam namzed olacak ve namzed olduğumu anladım.
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem i'caz-ı Kur'anı bir derece beyan, Sözler'le oldu. Elbette o i'cazın hesabına geçen ve onun reşehatı ve berekâtı nev'inden ⟦c1⟧olan hizmetimizdeki inayatı izhar etmek, i'caza yardımdır ve izhar etmek gerektir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Madem Kur'an-ı Hakîm mürşidimizdir, üstadımızdır, imamımızdır, herbir âdâbda rehberimizdir; O, kendi kendini medhediyor. Biz de onun dersine ittibaan, onun tefsirini medhedeceğiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem madem yazılan Sözler onun bir nevi tefsiridir ve o risalelerdeki hakaik ise, Kur'anın malıdır ve hakikatlarıdır. Ve madem Kur' … ve o hizmetin makbuliyetine alâmet olan inayat-ı Rabbaniyenin izharına mükellefiz. Çünki o üstadımız öyle eder ve öyle ders verir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sözler hakkında tevazu suretinde demiyorum; belki bir hakikatı beyan etmek için derim ki: Sözler'deki hakaik ve kemalât, benim değ … eye mecburum. Evet lezzetli üzüm salkımlarının hâsiyetleri, kuru çubuğunda aranılmaz. İşte ben de öyle bir kuru çubuk hükmündeyim.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bazan tevazu', küfran-ı nimeti istilzam ediyor; belki küfran-ı nimet olur. Bazan da tahdis-i nimet, ⟦c1⟧iftihar olur. İkisi de zar … tehirane desen: "Evet ben çok güzelim, benim gibi güzel nerede var, benim gibi birini gösteriniz." O vakit, mağrurane bir fahrdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte fahirden, küfrandan kurtulmak için demeli ki: "Evet ben güzelleştim, fakat güzellik libasındır ve dolayısıyla libası bana giydirenindir, benim değildir."
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte bunun gibi, ben de sesim yetişse, bütün Küre-i Arz'a bağırarak derim ki: Sözler çok güzeldirler, hakikattırlar; fakat benim değiller, Kur'an-ı Kerim'in hakaikinden telemmu' etmiş şualardır.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ مَا مَدَحْتُ مُحَمَّدًا بِمَقَالَت۪ى ٭ وَ لٰكِنْ مَدَحْتُ مَقَالَت۪ى بِمُحَمَّدٍ [Meali: "Ben sözlerimle Muhammedi (a. s.m.) övmüş olmadım; aslında sözlerimi Muhammed Aleyhissalâtü Vesselâmla övmüş ve güzelleştirmiş oldum."]⟧ / düsturuyla derim ki:
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: وَ مَا مَدَحْتُ الْقُرْاٰنَ بِكَلِمَات۪ى ٭ وَ لٰكِنْ مَدَحْتُ كَلِمَات۪ى بِالْقُرْاٰنِ⟧ / yani: "Kur'anın hakaik-i i'cazını b … amındaki âyinelerinin güzelliklerini ve o âyinedarlığa terettüb eden inayat-ı İlahiyeyi izhar etmek, makbul bir tahdis-i nimettir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşinci Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Çok zaman evvel bir ehl-i velayetten işittim ki; o zât, eski velilerin gaybî işaretlerinden istihrac etmiş ve kanaatı gelmiş ki: " … urlara ait olan inayat-ı İlahiyeyi beyan etmekte medar-ı fahr ve gurur olamaz; belki medar-ı hamd ve şükür ve tahdis-i nimet olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncı Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Sözler'in te'lifi vasıtasıyla Kur'anî olan hizmetimize bir mükâfat-ı âcile ve bir vasıta-i teşvik olan inayat-ı Rabbaniye, bir muv … r, elbette i'caza yardım edenin dahi izharı i'caz hesabına geçer; hiç medar-ı fahr u gurur olamaz, belki medar-ı hamd ü şükrandır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yedinci Sebeb:
+# (bağlam, çevrilmez — başka yerde çevrildi): Nev'-i insanın yüzde sekseni ehl-i tahkik değildir ki, hakikata nüfuz etsin ve hakikatı hakikat tanıyıp kabul etsin. Belki surete, … muz ve ihtiyarımızdan hariç bir kısım inayata ve teshilâta mazhar oluyoruz. Öyle ise, o inayetleri bağırarak ilân etmeye mecburuz.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte geçmiş yedi esbaba binaen, küllî birkaç inayet-i Rabbaniyeye işaret edeceğiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Birinci İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Yirmisekizinci Mektub'un Sekizinci Mes'elesinin Birinci Nüktesi'nde beyan edilmiştir ki, "tevafukat"tır. Ezcümle: Mu'cizat-ı Ahmed …  anlaşılıyor ki; mu'cizat-ı Kur'aniye ve mu'cizat-ı Ahmediye'nin bir nevi kerametidir ki, o âyinelerde tecelli ve temessül ediyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkinci İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Hizmet-i Kur'aniyeye ait inayat-ı Rabbaniyenin ikincisi şudur ki: Cenab-ı Hak, benim gibi kalemsiz, yarım ümmi, diyar-ı gurbette,  … üdün çok kerametleri olabilir. Hattâ şöyle bir cemaatin şahs-ı manevîsi bir veliyy-i kâmil hükmüne geçebilir, inayata mazhar olur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ey kardeşlerim ve ey hizmet-i Kur'anda arkadaşlarım! Bir kal'ayı fetheden bir bölüğün çavuşuna bütün şerefi ve bütün ganîmeti … tte, tevafukat-ı gaybiyeden daha ziyade kuvvetli bir işaret-i gaybiye var ve ben görüyorum; fakat herkese ve umuma gösteremiyorum.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncü İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Risale-i Nur eczaları, bütün mühim hakaik-i imaniye ve Kur'aniyeyi hattâ en muannide karşı dahi parlak bir surette ⟦c1⟧isbatı, çok … "Akıl buna yol bulamaz!" demiş. Onuncu Söz Risalesi, o zâtın dehâsıyla yetişemediği hakaiki; avamlara da, çocuklara da bildiriyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem meselâ: Sırr-ı Kader ve cüz'-i ihtiyarînin halli için, koca Sa'd-ı Taftazanî gibi bir allâme; kırk-elli sahifede, meşhur Mukad … tıncı Söz'de, İkinci Mebhasın ikinci sahifesinde tamamıyla, hem herkese bildirecek bir tarzda beyanı, eser-i inayet olmazsa nedir?
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem bütün ukûlü hayrette bırakan ve hiçbir felsefenin eliyle keşfedilmemiş ve sırr-ı hilkat-i âlem ve tılsım-ı kâinat denilen ve K … e akibetinin muammasını ve tahavvülât-ı zerrattaki harekâtın sırr-ı hikmetini keşf ve beyan etmişlerdir, meydandadır, bakılabilir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem sırr-ı ehadiyet ile, şeriksiz vahdet-i rububiyeti; hem nihayetsiz kurbiyet-i İlahiye ile, nihayetsiz bu'diyetimiz olan hayrete … ; Şûrâ Sûresi, 42:9; Mülk Sûresi, 67:1.]⟧ / kelimesi beyanında ve üç temsili hâvi onun zeyli, şu azîm sırr-ı vahdeti keşfetmiştir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem hakaik-i imaniye ve Kur'aniyede öyle bir genişlik var ki, en büyük zekâ-i beşerî ihata edemediği halde; benim gibi zihni müşev … udan doğruya Kur'an-ı Hakîm'in i'caz-ı manevîsinin eseri ve inayet-i Rabbaniyenin bir cilvesi ve kuvvetli bir işaret-i gaybiyedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncü İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Elli-altmış risaleler -şimdi yüzotuzdur- öyle bir tarzda ihsan edilmiş ki; değil benim gibi az düşünen ve zuhurata tebaiyet eden v … ar ders veriliyor. Halbuki o hakaikin çoğunu büyük âlimler "Tefhim edilmez." deyip, değil avama, belki havassa da bildiremiyorlar.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte en uzak hakikatları, en yakın bir tarzda, en âmi bir adama ders verecek derecede; benim gibi Türkçesi az ve sözleri muğlak, ç …  hüneri olamaz ve Kur'an-ı Kerim'in i'caz-ı manevîsinin bir cilvesidir ve temsilât-ı Kur'aniyenin bir temessülüdür ve in'ikasıdır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Beşinci İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Risaleler umumiyetle pek çok intişar ettiği halde, en büyük âlimden tut, tâ en âmi adama kadar ve ehl-i kalb ⟦c1⟧büyük bir veliden …  hem idrakimi ve fikrimi müşevveş eden sıkıntılı inkıbaz vakitlerinde yazılması dahi, bir eser-i inayet ve bir ikram-ı Rabbanîdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evet ekser kardeşlerim ve yanımdaki umum arkadaşlarım ve müstensihler biliyorlar ki; Ondokuzuncu Mektub'un beş parçası, birkaç gün … 'atli bir tarzda yazılması; doğrudan doğruya bir inayet-i İlahiye ve bir ikram-ı Rabbanî ve bir keramet-i Kur'aniye olmazsa nedir?
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem hangi kitab olursa olsun, böyle hakaik-i İlahiyeden ve imaniyeden bahsetmiş ise, alâküllihal bir kısım mesaili, bir kısım insa … diş-i ezhan gibi bir zarar vermedikleri, doğrudan doğruya bir işaret-i gaybiye ve bir inayet-i Rabbaniye olduğu bizce muhakkaktır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Altıncı İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Şimdi bence kat'iyyet peyda etmiştir ki; ekser hayatım ihtiyar ve iktidarımın, şuur ve tedbirimin haricinde öyle bir tarzda geçmiş … elli ve ünsiyet olan mütalaayı bana terkettiren, anladım ki, doğrudan doğruya âyât-ı Kur'aniyenin üstad-ı mutlak olmaları içindir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem yazılan eserler, risaleler, -ekseriyet-i mutlakası- hariçten hiçbir sebeb gelmeyerek, ruhumdan tevellüd eden bir hacete binaen … İntişar ettikten sonra ekser kardeşlerimden anladım ki, tam şu zamandaki ihtiyaca muvafık ve derde lâyık bir ilâç hükmüne geçiyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): İşte ihtiyar ve şuurumun dairesi haricinde, mezkûr haletler ve sergüzeşt-i hayatım ve ulûmların enva'larındaki hilaf-ı âdet ve iht … bir netice-i kudsiyeye müncer olmak için, kuvvetli bir inayet-i İlahiye ve bir ikram-ı Rabbanî olduğuna bende şübhe bırakmamıştır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Yedinci İşaret:
+# (bağlam, çevrilmez — başka yerde çevrildi): Bu hizmetimiz zamanında, beş-altı sene zarfında, bilâ-mübalağa yüz eser-i ikram-ı İlahî ve inayet-i Rabbaniye ve keramet-i Kur'ani … vkalme'mul kerametkârane bir teshilâta mazhar oluyoruz. Keramet-i Kur'aniye olduğuna şübhemiz kalmıyor. Bunun misalleri yüzlerdir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Hem maişet hususunda o kadar şefkatle besleniyoruz ki; en küçük bir arzu-yu kalbimizi, bizi istihdam eden sahib-i inayet tatmin et … işaret-i gaybiyedir ki, biz istihdam olunuyoruz. Hem ⟦c1⟧rıza dairesinde, hem inayet altında bize hizmet-i Kur'aniye yaptırılıyor.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Mahrem bir suale cevabdır
+# (bağlam, çevrilmez — başka yerde çevrildi): [Şu sırr-ı inayet eskiden mahremce yazılmış, Ondördüncü Söz'ün âhirine ilhak edilmişti. Her nasılsa ekser müstensihler unutup yazmamışlardı. Demek münasib ve lâyık mevkii burası imiş ki, gizli kalmış.]
+# (bağlam, çevrilmez — başka yerde çevrildi): Benden sual ediyorsun:
+# (bağlam, çevrilmez — başka yerde çevrildi): "Neden senin Kur'andan yazdığın Sözler'de öyle bir kuvvet, bir tesir var ki, müfessirlerin ve âriflerin sözlerinde nâdiren bulunur. Bazan bir satırda, bir sahife kadar kuvvet var; bir sahifede, bir kitab kadar tesir bulunuyor?"
+# (bağlam, çevrilmez — başka yerde çevrildi): Elcevab:
+# (bağlam, çevrilmez — başka yerde çevrildi): -Güzel bir cevabdır- Şeref, i'caz-ı Kur'ana ait olduğundan ve bana ait olmadığından, bilâ-perva derim: Ekseriyet itibariyle öyledi … hadettir, şuhuddur; taklid değil tahkiktir; iltizam değil, iz'andır; tasavvuf değil hakikattır; dava değil, dava içinde bürhandır.
+# (bağlam, çevrilmez — başka yerde çevrildi): -Güzel bir cevabdır- Şeref, i'caz-ı Kur'ana ait olduğundan ve bana ait olmadığından, bilâ-perva derim: Ekseriyet itibariyle öyledi … sıl oldu. Akıl ile beraber vehim ve hayal, hattâ nefs ve heva teslime mecbur olduğu gibi, şeytan dahi teslim-i silâha mecbur oldu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Eski zamanda, esasat-ı imaniye mahfuzdu, teslim kavî idi. Teferruatta, âriflerin marifetleri delilsiz de olsa, beyanatları makbul  … sıl oldu. Akıl ile beraber vehim ve hayal, hattâ nefs ve heva teslime mecbur olduğu gibi, şeytan dahi teslim-i silâha mecbur oldu.
+# (bağlam, çevrilmez — başka yerde çevrildi): Elhasıl:
+# (bağlam, çevrilmez — başka yerde çevrildi): Yazılarımda ne kadar güzellik ve tesir bulunsa, ancak temsilât-ı Kur'aniyenin lemaatındandır. Benim hissem; yalnız şiddet-i ihtiyacımla talebdir ve gayet aczimle tazarruumdur. Derd benimdir, deva Kur'anındır.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Aziz, sıddık kardeşlerim!
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ:
+@@16450
+Geçen mübarek Leyle-i Beratınızı ve gelecek Ramazan-ı Şerifinizi tebrik ederiz. Bu sene Berat Gecesini Nurcular hakkında çok bereketli ve kerametli olduğuna bir emaresini hayretle gördük. Şöyle ki:
+@@16451
+Ben Berat Gecesinden az evvel Asâ-yı Musa tashihiyle meşgul iken; bir güvercin pencereye geldi, bana baktı. Ben dedim: "Müjde mi getirdin?" İçeriye girdi, güya eskiden dost idik gibi hiç ürkmedi. Asâ-yı Musa ⟦c1⟧üstüne çıktı, üç saat oturdu; ekmek, pirinç verdim, yemedi; tâ akşama kaldı, sonra gitti, tekrar geldi. Tâ sabaha kadar yanımda kaldı. Ben yatarken başıma geldi, Allah'a ısmarladık nev'inden başımı okşadı, sonra uçtu gitti. İkinci gün, ben teessüf ederken, yine geldi; bir gece daha kaldı. Demek bu mübarek kuş, hem Asâ-yı Musa, hem beratımızı tebrik etmek istedi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ:
+@@16452
+Şimdi tam tahakkuk etti ki; zelzele, Risale-in Nur ile alâkadardır. Hüsrev'in müdafaatımda yazılan dört zelzele mes'elesini tasdik eden bu geceki şiddetli dört defa zelzele, bana ve Nurlara ve bu memlekete kat'î bir sû'-i kasd eseri olarak hükûmet içerisinde hizmetçime bağırarak bana tahkirkârane ihanet ve şetmedip "Git ona söyle" diyen ve kaymakamın emr-i cebriyle "Hasta da olsa buraya getiriniz" bekçilere ve jandarmalara emir veren ve Afyon'un perde altındaki büyük memura dayanan Emirdağ zabıtası, hem Nur şakirdlerinin şevklerine, hem Nurların burada yazılmasına, hem bana ehemmiyetli sıkıntı vermesi aynı vakitte, böyle burada görülmeyen bu şiddetli zelzelenin gelmesi gösteriyor ki; Risale-i Nur bir vesile-i def'-i beladır; ta'tile uğradıkça, bela fırsat bulup gelir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@16453
+Zekâi'nin bir manzumesi
+@@16454
+Bu nur eser, tefsiridir o semavî kitabın,
+@@16455
+İlân eder hakikatı, emr-i hakkı bildirir.
+@@16456
+İsyanlara, zulümlere maruz olan cihanın
+@@16457
+Bu asırda gözyaşını, nur saçarak dindirir.
+@@16458
+Bu eserdir muzdarib gönüllere teselli,
+@@16459
+Bu kararsız âlemin her buhranında nur saçar.
+@@16460
+Bu eserdir her zulmette selâmet rehberi,
+@@16461
+Ehl-i iman bu sayede bu eserle hür yaşar.
+@@16462
+Masumlara bir öğüttür, gençlerin de rehberi
+@@16463
+Her mazluma "Ağlama" der, "Güleceksin yarın sen!"
+@@16464
+Tesellisi çok yücedir, ibretlidir dersleri,
+@@16465
+Beli bükük ihtiyara müjde verir derinden.
+@@16466
+Bu Nur eser, her bilginin, her mü'minin sertâcı,
+@@16467
+Derdlilerin dermanıdır, her münkiri tokatlar.
+@@16468
+Şirklerin hem hêdimidir, hem her kaygı ilâcı,
+@@16469
+Zındık zalim ilişirse başına volkan patlar.
+@@16470
+Bu eserdir insanları dehşetlerden dûr eden,
+@@16471
+Kudret eli hâmisidir, hayret-efza hükmü var.
+@@16472
+Muannidler teslim olur, hükmüne mağrur iken,
+@@16473
+Her serseri feylesofu meftun eden nuru var.
+@@16474
+Ey güç yetmez, dehşet veren haletlerden ağlayan,
+@@16475
+Fânilere aldanarak kırıldıkça bağırma.
+@@16476
+Ey zâilden, âcizlerden meded umup bağlanan,
+@@16477
+Gir bu Nurun âlemine, fânileri çağırma.
+@@16478
+Ayıl artık, gaflet sarhoşluğundan durma uyan,
+@@16479
+Hevesatın bir ejderhadır kalbini kemirecek.
+@@16480
+Yarın mes'ud olacaktır yoklukta Hakk'ı bulan,
+@@16481
+Nura ver nakd-i ömrü, yarın sana verilecek,
+@@16482
+Huzuruna uhrâda ihtişamlar serilecek...
+@@16483
+Risale-i Nur'un kusurlu hâdimi
+# (bağlam, çevrilmez — başka yerde çevrildi): Zekâi
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16484
+Âyetinin Veraset-i Ahmediye (A.M.) cihetinde, mana-yı işarî noktasında, bu asırda o Rahmetenlilâlemîn'in bir âyinesi ve hakikat-ı Kur'aniyenin bir hakikî tefsiri olan Risale-i Nur, o küllî rahmetin bir cilvesi, bir nümunesi olmasından; hakikat-ı Muhammediyenin (A.M.) bir kısım evsafını, mana-yı mecazî ile cüz'î bir vârisine verilebilir diye, bu parlak kasideye ilişmedim. Yalnız hakikat-ı Ahmediye (A.M.) âyinesinin farkına işareten bazı kelimeler ilâve edildi.
+# (bağlam, çevrilmez — başka yerde çevrildi): Said Nursî
+@@16485
+Huzur bulur bugün seninle âlem
+@@16486
+Ey bu asırda rahmet-i âlem Risalet-ün Nur
+@@16487
+Sürur bulur bugün seninle âdem
+@@16488
+Ey bir rahmet-i âlem Risalet-ün Nur
+@@16489
+Bu hasta gönüller çoktan perişan
+@@16490
+Varsa sende eğer Lokman'dan nişan
+@@16491
+Bir şifa sun, gel ey mahbub-u zîşan
+@@16492
+Ey cilve-i rahmet-i âlem Risalet-ün Nur
+@@16493
+Gelmez mi sonu bu uzun hecenin
+@@16494
+Geçmez mi gamı bu yaslı gecenin
+@@16495
+Zâri arttı, sabrı bitti nicenin
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey cilve-i rahmet-i âlem Risalet-ün Nur
+@@16496
+Fahr-i Âlem, Arş'tan bu yere indi
+@@16497
+Şah-ı Velayet gelip Düldül'e bindi
+@@16498
+Zülfikar'a bugün artık Nur dendi
+@@16499
+Ey bu zamanda rahmet-i âlem Risalet-ün Nur
+@@16500
+Yolumuz, bu Nur'un bu nurlu yolu
+@@16501
+Olduk hepimiz o Nur'un bir kulu
+@@16502
+Nur yolunda yürüyen hem ne mutlu
+@@16503
+Ey nümune-i rahmet-i âlem Risalet-ün Nur
+@@16504
+Nurs'un nur çıkan nurlu dağında
+@@16505
+Bülbül öter bahçesinde bağında
+@@16506
+Tozu olsak onun pâk ayağında
+@@16507
+Ey rahmet-i âlem cilvesi Risalet-ün Nur
+@@16508
+Derdlere dermansın, mahbub-u cansın
+@@16509
+Hem câmi'-ül esma vel-Kur'ansın
+@@16510
+Hem de Nur-u Hak'tan bize ihsansın
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey bir rahmet-i âlem Risalet-ün Nur
+@@16511
+Bu âlemde madde değil, bir özsün
+@@16512
+Her zerreden bakan bütün bir gözsün
+@@16513
+Kâinatı hayran eden bütün bir yüzsün
+@@16514
+Ey misal-i rahmet-i âlem Risalet-ün Nur
+@@16515
+Aslı evvelisin balın, şekerin
+@@16516
+Deryasısın cümle ilmin, hünerin
+@@16517
+Gelmedi cihana böyle eser benzerin
+@@16518
+Ey mir'at-ı rahmet-i âlem Risalet-ün Nur
+@@16519
+Sen, aylardan, güneşlerden üstünsün
+@@16520
+Nihayetsiz, sonu gelmez bütünsün
+@@16521
+Nur cemalin bütün bütün görünsün
+@@16522
+Ey mazhar-ı rahmet-i âlem Risalet-ün Nur
+@@16523
+Boyun büküp acı acı melerdik
+@@16524
+Gözyaşını kanlar ile silerdik
+@@16525
+Görsek diye seni Hak'tan dilerdik
+@@16526
+Ey bir temsil-i rahmet-i âlem Risalet-ün Nur
+@@16527
+Çünki sensin bu asırda Rahmetenlilâlemîn'in cilvesi
+@@16528
+Çünki sensin şimdi Şefî-ül Müznibîn'in vârisi
+@@16529
+Agisna ya Gıyas-el Müstagîsîn, bir duası
+@@16530
+Ey şu'le-i rahmet-i âlem Risalet-ün Nur
+@@16531
+Şifa bulsun şimdi biraz yaramız
+@@16532
+Revaç bulsun geçmez olan paramız
+@@16533
+Saç nurunu, aka dönsün karamız
+@@16534
+Ey ziya-i rahmet-i âlem Risalet-ün Nur
+@@16535
+Cürmümüzle külhan gibi pür-nârız
+@@16536
+Derd elinden hem her gün zâr u zârız
+@@16537
+Afvet bizi madem sana hep yârız
+@@16538
+Ey nur-u rahmet-i âlem Risalet-ün Nur
+@@16539
+Meylimiz yok yalancı bir dünyaya
+@@16540
+Son verdik biz bid'alara, riyaya
+@@16541
+Kapılmayız öyle kuru hülyaya
+@@16542
+Ey bir hakikat-ı rahmet-i âlem Risalet-ün Nur
+@@16543
+Yok bizde cem'iyet kurma hülyası
+@@16544
+Yok başka bir yola gitme sevdası
+@@16545
+Olduk ancak Nur'un derdli şeydası
+@@16546
+Ey derdlilere rahmet-i âlem Risalet-ün Nur
+@@16547
+Yollarda bıraktık geçtik dervişi
+@@16548
+Attık gönüllerden öyle teşvişi
+@@16549
+Kâfi bu parlayan nurun güneşi
+@@16550
+Ey ma'kes-i rahmet-i âlem Risalet-ün Nur
+@@16551
+Geçmişiz hep medihlerden senadan
+@@16552
+Yüz çevirdik servetlerden gınadan
+@@16553
+Nur isteriz, geçmeden bu fenadan
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey bu asırda rahmet-i âlem Risalet-ün Nur
+@@16554
+Nur elinden içeli biz şarabı
+@@16555
+Çevirmişiz tatlılığa azabı
+@@16556
+Bir mahbubun biz de olduk türabı
+@@16557
+Ey bize rahmet-i âlem Risalet-ün Nur
+@@16558
+Âşıkların arşa çıkan feryadı
+@@16559
+Ağlatıyor o pâk ruhlu ecdadı
+@@16560
+Allah için eyle bize imdadı
+@@16561
+Ey muhtaçlara rahmet-i âlem Risalet-ün Nur
+@@16562
+Gökler saldı bela, yer verdi bela
+@@16563
+Sarstı âfâkı bir acı vaveylâ
+@@16564
+Rahmet et âleme ey Nur-u Mevlâ
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey cilve-i rahmet-i âlem Risalet-ün Nur
+@@16565
+Bir yanda sel var, bir yanda kan akar
+@@16566
+Bu bela ateşi âlemi yakar
+@@16567
+Ağlayan bu beşer hep sana bakar
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey nümune-i rahmet-i âlem Risalet-ün Nur
+@@16568
+Çevrildi ateşle bu koca dünya
+@@16569
+Bir Cehennem gibi kaynadı derya
+@@16570
+Yetiş imdada ey şah-ı evliya
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey bu zamanda rahmet-i âlem Risalet-ün Nur
+@@16571
+Her yangını senin nurun söndürür
+@@16572
+Her bir yeri bir gülşene senin nurun döndürür
+@@16573
+Deccal'ı da bir gün gelir elbette öldürür
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey nur-u rahmet-i âlem Risalet-ün Nur
+@@16574
+Zındıkaya, küfre karşı saldırdın
+@@16575
+Gönüllerden kederleri kaldırdın
+@@16576
+Bizi nurun deryasına daldırdın
+@@16577
+Ey bîçarelere rahmet-i âlem Risalet-ün Nur
+@@16578
+Kaldıramaz sana aslâ kimse el
+@@16579
+Bağlıyoruz bizler sana candan bel
+@@16580
+Dünyalara sensin ümid ve emel
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey ziya-i rahmet-i âlem Risalet-ün Nur
+@@16581
+Sen ordu kurmazsın erle, uşakla
+@@16582
+Savaşmazsın öyle topla, bıçakla
+@@16583
+Nurunla şu asrı tutup kucakla
+@@16584
+Ey şimdi rahmet-i âlem Risalet-ün Nur
+@@16585
+Bitsin de bu korkunç tufan-ı şedid
+@@16586
+Açılsın yepyeni bir devr-i mes'ud
+@@16587
+Onsekiz bin âlem eylesin hep îd
+@@16588
+Ey ehl-i Kur'ana rahmet-i âlem Risalet-ün Nur
+@@16589
+Geliyor şu karşıdan gerçi bir zulmet
+@@16590
+Fakat sensin bugün atâ-yı rahmet
+@@16591
+Boğacaksın onu nurunla elbet
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey bir rahmet-i âlem Risalet-ün Nur
+@@16592
+Kızıl ejder yuvamıza girmesin
+@@16593
+Zehirli eli yakamıza ermesin
+@@16594
+Karşı durup nurun fırsat vermesin
+@@16595
+Ey seyf-i rahmet-i âlem Risalet-ün Nur
+@@16596
+Kara duman üstümüzden dağılsın
+@@16597
+Kızıl alev sönüp âlem ayılsın
+@@16598
+Bu zaferin haşre kadar anılsın
+@@16599
+Ey zülfikar-ı rahmet-i âlem Risalet-ün Nur
+@@16600
+O soydandır nice canlar yakanlar
+@@16601
+O soydandır evler barklar yıkanlar
+@@16602
+O soydandır sana kinle bakanlar
+@@16603
+Ey hüccet-i rahmet-i âlem Risalet-ün Nur
+@@16604
+Masumların kanlarını içerler
+@@16605
+Ebu Cehl'i, Nemrudları geçerler
+@@16606
+Ölümlerden ölümleri seçerler
+# benzer birim: 16488
+@@16607
+Ey şimdi bir rahmet-i âlem Risalet-ün Nur
+@@16608
+Bir mikrop ki, ciğerleri dişliyor
+@@16609
+Kanımızla kendisini besliyor
+@@16610
+Temiz yurdu telvis edip pisliyor
+@@16611
+Ey bir eczahane-i rahmet-i âlem Risalet-ün Nur
+@@16612
+Gazilerin, fatihlerin konağı
+@@16613
+Seyyidlerin, serverlerin otağı
+@@16614
+Bu vatandır, şehidlerin yatağı
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey cilve-i rahmet-i âlem Risalet-ün Nur
+@@16615
+O şehidin ala dönmüş kefeni
+@@16616
+Miskler kokar, güle benzer bedeni
+@@16617
+Öper melekler de nurlu na'şını
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey nümune-i rahmet-i âlem Risalet-ün Nur
+@@16618
+Kur'an diyor ölmemiştir, diridir
+@@16619
+Herbirisi Hakk'ın arslan eridir
+@@16620
+Türbeleri yürekleri titretir
+@@16621
+Ey âyine-i rahmet-i âlem Risalet-ün Nur
+@@16622
+Armağansın çünki asil millete
+@@16623
+Düşmeyelim bir gün bile zillete
+@@16624
+Götür bizi şanlı büyük devlete
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey misal-i rahmet-i âlem Risalet-ün Nur
+@@16625
+Eyleyeler nurun ile hep savlet
+@@16626
+Zaferlerle şanlar bulur bu millet
+@@16627
+Şarka, garba ziya salsın bu devlet
+@@16628
+Ey bizlere rahmet-i âlem Risalet-ün Nur
+@@16629
+Nurdan kanadın, hem sağlam kolun var
+@@16630
+Nurdan senin Hakk'a giden yolun var
+@@16631
+Kabul et bir kemter Feyzi kulun var
+# (bağlam, çevrilmez — başka yerde çevrildi): Ey bu asırda rahmet-i âlem Risalet-ün Nur
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16632
+Üstadım, Efendim Hazretleri!
+@@16633
+⟦A1: وَمَٓا اَرْسَلْنَاكَ اِلَّا رَحْمَةً لِلْعَالَم۪ينَ [Meali: Seni ancak âlemlere rahmet olarak gönderdik. Enbiyâ Sûresi, 21:107.]⟧
+âyetinin nurlarından, nurun sayesinde alabildiğim bir zerreyi bu şekilde yazdım ve huzur-u irfanınıza sundum. Kabulünü rica ederim. Selâmlarımızı sunar ve mübarek ellerinizi öperiz efendimiz.
+@@16634
+Bîçare talebeniz
+# (bağlam, çevrilmez — başka yerde çevrildi): Hasan Feyzi
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16635
+Üniversitedeki Nur Şakirdlerinin Nur hakikatının fen dairesinde fevkalâde kıymetini takdir ettiklerine bir nümunedir.
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+# (bağlam, çevrilmez — başka yerde çevrildi): ⟦A1: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّح۪يمِ [Meali: Rahmân ve Rahîm olan Allahın adıyla.]⟧
+@@16636
+Şu kâinat semasının gurubu olmayan manevî güneşi olan Kur'an-ı Kerim; şu mevcudat kitab-ı kebirinin âyât-ı tekviniyesini okutturmak, mahiyetini göstermek için, şuaları hükmünde olan envârını neşrediyor. Ukûl-ü beşeri tenvir ile sırat-ı müstakimi gösteriyor. Beşeriyet âleminde her ferd, hilkatindeki makasıdı ve fıtratındaki metalibi ve istikametindeki gayesini, o hidayet güneşinin nuru ile görür, anlar ve bilir. O hidayet nurunun tecellisine mazhar olanlar, kalb kabiliyeti nisbetinde ona âyinedarlık ederek kurbiyet kesbeder. Eşya ve hayatın mahiyeti, o nur ile tezahür ederek ancak o nur ile görülür, anlaşılır ve bilinir.
+@@16637
+Şems-i Ezelî'nin manevî hidayet nurlarını temsil eden Kur'an-ı Kerim, kalb gözüyle hak ve hakikatı görmeyi temin eder. Onun için, onun nurundan uzakta kalanlar, zulümatta kalırlar. Zira herşey nur ile görülür, anlaşılır ve bilinir.
+@@16638
+İşte şu kitab-ı kebirin, manevî ve sermedî güneşi olan Kur'an-ı Kerim'in nur tecellisine, bu asrımızda "Nur" ismiyle müsemma olan Risale-i Nur'un şahs-ı manevîsi mazhar olmuştur. O Nurlar ki: Zulümattan ayrılmak istemiyen yarasa tabiatlı, gaflet uykusu ile gündüzünü gece yapan sefahetperest, aklı gözüne inmiş, zulümatta kalarak gözü görmez olanlara ve yolunu şaşıranlara karşı projeksiyon gibi nurlarını iman hakikatlarına tevcih ederek sırat-ı müstakimi büsbütün kör olmayanlara gösteriyor. Nur topuzunu ehl-i küfür ve münkirlerin başına vurup: "Ya aklını başından çıkar at, hayvan ol. Yahut da aklını başına alarak insan ol." diyor.
+@@16639
+İlim bir nevi nur olduğuna göre, Risale-i Nur'un ilme olan en derin vukufunu gösterecek bir iki deliline kısa işaret ederiz.
+# (bağlam, çevrilmez — başka yerde çevrildi): Evvelâ:
+@@16640
+Şunu hatırlamalıyız ki, Risale-i Nur, başka kitabları değil, belki yalnız Kur'an-ı Kerim'i üstad olarak tanıması ve ⟦c1⟧ona hizmet etmesi itibariyle, makbuliyeti hakkında bizim bu mevzuda söz söylememize hacet bırakmıyor. Biz ancak ilim erbabı mabeyninde Risale-i Nur'un değerini tebarüz ettirmek için ilâveten deriz ki:
+@@16641
+Risale-i Nur, şimdiye kadar hiçbir ilim adamının tam bir vuzuhla isbat edemediği en muğlak mes'eleleri gayet basit bir şekilde en âmi avam tabakasından tut, tâ en âlî havas tabakasına kadar herkesin istidadı nisbetinde anlayabileceği bir tarzda, şübhesiz ikna edici ve yakînî bir şekilde izah ve isbat etmesidir. Bu hususiyet, hemen hemen hiçbir ilim adamının eserinde yoktur.
+# (bağlam, çevrilmez — başka yerde çevrildi): İkincisi:
+@@16642
+Bütün Nur eserleri, Kur'an-ı Kerim'in bir kısım âyetlerinin hakikî tefsiri olup, onun manevî i'cazının lem'aları olduğunu her hususta göstermesidir.
+# (bağlam, çevrilmez — başka yerde çevrildi): Üçüncüsü:
+@@16643
+İnsanların en derin ihtiyaçlarına, kat'î delil ve bürhanlarla ilmî mahiyette cevab vermesidir. Meselâ: Vâcib-ül Vücud'un varlığı ve âhiret ve sair iman rükünlerini, bir zerrenin lisan-ı hal ve kal suretinde tercümanlığını yaparak isbat etmesi, en meşhur İslâm feylesoflarından İbn-i Sina, Farabi, İbn-i Rüşd; bu mesleklerde bütün mevcudatı delil olarak gösterdikleri halde, Risale-i Nur o hakikatları aynen bir zerre veya bir çekirdek lisanıyla isbat ediyor. Eğer Risale-i Nur'un ilmî kudretini şimdi onlara göstermek mümkin olsaydı; onlar, hemen diz çöküp Risale-i Nur'dan ders alacaklardı.
+# (bağlam, çevrilmez — başka yerde çevrildi): Dördüncüsü:
+# --- SONRASI (yalnız bağlam, çevrilmez) ---
+· Risale-i Nur, insanın senelerce uğraşarak elde edemiyeceği bilgileri, komprime hülâsalar nev'inden kısa bir zamanda temin etmesidir.
+· Beşincisi:
+· Risale-i Nur, ilmin esas gayesi olan rıza-yı İlahîyi tahsile sebeb olması ve dünya menfaatına, ilmi hiçbir cihetle âlet etmiyerek, tam manasıyla insaniyete hizmet gibi en ulvî vazifeyi temsil etmesidir.
