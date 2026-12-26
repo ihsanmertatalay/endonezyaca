@@ -90,7 +90,7 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 | Türkçe | Endonezyaca |
 |---|---|
 | Risale-i Nur, Risalet-ün Nur, Resail-in Nur | Risalah Nur |
-| Risale-i Nur Külliyatı | Koleksiyon Risalah Nur |
+| Risale-i Nur Külliyatı | Koleksi Risalah Nur |
 | Sözler (kitap) / Söz, Birinci Söz | Al-Kalimat / Kalimat Pertama; "Yirmidördüncü Söz" = Kalimat Kedua Puluh Empat |
 | Mektubat / Mektub, Ondokuzuncu Mektub | Al-Maktubat / Surat Kesembilan Belas |
 | Lem'alar / Lem'a, Yirmialtıncı Lem'a | Al-Lama'at / Cahaya Kedua Puluh Enam |
@@ -226,6 +226,7 @@ Bütün çevirmen ve redaktör ajanlar bu belgeye uyar. Amaç: yüzlerce ajanın
 | felsefe / hikmet-i felsefe / fen, fünun / medeniyet / terakki / tedenni | filsafat / hikmah filsafat / ilmu pengetahuan (sains) / peradaban / kemajuan / kemunduran |
 | Maddiyyun, Tabiiyyun / Mu'tezile / Cebriye / Rafızî, Şîa / Vehhabî | kaum materialis, naturalis / Muktazilah / Jabariyah / Rafidhah, Syiah / Wahabi |
 | müçtehid / içtihad / mezheb / fetva / müfessir / muhaddis / mütekellimîn / usûl-üd din | mujtahid / ijtihad / mazhab / fatwa / mufasir / ahli hadis / ulama kalam / ushuluddin |
+| ifrat / tefrit / vasat, hadd-i vasat | sikap berlebihan / sikap serba kurang / pertengahan |
 | tarîkat / hakikat / şeriat / Vahdet-ül Vücud / Vahdet-üş Şuhud / seyr ü sülûk / kutub / mürşid | tarekat / hakikat / syariat / wahdatul wujud / wahdatusy syuhud / suluk / quthub / mursyid |
 | Nur talebeleri, Nur şakirdleri, Nurcular / has talebe / kardeş / hizmet / hizmet-i imaniye ve Kur'aniye | murid-murid Nur / murid khusus / saudara / khidmah / khidmah iman dan Al-Qur'an |
 | şahs-ı manevî / şirket-i maneviye / hayat-ı içtimaiye / hayat-ı şahsiye / cem'iyet | kepribadian maknawi (kolektif) → "pribadi maknawi" / kemitraan maknawi / kehidupan sosial / kehidupan pribadi / organisasi, perkumpulan |
