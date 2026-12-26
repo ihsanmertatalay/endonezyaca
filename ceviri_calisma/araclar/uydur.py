@@ -76,13 +76,21 @@ def uydur(tr,idn,sonra_tr='',sonra_id=''):
                 if sa=='(': n='('+n+')'
             else: n=None
             if n and n!=b: D.append(('AYRAÇ',a[:40]+' | '+b[:40]+' → '+n[:40]+' … '+n[-25:])); y[j]=b=n
+        elif b.endswith('}') and b.count('}')>b.count('{') and '}' not in a:
+            D.append(('AYRAÇ',a[-30:]+' | '+b[-30:]+' → son } silindi')); y[j]=b=b[:-1]
+        if b[:1]=='(' and a[:1] not in ES and b.count('(')==a.count('(')+1 and b.count(')')==a.count(')')+1:
+            d=0
+            for q,h in enumerate(b):
+                d+=(h=='(')-(h==')')
+                if d==0: break
+            n=b[1:q]+b[q+1:]; D.append(('AYRAÇ',a[:40]+' | '+b[:30]+' → '+n[:40]+' … '+n[-40:])); y[j]=b=n
         # 3) son nokta
         if i==len(x)-1 or j==len(y)-1:
             if i!=len(x)-1 or j!=len(y)-1: continue
             if sonra_tr and (not re.match(r'\W*[A-ZÇĞİÖŞÜÂ]',sonra_tr) or not re.match(r'\W*[A-ZÇĞİÖŞÜÂ]',sonra_id)): continue
         elif ar(y[j+1]) or re.match(r'[a-z]',y[j+1]): continue
-        m=NT.search(a)
-        if m and re.search(r'[A-Za-zÀ-ɏ]$',b) and not re.search(r'\((?:R|A|K|S)\.[^()]{0,12}\)\W*$',a) and not re.search(r'\b(?:yang|dan|ayat|kata|kalimat|dengan|pada|pun|itu:|bahwa)$',b):
+        m=NT.search(a) if len(a)>=25 else None
+        if m and re.search(r'[A-Za-zÀ-ɏ]$',b) and not re.search(r'\((?:R|A|K|S)\.[^()]{0,12}\)\W*$',a) and not re.search(r'\b(?:yang|dan|awal|akhir|surah|ayat|kata|kalimat|dengan|pada|pun|itu:|bahwa)$',b):
             D.append(('NOKTA',a[-40:]+' | '+b[-50:])); y[j]=b+m.group(0)[0]
     return '\n\n'.join(y),D
 def elle(kod,sayfa,t,_c={}):

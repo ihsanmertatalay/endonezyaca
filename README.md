@@ -1,6 +1,10 @@
-# Risale-i Nur Külliyatı — Türkçe aslı (sayfa sayfa)
+# Risale-i Nur Külliyatı — Türkçe aslı ve Endonezyaca çevirisi (sayfa sayfa)
 
-Bu depoda yalnızca Külliyat'ın Türkçe aslı durur: 50 kitap, 10.579 sayfa. Çeviri ya da araç içermez; metinler kaynaktaki hâliyle, değiştirilmeden saklanır.
+Bu depoda Külliyat'ın Türkçe aslı (50 kitap, 10.579 sayfa) ve bunun sayfa sayfa Endonezyaca çevirisi durur:
+
+- `buyuk_kitaplar/`, `kucuk_kitaplar/`, `kitaplar.json`, `tum_sayfalar.jsonl`: Türkçe asıl. Metinler kaynaktaki hâliyle, değiştirilmeden saklanır.
+- `endonezyaca/`: Endonezyaca çeviri, aynı yapı ve aynı sayfa numaralarıyla (bkz. [Endonezyaca çeviri](#endonezyaca-çeviri)).
+- `ceviri_calisma/`: çeviri kılavuzu, terim sözlüğü, birim çevirileri ve kitapları kuran betikler.
 
 Kaynak: https://risaleoku.com — Envar Neşriyat baskısı. Sayfa numaraları sitedeki (kitaptaki) sayfa numaralarıdır.
 
@@ -133,3 +137,25 @@ Kaynak: https://risaleoku.com/oku/sozler/332
   Mesnevî 6; Asâ-yı Mûsa 4, 8, 10, 98; Muhakemat 6, 114.
 - Lâhikaların fihristi sitede çok kısa (Kastamonu/Emirdağ'da tek başlık), bu yüzden
   bu kitaplarda "Bölüm" alanı genel kalır.
+
+## Endonezyaca çeviri
+
+`endonezyaca/` klasörü Türkçe aslın aynasıdır: her kitap, her sayfa ve her dosya aynı ad ve aynı numarayla durur.
+
+```
+endonezyaca/
+  kitaplar.json          # kitap listesi (Endonezyaca adlarıyla)
+  tum_sayfalar.jsonl     # 50 kitabın bütün sayfaları
+  buyuk_kitaplar/01_sozler/
+    sayfalar/0005.txt    # Türkçe buyuk_kitaplar/01_sozler/sayfalar/0005.txt sayfasının çevirisi
+    sozler.jsonl
+    sozler_tam.md        # kitabın tamamı, "## Halaman N" başlıklarıyla
+    fihrist.json
+  kucuk_kitaplar/...
+```
+
+- Çeviri yalnız aslın çevirisidir; şerh, not veya açıklama eklenmemiştir.
+- Arapça metinler aslındaki gibi bırakılmış, köşeli parantez içindeki Türkçe mealler `[Artinya: …]` olarak çevrilmiştir.
+- Birden çok kitapta geçen parçalar her yerde aynı çeviriyi taşır; küçük farkı olanlar o baskının metnine göre uyarlanmıştır.
+- Cümle Endonezyaca söz dizimine göre kurulduğu için bir cümlenin sayfa sonundaki bölünme yeri birkaç kelime kayabilir.
+- Dosya ve klasör adları ile JSON alan adları Türkçe asılla aynıdır.

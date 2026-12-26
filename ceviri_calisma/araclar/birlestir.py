@@ -21,8 +21,12 @@ def yukle(sina=False):
             if k[0]=='M': M[ML[int(k[1:])]]=v
             else: T[int(k)]=v
     return T,M
+DE=CAL+'/dilim_elle.json'
+DILIM={tuple(k):t for k,t in json.load(open(DE))} if os.path.exists(DE) else {}
 def dilim(uid,a,b,T):
-    """birimin [a,b) kaynak ofset aralığına düşen çeviri; içteki işaretler ⟦cN⟧ kalır"""
+    """birimin [a,b) kaynak ofset aralığına düşen çeviri; içteki işaretler ⟦cN⟧ kalır.
+    Cümle ortasından kesilen ve kendi başına aslını karşılamayan parçaların çevirisi dilim_elle.json'dadır."""
+    if (uid,a,b) in DILIM and T.get('_elle',True): return DILIM[uid,a,b],{o:i for i,o in enumerate(U[uid]['marks'],1)}
     u=U[uid]; t=T[uid]; mk={o:i for i,o in enumerate(u['marks'],1)}
     s=0 if a==0 or a not in mk else re.search(r'⟦c%d⟧'%mk[a],t).start()
     e=len(t) if b not in mk else re.search(r'⟦c%d⟧'%mk[b],t).start()

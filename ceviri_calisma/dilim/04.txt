@@ -1,0 +1,354 @@
+### DİLİM 1168,0,6 | kitap: mektubat | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …birer hane-i devvar, birer ulvî âşiyane,
+ÖNCEKİ PARAGRAF SONU ID: …rumah-rumah yang berputar, sarang-sarang yang luhur,
+--- DİLİMİN TÜRKÇESİ:
+Birer misbah-ı nevvar, birer gemi-i cebbar,
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Kamilah pelita-pelita yang terang benderang, kapal-kapal yang perkasa, 
+SONRAKİ PARAGRAF BAŞI TR: Birer tayyareleriz biz.…
+SONRAKİ PARAGRAF BAŞI ID: Kami masing-masing adalah pesawat terbang.…
+
+### DİLİM 1172,7,14 | kitap: mektubat | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Kör olası dinsiz gözü, görmez oldu yüzümüzü,
+ÖNCEKİ PARAGRAF SONU ID: …Butalah kiranya mata orang tak beragama! Ia tak lagi melihat wajah kami,
+--- DİLİMİN TÜRKÇESİ:
+hem işitmez sözümüzü, hak söyleyen âyetleriz biz.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧tak pula mendengar tutur kata kami; kamilah ayat-ayat yang menyuarakan kebenaran.
+SONRAKİ PARAGRAF BAŞI TR: Sikkemiz bir, turramız bir, Rabbimize müsebbihiz, zikrederiz abîdane.…
+SONRAKİ PARAGRAF BAŞI ID: Stempel kami satu, tugra kami satu; kepada Tuhan kami, kami bertasbih, kami berzikir dengan penuh penghambaan.…
+
+### DİLİM 4549,0,7 | kitap: mektubat | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …En a'lâ ve en yüksek tarîk olan tarîk-ı ubudiyet ve mahbubiyetin dört esasından en büyük esası şükürdür ki; o dört esas şöyle tabir edilmiş:
+ÖNCEKİ PARAGRAF SONU ID: … hamba yang dicintai, yang merupakan jalan paling luhur dan paling tinggi, asas yang terbesar adalah syukur; keempat asas itu telah diungkapkan sebagai berikut:
+--- DİLİMİN TÜRKÇESİ:
+"Der tarîk-ı acz-mendî lâzım âmed çâr çîz:
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+"Di jalan kaum yang lemah, empat perkara mesti ada: 
+SONRAKİ PARAGRAF BAŞI TR: Acz-i mutlak, fakr-ı mutlak, şevk-i mutlak, şükr-ü mutlak ey aziz...…
+SONRAKİ PARAGRAF BAŞI ID: Kelemahan mutlak, kefakiran mutlak, kerinduan mutlak, syukur mutlak, wahai yang mulia...…
+
+### DİLİM 8092,0,42 | kitap: mesnevi | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …in-i medeniyet ve fünun-u nâfiadan başka olan malayani ve muzır felsefeyi ve muzır ve sefih medeniyeti elinde tutan Avrupa'nın şahs-ı manevîsine karşı demiştim:
+ÖNCEKİ PARAGRAF SONU ID: …fat yang sia-sia lagi berbahaya serta peradaban yang berbahaya lagi bejat, yang berada di luar kebaikan-kebaikan peradaban dan ilmu pengetahuan yang bermanfaat:
+--- DİLİMİN TÜRKÇESİ:
+Bil ey ikinci Avrupa! Sen sağ elinle sakîm ve dalaletli bir felsefeyi ve sol elinle sefih ve muzır bir medeniyeti tutup dava edersin ki, beşerin saadeti bu ikisi iledir. Senin bu iki elin kırılsın ve şu iki pis hediyen senin başını yesin
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Ketahuilah, wahai Eropa kedua! Dengan tangan kananmu engkau menggenggam filsafat yang sakit dan sesat, dan dengan tangan kirimu peradaban yang bejat dan berbahaya, lalu engkau mendakwakan bahwa kebahagiaan umat manusia terwujud dengan keduanya. Semoga kedua tanganmu itu patah, dan semoga kedua hadiahmu yang kotor itu membinasakan dirimu sendiri. 
+SONRAKİ PARAGRAF BAŞI TR: Ey küfr ü küfranı dağıtıp neşreden bedbaht ruh! Acaba hem ruhunda, hem vicdanında, hem aklında, hem kalbinde dehşetli musibetlerle musibet-zede olmuş ve azaba d…
+SONRAKİ PARAGRAF BAŞI ID: Wahai ruh celaka yang menebarkan dan menyiarkan kekufuran serta pengingkaran nikmat! Mungkinkah seseorang yang ditimpa musibah-musibah dahsyat dalam ruhnya, nur…
+
+### DİLİM 12244,163,227 | kitap: stgayb | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …ki iman hakikatlarına alâmetler, deliller ve o Kitab-ı Mübin'in davalarına bürhanları ve hüccetleri gözlere de göstermek manasında tekrar ile
+⟦A5⟧
+fermanlarıyla
+ÖNCEKİ PARAGRAF SONU ID: … bagi hakikat-hakikat iman dalam Al-Qur'an serta burhan-burhan dan hujah-hujah bagi pernyataan-pernyataan Kitab Mubin itu, dengan titah-titah yang berulang
+⟦A5⟧
+--- DİLİMİN TÜRKÇESİ:
+Kur'an-ı Mu'ciz-ül Beyan ilânat yapıyor. Öyle de, bu dehşetli asırda dahi bir mana-yı işarîsiyle o âyât-ı Furkaniyenin bürhanları ve hakkaniyetinin alâmetleri ve hakikatlarının hüccetleri ve hak Kelâmullah olduğuna delilleri olan Resail-in Nur'a mana-yı işarîsiyle alâmet ve bürhan ve emare ve delil manasıyla âyâtın âyetleri diye tekrar ile
+⟦A6⟧
+ferman ederek nazar-ı dikkati Kur'an hesabına bu asra ve bu asırdaki Resail-in Nur'a çeviriyor itikad ediyorum.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c2⟧Al-Qur'an yang penjelasannya bermukjizat menyampaikan maklumat-maklumat. Demikian pula, saya meyakini bahwa pada abad yang dahsyat ini pun, dengan suatu makna isyarinya, Al-Qur'an menunjuk Risalah Nur, yang merupakan burhan-burhan bagi ayat-ayat Al-Furqan itu, tanda-tanda kebenarannya, hujah-hujah bagi hakikat-hakikatnya, dan dalil-dalil bahwa ia adalah Kalamullah yang hak; bahwa, dengan makna isyarinya, Al-Qur'an menyebut Risalah Nur sebagai ayat-ayat dari ayat-ayat itu, dalam makna tanda, burhan, indikasi, dan dalil; dan bahwa, dengan berulang kali bertitah
+⟦A6⟧
+ia mengarahkan perhatian, atas nama ⟦c3⟧Al-Qur'an, kepada abad ini dan kepada Risalah Nur pada abad ini.
+SONRAKİ PARAGRAF BAŞI TR: Evet herbir cihet ile ayn-ı şuur olan âyât-ı Kur'aniyenin böyle yirmi vecihle ve yirmi parmakla aynı şeye müttefikan işaretleri tasrih derecesinde bana kanaat v…
+SONRAKİ PARAGRAF BAŞI ID: Ya, ayat-ayat Al-Qur'an, yang dari setiap sisinya adalah kesadaran itu sendiri, dengan dua puluh segi dan dua puluh jari seperti ini secara sepakat mengisyaratk…
+
+### DİLİM 15622,8,23 | kitap: tarihce | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …⟦A1⟧
+ÖNCEKİ PARAGRAF SONU ID: …⟦A1⟧
+--- DİLİMİN TÜRKÇESİ:
+bir hafta evvelki mektubunuza karşı hüsn-ü zannınızı bir derece cerheden benim cevabımın hikmeti şudur ki:
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧surat kalian seminggu yang lalu. Hikmah dari jawaban saya atas surat itu, yang sampai taraf tertentu ⟦c2⟧menyanggah prasangka baik kalian, adalah sebagai berikut:
+SONRAKİ PARAGRAF BAŞI TR: Bu zamanda öyle fevkalâde hâkim cereyanlar var ki, herşeyi kendi hesabına aldığı için, farazâ hakikî beklenilen ve bir asır sonra gelecek o zât dahi bu zamanda …
+SONRAKİ PARAGRAF BAŞI ID: Pada zaman ini terdapat arus-arus yang berkuasa dengan begitu luar biasa dan merebut segala sesuatu demi kepentingannya sendiri. Karena itu, saya menduga bahwa …
+
+### DİLİM 11323,0,6 | kitap: tarihce | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Aziz, sıddık kardeşlerim!
+ÖNCEKİ PARAGRAF SONU ID: …Saudara-saudaraku yang mulia lagi setia!
+--- DİLİMİN TÜRKÇESİ:
+Afyon müdafaanamesinin hem bize, hem bu
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Nota pembelaan Afyon mengandung hakikat-hakikat penting yang berkaitan dengan kita, dengan 
+SONRAKİ PARAGRAF BAŞI TR: Nurlara, hem bu memlekete, hem âlem-i İslâm'a alâkadar ehemmiyetli hakikatları var.…
+SONRAKİ PARAGRAF BAŞI ID: risalah-risalah Nur ini, dengan negeri ini, dan dengan dunia Islam.…
+
+### DİLİM 10441,8,16 | kitap: asamusa | kesik yer: BAŞ+SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Bu lem'a-i i'caziyede, baştaki
+⟦A1⟧
+da hem
+⟦A2⟧
+ÖNCEKİ PARAGRAF SONU ID: …Dalam kilatan kemukjizatan ini, pada kalimat di bagian awal,
+⟦A1⟧
+baik kata
+⟦A2⟧
+--- DİLİMİN TÜRKÇESİ:
+hem
+⟦A3⟧
+kelimeleri hesaba girmesi ve âhirde
+⟦A4⟧
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧maupun kata
+⟦A3⟧
+masuk ke dalam hitungan; pada kalimat di bagian akhir,
+⟦A4⟧
+SONRAKİ PARAGRAF BAŞI TR: Yalnız…
+SONRAKİ PARAGRAF BAŞI ID: Hanya saja,…
+
+### DİLİM 10215,0,34 | kitap: asamusa | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …evvel Eski Said, yazdığı tefsir mukaddemesi "Muhakemat" namındaki eserin âhirinde; "İkinci Maksad: Kur'anda haşre işaret eden iki âyet tefsir ve beyan edilecek.
+ÖNCEKİ PARAGRAF SONU ID: …tafsir, yang bernama "Al-Muhakamat", Said Lama menulis: "Tujuan Kedua: Dua ayat dalam Al-Qur'an yang mengisyaratkan kebangkitan akan ditafsirkan dan dijelaskan.
+--- DİLİMİN TÜRKÇESİ:
+⟦A1⟧
+deyip durmuş. Daha yazamamış. Hâlık-ı Rahîm'ime delail ve emarat-ı haşriye adedince şükür ve hamd olsun ki, otuz sene sonra tevfik ihsan eyledi. Evet bundan dokuz-on sene evvel, o iki âyetten birinci âyet olan
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦A1⟧
+lalu berhenti sampai di situ. Ia tidak dapat menulis kelanjutannya. Syukur dan puji, sebanyak jumlah dalil dan tanda kebangkitan, bagi Khalik saya Yang Maha Penyayang, karena tiga puluh tahun kemudian Dia menganugerahkan taufik. Ya, sembilan atau sepuluh tahun yang lalu, untuk ayat pertama dari kedua ayat itu, yaitu titah Ilahi:
+SONRAKİ PARAGRAF BAŞI TR: ⟦A2⟧
+ferman-ı İlahînin iki parlak ve çok kuvvetli hüccetleri ve tefsirleri bulunan Onuncu Söz ile Yirmidokuzuncu Söz'ü in'am etti, münkirleri susturdu. Hem iman…
+SONRAKİ PARAGRAF BAŞI ID: ⟦A2⟧
+Dia menganugerahkan Kalimat Kesepuluh dan Kalimat Kedua Puluh Sembilan, dua hujah dan tafsirnya yang cemerlang dan sangat kuat. Dia membungkam para penging…
+
+### DİLİM 707,3,9 | kitap: imankufur | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+Onüçüncü Söz'ün İkinci Makamının Haşiyesidir
+⟦A1⟧
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Catatan atas Makam Kedua dari Kalimat Ketiga Belas
+⟦c2⟧⟦A1⟧
+SONRAKİ PARAGRAF BAŞI TR: Risale-i Nur'daki hakikî teselliye mahpuslar çok muhtaçtırlar. Hususan gençlik darbesini yiyip, taze ve şirin ömrünü hapiste geçirenlerin, Nurlara ekmek kadar i…
+SONRAKİ PARAGRAF BAŞI ID: Para penghuni penjara sangat membutuhkan penghiburan hakiki yang ada dalam Risalah Nur. Terlebih lagi, mereka yang terkena hantaman masa muda dan menghabiskan u…
+
+### DİLİM 15562,0,20 | kitap: kastamonu | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Aziz, sıddık kardeşlerim!
+ÖNCEKİ PARAGRAF SONU ID: …Saudara-saudaraku yang mulia lagi setia!
+--- DİLİMİN TÜRKÇESİ:
+Ondokuzuncu Söz'ün âhirinde Kur'andaki tekrarın ekser hikmetleri, Risale-i Nur'da dahi cereyan eder. Bilhâssa ikinci hikmeti tamtamına vardır. O hikmet şudur
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Sebagian besar hikmah pengulangan dalam Al-Qur'an yang disebutkan pada akhir Kalimat Kesembilan Belas berlaku pula pada Risalah Nur. Terutama hikmah kedua, ia terdapat di dalamnya secara utuh. Hikmah itu ialah 
+SONRAKİ PARAGRAF BAŞI TR: Herkes her vakit Kur'ana muhtaçtır. Fakat herkes, her vakit bütün Kur'anı okumağa muktedir olamaz. Fakat bir sureye galiben muktedir olur. Onun için en mühim ma…
+SONRAKİ PARAGRAF BAŞI ID: Setiap orang setiap saat membutuhkan Al-Qur'an. Akan tetapi, tidak setiap orang mampu membaca seluruh Al-Qur'an setiap saat. Namun, umumnya ia mampu membaca sat…
+
+### DİLİM 10006,43,145 | kitap: ayetkubra | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …arın (Aleyhimüsselâm) davalarını isbat eden ve asfiya ve sıddıkîn denilen mütebahhir, müçtehid muhakkikler, onu dershanelerine çağırdılar. O da girdi, gördü ki:
+ÖNCEKİ PARAGRAF SONU ID: …ataan para nabi 'alaihimussalam dengan dalil-dalil yang pasti dan kuat secara ilmul yaqin, memanggilnya ke rumah belajar mereka. Ia pun masuk dan melihat bahwa:
+--- DİLİMİN TÜRKÇESİ:
+Binlerle dâhî ve yüzbinlerce müdakkik ve yüksek ehl-i tahkik kıl kadar bir şübhe bırakmayan tedkikat-ı amikalarıyla, başta vücub-u vücud ve vahdet olarak müsbet mesail-i imaniyeyi isbat ediyorlar. Evet, istidadları ve meslekleri muhtelif olduğu halde usûl ve erkân-ı imaniyede onların müttefikan ittifakları ve herbirisinin kuvvetli ve yakînî bürhanlarına istinadları öyle bir hüccettir ki; onların mecmuu kadar bir zekâvet ve dirayet sahibi olmak ve bürhanlarının umumu kadar bir bürhan bulmak mümkün ise, karşılarına ancak öyle çıkılabilir. Yoksa o münkirler, yalnız cehalet ve echeliyet ve inkâr ve isbat olunmayan menfî mes'elelerde inad ve göz kapamak suretiyle karşılarına çıkabilirler. -Gözünü kapayan, yalnız kendine gündüzü gece yapar.-
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧ribuan genius serta ratusan ribu ulama muhaqqiq yang cermat dan berderajat tinggi, tanpa menyisakan keraguan seujung rambut pun, ⟦c2⟧dengan penelitian mereka yang mendalam membuktikan masalah-masalah keimanan yang bersifat penetapan, terutama kewajiban wujud dan keesaan-Nya. ⟦c3⟧Ya, meskipun bakat dan jalan mereka berbeda-beda, kesepakatan bulat mereka dalam pokok-pokok dan rukun-rukun iman, serta bersandarnya masing-masing dari mereka pada burhan-burhannya yang kuat dan meyakinkan, merupakan hujah yang sedemikian rupa sehingga mereka hanya dapat dihadapi jika mungkin bagi seseorang untuk memiliki kecerdasan dan kearifan sebesar gabungan mereka semua dan menemukan burhan yang sebanding dengan seluruh burhan mereka. Jika tidak, para pengingkar itu hanya dapat menghadapi mereka dengan kebodohan, bahkan kebodohan yang keterlaluan, dengan pengingkaran, serta dengan sikap keras kepala dan menutup mata dalam masalah-masalah yang bersifat penafian dan tidak dapat dibuktikan. —Orang yang menutup matanya menjadikan siang sebagai malam hanya bagi dirinya sendiri.— 
+SONRAKİ PARAGRAF BAŞI TR: Bu seyyah; bu muhteşem ve geniş dershanede, bu muhterem ve mütebahhir üstadların neşrettikleri nurlar, zeminin yarısını bin seneden ziyade ışıklandırdığını bild…
+SONRAKİ PARAGRAF BAŞI ID: Pengelana ini mengetahui bahwa cahaya-cahaya yang disebarkan oleh para guru yang terhormat dan berilmu seluas samudra di rumah belajar yang megah dan luas ini t…
+
+### DİLİM 1583,0,7 | kitap: ayetkubra | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Birinci Mebhas
+ÖNCEKİ PARAGRAF SONU ID: …Pembahasan Pertama
+--- DİLİMİN TÜRKÇESİ:
+İmanın binler mehasininden yalnız beşini "Beş Nokta"
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Di antara ribuan keindahan iman, kami akan menjelaskan lima saja 
+SONRAKİ PARAGRAF BAŞI TR: {(*): Bu Söz iki mebhastır. Burada yalnız Yirmiüçüncü Söz'ün Birinci Mebhası'nın dört noktası makam münasebetiyle yazıldı.}
+içinde beyan ederiz.…
+SONRAKİ PARAGRAF BAŞI ID: {(*): Kalimat ini terdiri atas dua pembahasan. Di sini, sesuai dengan konteksnya, hanya ditulis empat poin dari Pembahasan Pertama Kalimat Kedua Puluh Tiga.}
+da…
+
+### DİLİM 7047,1,42 | kitap: bcevab | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+Nasraniyet, ya intıfa veya ıstıfa edip İslâmiyet'e karşı terk-i silâh edecektir. Nasraniyet birkaç defa yırtıldı, protestanlığa geldi. Protestanlık da yırtıldı, tevhide yaklaştı. Tekrar yırtılmağa hazırlanıyor. Ya intıfa bulup sönecek veya hakikî Nasraniyetin esasını câmi' olan hakaik-i İslâmiyeyi karşısında görecek, teslim olacaktır.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Agama Nasrani akan padam atau memurnikan diri, lalu meletakkan senjata di hadapan Islam. Agama Nasrani telah beberapa kali terkoyak hingga sampai pada Protestanisme. Protestanisme pun terkoyak dan mendekati tauhid. Kini ia bersiap untuk terkoyak lagi. Ia akan meredup lalu padam, atau akan melihat di hadapannya hakikat-hakikat Islam yang menghimpun asas agama Nasrani yang hakiki, lalu berserah diri.
+SONRAKİ PARAGRAF BAŞI TR: * * *…
+SONRAKİ PARAGRAF BAŞI ID: * * *…
+
+### DİLİM 7085,1,10 | kitap: bcevab | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+Güzel gören, güzel düşünür. Güzel düşünen, hayatından lezzet alır.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Siapa yang memandang dengan indah, berpikir dengan indah. Siapa yang berpikir dengan indah, merasakan kelezatan hidupnya.
+SONRAKİ PARAGRAF BAŞI TR: * * *…
+SONRAKİ PARAGRAF BAŞI ID: * * *…
+
+### DİLİM 7095,1,9 | kitap: bcevab | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+İhya-yı din, ihya-yı millettir. Hayat-ı din, nur-u hayattır.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Menghidupkan agama berarti menghidupkan bangsa. Kehidupan agama adalah cahaya kehidupan.
+SONRAKİ PARAGRAF BAŞI TR: * * *…
+SONRAKİ PARAGRAF BAŞI ID: * * *…
+
+### DİLİM 7155,1,19 | kitap: bcevab | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+En bedbaht, en muzdarib, en sıkıntılı; işsiz adamdır. Zira atalet ademin biraderzadesidir; sa'y, vücudun hayatı ve hayatın yakazasıdır.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Orang yang paling malang, paling menderita, dan paling gundah adalah orang yang tidak bekerja. Sebab, berpangku tangan adalah keponakan ketiadaan, sedangkan usaha adalah kehidupan bagi wujud dan keterjagaan bagi kehidupan.
+SONRAKİ PARAGRAF BAŞI TR: * * *…
+SONRAKİ PARAGRAF BAŞI ID: * * *…
+
+### DİLİM 1595,0,14 | kitap: bcevab | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+İman hem nurdur, hem kuvvettir. Evet hakikî imanı elde eden adam, kâinata meydan okuyabilir
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Iman adalah nur, sekaligus kekuatan. Ya, orang yang memperoleh iman hakiki dapat menantang alam semesta 
+SONRAKİ PARAGRAF BAŞI TR: (Sözler, sh. 314)…
+SONRAKİ PARAGRAF BAŞI ID: (Al-Kalimat, hlm. 314)…
+
+### DİLİM 10215,0,53 | kitap: gencreh | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …evvel Eski Said, yazdığı tefsir mukaddemesi "Muhakemat" namındaki eserin âhirinde; "İkinci Maksad: Kur'anda haşre işaret eden iki âyet tefsir ve beyan edilecek.
+ÖNCEKİ PARAGRAF SONU ID: …tafsir, yang bernama "Al-Muhakamat", Said Lama menulis: "Tujuan Kedua: Dua ayat dalam Al-Qur'an yang mengisyaratkan kebangkitan akan ditafsirkan dan dijelaskan.
+--- DİLİMİN TÜRKÇESİ:
+⟦A1⟧
+deyip durmuş. Daha yazamamış. Hâlık-ı Rahîm'ime delail ve emarat-ı haşriye adedince şükür ve hamd olsun ki, otuz sene sonra tevfik ihsan eyledi. Evet bundan dokuz-on sene evvel, o iki âyetten birinci âyet olan
+⟦A2⟧
+ferman-ı İlahînin iki parlak ve çok kuvvetli hüccetleri ve tefsirleri bulunan Onuncu Söz ile Yirmidokuzuncu Söz'ü in'am etti,
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦A1⟧
+lalu berhenti sampai di situ. Ia tidak dapat menulis kelanjutannya. Syukur dan puji, sebanyak jumlah dalil dan tanda kebangkitan, bagi Khalik saya Yang Maha Penyayang, karena tiga puluh tahun kemudian Dia menganugerahkan taufik. Ya, sembilan atau sepuluh tahun yang lalu, untuk ayat pertama dari kedua ayat itu, yaitu titah Ilahi:
+⟦c1⟧⟦A2⟧
+Dia menganugerahkan Kalimat Kesepuluh dan Kalimat Kedua Puluh Sembilan, dua hujah dan tafsirnya yang cemerlang dan sangat kuat. 
+SONRAKİ PARAGRAF BAŞI TR: Münkirleri susturdu. Hem iman-ı haşrînin hücum edilmez o iki metin kal'asından dokuz ve on sene sonra ikinci âyet olan başta mezkûr âyât-ı ekberin tefsirini bu …
+SONRAKİ PARAGRAF BAŞI ID: Dia membungkam para pengingkar. Lalu, sembilan dan sepuluh tahun setelah kedua benteng kokoh iman kepada kebangkitan yang tak dapat diserang itu, melalui risala…
+
+### DİLİM 6267,90,112 | kitap: haknurlari | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …İlm-i Kelâm, esbabı nihayet-i âlemde teselsül ve devrin muhaliyeti ile kesip, sonra Vâcib-ül Vücud'un vücudunu onunla isbat ediyorlar. Uzun bir yolda gidiliyor.
+ÖNCEKİ PARAGRAF SONU ID: …tus rantai sebab-sebab di ujung alam dengan kemustahilan tasalsul dan daur, lalu dengan itu membuktikan wujud Zat Wajibul Wujud. Jalan panjanglah yang ditempuh.
+--- DİLİMİN TÜRKÇESİ:
+Amma Kur'an-ı Hakîm'in minhac-ı hakikîsi ise her yerde suyu buluyor, çıkarıyor. Herbir âyeti, birer asâ-yı Musa gibi, nereye vursa âb-ı hayat fışkırtıyor. 
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Adapun manhaj hakiki Al-Qur'an yang penuh hikmah menemukan dan mengeluarkan air di setiap tempat. Setiap ayatnya, laksana tongkat Musa, memancarkan air kehidupan di mana pun ia dipukulkan.
+SONRAKİ PARAGRAF BAŞI TR: ⟦A1⟧
+düsturunu, her şey'e okutturuyor.…
+SONRAKİ PARAGRAF BAŞI ID: Ia membuat segala sesuatu membacakan prinsip
+⟦A1⟧…
+
+### DİLİM 12880,0,6 | kitap: hizmetreh | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Birisi: Enaniyet ile vücuddur. Bu ise, ademe gider ve ademe kalbolur.
+ÖNCEKİ PARAGRAF SONU ID: …Yang pertama: wujud yang disertai keakuan. Wajah ini berjalan menuju ketiadaan dan berubah menjadi ketiadaan.
+--- DİLİMİN TÜRKÇESİ:
+İkincisi: Enaniyetin terkiyle ademdir. Bu ise
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Yang kedua: ketiadaan dengan meninggalkan keakuan. Wajah ini 
+SONRAKİ PARAGRAF BAŞI TR: Vâcib-ül Vücud'a bakar bir vücud kazanır. Binaenaleyh vücud istersen, mün'adim ol ki vücudu bulasın!... (Mesnevi-i Nuriye 70)…
+SONRAKİ PARAGRAF BAŞI ID: memperoleh suatu wujud yang memandang kepada Wajibul Wujud. Karena itu, jika engkau menginginkan wujud, jadilah tiada agar engkau menemukan wujud itu!... (Al-Ma…
+
+### DİLİM 8332,61,141 | kitap: hizmetreh | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+mesleğimizin esası uhuvvettir. Peder ile evlâd, şeyh ile mürid mabeynindeki vasıta değildir. Belki hakikî kardeşlik vasıtalarıdır. Olsa olsa bir üstadlık ortaya girer. Mesleğimiz "Haliliye" olduğu için, meşrebimiz "hıllet"tir. Hıllet ise, en yakın dost ve en fedakâr arkadaş ve en güzel takdir edici yoldaş ve en civanmerd kardeş olmak iktiza eder. Bu hılletin üss-ül esası, samimî ihlastır. Samimî ihlası kıran adam, bu hılletin gayet yüksek kulesinin başından sukut eder. Gayet derin bir çukura düşmek ihtimali var. Ortada tutunacak yer bulamaz.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧asas jalan kita adalah ukhuwah. Hubungan di dalamnya bukanlah hubungan antara ayah dan anak atau antara syekh dan murid, melainkan hubungan persaudaraan yang hakiki. Paling jauh, yang turut hadir di tengahnya hanyalah peran seorang ustaz. Karena jalan kita adalah "Khaliliyah", corak rohani kita adalah "khullah". Khullah menuntut seseorang untuk menjadi sahabat yang paling dekat, teman yang paling rela berkorban, rekan seperjalanan yang paling baik dalam menghargai, ⟦c2⟧dan saudara yang paling kesatria. Dasar yang paling pokok dari khullah ini adalah keikhlasan yang tulus. Orang yang merusak keikhlasan yang tulus akan jatuh dari puncak menara khullah yang sangat tinggi ini. Ada kemungkinan ia terjerumus ke dalam jurang yang sangat dalam. Di tengah-tengahnya ia tidak akan menemukan tempat berpegangan.
+SONRAKİ PARAGRAF BAŞI TR: Evet yol iki görünüyor. Cadde-i Kübra-yı Kur'aniye olan şu mesleğimizden şimdi ayrılanlar, bize düşman olan dinsizlik kuvvetine bilmeyerek yardım etmek ihtimali…
+SONRAKİ PARAGRAF BAŞI ID: Ya, tampak ada dua jalan. Orang-orang yang sekarang memisahkan diri dari jalan kita ini, yang merupakan jalan raya agung Al-Qur'an, mungkin saja tanpa sadar mem…
+
+### DİLİM 16182,28,52 | kitap: hizmetreh | kesik yer: BAŞ | paragrafta 1/3. parça
+ÖNCEKİ PARAGRAF SONU TR: …İkincisi:
+ÖNCEKİ PARAGRAF SONU ID: …Yang kedua:
+--- DİLİMİN TÜRKÇESİ:
+âlem-i İslâmın bu mübarek vatanın ahalisine karşı pek şiddetli itiraz ve ittihamlarını izale etmek için matbuat lisanıyla konuşmak lâzım gelmiş diye kalbime ihtar edildi.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c2⟧diingatkan ke dalam kalbu saya bahwa, untuk menghilangkan keberatan dan tuduhan yang amat keras dari dunia Islam terhadap penduduk tanah air yang penuh berkah ini, sudah menjadi keharusan untuk berbicara melalui bahasa penerbitan.
+--- PARAGRAFIN BÜTÜNÜ TR: âlem-i İslâmın bu mübarek vatanın ahalisine karşı pek şiddetli itiraz ve ittihamlarını izale etmek için matbuat lisanıyla konuşmak lâzım gelmiş diye kalbime ihtar edildi. Ben dünyanın halini bilmiyorum, fakat Avrupa'da istilakârane hükmeden ve edyan-ı semaviyeye dayanmayan dehşetli cereyanın istilasına karşı Risale-i Nur hakikatları bir kal'a olduğu gibi; âlem-i İslâmın ve Asya kıt'asının hal-i hazırdaki itiraz ve ittihamını izale ve eskideki muhabbet ve uhuvvetini iade etmeğe vesile olan bir mu'cize-i Kur'aniyedir. Bu memleketin vatanperver siyasîleri çabuk aklını başına alıp Risale-i Nur'u tab'ederek resmî neşretmeleri lâzımdır ki, bu iki belaya karşı siper olsun. Acaba bu yirmi sene zarfında iman-ı tahkikîyi pek kuvvetli bir surette bu vatanda neşreden Risale-i Nur olmasaydı, bu dehşetli asırda acib inkılab ve infilâklarda bu mübarek vatan, Kur'anını, imanını dehşetli sadmelerden tam muhafaza edebilir miydi?
+--- PARAGRAFIN BÜTÜNÜ ID: diingatkan ke dalam kalbu saya bahwa, untuk menghilangkan keberatan dan tuduhan yang amat keras dari dunia Islam terhadap penduduk tanah air yang penuh berkah ini, sudah menjadi keharusan untuk berbicara melalui bahasa penerbitan. Saya tidak mengetahui keadaan dunia. Akan tetapi, sebagaimana hakikat-hakikat Risalah Nur merupakan benteng terhadap serbuan arus dahsyat yang berkuasa di Eropa dengan sifat menjajah dan tidak bersandar pada agama-agama samawi, Risalah Nur juga merupakan mukjizat Al-Qur'an yang menjadi sarana untuk menghilangkan keberatan dan tuduhan dunia Islam dan benua Asia pada saat ini serta mengembalikan cinta dan ukhuwah mereka yang dahulu. Para politisi pencinta tanah air di negeri ini harus segera sadar, lalu mencetak dan menyebarluaskan Risalah Nur secara resmi, agar ia menjadi perisai terhadap kedua bencana ini. Seandainya tidak ada Risalah Nur, yang selama dua puluh tahun ini telah menyebarkan iman tahkiki di tanah air ini dengan cara yang sangat kuat, mungkinkah tanah air yang penuh berkah ini, pada abad yang dahsyat ini dan di tengah perubahan-perubahan besar serta ledakan-ledakan yang mencengangkan, dapat sepenuhnya menjaga Al-Qur'an dan imannya dari hantaman-hantaman yang dahsyat?
+SONRAKİ PARAGRAF BAŞI TR: Risale-i Nur'a, daha vatana, idareye zararı dokunmak bahanesiyle tecavüz edilmez, daha kimseyi o bahane ile inandıramazlar. Fakat cepheyi değiştirip, din perdes…
+SONRAKİ PARAGRAF BAŞI ID: Risalah Nur tidak dapat lagi diserang dengan dalih bahwa ia merugikan tanah air dan pemerintahan. Mereka tidak akan dapat lagi meyakinkan siapa pun dengan dalih…
+
+### DİLİM 24809,0,59 | kitap: hutbe | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Elcevab:
+ÖNCEKİ PARAGRAF SONU ID: …Jawaban:
+--- DİLİMİN TÜRKÇESİ:
+Medeniyet-i hazıra-i garbiye, semavî kanun-u esasîlere muhalif olarak hareket ettiği için seyyiatı hasenatına; hataları, zararları, faidelerine racih geldi. Medeniyetteki maksud-u hakikî olan istirahat-ı umumiye ve saadet-i hayat-ı dünyeviye bozuldu. İktisad, kanaat yerine israf ve sefahet ve sa'y ve hizmet yerine tenbellik ve istirahat meyli galebe çaldığından, bîçare beşeri hem gayet fakir, hem gayet tenbel eyledi. Semavî Kur'anın kanun-u esasîsi
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+Karena peradaban Barat masa kini bergerak ⟦c1⟧bertentangan dengan undang-undang dasar samawi, keburukannya mengungguli kebaikannya; kesalahan dan mudaratnya lebih berat daripada faedahnya. Ketenteraman umum dan kebahagiaan hidup duniawi, yang merupakan tujuan hakiki peradaban, menjadi rusak. Karena pemborosan dan foya-foya menggantikan hemat dan qanaah, dan karena kemalasan serta kecenderungan bersantai mengalahkan usaha dan khidmah, peradaban itu menjadikan manusia yang malang sangat miskin sekaligus sangat malas. ⟦c2⟧Undang-undang dasar Al-Qur'an yang samawi,
+SONRAKİ PARAGRAF BAŞI TR: ⟦A1⟧
+ferman-ı esasîsi ile "Beşerin saadet-i hayatiyesi, iktisad ve sa'ye gayrette olduğunu ve onunla beşerin havas, avam tabakası birbiriyle barışabilir." diye …
+SONRAKİ PARAGRAF BAŞI ID: ⟦A1⟧
+dengan firman asasinya ini, menyatakan: "Kebahagiaan hidup umat manusia terletak pada sikap hemat dan kesungguhan berusaha, dan dengan itulah lapisan elite…
+
+### DİLİM 15368,1,7 | kitap: konferans | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …{(Haşiye):
+ÖNCEKİ PARAGRAF SONU ID: …{(Catatan):
+--- DİLİMİN TÜRKÇESİ:
+Bu müdafaanın serdedildiği muhakeme, beraetle neticelenmiştir.}
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Persidangan tempat pembelaan ini disampaikan telah berakhir dengan putusan bebas.}
+SONRAKİ PARAGRAF BAŞI TR: (Çok yerlerde neşredilen ve Başvekil'e verilen bir hakikattır.)…
+SONRAKİ PARAGRAF BAŞI ID: (Ini adalah suatu hakikat yang telah disiarkan di banyak tempat dan diserahkan kepada Perdana Menteri.)…
+
+### DİLİM 199,277,343 | kitap: ksozler | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …tını izhar edip ve imanını tecdid ile tenvir etmek için şu kasr-ı kâinatın intizam-ı hakîmanesini müşahede edip Sâni'-i Zülcelal'in vahdaniyetine şehadet etmek;
+ÖNCEKİ PARAGRAF SONU ID: …mperbarui serta menerangi imannya, ia menyaksikan keteraturan penuh hikmah pada istana alam semesta ini dan bersaksi atas keesaan Sang Pencipta Yang Maha Agung;
+--- DİLİMİN TÜRKÇESİ:
+hem saltanat-ı rububiyetin dellâlı ve mübelliğ-i marziyatı ve kitab-ı kâinatın tercüman-ı âyâtı olan Muhammed-i Arabî Aleyhissalâtü Vesselâm'ın risaletine şehadet etmek demek olan mağrib namazını kılmak ne kadar latif, nazif bir vazife, ne kadar aziz, leziz bir hizmet, ne kadar hoş ve güzel bir ubudiyet, ne kadar ciddî bir hakikat ve bu fâni misafirhanede bâkiyane bir sohbet ve daimane bir saadet olduğunu anlamayan adam, nasıl adam olabilir!
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c7⟧ia bersaksi pula atas kerasulan Muhammad al-'Arabi SAW, penyeru kesultanan rububiyah, penyampai segala yang diridai-Nya, dan penerjemah ⟦c8⟧ayat-ayat kitab alam semesta. Itulah arti menunaikan salat Magrib. Orang yang tidak memahami betapa halus dan bersih tugas itu, betapa mulia dan lezat khidmah itu, betapa menyenangkan dan indah ubudiyah itu, betapa sungguh-sungguh hakikat itu, dan betapa ia merupakan perbincangan yang bercorak kekal serta kebahagiaan yang bercorak abadi di rumah singgah yang fana ini, bagaimana mungkin ia menjadi manusia!
+SONRAKİ PARAGRAF BAŞI TR: İşâ'
+vaktinde ki o vakit, gündüzün ufukta kalan bakiyye-i âsârı dahi kaybolup, gece âlemi kâinatı kaplar.…
+SONRAKİ PARAGRAF BAŞI ID: Waktu Isya
+adalah waktu ketika sisa-sisa jejak siang yang masih tertinggal di ufuk pun lenyap dan alam malam menyelimuti alam semesta.…
+
+### DİLİM 201,396,429 | kitap: ksozler | kesik yer: BAŞ+SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …hem
+⟦A6⟧
+demekle, istikbal karanlığı içinde saadet-i ebediyeye giden, nuranî yolu olan sırat-ı müstakime hidayeti istemek;
+ÖNCEKİ PARAGRAF SONU ID: …, dengan mengucapkan
+⟦A6⟧
+ia memohon hidayah menuju jalan yang lurus, jalan bercahaya yang mengantarkan kepada kebahagiaan abadi di tengah kegelapan masa depan.
+--- DİLİMİN TÜRKÇESİ:
+hem şimdi yatmış nebatat, hayvanat gibi gizlenmiş Güneşler, hüşyar yıldızlar, birer nefer misillü emrine müsahhar ve bu misafirhane-i âlemde birer lâmbası ve hizmetkârı olan Zât-ı Zülcelal'in kibriyasını düşünüp "Allahü Ekber" deyip rükûa varmak;
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c11⟧Ia pun merenungkan kebesaran Zat Yang Maha Agung: matahari-matahari yang kini bersembunyi laksana tumbuhan dan hewan yang telah tidur, serta bintang-bintang yang terjaga, semuanya tunduk kepada perintah-Nya laksana prajurit, dan masing-masing menjadi lampu serta pelayan-Nya di rumah singgah alam ini; lalu ia mengucapkan "Allahu Akbar" dan rukuk. 
+SONRAKİ PARAGRAF BAŞI TR: hem bütün mahlukatın secde-i kübrasını düşünüp, yani şu gecede yatmış mahlukat gibi her senede, her asırdaki enva'-ı mevcudat, hattâ Arz, hattâ Dünya, birer mun…
+SONRAKİ PARAGRAF BAŞI ID: Ia merenungkan pula sujud agung seluruh makhluk. Yakni, laksana makhluk-makhluk yang tidur pada malam ini, segala jenis maujudat pada setiap tahun dan setiap ab…
+
+### DİLİM 2241,3,52 | kitap: meyve | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …Birinci kısım neticeleri,
+ÖNCEKİ PARAGRAF SONU ID: …Bagian pertama dari hasil-hasil itu
+--- DİLİMİN TÜRKÇESİ:
+Sâni'-i Zülcelal'in esmasına bakar. Meselâ: Nasılki bir usta hârika bir makineyi yapsa; onu takdir eden herkes o zâta "Mâşâallah, bârekâllah" deyip alkışlar. Öyle de: O makine dahi, ondan maksud neticeleri tam tamına göstermesiyle, lisan-ı haliyle ustasını tebrik eder, alkışlar. Her zîhayat ve herşey böyle bir makinedir, ustasını tebriklerle alkışlar.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧tertuju pada nama-nama Sang Pencipta Yang Maha Agung. Misalnya, jika seorang ahli membuat sebuah mesin yang luar biasa, setiap orang yang mengagumi mesin itu akan mengelu-elukan sang ahli dengan berkata, "Masya Allah, barakallah." Demikian pula, ⟦c2⟧mesin itu sendiri, dengan memperlihatkan secara sempurna hasil-hasil yang dikehendaki darinya, dengan bahasa keadaannya mengucapkan selamat kepada pembuatnya dan ⟦c3⟧mengelu-elukannya. Setiap makhluk hidup dan segala sesuatu adalah mesin seperti itu; ia mengelu-elukan Pembuatnya dengan ucapan selamat.
+SONRAKİ PARAGRAF BAŞI TR: İkinci kısım hikmetleri ise:…
+SONRAKİ PARAGRAF BAŞI ID: Adapun hikmah-hikmah bagian kedua:…
+
+### DİLİM 234,0,55 | kitap: munacat | kesik yer: SON | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …* * *
+ÖNCEKİ PARAGRAF SONU ID: …* * *
+--- DİLİMİN TÜRKÇESİ:
+"Ey bizi nimetleriyle perverde eden sultanımız! Bize gösterdiğin nümunelerin ve gölgelerin asıllarını, menba'larını göster. Ve bizi makarr-ı saltanatına celbet. Bizi bu çöllerde mahvettirme. Bizi huzuruna al. Bize merhamet et. Burada bize tattırdığın leziz nimetlerini orada yedir. Bizi zeval ve teb'îd ile tazib etme. Sana müştak ve müteşekkir şu muti' raiyetini başı boş bırakıp i'dam etme."
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+"Wahai sultan kami yang memelihara kami dengan nikmat-nikmatmu! Perlihatkanlah kepada kami wujud asli dan sumber dari contoh-contoh dan bayangan-bayangan yang telah engkau perlihatkan kepada kami. ⟦c1⟧Dan panggillah kami ke pusat kerajaanmu. Janganlah engkau biarkan kami binasa di gurun-gurun ini. Terimalah kami di hadapanmu. Kasihanilah kami. Nikmat-nikmat lezat yang engkau cicipkan kepada kami di sini, berikanlah kepada kami untuk disantap di sana. Janganlah engkau siksa kami dengan kesirnaan dan pengusiran. Janganlah engkau biarkan begitu saja rakyatmu yang taat ini, yang rindu dan bersyukur kepadamu, lalu engkau musnahkan mereka." 
+SONRAKİ PARAGRAF BAŞI TR: * * *…
+SONRAKİ PARAGRAF BAŞI ID: * * *…
+
+### DİLİM 8438,116,189 | kitap: nurcesme | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: …ne mâlik, zahiren küçük, manen çok derin bir güneşin haricî vücudunu kabul ederek, zerrat-ı zücaciye adedince tabiî güneşleri kabul etmek lâzım geldiği gibi.. -
+ÖNCEKİ PARAGRAF SONU ID: …at khas matahari, yang secara lahir kecil tetapi secara maknawi sangat dalam, sehingga harus diterima adanya matahari-matahari alami sebanyak jumlah zarah kaca.
+--- DİLİMİN TÜRKÇESİ:
+aynen bu misal gibi- mevcudat ve zîhayat doğrudan doğruya Şems-i Ezelî'nin cilve-i esmasına verilmezse, herbir mevcudda, hususan herbir zîhayatta hadsiz bir kudret ve irade ve nihayetsiz bir ilim ve hikmet taşıyacak bir tabiatı, bir kuvveti, âdeta bir ilahı içinde kabul etmek lâzım gelir. Bu tarz-ı fikir ise, kâinattaki muhalatın en bâtılı, en hurafesidir. Hâlık-ı Kâinat'ın san'atını, mevhum, ehemmiyetsiz, şuursuz bir tabiata veren insan, elbette yüz defa hayvandan daha hayvan, daha şuursuz olduğunu gösterir.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c2⟧Demikian pula -persis seperti contoh ini-, jika segala yang ada dan makhluk hidup tidak dinisbahkan secara langsung kepada manifestasi nama-nama Mentari Azali, maka di dalam setiap maujud, terutama di dalam setiap makhluk hidup, harus diterima adanya suatu tabiat, suatu kekuatan, seakan-akan suatu tuhan, yang mengemban kekuasaan dan ⟦c3⟧kehendak yang tak terbatas serta ilmu dan hikmah yang tak terhingga. Cara berpikir ini adalah yang paling batil dan paling khurafat di antara segala kemustahilan di alam semesta. Manusia yang menisbahkan karya cipta Khalik alam semesta kepada alam tabiat yang semu, tak berarti, dan tak berkesadaran tentu memperlihatkan bahwa dirinya seratus kali lebih hewan dan lebih tak berkesadaran daripada hewan.
+SONRAKİ PARAGRAF BAŞI TR: İKİNCİ MUHAL:…
+SONRAKİ PARAGRAF BAŞI ID: KEMUSTAHILAN KEDUA:…
+
+### DİLİM 7148,1,7 | kitap: sunuhat | kesik yer: BAŞ | paragrafta 1/1. parça
+ÖNCEKİ PARAGRAF SONU TR: … esasatı görür. Hava âlemindeki müzehher sünbülü onlara irca' ile izah edemez. Çekirdek içine sıkıştıramaz. İşte zevk burada bakar. Nazar orada. Rü'yet değişir.
+ÖNCEKİ PARAGRAF SONU ID: …epada asas-asas itu, dan tidak dapat menjejalkannya ke dalam biji. Nah, cita rasa batin memandang di sini, sedangkan penalaran di sana. Penglihatan pun berbeda.
+--- DİLİMİN TÜRKÇESİ:
+Bîçare hakikatlar, kıymetsiz ellerde kıymetsiz olur.
+--- DİLİMİN ŞİMDİKİ ÇEVİRİSİ (ham, işaretli):
+⟦c1⟧Hakikat-hakikat yang malang menjadi tidak berharga di tangan-tangan yang tidak berharga.
+SONRAKİ PARAGRAF BAŞI TR: Demişler:…
+SONRAKİ PARAGRAF BAŞI ID: Orang-orang berkata:…
