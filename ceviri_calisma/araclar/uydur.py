@@ -89,6 +89,8 @@ def uydur(tr,idn,sonra_tr='',sonra_id=''):
             if i!=len(x)-1 or j!=len(y)-1: continue
             if sonra_tr and (not re.match(r'\W*[A-ZÇĞİÖŞÜÂ]',sonra_tr) or not re.match(r'\W*[A-ZÇĞİÖŞÜÂ]',sonra_id)): continue
         elif ar(y[j+1]) or re.match(r'[a-z]',y[j+1]): continue
+        if j+1<len(y) and i+1<len(x) and a.endswith(':') and re.search(r'[A-Za-zÀ-ɏ]$',b) and re.match(r'["“]?[A-Z]',y[j+1]) and not re.search(r'\b(?:yang|dan|ayat|kata|kalimat|bahwa|kepada|dengan|pun)$',b):
+            D.append(('İKİ NOKTA',a[-40:]+' | '+b[-60:]+' ¶ '+y[j+1][:40])); y[j]=b+':'; continue
         m=NT.search(a) if len(a)>=25 else None
         if m and re.search(r'[A-Za-zÀ-ɏ]$',b) and not re.search(r'\((?:R|A|K|S)\.[^()]{0,12}\)\W*$',a) and not re.search(r'\b(?:yang|dan|awal|akhir|surah|ayat|kata|kalimat|dengan|pada|pun|itu:|bahwa)$',b):
             D.append(('NOKTA',a[-40:]+' | '+b[-50:])); y[j]=b+m.group(0)[0]
@@ -111,10 +113,14 @@ def kitap_uydur(kod,S,pg,ek=(),D=None):
         R[s]=elle(kod,s,t)
         if D is not None: D+=[(kod,s)+u for u in d]
     return R
+T=M=S=None
+def _is(b):
+    from birlestir import kitap_kur
+    D=[]; pg,ek=kitap_kur(b,T,M); kitap_uydur(b,S[b],pg,ek,D); return D
 if __name__=='__main__':
-    from birlestir import yukle,kitap_kur
-    T,M=yukle(); S=sayfalar(); D=[]
-    for k in kitaplar():
-        pg,ek=kitap_kur(k['kod'],T,M); kitap_uydur(k['kod'],S[k['kod']],pg,ek,D)
+    from birlestir import yukle
+    from multiprocessing import Pool
+    T,M=yukle(); S=sayfalar()
+    with Pool(4) as p: D=[d for x in p.map(_is,[k['kod'] for k in kitaplar()],1) for d in x]
     print(collections.Counter(d[2] for d in D))
     for d in D: print(*d,sep=' | ')

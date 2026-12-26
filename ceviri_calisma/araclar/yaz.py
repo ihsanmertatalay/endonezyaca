@@ -4,6 +4,7 @@ yaz.py --kontrol [--biten]  yazmadan (--biten: yalnız redaksiyonu bitmiş parç
 from ortak import *
 import sys
 from birlestir import yukle,kitap_kur
+from uydur import kitap_uydur,sarim
 from fihrist import esle
 HEDEF=KOK+'/endonezyaca'
 def basliklar(T):
@@ -16,15 +17,22 @@ def basliklar(T):
             t=re.sub(r'[ ]?⟦c\d+⟧[ ]?',lambda m:' ' if ' ' in m.group(0) else '',t); t=re.sub(r'\s+',' ',t).strip()
             if not b.rstrip().endswith((':','.',';',',')): t=t.rstrip(' :.;,') if not t.endswith('...') else t
             t=re.sub(r'^\* ?','',t) if not b.startswith('*') else t
+            if t[:1]=='&' and b[:1]!='&': t=t[1:].strip()
+            if sarim(t) and b[:1] not in '([{': t=re.sub(r'[)\]}]([.!?]*)$',r'\1',t[1:]) if b.rstrip()[-1:] in '.!?' else re.sub(r'[)\]}][.]*$','',t[1:]).rstrip('.')
         R[b]=t
     return R
 def ar_dizi(s): return ''.join(AR.findall(s))
+_G={}
+def _kur(b): pg,ek=kitap_kur(b,_G['T'],_G['M']); return b,kitap_uydur(b,_G['S'][b],pg,ek),ek
 def main():
     kontrol='--kontrol' in sys.argv; T,M=yukle(); B=basliklar(T); S=sayfalar(); K=kitaplar(); eks=0; hata=0; yazi=[]; sira=[]
     ek_b=[b for b,t in B.items() if not t]; print('çevrilmemiş başlık',len(ek_b))
     yk=[]; hepsi=[]
+    from multiprocessing import Pool
+    _G.update(T=T,M=M,S=S)
+    with Pool(4) as p: KUR={b:(pg,ek) for b,pg,ek in p.map(_kur,[k['kod'] for k in K],1)}
     for k in K:
-        b=k['kod']; pg,ek=kitap_kur(b,T,M); ad=B['KİTAP:'+k['ad']] or k['ad']
+        b=k['kod']; pg,ek=KUR[b]; ad=B['KİTAP:'+k['ad']] or k['ad']
         if ek: print(k['ad'],'eksik sayfa',len(ek),'/',k['sayfa_sayisi'])
         eks+=len(ek); kay=[]
         for p in S[b]:

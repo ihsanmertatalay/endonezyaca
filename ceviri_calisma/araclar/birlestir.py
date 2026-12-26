@@ -8,7 +8,7 @@ def yukle(sina=False):
     T={}
     if sina:
         from parca import goster
-        return {u['id']:goster(u,False) for u in U},{m:m for m in json.load(open(CAL+'/mealler.json'))}
+        return {**{u['id']:goster(u,False) for u in U},'_elle':False},{m:m for m in json.load(open(CAL+'/mealler.json'))}
     M={}; ML=json.load(open(CAL+'/mealler.json'))
     bit=None
     if '--biten' in sys.argv:
@@ -36,6 +36,7 @@ def dilim_duzelt(t,uid,a,b,ilk,son):
     """paragraf bir birimin ortasından başlıyor/bitiyorsa baş harf ve son noktalama aslına uydurulur"""
     m=U[uid]['metin']; tk=toks(m)
     if ilk and a>0:
+        if not re.match(r'[:;,]',m[tk[a][1]:].lstrip()): t=re.sub(r'^((?:\s|⟦c\d+⟧)*)[:;,]\s*',r'\1',t)
         k=m[tk[a][1]:]; k=re.sub(r'^[^\w⟦]+','',k); once=re.sub(r'(\s|⟦c\d+⟧)+$','',m[:tk[a][1]])
         x=re.match(r'((?:\s|⟦c\d+⟧|["“(\-—{])*)([a-zâîû])',t)
         if x and k[:1].isupper() and re.search(r'[.!?:…*]\W*$',once): t=x.group(1)+x.group(2).upper()+t[x.end():]
@@ -97,23 +98,24 @@ def kitap_kur(b,T,M,et='Artinya'):
                 if l: pages[cur].append(l)
             if not tam: eksik.add(cur)
     return {s:'\n\n'.join(v) for s,v in pages.items()},eksik
+_G={}
+def _sina(b):
+    T,M,S=_G['T'],_G['M'],_G['S']; C=[]; n=0; pg,ek=kitap_kur(b,T,M,'Meali'); assert not ek,(b,list(ek)[:5])
+    for p in S[b]:
+        n+=1; q=pg.get(p['sayfa'],''); a=norm2(re.sub('[%s]'%ARC,'',p['metin'])); c=norm2(re.sub('[%s]'%ARC,'',q))
+        if ''.join(AR.findall(p['metin']))!=''.join(AR.findall(q)): C.append(('ARAPÇA',b,p['sayfa'],''))
+        if a!=c:
+            x=a.split();y=c.split()
+            if abs(len(x)-len(y))>3 or sum(1 for i,j in zip(x,y) if i!=j)>6:
+                i=next((i for i in range(min(len(x),len(y))) if x[i]!=y[i]),min(len(x),len(y))); C.append(('FARK',b,p['sayfa'],'%s | %s'%(' '.join(x[max(0,i-4):i+6]),' '.join(y[max(0,i-4):i+6]))))
+    return n,C
 def main():
+    from multiprocessing import Pool
     sina='--sina' in sys.argv; ks=[a for a in sys.argv[1:] if not a.startswith('--')] or list(PLAN)
-    T,M=yukle(sina); K={k['kod']:k for k in kitaplar()}; S=sayfalar()
+    T,M=yukle(sina); _G.update(T=T,M=M,S=sayfalar())
     if sina:
-        fark=0;n=0
-        for b in ks:
-            pg,ek=kitap_kur(b,T,M,'Meali'); assert not ek,(b,list(ek)[:5])
-            for p in S[b]:
-                n+=1; a=norm2(re.sub('[%s]'%ARC,'',p['metin'])); c=norm2(re.sub('[%s]'%ARC,'',pg.get(p['sayfa'],'')))
-                ax=''.join(AR.findall(p['metin'])); cx=''.join(AR.findall(pg.get(p['sayfa'],'')))
-                if ax!=cx: print('ARAPÇA FARK',b,p['sayfa'])
-                if a!=c:
-                    x=a.split();y=c.split()
-                    if abs(len(x)-len(y))>3 or sum(1 for i,j in zip(x,y) if i!=j)>6+0*len(x):
-                        fark+=1
-                        if fark<12:
-                            i=next((i for i in range(min(len(x),len(y))) if x[i]!=y[i]),min(len(x),len(y))); print(b,p['sayfa'],len(x),len(y),x[max(0,i-4):i+6],y[max(0,i-4):i+6])
-        print('sayfa',n,'belirgin farklı',fark); return
+        with Pool(4) as p: R=p.map(_sina,ks,1)
+        C=[c for _,x in R for c in x]; print(*[' '.join(map(str,c)) for c in C if c[0]=='ARAPÇA'],sep='\n'); print(*[' '.join(map(str,c)) for c in C if c[0]=='FARK'][:8],sep='\n')
+        print('sayfa',sum(n for n,_ in R),'belirgin farklı',sum(c[0]=='FARK' for c in C),'Arapça farkı',sum(c[0]=='ARAPÇA' for c in C)); return
     return T,M
 if __name__=='__main__': main()
